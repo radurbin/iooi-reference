@@ -272,8 +272,8 @@
    "bench_pts": 5.7,
    "wins": 2,
    "paa": -20.64,
-   "vor": 18.32,
-   "war": 0.22
+   "vor": 11.44,
+   "war": 0.14
   },
   {
    "player": "11539",
@@ -332,8 +332,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": -5.61,
-   "vor": 22.04,
-   "war": 0.26
+   "vor": 16.88,
+   "war": 0.2
   },
   {
    "player": "4892",
@@ -362,8 +362,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 28.41,
-   "vor": 44.72,
-   "war": 0.53
+   "vor": 42.14,
+   "war": 0.5
   },
   {
    "player": "10859",
@@ -482,8 +482,8 @@
    "bench_pts": 61.7,
    "wins": 1,
    "paa": -9.98,
-   "vor": 5.82,
-   "war": 0.07
+   "vor": 3.24,
+   "war": 0.04
   },
   {
    "player": "6130",
@@ -527,8 +527,8 @@
    "bench_pts": 32.5,
    "wins": 2,
    "paa": -24.09,
-   "vor": -8.88,
-   "war": -0.1
+   "vor": -11.46,
+   "war": -0.14
   },
   {
    "player": "5012",
@@ -602,8 +602,8 @@
    "bench_pts": 1.4,
    "wins": 0,
    "paa": -8.69,
-   "vor": -3.76,
-   "war": -0.04
+   "vor": -4.62,
+   "war": -0.05
   },
   {
    "player": "GB",
@@ -632,8 +632,8 @@
    "bench_pts": 6.6,
    "wins": 0,
    "paa": -10.5,
-   "vor": -6.86,
-   "war": -0.08
+   "vor": -7.72,
+   "war": -0.09
   },
   {
    "player": "8122",
@@ -692,8 +692,8 @@
    "bench_pts": 7.3,
    "wins": 0,
    "paa": -14.79,
-   "vor": -8.76,
-   "war": -0.1
+   "vor": -9.62,
+   "war": -0.11
   },
   {
    "player": "10218",
@@ -722,8 +722,8 @@
    "bench_pts": 3.2,
    "wins": 0,
    "paa": -13.59,
-   "vor": -8.76,
-   "war": -0.1
+   "vor": -9.62,
+   "war": -0.11
   },
   {
    "player": "6768",
@@ -2232,8 +2232,8 @@
    "opp_record": "2-9",
    "opp_seed": 12,
    "chance": 0.512,
-   "proj": 135.85,
-   "opp_proj": 82.02
+   "proj": 134.44,
+   "opp_proj": 65.01
   },
   {
    "week": 13,
@@ -2255,7 +2255,7 @@
  "injuries": {
   "games": 34,
   "players": 14,
-  "lost": 34.87,
+  "lost": 31.61,
   "rank": 8,
   "games_rank": 6,
   "of": 12,
@@ -2279,11 +2279,28 @@
     "gs": 3
    },
    {
+    "player": "12481",
+    "name": "Cam Skattebo",
+    "pos": "RB",
+    "missed": 1,
+    "lost": 4.46,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     9
+    ],
+    "kinds": [
+     "Doubtful"
+    ],
+    "gs": 9
+   },
+   {
     "player": "13279",
     "name": "Carnell Tate",
     "pos": "WR",
     "missed": 2,
-    "lost": 6.0,
+    "lost": 4.28,
     "injuries": [
      "Shoulder"
     ],
@@ -2301,7 +2318,7 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "missed": 1,
-    "lost": 4.47,
+    "lost": 3.61,
     "injuries": [
      "Hamstring"
     ],
@@ -2312,23 +2329,6 @@
      "Out"
     ],
     "gs": 6
-   },
-   {
-    "player": "12481",
-    "name": "Cam Skattebo",
-    "pos": "RB",
-    "missed": 1,
-    "lost": 4.46,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     9
-    ],
-    "kinds": [
-     "Doubtful"
-    ],
-    "gs": 9
    },
    {
     "player": "4017",
@@ -2363,26 +2363,6 @@
      "Out"
     ],
     "gs": 6
-   },
-   {
-    "player": "11630",
-    "name": "Roman Wilson",
-    "pos": "WR",
-    "missed": 4,
-    "lost": 0.68,
-    "injuries": [
-     "Finger"
-    ],
-    "weeks": [
-     6,
-     7,
-     8,
-     10
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 1
    },
    {
     "player": "10222",
@@ -2429,6 +2409,26 @@
      "Out"
     ],
     "gs": 6
+   },
+   {
+    "player": "11630",
+    "name": "Roman Wilson",
+    "pos": "WR",
+    "missed": 4,
+    "lost": 0.0,
+    "injuries": [
+     "Finger"
+    ],
+    "weeks": [
+     6,
+     7,
+     8,
+     10
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 1
    },
    {
     "player": "4892",

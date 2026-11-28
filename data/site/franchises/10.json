@@ -281,8 +281,8 @@
     "best": 29.8,
     "wins": 10,
     "paa": -60.63,
-    "vor": 3.65,
-    "war": 0.04
+    "vor": -0.65,
+    "war": -0.01
    },
    {
     "player": "7526",
@@ -294,8 +294,8 @@
     "best": 23.0,
     "wins": 8,
     "paa": -105.91,
-    "vor": -16.56,
-    "war": -0.2
+    "vor": -26.02,
+    "war": -0.31
    },
    {
     "player": "7021",
@@ -489,8 +489,8 @@
     "best": 20.8,
     "wins": 2,
     "paa": -77.26,
-    "vor": -37.82,
-    "war": -0.45
+    "vor": -43.84,
+    "war": -0.52
    },
    {
     "player": "LAC",
@@ -1406,7 +1406,7 @@
     "team": "Maddison Beer’s Boys",
     "games": 25,
     "players": 10,
-    "lost": 22.1,
+    "lost": 18.09,
     "rank": 10,
     "games_rank": 10,
     "of": 12,
@@ -1479,25 +1479,6 @@
     ]
    },
    {
-    "player": "8121",
-    "name": "Romeo Doubs",
-    "pos": "WR",
-    "missed": 6,
-    "lost": 3.68,
-    "injuries": [
-     "Shoulder",
-     "Concussion"
-    ],
-    "kinds": [
-     "IR",
-     "Out"
-    ],
-    "seasons": [
-     "2024",
-     "2026"
-    ]
-   },
-   {
     "player": "5022",
     "name": "Dallas Goedert",
     "pos": "TE",
@@ -1514,6 +1495,25 @@
     "seasons": [
      "2023",
      "2024"
+    ]
+   },
+   {
+    "player": "8121",
+    "name": "Romeo Doubs",
+    "pos": "WR",
+    "missed": 6,
+    "lost": 0.24,
+    "injuries": [
+     "Shoulder",
+     "Concussion"
+    ],
+    "kinds": [
+     "IR",
+     "Out"
+    ],
+    "seasons": [
+     "2024",
+     "2026"
     ]
    },
    {
@@ -1639,7 +1639,7 @@
     "name": "Rico Dowdle",
     "pos": "RB",
     "missed": 3,
-    "lost": 1.59,
+    "lost": 1.02,
     "injuries": [
      "Toe"
     ],
@@ -1691,9 +1691,9 @@
    "franchise": 10,
    "name": "Maddison Beer’s Boys",
    "games": 121,
-   "lost": 312.92,
+   "lost": 308.91,
    "seasons": 4,
-   "per_season": 78.23,
+   "per_season": 77.23,
    "worst": "2025"
   }
  }

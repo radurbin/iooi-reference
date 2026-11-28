@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 40,
+  "transactions": 41,
   "trades": 7,
   "seed": 8,
   "efficiency": 0.8735,
@@ -271,8 +271,8 @@
    "bench_pts": 0.0,
    "wins": 5,
    "paa": 44.92,
-   "vor": 96.1,
-   "war": 1.14
+   "vor": 87.5,
+   "war": 1.03
   },
   {
    "player": "11564",
@@ -316,8 +316,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": 21.86,
-   "vor": 60.92,
-   "war": 0.72
+   "vor": 54.04,
+   "war": 0.64
   },
   {
    "player": "10229",
@@ -331,8 +331,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": -19.7,
-   "vor": 20.62,
-   "war": 0.24
+   "vor": 13.74,
+   "war": 0.16
   },
   {
    "player": "2747",
@@ -481,8 +481,8 @@
    "bench_pts": 46.7,
    "wins": 2,
    "paa": 4.67,
-   "vor": 13.88,
-   "war": 0.16
+   "vor": 12.16,
+   "war": 0.14
   },
   {
    "player": "5870",
@@ -526,8 +526,8 @@
    "bench_pts": 43.8,
    "wins": 1,
    "paa": -16.42,
-   "vor": -7.92,
-   "war": -0.09
+   "vor": -9.64,
+   "war": -0.11
   },
   {
    "player": "11647",
@@ -903,6 +903,22 @@
    "paa": -8.73,
    "vor": -8.6,
    "war": -0.1
+  },
+  {
+   "player": "7527",
+   "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1788,7 +1804,7 @@
    "managers": [
     "evan"
    ],
-   "until": null,
+   "until": "2026-11-27",
    "g": 1,
    "gs": 0,
    "pts": 0.0,
@@ -1800,6 +1816,23 @@
    "season": "2026",
    "type": "signing",
    "player": "12718",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "managers": [
+    "evan"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-11-27",
+   "season": "2026",
+   "type": "signing",
+   "player": "7527",
    "franchise": 8,
    "team": "BBL KIZZY",
    "managers": [
@@ -2263,6 +2296,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-11-27",
+   "season": "2026",
+   "player": "12499",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "managers": [
+    "evan"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2297,6 +2344,7 @@
   "5892": "David Montgomery",
   "6650": "Chase McLaughlin",
   "6801": "Tee Higgins",
+  "7527": "Mac Jones",
   "7569": "Nico Collins",
   "8155": "Breece Hall",
   "8161": "Malik Willis",
@@ -2514,8 +2562,8 @@
    "opp_record": "3-8",
    "opp_seed": 10,
    "chance": 0.705,
-   "proj": 135.78,
-   "opp_proj": 80.26
+   "proj": 134.44,
+   "opp_proj": 80.02
   },
   {
    "week": 13,
@@ -2537,7 +2585,7 @@
  "injuries": {
   "games": 36,
   "players": 12,
-  "lost": 81.1,
+  "lost": 76.8,
   "rank": 4,
   "games_rank": 3,
   "of": 12,
@@ -2591,7 +2639,7 @@
     "name": "Nico Collins",
     "pos": "WR",
     "missed": 2,
-    "lost": 15.24,
+    "lost": 13.52,
     "injuries": [
      "Hamstring"
     ],
@@ -2643,24 +2691,6 @@
     "gs": 3
    },
    {
-    "player": "10229",
-    "name": "Rashee Rice",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 3.5,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     6,
-     7
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 8
-   },
-   {
     "player": "12518",
     "name": "Tyler Warren",
     "pos": "TE",
@@ -2680,11 +2710,29 @@
     "gs": 5
    },
    {
+    "player": "10229",
+    "name": "Rashee Rice",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 1.78,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     6,
+     7
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 8
+   },
+   {
     "player": "9502",
     "name": "Tank Dell",
     "pos": "WR",
     "missed": 1,
-    "lost": 0.87,
+    "lost": 0.01,
     "injuries": [
      "Knee"
     ],

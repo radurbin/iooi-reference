@@ -271,8 +271,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 47.08,
-   "vor": 97.5,
-   "war": 1.15
+   "vor": 88.9,
+   "war": 1.05
   },
   {
    "player": "1166",
@@ -346,8 +346,8 @@
    "bench_pts": 21.0,
    "wins": 4,
    "paa": -13.71,
-   "vor": 21.68,
-   "war": 0.26
+   "vor": 15.66,
+   "war": 0.19
   },
   {
    "player": "7525",
@@ -361,8 +361,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": 11.45,
-   "vor": 35.8,
-   "war": 0.42
+   "vor": 31.5,
+   "war": 0.37
   },
   {
    "player": "7600",
@@ -406,8 +406,8 @@
    "bench_pts": 57.7,
    "wins": 3,
    "paa": -11.24,
-   "vor": 8.46,
-   "war": 0.1
+   "vor": 5.02,
+   "war": 0.06
   },
   {
    "player": "KC",
@@ -526,8 +526,8 @@
    "bench_pts": 80.71,
    "wins": 2,
    "paa": -9.48,
-   "vor": 1.38,
-   "war": 0.02
+   "vor": -0.34,
+   "war": -0.0
   },
   {
    "player": "NYG",
@@ -586,8 +586,8 @@
    "bench_pts": 24.0,
    "wins": 1,
    "paa": -11.06,
-   "vor": -6.66,
-   "war": -0.08
+   "vor": -7.52,
+   "war": -0.09
   },
   {
    "player": "12487",
@@ -2144,8 +2144,8 @@
    "opp_record": "4-7",
    "opp_seed": 9,
    "chance": 0.588,
-   "proj": 136.82,
-   "opp_proj": 129.23
+   "proj": 138.14,
+   "opp_proj": 130.04
   },
   {
    "week": 13,
@@ -2167,7 +2167,7 @@
  "injuries": {
   "games": 44,
   "players": 13,
-  "lost": 122.88,
+  "lost": 111.12,
   "rank": 2,
   "games_rank": 1,
   "of": 12,
@@ -2177,7 +2177,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "missed": 5,
-    "lost": 58.35,
+    "lost": 54.05,
     "injuries": [
      "Hamstring"
     ],
@@ -2231,33 +2231,11 @@
     "gs": 8
    },
    {
-    "player": "13276",
-    "name": "Omar Cooper Jr.",
-    "pos": "WR",
-    "missed": 5,
-    "lost": 8.35,
-    "injuries": [
-     "Ankle"
-    ],
-    "weeks": [
-     2,
-     3,
-     4,
-     5,
-     11
-    ],
-    "kinds": [
-     "IR",
-     "Out"
-    ],
-    "gs": 0
-   },
-   {
     "player": "4983",
     "name": "DJ Moore",
     "pos": "WR",
     "missed": 2,
-    "lost": 6.36,
+    "lost": 4.64,
     "injuries": [
      "Shoulder"
     ],
@@ -2271,43 +2249,24 @@
     "gs": 7
    },
    {
-    "player": "12492",
-    "name": "Pat Bryant",
+    "player": "13276",
+    "name": "Omar Cooper Jr.",
     "pos": "WR",
-    "missed": 4,
-    "lost": 0.84,
+    "missed": 5,
+    "lost": 4.05,
     "injuries": [
      "Ankle"
     ],
     "weeks": [
-     5,
-     6,
-     7,
-     8
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 0
-   },
-   {
-    "player": "11625",
-    "name": "Adonai Mitchell",
-    "pos": "WR",
-    "missed": 4,
-    "lost": 0.6,
-    "injuries": [
-     "Finger"
-    ],
-    "weeks": [
+     2,
      3,
      4,
      5,
-     6
+     11
     ],
     "kinds": [
-     "Out",
-     "Questionable"
+     "IR",
+     "Out"
     ],
     "gs": 0
    },
@@ -2356,6 +2315,47 @@
      "IR"
     ],
     "gs": 1
+   },
+   {
+    "player": "11625",
+    "name": "Adonai Mitchell",
+    "pos": "WR",
+    "missed": 4,
+    "lost": 0.0,
+    "injuries": [
+     "Finger"
+    ],
+    "weeks": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 0
+   },
+   {
+    "player": "12492",
+    "name": "Pat Bryant",
+    "pos": "WR",
+    "missed": 4,
+    "lost": 0.0,
+    "injuries": [
+     "Ankle"
+    ],
+    "weeks": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 0
    },
    {
     "player": "2307",
