@@ -41,8 +41,8 @@
    "best": 17.0,
    "wins": 2,
    "paa": -6.78,
-   "vor": 7.96,
-   "war": 0.09
+   "vor": -4.2,
+   "war": -0.05
   }
  ],
  "totals": {
@@ -54,8 +54,8 @@
   "best": 27.0,
   "wins": 7,
   "paa": -88.49,
-  "vor": 11.31,
-  "war": 0.13
+  "vor": -0.85,
+  "war": -0.01
  },
  "nfl": [
   {
@@ -68,9 +68,9 @@
   {
    "season": "2026",
    "team": "WAS",
-   "g": 6,
-   "pts": 68.6,
-   "rank": 43
+   "g": 7,
+   "pts": 85.5,
+   "rank": 37
   }
  ],
  "history": [
@@ -510,8 +510,8 @@
    "proj": 14.78,
    "won": true,
    "paa": -9.6,
-   "vor": -0.57,
-   "war": -0.006736706421832451
+   "vor": -6.65,
+   "war": -0.07859490825471194
   },
   {
    "season": "2026",
@@ -625,8 +625,8 @@
    "proj": 8.45,
    "won": true,
    "paa": 2.82,
-   "vor": 8.53,
-   "war": 0.10081422066356283
+   "vor": 2.45,
+   "war": 0.028956018830683345
   }
  ],
  "similar": [
@@ -640,40 +640,40 @@
    "war": 0.04
   },
   {
-   "player": "6130",
-   "name": "Devin Singletary",
-   "score": 919,
-   "gs": 16,
-   "pts": 131.9,
-   "ppg": 8.24,
-   "war": -0.24
-  },
-  {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 917,
+   "score": 919,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
    "war": -0.02
   },
   {
-   "player": "8132",
-   "name": "Tyler Allgeier",
-   "score": 905,
-   "gs": 12,
-   "pts": 117.65,
-   "ppg": 9.8,
-   "war": 0.12
+   "player": "6130",
+   "name": "Devin Singletary",
+   "score": 910,
+   "gs": 16,
+   "pts": 131.9,
+   "ppg": 8.24,
+   "war": -0.45
   },
   {
    "player": "7567",
    "name": "Kenny Gainwell",
-   "score": 900,
+   "score": 903,
    "gs": 14,
    "pts": 148.5,
    "ppg": 10.61,
-   "war": 0.32
+   "war": -0.04
+  },
+  {
+   "player": "8132",
+   "name": "Tyler Allgeier",
+   "score": 903,
+   "gs": 12,
+   "pts": 117.65,
+   "ppg": 9.8,
+   "war": -0.17
   }
  ],
  "status": {
@@ -704,18 +704,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.13,
+   "value": -0.01,
    "digits": 2,
-   "rank": 178,
+   "rank": 218,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 11.3,
+   "value": -0.8,
    "digits": 1,
-   "rank": 179,
+   "rank": 222,
    "of": 426
   },
   {
@@ -776,9 +776,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.13,
+   "value": -0.01,
    "digits": 2,
-   "rank": 52,
+   "rank": 55,
    "of": 100
   },
   {
@@ -807,7 +807,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 38,
+   "rank": 35,
    "of": 77,
    "franchise": 2
   },
@@ -845,9 +845,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.09,
+   "value": -0.05,
    "digits": 2,
-   "rank": 27,
+   "rank": 42,
    "of": 61,
    "franchise": 5
   },
@@ -923,10 +923,10 @@
   }
  ],
  "hof": {
-  "score": 5.55,
-  "rank": 193,
+  "score": 4.25,
+  "rank": 206,
   "of": 426,
-  "war": 1.3,
+  "war": 0.0,
   "starts": 4.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1034,42 +1034,42 @@
    [
     "2026",
     4,
-    4.3
+    4.0
    ],
    [
     "2026",
     5,
-    4.3
+    4.0
    ],
    [
     "2026",
     6,
-    4.3
+    4.0
    ],
    [
     "2026",
     7,
-    4.3
+    4.0
    ],
    [
     "2026",
     8,
-    4.3
+    4.0
    ],
    [
     "2026",
     9,
-    4.3
+    4.0
    ],
    [
     "2026",
     10,
-    4.3
+    4.0
    ],
    [
     "2026",
     11,
-    5.55
+    4.25
    ]
   ],
   "benchmark": 100
@@ -1082,7 +1082,7 @@
     "season": "2026",
     "nfl": "WAS",
     "missed": 3,
-    "lost": 8.88,
+    "lost": 0.0,
     "injuries": [
      "Groin"
     ],
@@ -1143,7 +1143,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 8.88
+    "lost": 0.0
    }
   ],
   "now": null

@@ -64,8 +64,8 @@
    "best": 22.18,
    "wins": 2,
    "paa": -9.75,
-   "vor": 4.43,
-   "war": 0.05
+   "vor": 3.78,
+   "war": 0.04
   }
  ],
  "totals": {
@@ -77,8 +77,8 @@
   "best": 22.18,
   "wins": 8,
   "paa": -58.54,
-  "vor": -19.39,
-  "war": -0.23
+  "vor": -20.04,
+  "war": -0.24
  },
  "nfl": [
   {
@@ -98,9 +98,9 @@
   {
    "season": "2026",
    "team": "CLE",
-   "g": 9,
-   "pts": 145.22,
-   "rank": 20
+   "g": 10,
+   "pts": 163.02,
+   "rank": 18
   }
  ],
  "history": [
@@ -662,8 +662,8 @@
    "proj": 14.46,
    "won": true,
    "paa": -1.6,
-   "vor": 0.01,
-   "war": 0.00011818783196197284
+   "vor": -0.15,
+   "war": -0.0017728174794295925
   },
   {
    "season": "2026",
@@ -681,8 +681,8 @@
    "proj": 14.2,
    "won": false,
    "paa": -6.99,
-   "vor": -0.8,
-   "war": -0.009455026556957827
+   "vor": -0.97,
+   "war": -0.011464219700311364
   },
   {
    "season": "2026",
@@ -700,8 +700,8 @@
    "proj": 14.29,
    "won": false,
    "paa": -5.69,
-   "vor": -3.35,
-   "war": -0.0395929237072609
+   "vor": -3.51,
+   "war": -0.041483929018652464
   },
   {
    "season": "2026",
@@ -767,8 +767,8 @@
    "proj": 15.48,
    "won": true,
    "paa": 4.53,
-   "vor": 8.57,
-   "war": 0.10128697199141072
+   "vor": 8.41,
+   "war": 0.09939596668001915
   },
   {
    "season": "2026",
@@ -795,7 +795,7 @@
    "gs": 13,
    "pts": 164.56,
    "ppg": 12.66,
-   "war": -0.17
+   "war": -0.18
   },
   {
    "player": "4179",
@@ -809,7 +809,7 @@
   {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 874,
+   "score": 873,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
@@ -822,7 +822,7 @@
    "gs": 10,
    "pts": 142.98,
    "ppg": 14.3,
-   "war": 0.23
+   "war": 0.22
   },
   {
    "player": "9999",
@@ -862,18 +862,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.23,
+   "value": -0.24,
    "digits": 2,
-   "rank": 362,
+   "rank": 358,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -19.4,
+   "value": -20.0,
    "digits": 1,
-   "rank": 364,
+   "rank": 359,
    "of": 426
   },
   {
@@ -934,7 +934,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.23,
+   "value": -0.24,
    "digits": 2,
    "rank": 61,
    "of": 68
@@ -963,7 +963,7 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.05,
+   "value": 0.04,
    "digits": 2,
    "rank": 21,
    "of": 50,
@@ -1005,7 +1005,7 @@
    "stat": "WAR",
    "value": -0.28,
    "digits": 2,
-   "rank": 63,
+   "rank": 62,
    "of": 68,
    "franchise": 9
   },
@@ -1112,7 +1112,7 @@
  ],
  "hof": {
   "score": 3.25,
-  "rank": 228,
+  "rank": 223,
   "of": 426,
   "war": 0.0,
   "starts": 3.25,
@@ -1955,6 +1955,11 @@
     "lost": 2.53
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "",
+   "since": null,
+   "streak": 0
+  }
  }
 }

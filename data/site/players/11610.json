@@ -57,8 +57,8 @@
    "best": 12.2,
    "wins": 2,
    "paa": -9.48,
-   "vor": -0.34,
-   "war": -0.0
+   "vor": -1.58,
+   "war": -0.02
   }
  ],
  "totals": {
@@ -70,8 +70,8 @@
   "best": 12.2,
   "wins": 3,
   "paa": -38.38,
-  "vor": -21.54,
-  "war": -0.25
+  "vor": -22.78,
+  "war": -0.27
  },
  "nfl": [
   {
@@ -91,9 +91,9 @@
   {
    "season": "2026",
    "team": "MIA",
-   "g": 10,
-   "pts": 99.61,
-   "rank": 38
+   "g": 11,
+   "pts": 102.91,
+   "rank": 43
   }
  ],
  "history": [
@@ -754,8 +754,8 @@
    "proj": 11.58,
    "won": true,
    "paa": -2.59,
-   "vor": 2.58,
-   "war": 0.030492460646188994
+   "vor": 1.96,
+   "war": 0.023164815064546675
   },
   {
    "season": "2026",
@@ -789,8 +789,8 @@
    "proj": 9.76,
    "won": true,
    "paa": -6.89,
-   "vor": -2.92,
-   "war": -0.034510846932896064
+   "vor": -3.54,
+   "war": -0.04183849251453838
   },
   {
    "season": "2026",
@@ -885,18 +885,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.25,
+   "value": -0.27,
    "digits": 2,
-   "rank": 368,
+   "rank": 369,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -21.5,
+   "value": -22.8,
    "digits": 1,
-   "rank": 371,
+   "rank": 370,
    "of": 426
   },
   {
@@ -948,9 +948,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.25,
+   "value": -0.27,
    "digits": 2,
-   "rank": 107,
+   "rank": 109,
    "of": 129
   },
   {
@@ -977,9 +977,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": -0.25,
+   "value": -0.27,
    "digits": 2,
-   "rank": 73,
+   "rank": 74,
    "of": 77,
    "franchise": 2
   },
@@ -1057,7 +1057,7 @@
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 288,
+  "rank": 285,
   "of": 426,
   "war": 0.0,
   "starts": 1.5,
@@ -1366,6 +1366,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Out",
+   "injury": "Knee",
+   "since": null,
+   "streak": 0
+  }
  }
 }

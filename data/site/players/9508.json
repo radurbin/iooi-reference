@@ -80,8 +80,8 @@
    "best": 1.9,
    "wins": 1,
    "paa": -11.5,
-   "vor": -6.57,
-   "war": -0.08
+   "vor": -12.65,
+   "war": -0.15
   },
   {
    "season": "2026",
@@ -109,8 +109,8 @@
   "best": 9.2,
   "wins": 1,
   "paa": -33.16,
-  "vor": -12.54,
-  "war": -0.15
+  "vor": -18.62,
+  "war": -0.22
  },
  "nfl": [
   {
@@ -139,7 +139,7 @@
    "team": "TEN",
    "g": 7,
    "pts": 33.1,
-   "rank": 71
+   "rank": 72
   }
  ],
  "history": [
@@ -1099,8 +1099,8 @@
    "proj": 9.36,
    "won": true,
    "paa": -11.5,
-   "vor": -6.57,
-   "war": -0.07764940559901616
+   "vor": -12.65,
+   "war": -0.14950760743189564
   },
   {
    "season": "2026",
@@ -1211,18 +1211,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.22,
    "digits": 2,
-   "rank": 335,
+   "rank": 355,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -12.5,
+   "value": -18.6,
    "digits": 1,
-   "rank": 337,
+   "rank": 355,
    "of": 426
   },
   {
@@ -1274,9 +1274,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.22,
    "digits": 2,
-   "rank": 88,
+   "rank": 83,
    "of": 100
   },
   {
@@ -1303,9 +1303,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": -0.16,
+   "value": -0.23,
    "digits": 2,
-   "rank": 55,
+   "rank": 60,
    "of": 68,
    "franchise": 9
   },
@@ -1413,7 +1413,7 @@
  "similar": [],
  "hof": {
   "score": 1.0,
-  "rank": 307,
+  "rank": 304,
   "of": 426,
   "war": 0.0,
   "starts": 1.0,
@@ -1840,14 +1840,15 @@
    {
     "season": "2026",
     "nfl": "TEN",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
      8,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR",
@@ -1868,6 +1869,13 @@
       "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1970,11 +1978,12 @@
    {
     "season": "2026",
     "from": 11,
-    "to": 11,
+    "to": 12,
     "weeks": [
-     11
+     11,
+     12
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "TEN",
     "injury": "Knee",
     "kinds": [
@@ -1994,7 +2003,7 @@
    "status": "IR",
    "injury": "Knee",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

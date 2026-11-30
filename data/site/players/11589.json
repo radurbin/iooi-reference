@@ -923,8 +923,8 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 11,
-    "lost": 3.4,
+    "missed": 12,
+    "lost": 0.0,
     "injuries": [
      "Knee"
     ],
@@ -939,7 +939,8 @@
      8,
      9,
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -1022,6 +1023,13 @@
       "injury": "Knee",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1087,7 +1095,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 11,
+    "to": 12,
     "weeks": [
      1,
      2,
@@ -1099,9 +1107,10 @@
      8,
      9,
      10,
-     11
+     11,
+     12
     ],
-    "missed": 11,
+    "missed": 12,
     "nfl": "ARI",
     "injury": "Knee",
     "kinds": [
@@ -1114,7 +1123,7 @@
      }
     ],
     "rostered": 4,
-    "lost": 3.4
+    "lost": 0.0
    }
   ],
   "now": null

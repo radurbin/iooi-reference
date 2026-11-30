@@ -1024,8 +1024,8 @@
    {
     "season": "2026",
     "nfl": "SF",
-    "missed": 10,
-    "lost": 3.51,
+    "missed": 11,
+    "lost": 0.0,
     "injuries": [
      "Knee - PCL"
     ],
@@ -1039,7 +1039,8 @@
      7,
      9,
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -1115,6 +1116,13 @@
       "injury": "Knee - PCL",
       "franchise": 3,
       "team": "Kolkata Kommies"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Knee - PCL",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1199,7 +1207,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 11,
+    "to": 12,
     "weeks": [
      1,
      2,
@@ -1210,9 +1218,10 @@
      7,
      9,
      10,
-     11
+     11,
+     12
     ],
-    "missed": 10,
+    "missed": 11,
     "nfl": "SF",
     "injury": "Knee - PCL",
     "kinds": [
@@ -1229,14 +1238,14 @@
      }
     ],
     "rostered": 9,
-    "lost": 3.51
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Knee - PCL",
    "since": null,
-   "streak": 10
+   "streak": 11
   }
  }
 }

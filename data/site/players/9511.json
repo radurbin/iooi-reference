@@ -73,8 +73,8 @@
    "best": 6.5,
    "wins": 1,
    "paa": -8.95,
-   "vor": -1.97,
-   "war": -0.02
+   "vor": -8.05,
+   "war": -0.1
   }
  ],
  "totals": {
@@ -86,8 +86,8 @@
   "best": 11.1,
   "wins": 4,
   "paa": -47.95,
-  "vor": -16.07,
-  "war": -0.19
+  "vor": -22.15,
+  "war": -0.26
  },
  "nfl": [
   {
@@ -116,7 +116,7 @@
    "team": "LAC",
    "g": 10,
    "pts": 57.0,
-   "rank": 51
+   "rank": 54
   }
  ],
  "history": [
@@ -880,8 +880,8 @@
    "proj": 10.84,
    "won": true,
    "paa": -8.95,
-   "vor": -1.97,
-   "war": -0.02328300289650865
+   "vor": -8.05,
+   "war": -0.09514120472938814
   },
   {
    "season": "2026",
@@ -904,16 +904,16 @@
   {
    "player": "11435",
    "name": "Emanuel Wilson",
-   "score": 926,
+   "score": 930,
    "gs": 8,
    "pts": 67.7,
    "ppg": 8.46,
-   "war": -0.02
+   "war": -0.24
   },
   {
    "player": "12469",
    "name": "Dylan Sampson",
-   "score": 897,
+   "score": 898,
    "gs": 8,
    "pts": 45.15,
    "ppg": 5.64,
@@ -922,7 +922,7 @@
   {
    "player": "8154",
    "name": "Brian Robinson Jr.",
-   "score": 882,
+   "score": 883,
    "gs": 14,
    "pts": 90.1,
    "ppg": 6.44,
@@ -931,20 +931,20 @@
   {
    "player": "6130",
    "name": "Devin Singletary",
-   "score": 845,
+   "score": 843,
    "gs": 16,
    "pts": 131.9,
    "ppg": 8.24,
-   "war": -0.24
+   "war": -0.45
   },
   {
-   "player": "12495",
-   "name": "Ollie Gordon II",
-   "score": 834,
-   "gs": 16,
-   "pts": 93.7,
-   "ppg": 5.86,
-   "war": -0.51
+   "player": "8132",
+   "name": "Tyler Allgeier",
+   "score": 827,
+   "gs": 12,
+   "pts": 117.65,
+   "ppg": 9.8,
+   "war": -0.17
   }
  ],
  "status": {
@@ -974,18 +974,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.19,
+   "value": -0.26,
    "digits": 2,
-   "rank": 351,
+   "rank": 364,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -16.1,
+   "value": -22.1,
    "digits": 1,
-   "rank": 353,
+   "rank": 366,
    "of": 426
   },
   {
@@ -1046,9 +1046,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.19,
+   "value": -0.26,
    "digits": 2,
-   "rank": 89,
+   "rank": 86,
    "of": 100
   },
   {
@@ -1075,9 +1075,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": -0.02,
+   "value": -0.1,
    "digits": 2,
-   "rank": 38,
+   "rank": 60,
    "of": 69,
    "franchise": 8
   },
@@ -1117,7 +1117,7 @@
    "stat": "WAR",
    "value": -0.16,
    "digits": 2,
-   "rank": 70,
+   "rank": 69,
    "of": 77,
    "franchise": 2
   },
@@ -1224,7 +1224,7 @@
  ],
  "hof": {
   "score": 2.0,
-  "rank": 260,
+  "rank": 259,
   "of": 426,
   "war": 0.0,
   "starts": 2.0,
@@ -1674,6 +1674,31 @@
       "team": "Storm FC"
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "LAC",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Knee"
+    ],
+    "weeks": [
+     12
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 12,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -1766,6 +1791,23 @@
      }
     ],
     "rostered": 9,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 12,
+    "to": 12,
+    "weeks": [
+     12
+    ],
+    "missed": 1,
+    "nfl": "LAC",
+    "injury": "Knee",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
     "lost": 0.0
    }
   ],

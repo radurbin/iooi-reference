@@ -80,8 +80,8 @@
    "best": 15.0,
    "wins": 0,
    "paa": -20.28,
-   "vor": -1.21,
-   "war": -0.01
+   "vor": -19.45,
+   "war": -0.23
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 19.8,
   "wins": 4,
   "paa": -92.78,
-  "vor": -19.93,
-  "war": -0.24
+  "vor": -38.17,
+  "war": -0.45
  },
  "nfl": [
   {
@@ -121,8 +121,8 @@
   {
    "season": "2026",
    "team": "NYG",
-   "g": 7,
-   "pts": 45.8,
+   "g": 8,
+   "pts": 49.5,
    "rank": 57
   }
  ],
@@ -813,8 +813,8 @@
    "proj": 4.82,
    "won": false,
    "paa": -12.18,
-   "vor": -7.27,
-   "war": -0.08592255383635425
+   "vor": -13.35,
+   "war": -0.15778075566923372
   },
   {
    "season": "2026",
@@ -896,8 +896,8 @@
    "proj": 4.77,
    "won": false,
    "paa": -2.57,
-   "vor": 6.53,
-   "war": 0.07717665427116827
+   "vor": 0.45,
+   "war": 0.005318452438288778
   },
   {
    "season": "2026",
@@ -931,8 +931,8 @@
    "proj": 15.9,
    "won": false,
    "paa": -5.53,
-   "vor": -0.47,
-   "war": -0.005554828102212723
+   "vor": -6.55,
+   "war": -0.0774130299350922
   },
   {
    "season": "2026",
@@ -971,34 +971,16 @@
   {
    "player": "12533",
    "name": "Jacory Croskey-Merritt",
-   "score": 919,
+   "score": 910,
    "gs": 17,
    "pts": 157.1,
    "ppg": 9.24,
-   "war": 0.13
-  },
-  {
-   "player": "5248",
-   "name": "Gus Edwards",
-   "score": 882,
-   "gs": 13,
-   "pts": 129.2,
-   "ppg": 9.94,
-   "war": -0.02
-  },
-  {
-   "player": "6845",
-   "name": "Zack Moss",
-   "score": 881,
-   "gs": 14,
-   "pts": 140.5,
-   "ppg": 10.04,
-   "war": 0.04
+   "war": -0.01
   },
   {
    "player": "8154",
    "name": "Brian Robinson Jr.",
-   "score": 878,
+   "score": 880,
    "gs": 14,
    "pts": 90.1,
    "ppg": 6.44,
@@ -1007,11 +989,29 @@
   {
    "player": "8132",
    "name": "Tyler Allgeier",
-   "score": 876,
+   "score": 878,
    "gs": 12,
    "pts": 117.65,
    "ppg": 9.8,
-   "war": 0.12
+   "war": -0.17
+  },
+  {
+   "player": "5248",
+   "name": "Gus Edwards",
+   "score": 871,
+   "gs": 13,
+   "pts": 129.2,
+   "ppg": 9.94,
+   "war": -0.02
+  },
+  {
+   "player": "6845",
+   "name": "Zack Moss",
+   "score": 867,
+   "gs": 14,
+   "pts": 140.5,
+   "ppg": 10.04,
+   "war": 0.04
   }
  ],
  "status": {
@@ -1042,18 +1042,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.24,
+   "value": -0.45,
    "digits": 2,
-   "rank": 366,
+   "rank": 401,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -19.9,
+   "value": -38.2,
    "digits": 1,
-   "rank": 366,
+   "rank": 401,
    "of": 426
   },
   {
@@ -1114,9 +1114,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.24,
+   "value": -0.45,
    "digits": 2,
-   "rank": 90,
+   "rank": 96,
    "of": 100
   },
   {
@@ -1143,9 +1143,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.23,
    "digits": 2,
-   "rank": 25,
+   "rank": 37,
    "of": 50,
    "franchise": 12
   },
@@ -1292,7 +1292,7 @@
  ],
  "hof": {
   "score": 4.0,
-  "rank": 215,
+  "rank": 208,
   "of": 426,
   "war": 0.0,
   "starts": 4.0,

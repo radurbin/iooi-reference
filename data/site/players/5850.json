@@ -80,8 +80,8 @@
    "best": 25.3,
    "wins": 2,
    "paa": -0.4,
-   "vor": 21.99,
-   "war": 0.26
+   "vor": 3.75,
+   "war": 0.04
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 32.0,
   "wins": 32,
   "paa": 59.89,
-  "vor": 264.44,
-  "war": 3.13
+  "vor": 246.2,
+  "war": 2.91
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "GB",
    "g": 3,
    "pts": 47.4,
-   "rank": 56
+   "rank": 58
   }
  ],
  "history": [
@@ -1207,8 +1207,8 @@
    "proj": 13.14,
    "won": true,
    "paa": 3.63,
-   "vor": 12.73,
-   "war": 0.15045311008759144
+   "vor": 6.65,
+   "war": 0.07859490825471194
   },
   {
    "season": "2026",
@@ -1226,8 +1226,8 @@
    "proj": 17.54,
    "won": true,
    "paa": 8.6,
-   "vor": 16.83,
-   "war": 0.19891012119200027
+   "vor": 10.75,
+   "war": 0.1270519193591208
   },
   {
    "season": "2026",
@@ -1245,8 +1245,8 @@
    "proj": 16.77,
    "won": false,
    "paa": -12.63,
-   "vor": -7.57,
-   "war": -0.08946818879521344
+   "vor": -13.65,
+   "war": -0.16132639062809292
   },
   {
    "season": "2026",
@@ -1283,49 +1283,49 @@
  ],
  "similar": [
   {
-   "player": "8155",
-   "name": "Breece Hall",
-   "score": 938,
-   "gs": 48,
-   "pts": 705.61,
-   "ppg": 14.7,
-   "war": 3.04
-  },
-  {
    "player": "8151",
    "name": "Kenneth Walker III",
-   "score": 934,
+   "score": 954,
    "gs": 45,
    "pts": 714.45,
    "ppg": 15.88,
-   "war": 3.51
+   "war": 2.94
+  },
+  {
+   "player": "8155",
+   "name": "Breece Hall",
+   "score": 932,
+   "gs": 48,
+   "pts": 705.61,
+   "ppg": 14.7,
+   "war": 2.69
   },
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 859,
+   "score": 884,
    "gs": 50,
    "pts": 779.5,
    "ppg": 15.59,
-   "war": 3.77
-  },
-  {
-   "player": "7588",
-   "name": "Javonte Williams",
-   "score": 859,
-   "gs": 45,
-   "pts": 620.6,
-   "ppg": 13.79,
-   "war": 2.37
+   "war": 2.98
   },
   {
    "player": "6790",
    "name": "D'Andre Swift",
-   "score": 857,
+   "score": 827,
    "gs": 52,
    "pts": 731.4,
    "ppg": 14.07,
-   "war": 2.9
+   "war": 2.18
+  },
+  {
+   "player": "7588",
+   "name": "Javonte Williams",
+   "score": 789,
+   "gs": 45,
+   "pts": 620.6,
+   "ppg": 13.79,
+   "war": 1.58
   }
  ],
  "status": {
@@ -1356,7 +1356,7 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 3.13,
+   "value": 2.91,
    "digits": 2,
    "rank": 26,
    "of": 426
@@ -1365,7 +1365,7 @@
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 264.4,
+   "value": 246.2,
    "digits": 1,
    "rank": 26,
    "of": 426
@@ -1428,9 +1428,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 3.13,
+   "value": 2.91,
    "digits": 2,
-   "rank": 12,
+   "rank": 11,
    "of": 100
   },
   {
@@ -1457,9 +1457,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 3.13,
+   "value": 2.91,
    "digits": 2,
-   "rank": 2,
+   "rank": 4,
    "of": 69,
    "franchise": 8
   },
@@ -1595,10 +1595,10 @@
   }
  ],
  "hof": {
-  "score": 42.55,
-  "rank": 31,
+  "score": 40.35,
+  "rank": 30,
   "of": 426,
-  "war": 31.3,
+  "war": 29.1,
   "starts": 11.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1891,27 +1891,27 @@
    [
     "2026",
     7,
-    40.95
+    40.15
    ],
    [
     "2026",
     8,
-    43.1
+    41.7
    ],
    [
     "2026",
     9,
-    42.55
+    40.35
    ],
    [
     "2026",
     10,
-    42.55
+    40.35
    ],
    [
     "2026",
     11,
-    42.55
+    40.35
    ]
   ],
   "benchmark": 100
@@ -1991,7 +1991,7 @@
     "season": "2026",
     "nfl": "GB",
     "missed": 2,
-    "lost": 7.34,
+    "lost": 1.26,
     "injuries": [
      "Finger"
     ],
@@ -2092,7 +2092,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 7.34
+    "lost": 1.26
    }
   ],
   "now": {

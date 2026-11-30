@@ -155,7 +155,7 @@
    "team": "IND",
    "g": 2,
    "pts": 12.2,
-   "rank": 152
+   "rank": 157
   }
  ],
  "history": [
@@ -1203,16 +1203,25 @@
    "gs": 12,
    "pts": 158.8,
    "ppg": 13.23,
-   "war": 0.38
+   "war": 0.37
   },
   {
    "player": "13279",
    "name": "Carnell Tate",
-   "score": 885,
+   "score": 883,
    "gs": 8,
    "pts": 88.4,
    "ppg": 11.05,
-   "war": 0.14
+   "war": 0.08
+  },
+  {
+   "player": "9487",
+   "name": "Parker Washington",
+   "score": 880,
+   "gs": 12,
+   "pts": 165.4,
+   "ppg": 13.78,
+   "war": 0.49
   },
   {
    "player": "7049",
@@ -1222,15 +1231,6 @@
    "pts": 167.3,
    "ppg": 13.94,
    "war": 0.37
-  },
-  {
-   "player": "9487",
-   "name": "Parker Washington",
-   "score": 874,
-   "gs": 12,
-   "pts": 165.4,
-   "ppg": 13.78,
-   "war": 0.57
   }
  ],
  "status": {
@@ -1263,7 +1263,7 @@
    "stat": "WAR",
    "value": 0.22,
    "digits": 2,
-   "rank": 161,
+   "rank": 152,
    "of": 426
   },
   {
@@ -1272,7 +1272,7 @@
    "stat": "VOR",
    "value": 18.6,
    "digits": 1,
-   "rank": 162,
+   "rank": 153,
    "of": 426
   },
   {
@@ -1335,7 +1335,7 @@
    "stat": "WAR",
    "value": 0.22,
    "digits": 2,
-   "rank": 42,
+   "rank": 41,
    "of": 129
   },
   {
@@ -1364,7 +1364,7 @@
    "stat": "WAR",
    "value": 0.22,
    "digits": 2,
-   "rank": 20,
+   "rank": 18,
    "of": 83,
    "franchise": 4
   },
@@ -1411,7 +1411,7 @@
  ],
  "hof": {
   "score": 4.7,
-  "rank": 212,
+  "rank": 203,
   "of": 426,
   "war": 2.2,
   "starts": 2.5,
@@ -1796,8 +1796,8 @@
    {
     "season": "2026",
     "nfl": "IND",
-    "missed": 9,
-    "lost": 10.35,
+    "missed": 10,
+    "lost": 4.77,
     "injuries": [
      "Heel"
     ],
@@ -1810,7 +1810,8 @@
      8,
      9,
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -1879,6 +1880,13 @@
       "injury": "Heel",
       "franchise": 4,
       "team": "Im Stroud Of You"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Heel",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1932,7 +1940,7 @@
    {
     "season": "2026",
     "from": 3,
-    "to": 11,
+    "to": 12,
     "weeks": [
      3,
      4,
@@ -1942,9 +1950,10 @@
      8,
      9,
      10,
-     11
+     11,
+     12
     ],
-    "missed": 9,
+    "missed": 10,
     "nfl": "IND",
     "injury": "Heel",
     "kinds": [
@@ -1957,14 +1966,14 @@
      }
     ],
     "rostered": 9,
-    "lost": 10.35
+    "lost": 4.77
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Heel",
    "since": null,
-   "streak": 9
+   "streak": 10
   }
  }
 }

@@ -57,7 +57,7 @@
    "best": 7.14,
    "wins": 1,
    "paa": -26.9,
-   "vor": -20.08,
+   "vor": -20.4,
    "war": -0.24
   }
  ],
@@ -70,8 +70,8 @@
   "best": 27.1,
   "wins": 9,
   "paa": -36.85,
-  "vor": -14.5,
-  "war": -0.17
+  "vor": -14.82,
+  "war": -0.18
  },
  "nfl": [
   {
@@ -615,8 +615,8 @@
    "proj": 10.72,
    "won": false,
    "paa": -9.25,
-   "vor": -6.47,
-   "war": -0.07646752727939642
+   "vor": -6.63,
+   "war": -0.07835853259078798
   },
   {
    "season": "2026",
@@ -634,8 +634,8 @@
    "proj": null,
    "won": true,
    "paa": -17.65,
-   "vor": -13.61,
-   "war": -0.16085363930024502
+   "vor": -13.77,
+   "war": -0.1627446446116366
   },
   {
    "season": "2026",
@@ -662,7 +662,7 @@
    "gs": 13,
    "pts": 162.48,
    "ppg": 12.5,
-   "war": -0.23
+   "war": -0.24
   },
   {
    "player": "4179",
@@ -676,7 +676,7 @@
   {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 886,
+   "score": 885,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
@@ -689,12 +689,12 @@
    "gs": 10,
    "pts": 142.98,
    "ppg": 14.3,
-   "war": 0.23
+   "war": 0.22
   },
   {
    "player": "9999",
    "name": "Will Levis",
-   "score": 846,
+   "score": 847,
    "gs": 11,
    "pts": 114.72,
    "ppg": 10.43,
@@ -728,18 +728,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.17,
+   "value": -0.18,
    "digits": 2,
-   "rank": 344,
+   "rank": 335,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -14.5,
+   "value": -14.8,
    "digits": 1,
-   "rank": 346,
+   "rank": 335,
    "of": 426
   },
   {
@@ -800,7 +800,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.17,
+   "value": -0.18,
    "digits": 2,
    "rank": 60,
    "of": 68
@@ -831,7 +831,7 @@
    "stat": "WAR",
    "value": -0.24,
    "digits": 2,
-   "rank": 39,
+   "rank": 38,
    "of": 50,
    "franchise": 12
   },
@@ -978,7 +978,7 @@
  ],
  "hof": {
   "score": 3.25,
-  "rank": 228,
+  "rank": 223,
   "of": 426,
   "war": 0.0,
   "starts": 3.25,
@@ -1362,14 +1362,15 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Elbow"
     ],
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -1389,6 +1390,13 @@
       "injury": "Elbow",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Elbow",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1440,12 +1448,13 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 11,
+    "to": 12,
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "ARI",
     "injury": "Elbow",
     "kinds": [

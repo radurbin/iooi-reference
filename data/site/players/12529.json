@@ -48,8 +48,8 @@
    "best": 5.2,
    "wins": 1,
    "paa": -10.25,
-   "vor": -3.27,
-   "war": -0.04
+   "vor": -9.35,
+   "war": -0.11
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 32.3,
   "wins": 7,
   "paa": -32.84,
-  "vor": 33.44,
-  "war": 0.4
+  "vor": 27.36,
+  "war": 0.32
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "NE",
    "g": 6,
    "pts": 39.0,
-   "rank": 65
+   "rank": 67
   }
  ],
  "history": [
@@ -503,8 +503,8 @@
    "proj": 11.96,
    "won": true,
    "paa": -10.25,
-   "vor": -3.27,
-   "war": -0.038647421051565115
+   "vor": -9.35,
+   "war": -0.1105056228844446
   },
   {
    "season": "2026",
@@ -607,47 +607,47 @@
   {
    "player": "12534",
    "name": "Kyle Monangai",
-   "score": 981,
+   "score": 961,
    "gs": 13,
    "pts": 147.3,
    "ppg": 11.33,
-   "war": 0.43
+   "war": 0.07
   },
   {
    "player": "8408",
    "name": "Jordan Mason",
-   "score": 955,
+   "score": 936,
    "gs": 12,
    "pts": 128.3,
    "ppg": 10.69,
-   "war": 0.26
+   "war": -0.03
   },
   {
-   "player": "7567",
-   "name": "Kenny Gainwell",
-   "score": 942,
-   "gs": 14,
-   "pts": 148.5,
-   "ppg": 10.61,
-   "war": 0.32
-  },
-  {
-   "player": "11586",
-   "name": "Blake Corum",
+   "player": "5987",
+   "name": "Alexander Mattison",
    "score": 934,
-   "gs": 10,
-   "pts": 105.8,
-   "ppg": 10.58,
-   "war": 0.25
+   "gs": 12,
+   "pts": 126.6,
+   "ppg": 10.55,
+   "war": 0.01
   },
   {
    "player": "8143",
    "name": "Jerome Ford",
-   "score": 931,
+   "score": 932,
    "gs": 12,
    "pts": 149.7,
    "ppg": 12.47,
    "war": 0.32
+  },
+  {
+   "player": "7567",
+   "name": "Kenny Gainwell",
+   "score": 924,
+   "gs": 14,
+   "pts": 148.5,
+   "ppg": 10.61,
+   "war": -0.04
   }
  ],
  "status": {
@@ -678,18 +678,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.4,
+   "value": 0.32,
    "digits": 2,
-   "rank": 132,
+   "rank": 136,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 33.4,
+   "value": 27.4,
    "digits": 1,
-   "rank": 133,
+   "rank": 136,
    "of": 426
   },
   {
@@ -750,9 +750,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.4,
+   "value": 0.32,
    "digits": 2,
-   "rank": 44,
+   "rank": 39,
    "of": 100
   },
   {
@@ -779,9 +779,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.39,
+   "value": 0.32,
    "digits": 2,
-   "rank": 15,
+   "rank": 17,
    "of": 61,
    "franchise": 5
   },
@@ -857,10 +857,10 @@
   }
  ],
  "hof": {
-  "score": 7.0,
-  "rank": 169,
+  "score": 6.2,
+  "rank": 180,
   "of": 426,
-  "war": 4.0,
+  "war": 3.2,
   "starts": 3.0,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -973,37 +973,37 @@
    [
     "2026",
     5,
-    7.0
+    6.2
    ],
    [
     "2026",
     6,
-    7.0
+    6.2
    ],
    [
     "2026",
     7,
-    7.0
+    6.2
    ],
    [
     "2026",
     8,
-    7.0
+    6.2
    ],
    [
     "2026",
     9,
-    7.0
+    6.2
    ],
    [
     "2026",
     10,
-    7.0
+    6.2
    ],
    [
     "2026",
     11,
-    7.0
+    6.2
    ]
   ],
   "benchmark": 100
@@ -1015,7 +1015,7 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Illness",
@@ -1025,7 +1025,8 @@
      1,
      8,
      9,
-     10
+     10,
+     12
     ],
     "kinds": [
      "IR",
@@ -1061,6 +1062,13 @@
       "injury": "Illness",
       "franchise": 5,
       "team": "St. Brown VS Board💍"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Illness",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1091,13 +1099,14 @@
    {
     "season": "2026",
     "from": 8,
-    "to": 10,
+    "to": 12,
     "weeks": [
      8,
      9,
-     10
+     10,
+     12
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "NE",
     "injury": "Illness",
     "kinds": [
@@ -1119,7 +1128,7 @@
    "status": "IR",
    "injury": "Illness",
    "since": null,
-   "streak": 3
+   "streak": 4
   }
  }
 }

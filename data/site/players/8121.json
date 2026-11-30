@@ -80,8 +80,8 @@
    "best": 23.8,
    "wins": 1,
    "paa": -12.64,
-   "vor": 10.0,
-   "war": 0.12
+   "vor": 6.9,
+   "war": 0.08
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 29.8,
   "wins": 10,
   "paa": -60.63,
-  "vor": -0.65,
-  "war": -0.01
+  "vor": -3.75,
+  "war": -0.04
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "NE",
    "g": 6,
    "pts": 58.1,
-   "rank": 75
+   "rank": 78
   }
  ],
  "history": [
@@ -1055,8 +1055,8 @@
    "proj": 9.04,
    "won": true,
    "paa": -2.68,
-   "vor": 2.98,
-   "war": 0.035219973924667906
+   "vor": 2.36,
+   "war": 0.027892328343025588
   },
   {
    "season": "2026",
@@ -1074,8 +1074,8 @@
    "proj": 9.38,
    "won": false,
    "paa": -5.72,
-   "vor": -1.72,
-   "war": -0.020328307097459326
+   "vor": -2.34,
+   "war": -0.02765595267910164
   },
   {
    "season": "2026",
@@ -1093,8 +1093,8 @@
    "proj": 9.0,
    "won": false,
    "paa": 9.15,
-   "vor": 14.18,
-   "war": 0.16759034572207748
+   "vor": 13.56,
+   "war": 0.16026270014043517
   },
   {
    "season": "2026",
@@ -1112,8 +1112,8 @@
    "proj": 12.91,
    "won": false,
    "paa": -12.19,
-   "vor": -7.02,
-   "war": -0.08296785803730493
+   "vor": -7.64,
+   "war": -0.09029550361894724
   },
   {
    "season": "2026",
@@ -1131,8 +1131,8 @@
    "proj": 9.41,
    "won": false,
    "paa": -1.2,
-   "vor": 1.58,
-   "war": 0.01867367744999171
+   "vor": 0.96,
+   "war": 0.011346031868349392
   },
   {
    "season": "2026",
@@ -1219,11 +1219,20 @@
   {
    "player": "8134",
    "name": "Khalil Shakir",
-   "score": 945,
+   "score": 946,
    "gs": 27,
    "pts": 284.5,
    "ppg": 10.54,
-   "war": -0.13
+   "war": -0.15
+  },
+  {
+   "player": "1426",
+   "name": "DeAndre Hopkins",
+   "score": 938,
+   "gs": 25,
+   "pts": 267.1,
+   "ppg": 10.68,
+   "war": -0.37
   },
   {
    "player": "11631",
@@ -1232,25 +1241,16 @@
    "gs": 26,
    "pts": 266.7,
    "ppg": 10.26,
-   "war": -0.17
-  },
-  {
-   "player": "1426",
-   "name": "DeAndre Hopkins",
-   "score": 933,
-   "gs": 25,
-   "pts": 267.1,
-   "ppg": 10.68,
-   "war": -0.37
+   "war": -0.2
   },
   {
    "player": "8167",
    "name": "Christian Watson",
-   "score": 928,
+   "score": 933,
    "gs": 24,
    "pts": 281.4,
    "ppg": 11.72,
-   "war": 0.25
+   "war": 0.17
   },
   {
    "player": "9756",
@@ -1259,7 +1259,7 @@
    "gs": 28,
    "pts": 334.8,
    "ppg": 11.96,
-   "war": 0.22
+   "war": 0.19
   }
  ],
  "status": {
@@ -1300,18 +1300,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.04,
    "digits": 2,
-   "rank": 227,
+   "rank": 230,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -0.7,
+   "value": -3.8,
    "digits": 1,
-   "rank": 229,
+   "rank": 239,
    "of": 426
   },
   {
@@ -1372,9 +1372,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.04,
    "digits": 2,
-   "rank": 57,
+   "rank": 59,
    "of": 129
   },
   {
@@ -1401,9 +1401,9 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.05,
    "digits": 2,
-   "rank": 41,
+   "rank": 40,
    "of": 74,
    "franchise": 10
   },
@@ -1540,7 +1540,7 @@
  ],
  "hof": {
   "score": 6.25,
-  "rank": 184,
+  "rank": 178,
   "of": 426,
   "war": 0.0,
   "starts": 6.25,
@@ -1820,7 +1820,7 @@
    [
     "2026",
     4,
-    6.35
+    6.05
    ],
    [
     "2026",
@@ -1900,8 +1900,8 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 4,
-    "lost": 0.24,
+    "missed": 5,
+    "lost": 0.0,
     "injuries": [
      "Shoulder"
     ],
@@ -1909,7 +1909,8 @@
      7,
      8,
      9,
-     10
+     10,
+     12
     ],
     "kinds": [
      "IR"
@@ -1943,6 +1944,13 @@
       "injury": "Shoulder",
       "franchise": 10,
       "team": "Maddison Beer’s Boys"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1974,14 +1982,15 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 10,
+    "to": 12,
     "weeks": [
      7,
      8,
      9,
-     10
+     10,
+     12
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "NE",
     "injury": "Shoulder",
     "kinds": [
@@ -1994,14 +2003,14 @@
      }
     ],
     "rostered": 4,
-    "lost": 0.24
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Shoulder",
    "since": null,
-   "streak": 4
+   "streak": 5
   }
  }
 }

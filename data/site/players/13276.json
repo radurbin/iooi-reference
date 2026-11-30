@@ -54,7 +54,7 @@
    "team": "NYJ",
    "g": 6,
    "pts": 62.6,
-   "rank": 67
+   "rank": 72
   }
  ],
  "history": [
@@ -274,8 +274,8 @@
    {
     "season": "2026",
     "nfl": "NYJ",
-    "missed": 5,
-    "lost": 4.05,
+    "missed": 6,
+    "lost": 0.95,
     "injuries": [
      "Ankle"
     ],
@@ -284,7 +284,8 @@
      3,
      4,
      5,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR",
@@ -326,6 +327,13 @@
       "injury": "Ankle",
       "franchise": 2,
       "team": "Storm FC"
+     },
+     {
+      "week": 12,
+      "kind": "Out",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -354,16 +362,17 @@
      }
     ],
     "rostered": 4,
-    "lost": 3.24
+    "lost": 0.76
    },
    {
     "season": "2026",
     "from": 11,
-    "to": 11,
+    "to": 12,
     "weeks": [
-     11
+     11,
+     12
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "NYJ",
     "injury": "Ankle",
     "kinds": [
@@ -376,14 +385,14 @@
      }
     ],
     "rostered": 1,
-    "lost": 0.81
+    "lost": 0.19
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Ankle",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

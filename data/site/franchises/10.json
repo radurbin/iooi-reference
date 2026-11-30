@@ -190,8 +190,8 @@
     "best": 38.7,
     "wins": 16,
     "paa": -19.41,
-    "vor": 161.7,
-    "war": 1.91
+    "vor": 160.4,
+    "war": 1.9
    },
    {
     "player": "3163",
@@ -281,8 +281,8 @@
     "best": 29.8,
     "wins": 10,
     "paa": -60.63,
-    "vor": -0.65,
-    "war": -0.01
+    "vor": -3.75,
+    "war": -0.04
    },
    {
     "player": "7526",
@@ -294,8 +294,8 @@
     "best": 23.0,
     "wins": 8,
     "paa": -105.91,
-    "vor": -26.02,
-    "war": -0.31
+    "vor": -32.84,
+    "war": -0.39
    },
    {
     "player": "7021",
@@ -333,8 +333,8 @@
     "best": 24.1,
     "wins": 7,
     "paa": 9.64,
-    "vor": 43.0,
-    "war": 0.51
+    "vor": 40.14,
+    "war": 0.47
    },
    {
     "player": "4098",
@@ -359,8 +359,8 @@
     "best": 31.5,
     "wins": 5,
     "paa": -10.77,
-    "vor": 76.63,
-    "war": 0.91
+    "vor": 15.83,
+    "war": 0.19
    },
    {
     "player": "5022",
@@ -463,8 +463,8 @@
     "best": 20.0,
     "wins": 6,
     "paa": 27.4,
-    "vor": 27.36,
-    "war": 0.32
+    "vor": 27.66,
+    "war": 0.33
    },
    {
     "player": "11586",
@@ -476,8 +476,8 @@
     "best": 22.6,
     "wins": 1,
     "paa": -52.97,
-    "vor": 20.98,
-    "war": 0.25
+    "vor": -33.74,
+    "war": -0.4
    },
    {
     "player": "11624",
@@ -489,8 +489,8 @@
     "best": 20.8,
     "wins": 2,
     "paa": -77.26,
-    "vor": -43.84,
-    "war": -0.52
+    "vor": -48.18,
+    "war": -0.57
    },
    {
     "player": "LAC",
@@ -518,8 +518,8 @@
      "best": 38.7,
      "wins": 16,
      "paa": -19.41,
-     "vor": 161.7,
-     "war": 1.91
+     "vor": 160.4,
+     "war": 1.9
     },
     {
      "player": "3163",
@@ -641,8 +641,8 @@
      "best": 24.1,
      "wins": 7,
      "paa": 9.64,
-     "vor": 43.0,
-     "war": 0.51
+     "vor": 40.14,
+     "war": 0.47
     },
     {
      "player": "5022",
@@ -695,7 +695,7 @@
      "best": 17.0,
      "wins": 4,
      "paa": 23.22,
-     "vor": 22.8,
+     "vor": 23.0,
      "war": 0.27
     },
     {
@@ -736,8 +736,8 @@
      "best": 20.0,
      "wins": 6,
      "paa": 27.4,
-     "vor": 27.36,
-     "war": 0.32
+     "vor": 27.66,
+     "war": 0.33
     },
     {
      "player": "LAC",
@@ -1406,8 +1406,8 @@
     "team": "Maddison Beer’s Boys",
     "games": 25,
     "players": 10,
-    "lost": 18.09,
-    "rank": 10,
+    "lost": 16.35,
+    "rank": 7,
     "games_rank": 10,
     "of": 12,
     "worst": {
@@ -1415,7 +1415,7 @@
      "name": "Caleb Williams",
      "pos": "QB",
      "missed": 3,
-     "lost": 16.83
+     "lost": 16.35
     },
     "w": 2,
     "l": 9
@@ -1502,7 +1502,7 @@
     "name": "Romeo Doubs",
     "pos": "WR",
     "missed": 6,
-    "lost": 0.24,
+    "lost": 0.0,
     "injuries": [
      "Shoulder",
      "Concussion"
@@ -1622,26 +1622,9 @@
     "name": "Caleb Williams",
     "pos": "QB",
     "missed": 3,
-    "lost": 16.83,
+    "lost": 16.35,
     "injuries": [
      "Hamstring"
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "seasons": [
-     "2026"
-    ]
-   },
-   {
-    "player": "7021",
-    "name": "Rico Dowdle",
-    "pos": "RB",
-    "missed": 3,
-    "lost": 1.02,
-    "injuries": [
-     "Toe"
     ],
     "kinds": [
      "Out",
@@ -1685,15 +1668,31 @@
     "seasons": [
      "2025"
     ]
+   },
+   {
+    "player": "7670",
+    "name": "Joshua Palmer",
+    "pos": "WR",
+    "missed": 3,
+    "lost": 0.0,
+    "injuries": [
+     "Knee"
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "seasons": [
+     "2023"
+    ]
    }
   ],
   "total": {
    "franchise": 10,
    "name": "Maddison Beer’s Boys",
    "games": 121,
-   "lost": 308.91,
+   "lost": 307.17,
    "seasons": 4,
-   "per_season": 77.23,
+   "per_season": 76.79,
    "worst": "2025"
   }
  }

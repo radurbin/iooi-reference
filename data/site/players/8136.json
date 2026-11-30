@@ -96,8 +96,8 @@
    "best": 16.4,
    "wins": 2,
    "paa": -40.45,
-   "vor": 0.78,
-   "war": 0.01
+   "vor": -35.7,
+   "war": -0.42
   }
  ],
  "totals": {
@@ -109,8 +109,8 @@
   "best": 27.9,
   "wins": 14,
   "paa": -17.62,
-  "vor": 127.16,
-  "war": 1.5
+  "vor": 90.68,
+  "war": 1.07
  },
  "nfl": [
   {
@@ -137,8 +137,8 @@
   {
    "season": "2026",
    "team": "WAS",
-   "g": 9,
-   "pts": 83.9,
+   "g": 10,
+   "pts": 86.9,
    "rank": 35
   }
  ],
@@ -1168,8 +1168,8 @@
    "proj": 7.7,
    "won": false,
    "paa": -11.75,
-   "vor": -4.77,
-   "war": -0.056375595845861035
+   "vor": -10.85,
+   "war": -0.12823379767874052
   },
   {
    "season": "2026",
@@ -1187,8 +1187,8 @@
    "proj": 12.06,
    "won": false,
    "paa": 3.0,
-   "vor": 7.93,
-   "war": 0.09372295074584445
+   "vor": 1.85,
+   "war": 0.021864748912964974
   },
   {
    "season": "2026",
@@ -1222,8 +1222,8 @@
    "proj": 12.06,
    "won": false,
    "paa": -1.6,
-   "vor": 6.63,
-   "war": 0.07835853259078798
+   "vor": 0.55,
+   "war": 0.006500330757908506
   },
   {
    "season": "2026",
@@ -1241,8 +1241,8 @@
    "proj": 12.27,
    "won": false,
    "paa": -4.43,
-   "vor": 0.63,
-   "war": 0.007445833413604289
+   "vor": -5.45,
+   "war": -0.0644123684192752
   },
   {
    "season": "2026",
@@ -1260,8 +1260,8 @@
    "proj": 12.09,
    "won": true,
    "paa": -11.49,
-   "vor": -1.17,
-   "war": -0.01382797633955082
+   "vor": -7.25,
+   "war": -0.08568617817243031
   },
   {
    "season": "2026",
@@ -1279,33 +1279,42 @@
    "proj": 9.19,
    "won": true,
    "paa": -14.18,
-   "vor": -8.47,
-   "war": -0.100105093671791
+   "vor": -14.55,
+   "war": -0.1719632955046705
   }
  ],
  "similar": [
   {
    "player": "4199",
    "name": "Aaron Jones Sr.",
-   "score": 917,
+   "score": 925,
    "gs": 32,
    "pts": 396.55,
    "ppg": 12.39,
-   "war": 1.13
+   "war": 0.84
   },
   {
    "player": "7611",
    "name": "Rhamondre Stevenson",
-   "score": 864,
+   "score": 870,
    "gs": 27,
    "pts": 342.3,
    "ppg": 12.68,
-   "war": 0.97
+   "war": 0.68
+  },
+  {
+   "player": "9224",
+   "name": "Chase Brown",
+   "score": 825,
+   "gs": 36,
+   "pts": 536.3,
+   "ppg": 14.9,
+   "war": 1.8
   },
   {
    "player": "4137",
    "name": "James Conner",
-   "score": 827,
+   "score": 815,
    "gs": 24,
    "pts": 360.2,
    "ppg": 15.01,
@@ -1314,20 +1323,11 @@
   {
    "player": "7543",
    "name": "Travis Etienne Jr.",
-   "score": 823,
+   "score": 811,
    "gs": 38,
    "pts": 542.1,
    "ppg": 14.27,
-   "war": 2.3
-  },
-  {
-   "player": "9224",
-   "name": "Chase Brown",
-   "score": 808,
-   "gs": 36,
-   "pts": 536.3,
-   "ppg": 14.9,
-   "war": 2.52
+   "war": 1.94
   }
  ],
  "status": {
@@ -1358,18 +1358,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.5,
+   "value": 1.07,
    "digits": 2,
-   "rank": 62,
+   "rank": 73,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 127.2,
+   "value": 90.7,
    "digits": 1,
-   "rank": 62,
+   "rank": 73,
    "of": 426
   },
   {
@@ -1430,7 +1430,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.5,
+   "value": 1.07,
    "digits": 2,
    "rank": 26,
    "of": 100
@@ -1459,9 +1459,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.01,
+   "value": -0.42,
    "digits": 2,
-   "rank": 24,
+   "rank": 42,
    "of": 50,
    "franchise": 12
   },
@@ -1501,7 +1501,7 @@
    "stat": "WAR",
    "value": 1.49,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 68,
    "franchise": 9
   },
@@ -1637,10 +1637,10 @@
   }
  ],
  "hof": {
-  "score": 23.0,
-  "rank": 70,
+  "score": 18.7,
+  "rank": 80,
   "of": 426,
-  "war": 15.0,
+  "war": 10.7,
   "starts": 8.0,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1923,37 +1923,37 @@
    [
     "2026",
     5,
-    21.15
+    20.45
    ],
    [
     "2026",
     6,
-    22.3
+    20.9
    ],
    [
     "2026",
     7,
-    22.3
+    20.9
    ],
    [
     "2026",
     8,
-    23.35
+    21.15
    ],
    [
     "2026",
     9,
-    23.7
+    20.8
    ],
    [
     "2026",
     10,
-    23.75
+    20.15
    ],
    [
     "2026",
     11,
-    23.0
+    18.7
    ]
   ],
   "benchmark": 100
@@ -1991,7 +1991,7 @@
     "season": "2026",
     "nfl": "WAS",
     "missed": 1,
-    "lost": 0.85,
+    "lost": 0.0,
     "injuries": [
      "Shoulder"
     ],
@@ -2056,7 +2056,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 0.85
+    "lost": 0.0
    }
   ],
   "now": null

@@ -54,7 +54,7 @@
    "team": "SF",
    "g": 8,
    "pts": 48.2,
-   "rank": 89
+   "rank": 92
   }
  ],
  "history": [
@@ -200,6 +200,31 @@
       "team": null
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "SF",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Groin"
+    ],
+    "weeks": [
+     12
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 12,
+      "kind": "Out",
+      "injury": "Groin",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -227,13 +252,30 @@
     "teams": [],
     "rostered": 0,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 12,
+    "to": 12,
+    "weeks": [
+     12
+    ],
+    "missed": 1,
+    "nfl": "SF",
+    "injury": "Groin",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Groin",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

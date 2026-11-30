@@ -89,8 +89,8 @@
    "best": 13.4,
    "wins": 0,
    "paa": -32.93,
-   "vor": -0.38,
-   "war": -0.0
+   "vor": -24.7,
+   "war": -0.29
   }
  ],
  "totals": {
@@ -102,8 +102,8 @@
   "best": 24.0,
   "wins": 3,
   "paa": -57.08,
-  "vor": 22.1,
-  "war": 0.26
+  "vor": -2.22,
+  "war": -0.03
  },
  "nfl": [
   {
@@ -130,9 +130,9 @@
   {
    "season": "2026",
    "team": "MIN",
-   "g": 6,
-   "pts": 44.6,
-   "rank": 58
+   "g": 7,
+   "pts": 59.3,
+   "rank": 51
   }
  ],
  "history": [
@@ -793,8 +793,8 @@
    "proj": 9.78,
    "won": false,
    "paa": -6.53,
-   "vor": 4.93,
-   "war": 0.0582666011572526
+   "vor": -1.15,
+   "war": -0.013591600675626874
   },
   {
    "season": "2026",
@@ -924,8 +924,8 @@
    "proj": 9.42,
    "won": false,
    "paa": -6.73,
-   "vor": -1.67,
-   "war": -0.019737367937649464
+   "vor": -7.75,
+   "war": -0.09159556977052895
   },
   {
    "season": "2026",
@@ -943,8 +943,8 @@
    "proj": 10.69,
    "won": false,
    "paa": -11.29,
-   "vor": -0.97,
-   "war": -0.011464219700311364
+   "vor": -7.05,
+   "war": -0.08332242153319085
   },
   {
    "season": "2026",
@@ -962,15 +962,15 @@
    "proj": 9.82,
    "won": false,
    "paa": -8.38,
-   "vor": -2.67,
-   "war": -0.031556151133846744
+   "vor": -8.75,
+   "war": -0.10341435296672623
   }
  ],
  "similar": [
   {
    "player": "5987",
    "name": "Alexander Mattison",
-   "score": 967,
+   "score": 990,
    "gs": 12,
    "pts": 126.6,
    "ppg": 10.55,
@@ -979,38 +979,38 @@
   {
    "player": "7567",
    "name": "Kenny Gainwell",
-   "score": 962,
+   "score": 963,
    "gs": 14,
    "pts": 148.5,
    "ppg": 10.61,
-   "war": 0.32
+   "war": -0.04
   },
   {
-   "player": "11586",
-   "name": "Blake Corum",
-   "score": 962,
-   "gs": 10,
-   "pts": 105.8,
-   "ppg": 10.58,
-   "war": 0.25
-  },
-  {
-   "player": "12529",
-   "name": "TreVeyon Henderson",
-   "score": 955,
-   "gs": 12,
-   "pts": 136.4,
-   "ppg": 11.37,
-   "war": 0.4
+   "player": "3164",
+   "name": "Ezekiel Elliott",
+   "score": 963,
+   "gs": 11,
+   "pts": 112.1,
+   "ppg": 10.19,
+   "war": -0.02
   },
   {
    "player": "12534",
    "name": "Kyle Monangai",
-   "score": 950,
+   "score": 953,
    "gs": 13,
    "pts": 147.3,
    "ppg": 11.33,
-   "war": 0.43
+   "war": 0.07
+  },
+  {
+   "player": "5248",
+   "name": "Gus Edwards",
+   "score": 951,
+   "gs": 13,
+   "pts": 129.2,
+   "ppg": 9.94,
+   "war": -0.02
   }
  ],
  "status": {
@@ -1041,18 +1041,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.26,
+   "value": -0.03,
    "digits": 2,
-   "rank": 151,
+   "rank": 227,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 22.1,
+   "value": -2.2,
    "digits": 1,
-   "rank": 151,
+   "rank": 227,
    "of": 426
   },
   {
@@ -1113,9 +1113,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.26,
+   "value": -0.03,
    "digits": 2,
-   "rank": 48,
+   "rank": 60,
    "of": 100
   },
   {
@@ -1142,9 +1142,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": 0.0,
+   "value": -0.29,
    "digits": 2,
-   "rank": 37,
+   "rank": 79,
    "of": 83,
    "franchise": 4
   },
@@ -1184,7 +1184,7 @@
    "stat": "WAR",
    "value": 0.07,
    "digits": 2,
-   "rank": 30,
+   "rank": 29,
    "of": 69,
    "franchise": 8
   },
@@ -1224,7 +1224,7 @@
    "stat": "WAR",
    "value": 0.2,
    "digits": 2,
-   "rank": 22,
+   "rank": 19,
    "of": 74,
    "franchise": 10
   },
@@ -1330,10 +1330,10 @@
   }
  ],
  "hof": {
-  "score": 5.6,
-  "rank": 192,
+  "score": 3.0,
+  "rank": 229,
   "of": 426,
-  "war": 2.6,
+  "war": 0.0,
   "starts": 3.0,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1566,57 +1566,57 @@
    [
     "2026",
     1,
-    5.45
+    4.75
    ],
    [
     "2026",
     2,
-    5.45
+    4.75
    ],
    [
     "2026",
     3,
-    5.45
+    4.75
    ],
    [
     "2026",
     4,
-    5.45
+    4.75
    ],
    [
     "2026",
     5,
-    5.45
+    4.75
    ],
    [
     "2026",
     6,
-    5.45
+    4.75
    ],
    [
     "2026",
     7,
-    5.45
+    4.75
    ],
    [
     "2026",
     8,
-    5.45
+    4.75
    ],
    [
     "2026",
     9,
-    5.5
+    4.1
    ],
    [
     "2026",
     10,
-    5.65
+    3.55
    ],
    [
     "2026",
     11,
-    5.6
+    3.0
    ]
   ],
   "benchmark": 100

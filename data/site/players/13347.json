@@ -54,7 +54,7 @@
    "team": "MIN",
    "g": 4,
    "pts": 4.7,
-   "rank": 114
+   "rank": 115
   }
  ],
  "history": [
@@ -246,14 +246,15 @@
    {
     "season": "2026",
     "nfl": "MIN",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -273,6 +274,13 @@
       "injury": "Knee",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -281,12 +289,13 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 11,
+    "to": 12,
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "MIN",
     "injury": "Knee",
     "kinds": [

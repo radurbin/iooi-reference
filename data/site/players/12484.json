@@ -559,7 +559,7 @@
    {
     "season": "2026",
     "nfl": "HOU",
-    "missed": 10,
+    "missed": 11,
     "lost": 0.0,
     "injuries": [
      "Knee - ACL"
@@ -574,7 +574,8 @@
      7,
      9,
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -650,6 +651,13 @@
       "injury": "Knee - ACL",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Knee - ACL",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -658,7 +666,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 11,
+    "to": 12,
     "weeks": [
      1,
      2,
@@ -669,9 +677,10 @@
      7,
      9,
      10,
-     11
+     11,
+     12
     ],
-    "missed": 10,
+    "missed": 11,
     "nfl": "HOU",
     "injury": "Knee - ACL",
     "kinds": [
@@ -691,7 +700,7 @@
    "status": "IR",
    "injury": "Knee - ACL",
    "since": null,
-   "streak": 10
+   "streak": 11
   }
  }
 }

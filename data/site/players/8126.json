@@ -82,8 +82,8 @@
    "best": 15.7,
    "wins": 0,
    "paa": -4.64,
-   "vor": 1.66,
-   "war": 0.02
+   "vor": 0.42,
+   "war": 0.0
   }
  ],
  "totals": {
@@ -95,8 +95,8 @@
   "best": 32.1,
   "wins": 8,
   "paa": 1.13,
-  "vor": 32.46,
-  "war": 0.38
+  "vor": 31.22,
+  "war": 0.37
  },
  "nfl": [
   {
@@ -125,7 +125,7 @@
    "team": "TEN",
    "g": 9,
    "pts": 81.4,
-   "rank": 51
+   "rank": 54
   }
  ],
  "history": [
@@ -1086,8 +1086,8 @@
    "proj": 11.04,
    "won": false,
    "paa": -7.2,
-   "vor": -4.42,
-   "war": -0.05223902172719199
+   "vor": -5.04,
+   "war": -0.05956666730883431
   },
   {
    "season": "2026",
@@ -1121,8 +1121,8 @@
    "proj": 10.83,
    "won": false,
    "paa": 2.56,
-   "vor": 6.08,
-   "war": 0.07185820183287948
+   "vor": 5.46,
+   "war": 0.06453055625123717
   },
   {
    "season": "2026",
@@ -1175,6 +1175,15 @@
  ],
  "similar": [
   {
+   "player": "9487",
+   "name": "Parker Washington",
+   "score": 955,
+   "gs": 12,
+   "pts": 165.4,
+   "ppg": 13.78,
+   "war": 0.49
+  },
+  {
    "player": "7049",
    "name": "Jauan Jennings",
    "score": 948,
@@ -1184,18 +1193,9 @@
    "war": 0.37
   },
   {
-   "player": "9487",
-   "name": "Parker Washington",
-   "score": 948,
-   "gs": 12,
-   "pts": 165.4,
-   "ppg": 13.78,
-   "war": 0.57
-  },
-  {
    "player": "5947",
    "name": "Jakobi Meyers",
-   "score": 937,
+   "score": 938,
    "gs": 13,
    "pts": 164.3,
    "ppg": 12.64,
@@ -1213,11 +1213,11 @@
   {
    "player": "10232",
    "name": "Michael Wilson",
-   "score": 900,
+   "score": 902,
    "gs": 13,
    "pts": 187.18,
    "ppg": 14.4,
-   "war": 0.63
+   "war": 0.58
   }
  ],
  "status": {
@@ -1248,18 +1248,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.38,
+   "value": 0.37,
    "digits": 2,
-   "rank": 135,
+   "rank": 129,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 32.5,
+   "value": 31.2,
    "digits": 1,
-   "rank": 135,
+   "rank": 130,
    "of": 426
   },
   {
@@ -1320,7 +1320,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.38,
+   "value": 0.37,
    "digits": 2,
    "rank": 39,
    "of": 129
@@ -1349,9 +1349,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.38,
+   "value": 0.36,
    "digits": 2,
-   "rank": 16,
+   "rank": 15,
    "of": 61,
    "franchise": 5
   },
@@ -1457,10 +1457,10 @@
   }
  ],
  "hof": {
-  "score": 6.8,
-  "rank": 170,
+  "score": 6.7,
+  "rank": 168,
   "of": 426,
-  "war": 3.8,
+  "war": 3.7,
   "starts": 3.0,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1728,32 +1728,32 @@
    [
     "2026",
     6,
-    5.85
+    5.75
    ],
    [
     "2026",
     7,
-    5.85
+    5.75
    ],
    [
     "2026",
     8,
-    6.8
+    6.7
    ],
    [
     "2026",
     9,
-    6.8
+    6.7
    ],
    [
     "2026",
     10,
-    6.8
+    6.7
    ],
    [
     "2026",
     11,
-    6.8
+    6.7
    ]
   ],
   "benchmark": 100
@@ -1798,13 +1798,14 @@
    {
     "season": "2026",
     "nfl": "TEN",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Ankle"
     ],
     "weeks": [
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -1817,6 +1818,13 @@
       "injury": "Ankle",
       "franchise": 5,
       "team": "St. Brown VS Board💍"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1843,11 +1851,12 @@
    {
     "season": "2026",
     "from": 11,
-    "to": 11,
+    "to": 12,
     "weeks": [
-     11
+     11,
+     12
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "TEN",
     "injury": "Ankle",
     "kinds": [
@@ -1867,7 +1876,7 @@
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

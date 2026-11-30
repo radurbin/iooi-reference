@@ -132,7 +132,7 @@
    "team": "HOU",
    "g": 10,
    "pts": 74.9,
-   "rank": 57
+   "rank": 62
   }
  ],
  "history": [
@@ -963,7 +963,7 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 310,
+   "rank": 298,
    "of": 426
   },
   {
@@ -972,7 +972,7 @@
    "stat": "VOR",
    "value": -10.1,
    "digits": 1,
-   "rank": 313,
+   "rank": 300,
    "of": 426
   },
   {
@@ -1026,7 +1026,7 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 89,
+   "rank": 84,
    "of": 129
   },
   {
@@ -1538,6 +1538,31 @@
       "team": "BubbaNASTIES"
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "HOU",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Hip"
+    ],
+    "weeks": [
+     12
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 12,
+      "kind": "Out",
+      "injury": "Hip",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -1677,13 +1702,30 @@
     ],
     "rostered": 1,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 12,
+    "to": 12,
+    "weeks": [
+     12
+    ],
+    "missed": 1,
+    "nfl": "HOU",
+    "injury": "Hip",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Hip",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

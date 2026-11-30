@@ -41,8 +41,8 @@
    "best": 26.82,
    "wins": 3,
    "paa": -27.95,
-   "vor": -4.86,
-   "war": -0.06
+   "vor": -5.82,
+   "war": -0.07
   }
  ],
  "totals": {
@@ -54,8 +54,8 @@
   "best": 26.82,
   "wins": 3,
   "paa": -27.95,
-  "vor": -4.86,
-  "war": -0.06
+  "vor": -5.82,
+  "war": -0.07
  },
  "nfl": [
   {
@@ -84,7 +84,7 @@
    "team": "MIA",
    "g": 8,
    "pts": 108.84,
-   "rank": 25
+   "rank": 26
   }
  ],
  "history": [
@@ -250,8 +250,8 @@
    "proj": 18.55,
    "won": false,
    "paa": -5.06,
-   "vor": -0.93,
-   "war": -0.010991468372463474
+   "vor": -1.09,
+   "war": -0.01288247368385504
   },
   {
    "season": "2026",
@@ -269,8 +269,8 @@
    "proj": 16.15,
    "won": true,
    "paa": -6.42,
-   "vor": -2.71,
-   "war": -0.03202890246169464
+   "vor": -2.87,
+   "war": -0.033919907773086205
   },
   {
    "season": "2026",
@@ -288,8 +288,8 @@
    "proj": 12.99,
    "won": false,
    "paa": -12.52,
-   "vor": -10.91,
-   "war": -0.12894292467051235
+   "vor": -11.07,
+   "war": -0.13083392998190393
   },
   {
    "season": "2026",
@@ -307,8 +307,8 @@
    "proj": 15.63,
    "won": true,
    "paa": -0.11,
-   "vor": 6.07,
-   "war": 0.07174001400091752
+   "vor": 5.91,
+   "war": 0.06984900868952594
   },
   {
    "season": "2026",
@@ -342,8 +342,8 @@
    "proj": 15.14,
    "won": true,
    "paa": 8.53,
-   "vor": 13.21,
-   "war": 0.15612612602176612
+   "vor": 13.05,
+   "war": 0.15423512071037457
   },
   {
    "season": "2026",
@@ -377,8 +377,8 @@
    "proj": 17.85,
    "won": false,
    "paa": -12.37,
-   "vor": -9.59,
-   "war": -0.11334213085153194
+   "vor": -9.75,
+   "war": -0.11523313616292351
   },
   {
    "season": "2026",
@@ -441,18 +441,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.06,
+   "value": -0.07,
    "digits": 2,
-   "rank": 256,
+   "rank": 253,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -4.9,
+   "value": -5.8,
    "digits": 1,
-   "rank": 257,
+   "rank": 258,
    "of": 426
   },
   {
@@ -504,9 +504,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.06,
+   "value": -0.07,
    "digits": 2,
-   "rank": 48,
+   "rank": 49,
    "of": 68
   },
   {
@@ -533,9 +533,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": -0.06,
+   "value": -0.07,
    "digits": 2,
-   "rank": 52,
+   "rank": 51,
    "of": 69,
    "franchise": 8
   },
@@ -583,7 +583,7 @@
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 288,
+  "rank": 285,
   "of": 426,
   "war": 0.0,
   "starts": 1.5,
@@ -788,12 +788,12 @@
    [
     "2026",
     7,
-    1.85
+    1.75
    ],
    [
     "2026",
     8,
-    1.85
+    1.75
    ],
    [
     "2026",
@@ -820,14 +820,15 @@
    {
     "season": "2026",
     "nfl": "MIA",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Groin"
     ],
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -847,6 +848,13 @@
       "injury": "Groin",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Groin",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -855,12 +863,13 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 11,
+    "to": 12,
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "MIA",
     "injury": "Groin",
     "kinds": [
@@ -880,7 +889,7 @@
    "status": "IR",
    "injury": "Groin",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

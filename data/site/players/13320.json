@@ -54,7 +54,7 @@
    "team": "ATL",
    "g": 8,
    "pts": 16.8,
-   "rank": 134
+   "rank": 139
   }
  ],
  "history": [
@@ -274,14 +274,15 @@
    {
     "season": "2026",
     "nfl": "ATL",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Hamstring"
     ],
     "weeks": [
      9,
-     10
+     10,
+     12
     ],
     "kinds": [
      "Out"
@@ -301,6 +302,13 @@
       "injury": "Hamstring",
       "franchise": 6,
       "team": "got that DAWG"
+     },
+     {
+      "week": 12,
+      "kind": "Out",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -309,12 +317,13 @@
    {
     "season": "2026",
     "from": 9,
-    "to": 10,
+    "to": 12,
     "weeks": [
      9,
-     10
+     10,
+     12
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "ATL",
     "injury": "Hamstring",
     "kinds": [
@@ -334,7 +343,7 @@
    "status": "Out",
    "injury": "Hamstring",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

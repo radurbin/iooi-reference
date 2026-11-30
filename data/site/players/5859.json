@@ -84,8 +84,8 @@
    "best": 7.8,
    "wins": 2,
    "paa": -13.88,
-   "vor": -5.84,
-   "war": -0.07
+   "vor": -7.08,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -97,8 +97,8 @@
   "best": 38.5,
   "wins": 19,
   "paa": 108.19,
-  "vor": 192.21,
-  "war": 2.27
+  "vor": 190.97,
+  "war": 2.26
  },
  "nfl": [
   {
@@ -127,7 +127,7 @@
    "team": "NE",
    "g": 4,
    "pts": 23.8,
-   "rank": 121
+   "rank": 122
   }
  ],
  "history": [
@@ -1112,8 +1112,8 @@
    "proj": 16.86,
    "won": true,
    "paa": -8.09,
-   "vor": -4.02,
-   "war": -0.047511508448713075
+   "vor": -4.64,
+   "war": -0.05483915403035539
   },
   {
    "season": "2026",
@@ -1211,8 +1211,8 @@
    "proj": 14.92,
    "won": true,
    "paa": -5.79,
-   "vor": -1.82,
-   "war": -0.021510185417079056
+   "vor": -2.44,
+   "war": -0.02883783099872137
   },
   {
    "season": "2026",
@@ -1283,38 +1283,38 @@
   {
    "player": "2216",
    "name": "Mike Evans",
-   "score": 976,
+   "score": 975,
    "gs": 41,
    "pts": 663.6,
    "ppg": 16.19,
-   "war": 2.28
+   "war": 2.23
   },
   {
    "player": "8137",
    "name": "George Pickens",
-   "score": 920,
+   "score": 922,
    "gs": 43,
    "pts": 673.1,
    "ppg": 15.65,
-   "war": 2.37
+   "war": 2.29
   },
   {
    "player": "6801",
    "name": "Tee Higgins",
-   "score": 902,
+   "score": 904,
    "gs": 36,
    "pts": 595.5,
    "ppg": 16.54,
-   "war": 2.37
+   "war": 2.3
   },
   {
    "player": "7569",
    "name": "Nico Collins",
-   "score": 875,
+   "score": 879,
    "gs": 44,
    "pts": 719.1,
    "ppg": 16.34,
-   "war": 2.71
+   "war": 2.65
   },
   {
    "player": "2133",
@@ -1323,7 +1323,7 @@
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
-   "war": 2.18
+   "war": 2.15
   }
  ],
  "status": {
@@ -1364,18 +1364,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.27,
+   "value": 2.26,
    "digits": 2,
-   "rank": 43,
+   "rank": 37,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 192.2,
+   "value": 191.0,
    "digits": 1,
-   "rank": 43,
+   "rank": 37,
    "of": 426
   },
   {
@@ -1436,9 +1436,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 2.27,
+   "value": 2.26,
    "digits": 2,
-   "rank": 11,
+   "rank": 10,
    "of": 129
   },
   {
@@ -1505,7 +1505,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "WAR",
-   "value": 0.39,
+   "value": 0.38,
    "digits": 2,
    "rank": 17,
    "of": 40,
@@ -1683,10 +1683,10 @@
   }
  ],
  "hof": {
-  "score": 35.7,
-  "rank": 41,
+  "score": 35.6,
+  "rank": 39,
   "of": 426,
-  "war": 22.7,
+  "war": 22.6,
   "starts": 10.0,
   "black_ink": 0.0,
   "awards": 3.0,
@@ -1979,27 +1979,27 @@
    [
     "2026",
     7,
-    35.7
+    35.6
    ],
    [
     "2026",
     8,
-    35.7
+    35.6
    ],
    [
     "2026",
     9,
-    35.7
+    35.6
    ],
    [
     "2026",
     10,
-    35.7
+    35.6
    ],
    [
     "2026",
     11,
-    35.7
+    35.6
    ]
   ],
   "benchmark": 100
@@ -2078,7 +2078,7 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 6,
+    "missed": 7,
     "lost": 0.0,
     "injuries": [
      "Hamstring",
@@ -2090,7 +2090,8 @@
      4,
      5,
      8,
-     9
+     9,
+     12
     ],
     "kinds": [
      "IR",
@@ -2140,6 +2141,13 @@
       "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2240,13 +2248,30 @@
     ],
     "rostered": 2,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 12,
+    "to": 12,
+    "weeks": [
+     12
+    ],
+    "missed": 1,
+    "nfl": "NE",
+    "injury": "Hamstring",
+    "kinds": [
+     "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Hamstring",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

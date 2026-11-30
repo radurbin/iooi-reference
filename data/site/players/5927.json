@@ -80,8 +80,8 @@
    "best": 3.7,
    "wins": 1,
    "paa": -8.7,
-   "vor": -5.92,
-   "war": -0.07
+   "vor": -6.54,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 27.3,
   "wins": 12,
   "paa": -55.37,
-  "vor": -0.07,
-  "war": -0.0
+  "vor": -0.69,
+  "war": -0.01
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "WAS",
    "g": 5,
    "pts": 46.0,
-   "rank": 90
+   "rank": 94
   }
  ],
  "history": [
@@ -1160,8 +1160,8 @@
    "proj": 11.61,
    "won": true,
    "paa": -8.7,
-   "vor": -5.92,
-   "war": -0.06996719652148792
+   "vor": -6.54,
+   "war": -0.07729484210313023
   },
   {
    "season": "2026",
@@ -1248,7 +1248,7 @@
   {
    "player": "4981",
    "name": "Calvin Ridley",
-   "score": 971,
+   "score": 972,
    "gs": 33,
    "pts": 381.8,
    "ppg": 11.57,
@@ -1257,25 +1257,25 @@
   {
    "player": "9756",
    "name": "Jordan Addison",
-   "score": 905,
+   "score": 906,
    "gs": 28,
    "pts": 334.8,
    "ppg": 11.96,
-   "war": 0.22
+   "war": 0.19
   },
   {
    "player": "11635",
    "name": "Ladd McConkey",
-   "score": 897,
+   "score": 902,
    "gs": 33,
    "pts": 401.1,
    "ppg": 12.15,
-   "war": 0.54
+   "war": 0.49
   },
   {
    "player": "5846",
    "name": "DK Metcalf",
-   "score": 858,
+   "score": 856,
    "gs": 31,
    "pts": 408.1,
    "ppg": 13.16,
@@ -1288,7 +1288,7 @@
    "gs": 27,
    "pts": 284.5,
    "ppg": 10.54,
-   "war": -0.13
+   "war": -0.15
   }
  ],
  "status": {
@@ -1329,18 +1329,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.0,
+   "value": -0.01,
    "digits": 2,
-   "rank": 222,
+   "rank": 218,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -0.1,
+   "value": -0.7,
    "digits": 1,
-   "rank": 224,
+   "rank": 221,
    "of": 426
   },
   {
@@ -1401,7 +1401,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.0,
+   "value": -0.01,
    "digits": 2,
    "rank": 56,
    "of": 129
@@ -1430,9 +1430,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.02,
    "digits": 2,
-   "rank": 42,
+   "rank": 41,
    "of": 68,
    "franchise": 3
   },
@@ -1569,7 +1569,7 @@
  ],
  "hof": {
   "score": 8.0,
-  "rank": 158,
+  "rank": 154,
   "of": 426,
   "war": 0.0,
   "starts": 8.0,
@@ -1969,7 +1969,7 @@
    {
     "season": "2026",
     "nfl": "WAS",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Knee",
@@ -1980,7 +1980,8 @@
      8,
      9,
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR",
@@ -2022,6 +2023,13 @@
       "injury": "Knee",
       "franchise": 3,
       "team": "Kolkata Kommies"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2101,14 +2109,15 @@
    {
     "season": "2026",
     "from": 8,
-    "to": 11,
+    "to": 12,
     "weeks": [
      8,
      9,
      10,
-     11
+     11,
+     12
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "WAS",
     "injury": "Knee",
     "kinds": [
@@ -2128,7 +2137,7 @@
    "status": "IR",
    "injury": "Knee",
    "since": null,
-   "streak": 4
+   "streak": 5
   }
  }
 }

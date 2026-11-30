@@ -73,7 +73,7 @@
    "best": 13.9,
    "wins": 0,
    "paa": -2.05,
-   "vor": 0.29,
+   "vor": 0.13,
    "war": 0.0
   }
  ],
@@ -86,7 +86,7 @@
   "best": 16.74,
   "wins": 2,
   "paa": -9.81,
-  "vor": 2.83,
+  "vor": 2.67,
   "war": 0.03
  },
  "nfl": [
@@ -422,8 +422,8 @@
    "proj": 12.83,
    "won": false,
    "paa": -2.05,
-   "vor": 0.29,
-   "war": 0.003427447126897212
+   "vor": 0.13,
+   "war": 0.0015364418155056469
   },
   {
    "season": "2026",
@@ -471,16 +471,16 @@
    "stat": "WAR",
    "value": 0.03,
    "digits": 2,
-   "rank": 209,
+   "rank": 199,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 2.8,
+   "value": 2.7,
    "digits": 1,
-   "rank": 209,
+   "rank": 200,
    "of": 426
   },
   {
@@ -563,7 +563,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 34,
+   "rank": 33,
    "of": 68,
    "franchise": 3
   },
@@ -603,7 +603,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 42,
+   "rank": 39,
    "of": 74,
    "franchise": 10
   },
@@ -643,7 +643,7 @@
    "stat": "WAR",
    "value": 0.0,
    "digits": 2,
-   "rank": 35,
+   "rank": 32,
    "of": 61,
    "franchise": 5
   },
@@ -751,7 +751,7 @@
  "similar": [],
  "hof": {
   "score": 1.05,
-  "rank": 306,
+  "rank": 303,
   "of": 426,
   "war": 0.3,
   "starts": 0.75,
@@ -1040,14 +1040,15 @@
    {
     "season": "2026",
     "nfl": "BAL",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Toe"
     ],
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR"
@@ -1063,6 +1064,13 @@
      },
      {
       "week": 11,
+      "kind": "IR",
+      "injury": "Toe",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 12,
       "kind": "IR",
       "injury": "Toe",
       "franchise": null,
@@ -1109,12 +1117,13 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 11,
+    "to": 12,
     "weeks": [
      10,
-     11
+     11,
+     12
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "BAL",
     "injury": "Toe",
     "kinds": [

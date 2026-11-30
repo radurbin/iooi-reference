@@ -89,8 +89,8 @@
    "best": 11.4,
    "wins": 1,
    "paa": -11.0,
-   "vor": 0.14,
-   "war": 0.0
+   "vor": -1.72,
+   "war": -0.02
   }
  ],
  "totals": {
@@ -102,8 +102,8 @@
   "best": 21.6,
   "wins": 10,
   "paa": -72.9,
-  "vor": -10.86,
-  "war": -0.13
+  "vor": -12.72,
+  "war": -0.15
  },
  "nfl": [
   {
@@ -132,7 +132,7 @@
    "team": "BUF",
    "g": 11,
    "pts": 105.8,
-   "rank": 31
+   "rank": 36
   }
  ],
  "history": [
@@ -983,8 +983,8 @@
    "proj": 9.24,
    "won": false,
    "paa": -1.74,
-   "vor": 1.78,
-   "war": 0.021037434089231165
+   "vor": 1.16,
+   "war": 0.013709788507588848
   },
   {
    "season": "2026",
@@ -1002,8 +1002,8 @@
    "proj": 9.06,
    "won": false,
    "paa": -3.84,
-   "vor": 0.18,
-   "war": 0.002127380975315511
+   "vor": -0.44,
+   "war": -0.005200264606326805
   },
   {
    "season": "2026",
@@ -1021,8 +1021,8 @@
    "proj": 10.04,
    "won": true,
    "paa": -5.42,
-   "vor": -1.82,
-   "war": -0.021510185417079056
+   "vor": -2.44,
+   "war": -0.02883783099872137
   },
   {
    "season": "2026",
@@ -1045,25 +1045,25 @@
   {
    "player": "11631",
    "name": "Brian Thomas Jr.",
-   "score": 967,
+   "score": 966,
    "gs": 26,
    "pts": 266.7,
    "ppg": 10.26,
-   "war": -0.17
+   "war": -0.2
   },
   {
    "player": "8121",
    "name": "Romeo Doubs",
-   "score": 945,
+   "score": 946,
    "gs": 25,
    "pts": 274.8,
    "ppg": 10.99,
-   "war": -0.01
+   "war": -0.04
   },
   {
    "player": "1426",
    "name": "DeAndre Hopkins",
-   "score": 940,
+   "score": 942,
    "gs": 25,
    "pts": 267.1,
    "ppg": 10.68,
@@ -1072,11 +1072,11 @@
   {
    "player": "8167",
    "name": "Christian Watson",
-   "score": 878,
+   "score": 883,
    "gs": 24,
    "pts": 281.4,
    "ppg": 11.72,
-   "war": 0.25
+   "war": 0.17
   },
   {
    "player": "9756",
@@ -1085,7 +1085,7 @@
    "gs": 28,
    "pts": 334.8,
    "ppg": 11.96,
-   "war": 0.22
+   "war": 0.19
   }
  ],
  "status": {
@@ -1116,18 +1116,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.15,
    "digits": 2,
-   "rank": 319,
+   "rank": 323,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -10.9,
+   "value": -12.7,
    "digits": 1,
-   "rank": 323,
+   "rank": 326,
    "of": 426
   },
   {
@@ -1188,9 +1188,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.15,
    "digits": 2,
-   "rank": 91,
+   "rank": 97,
    "of": 129
   },
   {
@@ -1217,9 +1217,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": -0.04,
+   "value": -0.06,
    "digits": 2,
-   "rank": 23,
+   "rank": 25,
    "of": 45,
    "franchise": 11
   },
@@ -1259,7 +1259,7 @@
    "stat": "WAR",
    "value": -0.01,
    "digits": 2,
-   "rank": 43,
+   "rank": 41,
    "of": 77,
    "franchise": 2
   },
@@ -1299,7 +1299,7 @@
    "stat": "WAR",
    "value": -0.08,
    "digits": 2,
-   "rank": 46,
+   "rank": 43,
    "of": 68,
    "franchise": 9
   },
@@ -1406,7 +1406,7 @@
  ],
  "hof": {
   "score": 6.75,
-  "rank": 171,
+  "rank": 164,
   "of": 426,
   "war": 0.0,
   "starts": 6.75,

@@ -32,8 +32,8 @@
    "best": 24.0,
    "wins": 2,
    "paa": -24.7,
-   "vor": 15.45,
-   "war": 0.18
+   "vor": -14.95,
+   "war": -0.18
   },
   {
    "season": "2026",
@@ -48,8 +48,8 @@
    "best": 3.2,
    "wins": 0,
    "paa": -13.5,
-   "vor": -5.27,
-   "war": -0.06
+   "vor": -11.35,
+   "war": -0.13
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 24.0,
   "wins": 2,
   "paa": -38.2,
-  "vor": 10.18,
-  "war": 0.12
+  "vor": -26.3,
+  "war": -0.31
  },
  "nfl": [
   {
@@ -70,7 +70,7 @@
    "team": "ARI",
    "g": 6,
    "pts": 61.0,
-   "rank": 48
+   "rank": 49
   }
  ],
  "history": [
@@ -136,8 +136,8 @@
    "proj": 12.92,
    "won": false,
    "paa": -5.83,
-   "vor": 5.63,
-   "war": 0.0665397493945907
+   "vor": -0.45,
+   "war": -0.005318452438288778
   },
   {
    "season": "2026",
@@ -155,8 +155,8 @@
    "proj": 13.8,
    "won": false,
    "paa": -4.98,
-   "vor": -0.07,
-   "war": -0.0008273148237338099
+   "vor": -6.15,
+   "war": -0.0726855166566133
   },
   {
    "season": "2026",
@@ -174,8 +174,8 @@
    "proj": 15.86,
    "won": true,
    "paa": 7.76,
-   "vor": 15.53,
-   "war": 0.1835457030369438
+   "vor": 9.45,
+   "war": 0.11168750120406432
   },
   {
    "season": "2026",
@@ -193,8 +193,8 @@
    "proj": 17.54,
    "won": false,
    "paa": -9.6,
-   "vor": -0.57,
-   "war": -0.006736706421832451
+   "vor": -6.65,
+   "war": -0.07859490825471194
   },
   {
    "season": "2026",
@@ -212,8 +212,8 @@
    "proj": 14.04,
    "won": true,
    "paa": -12.05,
-   "vor": -5.07,
-   "war": -0.059921230804720234
+   "vor": -11.15,
+   "war": -0.13177943263759972
   },
   {
    "season": "2026",
@@ -263,8 +263,8 @@
    "proj": null,
    "won": false,
    "paa": -13.5,
-   "vor": -5.27,
-   "war": -0.06228498744395968
+   "vor": -11.35,
+   "war": -0.13414318927683916
   },
   {
    "season": "2026",
@@ -343,18 +343,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.12,
+   "value": -0.31,
    "digits": 2,
-   "rank": 183,
+   "rank": 382,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 10.2,
+   "value": -26.3,
    "digits": 1,
-   "rank": 183,
+   "rank": 382,
    "of": 426
   },
   {
@@ -397,9 +397,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.12,
+   "value": -0.31,
    "digits": 2,
-   "rank": 53,
+   "rank": 92,
    "of": 100
   },
   {
@@ -426,9 +426,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 0.18,
+   "value": -0.18,
    "digits": 2,
-   "rank": 28,
+   "rank": 70,
    "of": 77,
    "franchise": 2
   },
@@ -466,9 +466,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": -0.06,
+   "value": -0.13,
    "digits": 2,
-   "rank": 41,
+   "rank": 51,
    "of": 68,
    "franchise": 9
   },
@@ -515,10 +515,10 @@
  ],
  "similar": [],
  "hof": {
-  "score": 2.7,
-  "rank": 246,
+  "score": 1.5,
+  "rank": 285,
   "of": 426,
-  "war": 1.2,
+  "war": 0.0,
   "starts": 1.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -526,57 +526,57 @@
    [
     "2026",
     1,
-    0.95
+    0.25
    ],
    [
     "2026",
     2,
-    1.2
+    0.5
    ],
    [
     "2026",
     3,
-    3.25
+    1.05
    ],
    [
     "2026",
     4,
-    3.4
+    1.0
    ],
    [
     "2026",
     5,
-    3.05
+    1.25
    ],
    [
     "2026",
     6,
-    3.05
+    1.25
    ],
    [
     "2026",
     7,
-    3.05
+    1.25
    ],
    [
     "2026",
     8,
-    2.7
+    1.5
    ],
    [
     "2026",
     9,
-    2.7
+    1.5
    ],
    [
     "2026",
     10,
-    2.7
+    1.5
    ],
    [
     "2026",
     11,
-    2.7
+    1.5
    ]
   ],
   "benchmark": 100
@@ -588,8 +588,8 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 5,
-    "lost": 8.5,
+    "missed": 6,
+    "lost": 0.0,
     "injuries": [
      "Ankle"
     ],
@@ -598,7 +598,8 @@
      7,
      9,
      10,
-     11
+     11,
+     12
     ],
     "kinds": [
      "IR",
@@ -640,6 +641,13 @@
       "injury": "Ankle",
       "franchise": 9,
       "team": "Clandestine Ball Busters"
+     },
+     {
+      "week": 12,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -666,18 +674,19 @@
      }
     ],
     "rostered": 2,
-    "lost": 3.4
+    "lost": 0.0
    },
    {
     "season": "2026",
     "from": 9,
-    "to": 11,
+    "to": 12,
     "weeks": [
      9,
      10,
-     11
+     11,
+     12
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "ARI",
     "injury": "Ankle",
     "kinds": [
@@ -690,14 +699,14 @@
      }
     ],
     "rostered": 3,
-    "lost": 5.1
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 3
+   "streak": 4
   }
  }
 }

@@ -89,8 +89,8 @@
    "best": 7.9,
    "wins": 0,
    "paa": -6.28,
-   "vor": -0.57,
-   "war": -0.01
+   "vor": -6.65,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -102,8 +102,8 @@
   "best": 33.9,
   "wins": 6,
   "paa": 17.57,
-  "vor": 113.0,
-  "war": 1.34
+  "vor": 106.92,
+  "war": 1.26
  },
  "nfl": [
   {
@@ -132,7 +132,7 @@
    "team": "PIT",
    "g": 8,
    "pts": 70.5,
-   "rank": 40
+   "rank": 43
   }
  ],
  "history": [
@@ -974,55 +974,55 @@
    "proj": 10.38,
    "won": false,
    "paa": -6.28,
-   "vor": -0.57,
-   "war": -0.006736706421832451
+   "vor": -6.65,
+   "war": -0.07859490825471194
   }
  ],
  "similar": [
   {
-   "player": "12481",
-   "name": "Cam Skattebo",
-   "score": 935,
-   "gs": 15,
-   "pts": 227.3,
-   "ppg": 15.15,
-   "war": 1.18
-  },
-  {
-   "player": "8228",
-   "name": "Jaylen Warren",
-   "score": 913,
-   "gs": 22,
-   "pts": 317.9,
-   "ppg": 14.45,
-   "war": 1.51
-  },
-  {
    "player": "2749",
    "name": "Raheem Mostert",
-   "score": 911,
+   "score": 915,
    "gs": 15,
    "pts": 238.3,
    "ppg": 15.89,
    "war": 0.97
   },
   {
+   "player": "8228",
+   "name": "Jaylen Warren",
+   "score": 894,
+   "gs": 22,
+   "pts": 317.9,
+   "ppg": 14.45,
+   "war": 0.8
+  },
+  {
+   "player": "12481",
+   "name": "Cam Skattebo",
+   "score": 882,
+   "gs": 15,
+   "pts": 227.3,
+   "ppg": 15.15,
+   "war": 0.53
+  },
+  {
    "player": "4137",
    "name": "James Conner",
-   "score": 874,
+   "score": 871,
    "gs": 24,
    "pts": 360.2,
    "ppg": 15.01,
    "war": 1.55
   },
   {
-   "player": "12490",
-   "name": "Bhayshul Tuten",
-   "score": 873,
-   "gs": 13,
-   "pts": 187.1,
-   "ppg": 14.39,
-   "war": 0.91
+   "player": "12527",
+   "name": "Ashton Jeanty",
+   "score": 866,
+   "gs": 23,
+   "pts": 370.7,
+   "ppg": 16.12,
+   "war": 1.34
   }
  ],
  "status": {
@@ -1053,18 +1053,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.34,
+   "value": 1.26,
    "digits": 2,
-   "rank": 68,
+   "rank": 67,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 113.0,
+   "value": 106.9,
    "digits": 1,
-   "rank": 69,
+   "rank": 68,
    "of": 426
   },
   {
@@ -1125,9 +1125,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.34,
+   "value": 1.26,
    "digits": 2,
-   "rank": 27,
+   "rank": 25,
    "of": 100
   },
   {
@@ -1154,9 +1154,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.08,
    "digits": 2,
-   "rank": 42,
+   "rank": 51,
    "of": 83,
    "franchise": 4
   },
@@ -1302,10 +1302,10 @@
   }
  ],
  "hof": {
-  "score": 17.9,
-  "rank": 83,
+  "score": 17.1,
+  "rank": 85,
   "of": 426,
-  "war": 13.4,
+  "war": 12.6,
   "starts": 4.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1533,7 +1533,7 @@
    [
     "2026",
     11,
-    17.9
+    17.1
    ]
   ],
   "benchmark": 100
@@ -1571,7 +1571,7 @@
     "season": "2026",
     "nfl": "PIT",
     "missed": 3,
-    "lost": 1.02,
+    "lost": 0.0,
     "injuries": [
      "Toe"
     ],
@@ -1651,7 +1651,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 1.02
+    "lost": 0.0
    }
   ],
   "now": null

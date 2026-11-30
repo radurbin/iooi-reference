@@ -73,8 +73,8 @@
    "best": 1.1,
    "wins": 0,
    "paa": -15.6,
-   "vor": -7.37,
-   "war": -0.09
+   "vor": -13.45,
+   "war": -0.16
   }
  ],
  "totals": {
@@ -86,8 +86,8 @@
   "best": 6.7,
   "wins": 1,
   "paa": -27.56,
-  "vor": -11.45,
-  "war": -0.14
+  "vor": -17.53,
+  "war": -0.21
  },
  "nfl": [
   {
@@ -107,9 +107,9 @@
   {
    "season": "2026",
    "team": "ARI",
-   "g": 10,
-   "pts": 37.25,
-   "rank": 67
+   "g": 11,
+   "pts": 43.45,
+   "rank": 63
   }
  ],
  "history": [
@@ -333,8 +333,8 @@
    "proj": null,
    "won": false,
    "paa": -15.6,
-   "vor": -7.37,
-   "war": -0.08710443215597398
+   "vor": -13.45,
+   "war": -0.15896263398885346
   },
   {
    "season": "2026",
@@ -413,18 +413,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.21,
    "digits": 2,
-   "rank": 328,
+   "rank": 350,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -11.4,
+   "value": -17.5,
    "digits": 1,
-   "rank": 328,
+   "rank": 350,
    "of": 426
   },
   {
@@ -476,9 +476,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.21,
    "digits": 2,
-   "rank": 86,
+   "rank": 81,
    "of": 100
   },
   {
@@ -507,7 +507,7 @@
    "stat": "WAR",
    "value": -0.02,
    "digits": 2,
-   "rank": 43,
+   "rank": 42,
    "of": 68,
    "franchise": 3
   },
@@ -545,9 +545,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.09,
+   "value": -0.16,
    "digits": 2,
-   "rank": 29,
+   "rank": 34,
    "of": 50,
    "franchise": 12
   },
@@ -587,7 +587,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 33,
+   "rank": 31,
    "of": 68,
    "franchise": 9
   },
@@ -665,7 +665,7 @@
  "similar": [],
  "hof": {
   "score": 0.75,
-  "rank": 324,
+  "rank": 322,
   "of": 426,
   "war": 0.0,
   "starts": 0.75,
@@ -1032,6 +1032,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Out",
+   "injury": "Back",
+   "since": null,
+   "streak": 0
+  }
  }
 }

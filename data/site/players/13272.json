@@ -32,7 +32,7 @@
    "best": 0.52,
    "wins": 0,
    "paa": -33.76,
-   "vor": -26.7,
+   "vor": -27.02,
    "war": -0.32
   }
  ],
@@ -45,7 +45,7 @@
   "best": 0.52,
   "wins": 0,
   "paa": -33.76,
-  "vor": -26.7,
+  "vor": -27.02,
   "war": -0.32
  },
  "nfl": [
@@ -54,7 +54,7 @@
    "team": "ARI",
    "g": 1,
    "pts": 0.52,
-   "rank": 59
+   "rank": 61
   }
  ],
  "history": [
@@ -232,8 +232,8 @@
    "proj": 10.31,
    "won": false,
    "paa": -17.13,
-   "vor": -13.09,
-   "war": -0.15470787203822245
+   "vor": -13.25,
+   "war": -0.156598877349614
   },
   {
    "season": "2026",
@@ -251,8 +251,8 @@
    "proj": null,
    "won": false,
    "paa": -16.63,
-   "vor": -13.61,
-   "war": -0.16085363930024502
+   "vor": -13.77,
+   "war": -0.1627446446116366
   }
  ],
  "status": {
@@ -285,16 +285,16 @@
    "stat": "WAR",
    "value": -0.32,
    "digits": 2,
-   "rank": 390,
+   "rank": 384,
    "of": 426
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -26.7,
+   "value": -27.0,
    "digits": 1,
-   "rank": 390,
+   "rank": 384,
    "of": 426
   },
   {
@@ -416,7 +416,7 @@
  "similar": [],
  "hof": {
   "score": 0.5,
-  "rank": 347,
+  "rank": 346,
   "of": 426,
   "war": 0.0,
   "starts": 0.5,
@@ -488,7 +488,7 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Back"
@@ -497,10 +497,12 @@
      6,
      7,
      8,
-     11
+     11,
+     12
     ],
     "kinds": [
      "Inactive",
+     "Out",
      "Questionable"
     ],
     "rostered": 4,
@@ -532,6 +534,13 @@
       "injury": "Back",
       "franchise": 7,
       "team": "the dart side 🛸💍"
+     },
+     {
+      "week": 12,
+      "kind": "Out",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -565,14 +574,16 @@
    {
     "season": "2026",
     "from": 11,
-    "to": 11,
+    "to": 12,
     "weeks": [
-     11
+     11,
+     12
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "ARI",
     "injury": "Back",
     "kinds": [
+     "Out",
      "Questionable"
     ],
     "teams": [
@@ -589,7 +600,7 @@
    "status": "Out",
    "injury": "Back",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }
