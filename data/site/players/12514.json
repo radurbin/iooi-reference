@@ -40,29 +40,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "TB",
-   "g": 11,
+   "g": 12,
    "gs": 2,
    "pts": 17.4,
-   "bench_pts": 64.7,
+   "bench_pts": 85.1,
    "ppg": 8.7,
    "best": 10.4,
    "wins": 2,
    "paa": -11.52,
-   "vor": -3.08,
-   "war": -0.04
+   "vor": -10.8,
+   "war": -0.13
   }
  ],
  "totals": {
-  "g": 28,
+  "g": 29,
   "gs": 8,
   "pts": 74.3,
-  "bench_pts": 201.7,
+  "bench_pts": 222.1,
   "ppg": 9.29,
   "best": 23.5,
   "wins": 7,
   "paa": -25.29,
-  "vor": -9.78,
-  "war": -0.12
+  "vor": -17.5,
+  "war": -0.21
  },
  "nfl": [
   {
@@ -75,9 +75,9 @@
   {
    "season": "2026",
    "team": "TB",
-   "g": 8,
-   "pts": 82.1,
-   "rank": 52
+   "g": 9,
+   "pts": 102.5,
+   "rank": 45
   }
  ],
  "history": [
@@ -429,8 +429,8 @@
    "proj": 10.81,
    "won": true,
    "paa": -4.88,
-   "vor": 0.16,
-   "war": 0.0018910053113915654
+   "vor": -3.7,
+   "war": -0.04372949782592995
   },
   {
    "season": "2026",
@@ -544,8 +544,8 @@
    "proj": 10.46,
    "won": true,
    "paa": -6.64,
-   "vor": -3.24,
-   "war": -0.038292857555679204
+   "vor": -7.1,
+   "war": -0.0839133606930007
   },
   {
    "season": "2026",
@@ -578,40 +578,47 @@
    "pts": 3.8,
    "proj": 10.19,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-1-7",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": null,
+   "started": false,
+   "pts": 20.4,
+   "proj": 9.55,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "11637",
    "name": "Keon Coleman",
-   "score": 915,
+   "score": 916,
    "gs": 8,
    "pts": 65.4,
    "ppg": 8.18,
-   "war": -0.28
-  },
-  {
-   "player": "13279",
-   "name": "Carnell Tate",
-   "score": 868,
-   "gs": 8,
-   "pts": 88.4,
-   "ppg": 11.05,
-   "war": 0.08
+   "war": -0.32
   },
   {
    "player": "11646",
    "name": "Jalen Coker",
-   "score": 860,
-   "gs": 11,
-   "pts": 83.9,
-   "ppg": 7.63,
-   "war": -0.37
+   "score": 895,
+   "gs": 12,
+   "pts": 112.1,
+   "ppg": 9.34,
+   "war": -0.56
   },
   {
    "player": "6943",
    "name": "Gabe Davis",
-   "score": 858,
+   "score": 859,
    "gs": 12,
    "pts": 129.1,
    "ppg": 10.76,
@@ -620,11 +627,20 @@
   {
    "player": "9754",
    "name": "Quentin Johnston",
-   "score": 850,
+   "score": 847,
    "gs": 14,
    "pts": 116.2,
    "ppg": 8.3,
-   "war": -0.42
+   "war": -0.56
+  },
+  {
+   "player": "8676",
+   "name": "Rashid Shaheed",
+   "score": 842,
+   "gs": 14,
+   "pts": 146.6,
+   "ppg": 10.47,
+   "war": -0.15
   }
  ],
  "status": {
@@ -639,8 +655,8 @@
    "stat": "Points",
    "value": 74.3,
    "digits": 2,
-   "rank": 243,
-   "of": 426
+   "rank": 244,
+   "of": 427
   },
   {
    "group": "Career",
@@ -648,26 +664,26 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 242,
-   "of": 426
+   "rank": 245,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.21,
    "digits": 2,
-   "rank": 298,
-   "of": 426
+   "rank": 345,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -9.8,
+   "value": -17.5,
    "digits": 1,
-   "rank": 298,
-   "of": 426
+   "rank": 345,
+   "of": 427
   },
   {
    "group": "Career",
@@ -676,7 +692,7 @@
    "value": -25.3,
    "digits": 1,
    "rank": 304,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -684,8 +700,8 @@
    "stat": "Best Game",
    "value": 23.5,
    "digits": 2,
-   "rank": 188,
-   "of": 426
+   "rank": 191,
+   "of": 427
   },
   {
    "group": "Career",
@@ -693,17 +709,17 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 9.29,
    "digits": 2,
-   "rank": 178,
-   "of": 258
+   "rank": 180,
+   "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 201.7,
+   "value": 222.1,
    "digits": 2,
-   "rank": 49,
-   "of": 515
+   "rank": 41,
+   "of": 517
   },
   {
    "group": "Career",
@@ -712,7 +728,7 @@
    "value": 74.3,
    "digits": 2,
    "rank": 67,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -720,17 +736,17 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 67,
-   "of": 129
+   "rank": 69,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.21,
    "digits": 2,
-   "rank": 84,
-   "of": 129
+   "rank": 98,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -739,7 +755,7 @@
    "value": 74.3,
    "digits": 2,
    "rank": 26,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -748,18 +764,18 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 19,
-   "of": 78,
+   "rank": 20,
+   "of": 79,
    "franchise": 1
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.21,
    "digits": 2,
-   "rank": 72,
-   "of": 78,
+   "rank": 77,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -798,8 +814,8 @@
    "stat": "Points",
    "value": 17.4,
    "digits": 2,
-   "rank": 180,
-   "of": 248,
+   "rank": 186,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -808,8 +824,8 @@
    "stat": "Points",
    "value": 17.4,
    "digits": 2,
-   "rank": 47,
-   "of": 66,
+   "rank": 48,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -818,8 +834,8 @@
    "stat": "Points, 2025",
    "value": 56.9,
    "digits": 2,
-   "rank": 548,
-   "of": 1025,
+   "rank": 553,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -828,15 +844,15 @@
    "stat": "Points, 2026",
    "value": 17.4,
    "digits": 2,
-   "rank": 782,
-   "of": 1025,
+   "rank": 788,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 2.0,
-  "rank": 259,
-  "of": 426,
+  "rank": 260,
+  "of": 427,
   "war": 0.0,
   "starts": 2.0,
   "black_ink": 0.0,
@@ -981,6 +997,11 @@
     "2026",
     11,
     2.0
+   ],
+   [
+    "2026",
+    12,
+    2.0
    ]
   ],
   "benchmark": 100
@@ -993,7 +1014,7 @@
     "season": "2026",
     "nfl": "TB",
     "missed": 2,
-    "lost": 0.04,
+    "lost": 0.0,
     "injuries": [
      "Concussion",
      "Foot"
@@ -1046,7 +1067,7 @@
      }
     ],
     "rostered": 2,
-    "lost": 0.04
+    "lost": 0.0
    }
   ],
   "now": null

@@ -67,29 +67,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "LAR",
-   "g": 11,
-   "gs": 10,
-   "pts": 179.7,
+   "g": 12,
+   "gs": 11,
+   "pts": 197.4,
    "bench_pts": 0.0,
-   "ppg": 17.97,
+   "ppg": 17.95,
    "best": 39.8,
    "wins": 9,
-   "paa": 17.21,
-   "vor": 34.2,
-   "war": 0.4
+   "paa": 15.08,
+   "vor": 37.35,
+   "war": 0.44
   }
  ],
  "totals": {
-  "g": 61,
-  "gs": 48,
-  "pts": 842.3,
+  "g": 62,
+  "gs": 49,
+  "pts": 860.0,
   "bench_pts": 53.0,
   "ppg": 17.55,
   "best": 39.8,
   "wins": 32,
-  "paa": 146.6,
-  "vor": 343.47,
-  "war": 4.06
+  "paa": 144.47,
+  "vor": 346.62,
+  "war": 4.1
  },
  "nfl": [
   {
@@ -118,7 +118,7 @@
    "team": "LAR",
    "g": 11,
    "pts": 197.4,
-   "rank": 12
+   "rank": 13
   }
  ],
  "history": [
@@ -1286,53 +1286,72 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-1-7",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": "RB",
+   "started": true,
+   "pts": 17.7,
+   "proj": 16.13,
+   "won": false,
+   "paa": -2.13,
+   "vor": 3.15,
+   "war": 0.03722916706802144
   }
  ],
  "similar": [
   {
    "player": "8138",
    "name": "James Cook III",
-   "score": 959,
-   "gs": 50,
-   "pts": 864.9,
-   "ppg": 17.3,
-   "war": 4.03
+   "score": 960,
+   "gs": 51,
+   "pts": 887.6,
+   "ppg": 17.4,
+   "war": 4.12
   },
   {
    "player": "4866",
    "name": "Saquon Barkley",
-   "score": 929,
-   "gs": 51,
-   "pts": 853.4,
-   "ppg": 16.73,
-   "war": 4.02
+   "score": 910,
+   "gs": 52,
+   "pts": 854.6,
+   "ppg": 16.43,
+   "war": 3.86
   },
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 799,
-   "gs": 50,
-   "pts": 779.5,
-   "ppg": 15.59,
-   "war": 2.98
+   "score": 839,
+   "gs": 51,
+   "pts": 814.5,
+   "ppg": 15.97,
+   "war": 3.22
+  },
+  {
+   "player": "3198",
+   "name": "Derrick Henry",
+   "score": 772,
+   "gs": 60,
+   "pts": 1011.84,
+   "ppg": 16.86,
+   "war": 4.53
   },
   {
    "player": "8151",
    "name": "Kenneth Walker III",
-   "score": 781,
+   "score": 769,
    "gs": 45,
    "pts": 714.45,
    "ppg": 15.88,
    "war": 2.94
-  },
-  {
-   "player": "9226",
-   "name": "De'Von Achane",
-   "score": 765,
-   "gs": 37,
-   "pts": 673.2,
-   "ppg": 18.19,
-   "war": 3.8
   }
  ],
  "status": {
@@ -1345,46 +1364,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 842.3,
+   "value": 860.0,
    "digits": 2,
-   "rank": 20,
-   "of": 426
+   "rank": 19,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 48,
+   "value": 49,
    "digits": 0,
    "rank": 24,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 4.06,
+   "value": 4.1,
    "digits": 2,
-   "rank": 12,
-   "of": 426
+   "rank": 14,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 343.5,
+   "value": 346.6,
    "digits": 1,
-   "rank": 12,
-   "of": 426
+   "rank": 14,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 146.6,
+   "value": 144.5,
    "digits": 1,
    "rank": 19,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1392,8 +1411,8 @@
    "stat": "Best Game",
    "value": 39.8,
    "digits": 2,
-   "rank": 31,
-   "of": 426
+   "rank": 34,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1401,8 +1420,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 17.55,
    "digits": 2,
-   "rank": 23,
-   "of": 258
+   "rank": 25,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1410,23 +1429,23 @@
    "stat": "Bench Points",
    "value": 53.0,
    "digits": 2,
-   "rank": 285,
-   "of": 515
+   "rank": 289,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 842.3,
+   "value": 860.0,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 48,
+   "value": 49,
    "digits": 0,
    "rank": 8,
    "of": 100
@@ -1435,10 +1454,50 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 4.06,
+   "value": 4.1,
+   "digits": 2,
+   "rank": 6,
+   "of": 100
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points",
+   "value": 424.6,
+   "digits": 2,
+   "rank": 6,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Games Started",
+   "value": 25,
+   "digits": 0,
+   "rank": 6,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "WAR",
+   "value": 1.7,
    "digits": 2,
    "rank": 5,
-   "of": 100
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points, RBs",
+   "value": 424.6,
+   "digits": 2,
+   "rank": 3,
+   "of": 17,
+   "franchise": 1
   },
   {
    "group": "Franchise",
@@ -1456,7 +1515,7 @@
    "stat": "Games Started",
    "value": 24,
    "digits": 0,
-   "rank": 8,
+   "rank": 9,
    "of": 77,
    "franchise": 2
   },
@@ -1479,46 +1538,6 @@
    "rank": 1,
    "of": 15,
    "franchise": 2
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points",
-   "value": 406.9,
-   "digits": 2,
-   "rank": 7,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Games Started",
-   "value": 24,
-   "digits": 0,
-   "rank": 6,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "WAR",
-   "value": 1.66,
-   "digits": 2,
-   "rank": 6,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points, RBs",
-   "value": 406.9,
-   "digits": 2,
-   "rank": 3,
-   "of": 16,
-   "franchise": 1
   },
   {
    "group": "Season",
@@ -1584,20 +1603,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 179.7,
+   "value": 197.4,
    "digits": 2,
-   "rank": 29,
-   "of": 248,
+   "rank": 28,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 179.7,
+   "value": 197.4,
    "digits": 2,
    "rank": 13,
-   "of": 60,
+   "of": 61,
    "season": "2026"
   },
   {
@@ -1606,8 +1625,8 @@
    "stat": "Points, 2024",
    "value": 255.9,
    "digits": 2,
-   "rank": 56,
-   "of": 1025,
+   "rank": 60,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1616,18 +1635,18 @@
    "stat": "Points, 2025",
    "value": 227.2,
    "digits": 2,
-   "rank": 86,
-   "of": 1025,
+   "rank": 92,
+   "of": 1030,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 179.7,
+   "value": 197.4,
    "digits": 2,
-   "rank": 177,
-   "of": 1025,
+   "rank": 149,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1636,17 +1655,17 @@
    "stat": "Points, 2023",
    "value": 179.5,
    "digits": 2,
-   "rank": 179,
-   "of": 1025,
+   "rank": 182,
+   "of": 1030,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 55.6,
+  "score": 56.25,
   "rank": 18,
-  "of": 426,
-  "war": 40.6,
-  "starts": 12.0,
+  "of": 427,
+  "war": 41.0,
+  "starts": 12.25,
   "black_ink": 0.0,
   "awards": 3.0,
   "history": [
@@ -1954,6 +1973,11 @@
     "2026",
     11,
     55.6
+   ],
+   [
+    "2026",
+    12,
+    56.25
    ]
   ],
   "benchmark": 100
@@ -2049,6 +2073,11 @@
     "lost": 42.68
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Toe",
+   "since": null,
+   "streak": 0
+  }
  }
 }

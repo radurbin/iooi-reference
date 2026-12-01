@@ -40,29 +40,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "NYG",
-   "g": 11,
-   "gs": 9,
-   "pts": 116.4,
+   "g": 12,
+   "gs": 10,
+   "pts": 125.0,
    "bench_pts": 0.0,
-   "ppg": 12.93,
+   "ppg": 12.5,
    "best": 29.0,
-   "wins": 3,
-   "paa": -30.04,
-   "vor": -14.55,
-   "war": -0.17
+   "wins": 4,
+   "paa": -41.27,
+   "vor": -20.5,
+   "war": -0.24
   }
  ],
  "totals": {
-  "g": 28,
-  "gs": 15,
-  "pts": 227.3,
+  "g": 29,
+  "gs": 16,
+  "pts": 235.9,
   "bench_pts": 16.8,
-  "ppg": 15.15,
+  "ppg": 14.74,
   "best": 31.0,
-  "wins": 4,
-  "paa": -6.92,
-  "vor": 44.81,
-  "war": 0.53
+  "wins": 5,
+  "paa": -18.15,
+  "vor": 38.86,
+  "war": 0.46
  },
  "nfl": [
   {
@@ -584,53 +584,72 @@
    "paa": -6.98,
    "vor": -7.35,
    "war": -0.08686805649205002
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-10-12",
+   "kind": "regular",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": "RB",
+   "started": true,
+   "pts": 8.6,
+   "proj": 17.72,
+   "won": true,
+   "paa": -11.23,
+   "vor": -5.95,
+   "war": -0.07032176001737384
   }
  ],
  "similar": [
   {
+   "player": "12507",
+   "name": "Omarion Hampton",
+   "score": 929,
+   "gs": 17,
+   "pts": 231.4,
+   "ppg": 13.61,
+   "war": 0.45
+  },
+  {
    "player": "2749",
    "name": "Raheem Mostert",
-   "score": 924,
+   "score": 901,
    "gs": 15,
    "pts": 238.3,
    "ppg": 15.89,
    "war": 0.97
   },
   {
-   "player": "12490",
-   "name": "Bhayshul Tuten",
-   "score": 919,
-   "gs": 13,
-   "pts": 187.1,
-   "ppg": 14.39,
-   "war": 0.19
-  },
-  {
    "player": "7021",
    "name": "Rico Dowdle",
-   "score": 882,
-   "gs": 18,
-   "pts": 271.1,
-   "ppg": 15.06,
-   "war": 1.26
+   "score": 886,
+   "gs": 19,
+   "pts": 278.6,
+   "ppg": 14.66,
+   "war": 1.18
   },
   {
-   "player": "12507",
-   "name": "Omarion Hampton",
-   "score": 870,
-   "gs": 16,
-   "pts": 209.3,
-   "ppg": 13.08,
-   "war": 0.36
+   "player": "12490",
+   "name": "Bhayshul Tuten",
+   "score": 885,
+   "gs": 14,
+   "pts": 187.1,
+   "ppg": 13.36,
+   "war": 0.02
   },
   {
-   "player": "8228",
-   "name": "Jaylen Warren",
-   "score": 852,
-   "gs": 22,
-   "pts": 317.9,
-   "ppg": 14.45,
-   "war": 0.8
+   "player": "8205",
+   "name": "Isiah Pacheco",
+   "score": 865,
+   "gs": 15,
+   "pts": 189.5,
+   "ppg": 12.63,
+   "war": 0.5
   }
  ],
  "status": {
@@ -643,46 +662,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 227.3,
+   "value": 235.9,
    "digits": 2,
-   "rank": 139,
-   "of": 426
+   "rank": 138,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 15,
+   "value": 16,
    "digits": 0,
-   "rank": 179,
-   "of": 426
+   "rank": 176,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.53,
+   "value": 0.46,
    "digits": 2,
-   "rank": 106,
-   "of": 426
+   "rank": 110,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 44.8,
+   "value": 38.9,
    "digits": 1,
-   "rank": 106,
-   "of": 426
+   "rank": 113,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -6.9,
+   "value": -18.1,
    "digits": 1,
-   "rank": 178,
-   "of": 426
+   "rank": 280,
+   "of": 427
   },
   {
    "group": "Career",
@@ -690,17 +709,17 @@
    "stat": "Best Game",
    "value": 31.0,
    "digits": 2,
-   "rank": 96,
-   "of": 426
+   "rank": 98,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.15,
+   "value": 14.74,
    "digits": 2,
-   "rank": 63,
-   "of": 258
+   "rank": 68,
+   "of": 259
   },
   {
    "group": "Career",
@@ -708,14 +727,14 @@
    "stat": "Bench Points",
    "value": 16.8,
    "digits": 2,
-   "rank": 410,
-   "of": 515
+   "rank": 411,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 227.3,
+   "value": 235.9,
    "digits": 2,
    "rank": 35,
    "of": 100
@@ -724,55 +743,55 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 15,
+   "value": 16,
    "digits": 0,
-   "rank": 40,
+   "rank": 37,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.53,
+   "value": 0.46,
    "digits": 2,
-   "rank": 32,
+   "rank": 34,
    "of": 100
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points",
-   "value": 227.3,
+   "value": 235.9,
    "digits": 2,
    "rank": 11,
-   "of": 50,
+   "of": 51,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Games Started",
-   "value": 15,
+   "value": 16,
    "digits": 0,
-   "rank": 14,
-   "of": 50,
+   "rank": 13,
+   "of": 51,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.53,
+   "value": 0.46,
    "digits": 2,
    "rank": 5,
-   "of": 50,
+   "of": 51,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points, RBs",
-   "value": 227.3,
+   "value": 235.9,
    "digits": 2,
    "rank": 2,
    "of": 14,
@@ -802,30 +821,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 116.4,
+   "value": 125.0,
    "digits": 2,
-   "rank": 58,
-   "of": 248,
+   "rank": 59,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 116.4,
+   "value": 125.0,
    "digits": 2,
-   "rank": 18,
-   "of": 60,
+   "rank": 19,
+   "of": 61,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 116.4,
+   "value": 125.0,
    "digits": 2,
-   "rank": 326,
-   "of": 1025,
+   "rank": 304,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -834,17 +853,17 @@
    "stat": "Points, 2025",
    "value": 110.9,
    "digits": 2,
-   "rank": 339,
-   "of": 1025,
+   "rank": 343,
+   "of": 1030,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 9.05,
-  "rank": 140,
-  "of": 426,
-  "war": 5.3,
-  "starts": 3.75,
+  "score": 8.6,
+  "rank": 145,
+  "of": 427,
+  "war": 4.6,
+  "starts": 4.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -987,6 +1006,11 @@
     "2026",
     11,
     9.05
+   ],
+   [
+    "2026",
+    12,
+    8.6
    ]
   ],
   "benchmark": 100

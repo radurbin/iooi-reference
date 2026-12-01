@@ -72,7 +72,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "GB",
-   "g": 11,
+   "g": 12,
    "gs": 3,
    "pts": 47.4,
    "bench_pts": 0.0,
@@ -85,7 +85,7 @@
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 45,
   "pts": 685.5,
   "bench_pts": 16.8,
@@ -1279,6 +1279,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
@@ -1294,38 +1310,38 @@
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 932,
-   "gs": 48,
-   "pts": 705.61,
-   "ppg": 14.7,
-   "war": 2.69
+   "score": 905,
+   "gs": 49,
+   "pts": 709.01,
+   "ppg": 14.47,
+   "war": 2.55
   },
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 884,
-   "gs": 50,
-   "pts": 779.5,
-   "ppg": 15.59,
-   "war": 2.98
-  },
-  {
-   "player": "6790",
-   "name": "D'Andre Swift",
-   "score": 827,
-   "gs": 52,
-   "pts": 731.4,
-   "ppg": 14.07,
-   "war": 2.18
+   "score": 844,
+   "gs": 51,
+   "pts": 814.5,
+   "ppg": 15.97,
+   "war": 3.22
   },
   {
    "player": "7588",
    "name": "Javonte Williams",
-   "score": 789,
-   "gs": 45,
-   "pts": 620.6,
-   "ppg": 13.79,
-   "war": 1.58
+   "score": 841,
+   "gs": 46,
+   "pts": 656.8,
+   "ppg": 14.28,
+   "war": 1.84
+  },
+  {
+   "player": "6790",
+   "name": "D'Andre Swift",
+   "score": 830,
+   "gs": 53,
+   "pts": 761.5,
+   "ppg": 14.37,
+   "war": 2.36
   }
  ],
  "status": {
@@ -1340,8 +1356,8 @@
    "stat": "Points",
    "value": 685.5,
    "digits": 2,
-   "rank": 36,
-   "of": 426
+   "rank": 37,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1349,8 +1365,8 @@
    "stat": "Games Started",
    "value": 45,
    "digits": 0,
-   "rank": 34,
-   "of": 426
+   "rank": 37,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1358,8 +1374,8 @@
    "stat": "WAR",
    "value": 2.91,
    "digits": 2,
-   "rank": 26,
-   "of": 426
+   "rank": 27,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1367,8 +1383,8 @@
    "stat": "VOR",
    "value": 246.2,
    "digits": 1,
-   "rank": 26,
-   "of": 426
+   "rank": 27,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1376,8 +1392,8 @@
    "stat": "PAA",
    "value": 59.9,
    "digits": 1,
-   "rank": 44,
-   "of": 426
+   "rank": 46,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1385,8 +1401,8 @@
    "stat": "Best Game",
    "value": 32.0,
    "digits": 2,
-   "rank": 87,
-   "of": 426
+   "rank": 88,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1395,7 +1411,7 @@
    "value": 15.23,
    "digits": 2,
    "rank": 62,
-   "of": 258
+   "of": 259
   },
   {
    "group": "Career",
@@ -1403,8 +1419,8 @@
    "stat": "Bench Points",
    "value": 16.8,
    "digits": 2,
-   "rank": 410,
-   "of": 515
+   "rank": 411,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1421,7 +1437,7 @@
    "stat": "Games Started",
    "value": 45,
    "digits": 0,
-   "rank": 11,
+   "rank": 12,
    "of": 100
   },
   {
@@ -1430,7 +1446,7 @@
    "stat": "WAR",
    "value": 2.91,
    "digits": 2,
-   "rank": 11,
+   "rank": 12,
    "of": 100
   },
   {
@@ -1440,7 +1456,7 @@
    "value": 685.5,
    "digits": 2,
    "rank": 2,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1450,7 +1466,7 @@
    "value": 45,
    "digits": 0,
    "rank": 2,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1460,7 +1476,7 @@
    "value": 2.91,
    "digits": 2,
    "rank": 4,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1539,8 +1555,8 @@
    "stat": "Points",
    "value": 47.4,
    "digits": 2,
-   "rank": 130,
-   "of": 248,
+   "rank": 135,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1549,8 +1565,8 @@
    "stat": "Points",
    "value": 47.4,
    "digits": 2,
-   "rank": 33,
-   "of": 60,
+   "rank": 36,
+   "of": 61,
    "season": "2026"
   },
   {
@@ -1559,8 +1575,8 @@
    "stat": "Points, 2024",
    "value": 259.9,
    "digits": 2,
-   "rank": 53,
-   "of": 1025,
+   "rank": 57,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1569,8 +1585,8 @@
    "stat": "Points, 2025",
    "value": 213.9,
    "digits": 2,
-   "rank": 106,
-   "of": 1025,
+   "rank": 112,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1579,8 +1595,8 @@
    "stat": "Points, 2023",
    "value": 164.3,
    "digits": 2,
-   "rank": 208,
-   "of": 1025,
+   "rank": 211,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1589,15 +1605,15 @@
    "stat": "Points, 2026",
    "value": 47.4,
    "digits": 2,
-   "rank": 595,
-   "of": 1025,
+   "rank": 600,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 40.35,
   "rank": 30,
-  "of": 426,
+  "of": 427,
   "war": 29.1,
   "starts": 11.25,
   "black_ink": 0.0,
@@ -1912,6 +1928,11 @@
     "2026",
     11,
     40.35
+   ],
+   [
+    "2026",
+    12,
+    40.35
    ]
   ],
   "benchmark": 100
@@ -1991,7 +2012,7 @@
     "season": "2026",
     "nfl": "GB",
     "missed": 2,
-    "lost": 1.26,
+    "lost": 2.52,
     "injuries": [
      "Finger"
     ],
@@ -2003,7 +2024,7 @@
      "Out",
      "Questionable"
     ],
-    "rostered": 1,
+    "rostered": 2,
     "games": [
      {
       "week": 10,
@@ -2016,8 +2037,8 @@
       "week": 12,
       "kind": "Questionable",
       "injury": "Finger",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -2091,8 +2112,8 @@
       "team": "BBL KIZZY"
      }
     ],
-    "rostered": 1,
-    "lost": 1.26
+    "rostered": 2,
+    "lost": 2.52
    }
   ],
   "now": {

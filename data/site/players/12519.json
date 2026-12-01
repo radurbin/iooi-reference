@@ -40,29 +40,29 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "CHI",
-   "g": 11,
-   "gs": 8,
-   "pts": 120.2,
+   "g": 12,
+   "gs": 9,
+   "pts": 127.8,
    "bench_pts": 24.8,
-   "ppg": 15.03,
+   "ppg": 14.2,
    "best": 23.8,
    "wins": 3,
-   "paa": 9.02,
-   "vor": 38.28,
-   "war": 0.45
+   "paa": 3.35,
+   "vor": 0.9,
+   "war": 0.01
   }
  ],
  "totals": {
-  "g": 28,
-  "gs": 8,
-  "pts": 120.2,
+  "g": 29,
+  "gs": 9,
+  "pts": 127.8,
   "bench_pts": 145.2,
-  "ppg": 15.03,
+  "ppg": 14.2,
   "best": 23.8,
   "wins": 3,
-  "paa": 9.02,
-  "vor": 38.28,
-  "war": 0.45
+  "paa": 3.35,
+  "vor": 0.9,
+  "war": 0.01
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "CHI",
    "g": 11,
    "pts": 152.6,
-   "rank": 15
+   "rank": 16
   }
  ],
  "history": [
@@ -383,8 +383,8 @@
    "proj": 13.18,
    "won": true,
    "paa": -4.09,
-   "vor": -0.64,
-   "war": -0.0075640212455662615
+   "vor": -4.5,
+   "war": -0.053184524382887774
   },
   {
    "season": "2026",
@@ -402,8 +402,8 @@
    "proj": 11.55,
    "won": true,
    "paa": -9.08,
-   "vor": -4.04,
-   "war": -0.04774788411263703
+   "vor": -7.9,
+   "war": -0.09336838724995854
   },
   {
    "season": "2026",
@@ -437,8 +437,8 @@
    "proj": 12.73,
    "won": false,
    "paa": -3.15,
-   "vor": 1.26,
-   "war": 0.014891666827208577
+   "vor": -2.6,
+   "war": -0.030728836310112938
   },
   {
    "season": "2026",
@@ -456,8 +456,8 @@
    "proj": 11.7,
    "won": false,
    "paa": -3.99,
-   "vor": 0.56,
-   "war": 0.006618518589870479
+   "vor": -3.3,
+   "war": -0.03900198454745103
   },
   {
    "season": "2026",
@@ -475,8 +475,8 @@
    "proj": 11.6,
    "won": true,
    "paa": 5.1,
-   "vor": 7.26,
-   "war": 0.08580436600439227
+   "vor": 3.4,
+   "war": 0.04018386286707076
   },
   {
    "season": "2026",
@@ -494,8 +494,8 @@
    "proj": 12.61,
    "won": false,
    "paa": 10.21,
-   "vor": 13.56,
-   "war": 0.16026270014043517
+   "vor": 9.7,
+   "war": 0.11464219700311364
   },
   {
    "season": "2026",
@@ -513,8 +513,8 @@
    "proj": 12.49,
    "won": false,
    "paa": 5.46,
-   "vor": 8.36,
-   "war": 0.09880502752020928
+   "vor": 4.5,
+   "war": 0.053184524382887774
   },
   {
    "season": "2026",
@@ -532,8 +532,8 @@
    "proj": 14.62,
    "won": false,
    "paa": 8.56,
-   "vor": 11.96,
-   "war": 0.1413526470265195
+   "vor": 8.1,
+   "war": 0.095732143889198
   },
   {
    "season": "2026",
@@ -566,53 +566,72 @@
    "pts": 4.9,
    "proj": 15.17,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": "WR",
+   "started": true,
+   "pts": 7.6,
+   "proj": 16.38,
+   "won": false,
+   "paa": -5.67,
+   "vor": -6.5,
+   "war": -0.07682209077528235
   }
  ],
  "similar": [
   {
    "player": "7049",
    "name": "Jauan Jennings",
-   "score": 881,
+   "score": 903,
    "gs": 12,
    "pts": 167.3,
    "ppg": 13.94,
    "war": 0.37
   },
   {
-   "player": "9487",
-   "name": "Parker Washington",
-   "score": 874,
-   "gs": 12,
-   "pts": 165.4,
-   "ppg": 13.78,
-   "war": 0.49
-  },
-  {
-   "player": "1689",
-   "name": "Adam Thielen",
-   "score": 874,
-   "gs": 13,
-   "pts": 200.0,
-   "ppg": 15.38,
-   "war": 0.48
-  },
-  {
    "player": "10232",
    "name": "Michael Wilson",
-   "score": 874,
+   "score": 894,
    "gs": 13,
    "pts": 187.18,
    "ppg": 14.4,
-   "war": 0.58
+   "war": 0.26
   },
   {
    "player": "8126",
    "name": "Wan'Dale Robinson",
-   "score": 845,
+   "score": 893,
    "gs": 12,
    "pts": 158.8,
    "ppg": 13.23,
-   "war": 0.37
+   "war": 0.28
+  },
+  {
+   "player": "8142",
+   "name": "Alec Pierce",
+   "score": 866,
+   "gs": 10,
+   "pts": 124.6,
+   "ppg": 12.46,
+   "war": 0.22
+  },
+  {
+   "player": "9487",
+   "name": "Parker Washington",
+   "score": 862,
+   "gs": 13,
+   "pts": 165.4,
+   "ppg": 12.72,
+   "war": -0.13
   }
  ],
  "status": {
@@ -625,46 +644,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
-   "rank": 212,
-   "of": 426
+   "rank": 208,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
-   "rank": 242,
-   "of": 426
+   "rank": 237,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.45,
+   "value": 0.01,
    "digits": 2,
-   "rank": 119,
-   "of": 426
+   "rank": 205,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 38.3,
+   "value": 0.9,
    "digits": 1,
-   "rank": 119,
-   "of": 426
+   "rank": 206,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 9.0,
+   "value": 3.4,
    "digits": 1,
-   "rank": 98,
-   "of": 426
+   "rank": 115,
+   "of": 427
   },
   {
    "group": "Career",
@@ -672,17 +691,17 @@
    "stat": "Best Game",
    "value": 23.8,
    "digits": 2,
-   "rank": 185,
-   "of": 426
+   "rank": 188,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.03,
+   "value": 14.2,
    "digits": 2,
-   "rank": 67,
-   "of": 258
+   "rank": 80,
+   "of": 259
   },
   {
    "group": "Career",
@@ -690,41 +709,41 @@
    "stat": "Bench Points",
    "value": 145.2,
    "digits": 2,
-   "rank": 103,
-   "of": 515
+   "rank": 107,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
-   "rank": 62,
-   "of": 129
+   "rank": 61,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
-   "rank": 67,
-   "of": 129
+   "rank": 66,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.45,
+   "value": 0.01,
    "digits": 2,
-   "rank": 36,
-   "of": 129
+   "rank": 47,
+   "of": 130
   },
   {
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
    "rank": 16,
    "of": 45,
@@ -734,7 +753,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
    "rank": 19,
    "of": 45,
@@ -744,9 +763,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 0.45,
+   "value": 0.01,
    "digits": 2,
-   "rank": 10,
+   "rank": 18,
    "of": 45,
    "franchise": 11
   },
@@ -754,7 +773,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points, WRs",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
    "rank": 8,
    "of": 13,
@@ -764,39 +783,39 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
-   "rank": 54,
-   "of": 248,
+   "rank": 57,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
-   "rank": 18,
-   "of": 66,
+   "rank": 19,
+   "of": 67,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 120.2,
+   "value": 127.8,
    "digits": 2,
-   "rank": 314,
-   "of": 1025,
+   "rank": 296,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 6.5,
-  "rank": 171,
-  "of": 426,
-  "war": 4.5,
-  "starts": 2.0,
+  "score": 2.35,
+  "rank": 250,
+  "of": 427,
+  "war": 0.1,
+  "starts": 2.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -913,32 +932,37 @@
    [
     "2026",
     6,
-    1.75
+    1.25
    ],
    [
     "2026",
     7,
-    3.6
+    1.5
    ],
    [
     "2026",
     8,
-    4.85
+    1.75
    ],
    [
     "2026",
     9,
-    6.5
+    2.9
    ],
    [
     "2026",
     10,
-    6.5
+    2.9
    ],
    [
     "2026",
     11,
-    6.5
+    2.9
+   ],
+   [
+    "2026",
+    12,
+    2.35
    ]
   ],
   "benchmark": 100

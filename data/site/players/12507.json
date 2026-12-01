@@ -40,29 +40,29 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "LAC",
-   "g": 11,
-   "gs": 7,
-   "pts": 88.3,
+   "g": 12,
+   "gs": 8,
+   "pts": 110.4,
    "bench_pts": 21.5,
-   "ppg": 12.61,
-   "best": 19.8,
-   "wins": 3,
-   "paa": -27.17,
-   "vor": -13.55,
-   "war": -0.16
+   "ppg": 13.8,
+   "best": 22.1,
+   "wins": 4,
+   "paa": -24.9,
+   "vor": -6.0,
+   "war": -0.07
   }
  ],
  "totals": {
-  "g": 28,
-  "gs": 16,
-  "pts": 209.3,
+  "g": 29,
+  "gs": 17,
+  "pts": 231.4,
   "bench_pts": 37.7,
-  "ppg": 13.08,
+  "ppg": 13.61,
   "best": 27.5,
-  "wins": 7,
-  "paa": -35.41,
-  "vor": 30.14,
-  "war": 0.36
+  "wins": 8,
+  "paa": -33.14,
+  "vor": 37.69,
+  "war": 0.45
  },
  "nfl": [
   {
@@ -611,53 +611,72 @@
    "paa": -2.48,
    "vor": -2.85,
    "war": -0.03368353210916226
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-2-9",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "RB",
+   "started": true,
+   "pts": 22.1,
+   "proj": 13.52,
+   "won": true,
+   "paa": 2.27,
+   "vor": 7.55,
+   "war": 0.08923181313128949
   }
  ],
  "similar": [
   {
+   "player": "12481",
+   "name": "Cam Skattebo",
+   "score": 929,
+   "gs": 16,
+   "pts": 235.9,
+   "ppg": 14.74,
+   "war": 0.46
+  },
+  {
    "player": "8205",
    "name": "Isiah Pacheco",
-   "score": 959,
+   "score": 924,
    "gs": 15,
    "pts": 189.5,
    "ppg": 12.63,
    "war": 0.5
   },
   {
+   "player": "12490",
+   "name": "Bhayshul Tuten",
+   "score": 915,
+   "gs": 14,
+   "pts": 187.1,
+   "ppg": 13.36,
+   "war": 0.02
+  },
+  {
    "player": "12512",
    "name": "Quinshon Judkins",
-   "score": 932,
-   "gs": 19,
-   "pts": 236.0,
-   "ppg": 12.42,
-   "war": 0.3
+   "score": 901,
+   "gs": 20,
+   "pts": 245.8,
+   "ppg": 12.29,
+   "war": 0.24
   },
   {
    "player": "4098",
    "name": "Kareem Hunt",
-   "score": 928,
+   "score": 893,
    "gs": 16,
    "pts": 191.3,
    "ppg": 11.96,
    "war": 0.49
-  },
-  {
-   "player": "8143",
-   "name": "Jerome Ford",
-   "score": 910,
-   "gs": 12,
-   "pts": 149.7,
-   "ppg": 12.47,
-   "war": 0.32
-  },
-  {
-   "player": "12490",
-   "name": "Bhayshul Tuten",
-   "score": 902,
-   "gs": 13,
-   "pts": 187.1,
-   "ppg": 14.39,
-   "war": 0.19
   }
  ],
  "status": {
@@ -670,46 +689,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 209.3,
+   "value": 231.4,
    "digits": 2,
-   "rank": 152,
-   "of": 426
+   "rank": 140,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 16,
+   "value": 17,
    "digits": 0,
-   "rank": 172,
-   "of": 426
+   "rank": 169,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.36,
+   "value": 0.45,
    "digits": 2,
-   "rank": 132,
-   "of": 426
+   "rank": 115,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 30.1,
+   "value": 37.7,
    "digits": 1,
-   "rank": 133,
-   "of": 426
+   "rank": 116,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -35.4,
+   "value": -33.1,
    "digits": 1,
-   "rank": 339,
-   "of": 426
+   "rank": 333,
+   "of": 427
   },
   {
    "group": "Career",
@@ -717,17 +736,17 @@
    "stat": "Best Game",
    "value": 27.5,
    "digits": 2,
-   "rank": 130,
-   "of": 426
+   "rank": 133,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.08,
+   "value": 13.61,
    "digits": 2,
-   "rank": 106,
-   "of": 258
+   "rank": 94,
+   "of": 259
   },
   {
    "group": "Career",
@@ -735,14 +754,14 @@
    "stat": "Bench Points",
    "value": 37.7,
    "digits": 2,
-   "rank": 336,
-   "of": 515
+   "rank": 340,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 209.3,
+   "value": 231.4,
    "digits": 2,
    "rank": 36,
    "of": 100
@@ -751,7 +770,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 16,
+   "value": 17,
    "digits": 0,
    "rank": 35,
    "of": 100
@@ -760,18 +779,18 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.36,
+   "value": 0.45,
    "digits": 2,
-   "rank": 38,
+   "rank": 36,
    "of": 100
   },
   {
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 209.3,
+   "value": 231.4,
    "digits": 2,
-   "rank": 11,
+   "rank": 10,
    "of": 77,
    "franchise": 2
   },
@@ -779,9 +798,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 16,
+   "value": 17,
    "digits": 0,
-   "rank": 14,
+   "rank": 13,
    "of": 77,
    "franchise": 2
   },
@@ -789,9 +808,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 0.36,
+   "value": 0.45,
    "digits": 2,
-   "rank": 15,
+   "rank": 14,
    "of": 77,
    "franchise": 2
   },
@@ -799,9 +818,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, RBs",
-   "value": 209.3,
+   "value": 231.4,
    "digits": 2,
-   "rank": 4,
+   "rank": 3,
    "of": 15,
    "franchise": 2
   },
@@ -829,20 +848,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 88.3,
+   "value": 110.4,
    "digits": 2,
-   "rank": 72,
-   "of": 248,
+   "rank": 64,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 88.3,
+   "value": 110.4,
    "digits": 2,
-   "rank": 22,
-   "of": 60,
+   "rank": 20,
+   "of": 61,
    "season": "2026"
   },
   {
@@ -851,27 +870,27 @@
    "stat": "Points, 2025",
    "value": 121.0,
    "digits": 2,
-   "rank": 311,
-   "of": 1025,
+   "rank": 319,
+   "of": 1030,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 88.3,
+   "value": 110.4,
    "digits": 2,
-   "rank": 396,
-   "of": 1025,
+   "rank": 346,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 7.6,
-  "rank": 158,
-  "of": 426,
-  "war": 3.6,
-  "starts": 4.0,
+  "score": 8.75,
+  "rank": 141,
+  "of": 427,
+  "war": 4.5,
+  "starts": 4.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1014,6 +1033,11 @@
     "2026",
     11,
     7.6
+   ],
+   [
+    "2026",
+    12,
+    8.75
    ]
   ],
   "benchmark": 100

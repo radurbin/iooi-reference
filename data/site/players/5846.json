@@ -90,29 +90,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "PIT",
-   "g": 11,
+   "g": 12,
    "gs": 1,
    "pts": 7.6,
-   "bench_pts": 88.5,
+   "bench_pts": 101.1,
    "ppg": 7.6,
    "best": 7.6,
    "wins": 0,
    "paa": -5.99,
-   "vor": -2.64,
-   "war": -0.03
+   "vor": -6.5,
+   "war": -0.08
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 31,
   "pts": 408.1,
-  "bench_pts": 265.9,
+  "bench_pts": 278.5,
   "ppg": 13.16,
   "best": 37.4,
   "wins": 17,
   "paa": -12.03,
-  "vor": 43.71,
-  "war": 0.52
+  "vor": 39.85,
+  "war": 0.47
  },
  "nfl": [
   {
@@ -141,7 +141,7 @@
    "team": "PIT",
    "g": 11,
    "pts": 108.7,
-   "rank": 33
+   "rank": 34
   }
  ],
  "history": [
@@ -1204,8 +1204,8 @@
    "proj": 12.16,
    "won": false,
    "paa": -5.99,
-   "vor": -2.64,
-   "war": -0.03120158763796083
+   "vor": -6.5,
+   "war": -0.07682209077528235
   },
   {
    "season": "2026",
@@ -1270,53 +1270,69 @@
    "pts": 1.2,
    "proj": 9.72,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-1-7",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": null,
+   "started": false,
+   "pts": 12.6,
+   "proj": 6.87,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "6819",
    "name": "Michael Pittman Jr.",
-   "score": 933,
+   "score": 927,
    "gs": 33,
    "pts": 445.1,
    "ppg": 13.49,
    "war": 0.72
   },
   {
-   "player": "11635",
-   "name": "Ladd McConkey",
-   "score": 918,
-   "gs": 33,
-   "pts": 401.1,
-   "ppg": 12.15,
-   "war": 0.49
-  },
-  {
    "player": "5045",
    "name": "Courtland Sutton",
-   "score": 911,
+   "score": 910,
    "gs": 28,
    "pts": 383.4,
    "ppg": 13.69,
-   "war": 0.81
+   "war": 0.76
   },
   {
-   "player": "9756",
-   "name": "Jordan Addison",
-   "score": 861,
-   "gs": 28,
-   "pts": 334.8,
-   "ppg": 11.96,
-   "war": 0.19
+   "player": "11635",
+   "name": "Ladd McConkey",
+   "score": 874,
+   "gs": 34,
+   "pts": 406.9,
+   "ppg": 11.97,
+   "war": 0.08
+  },
+  {
+   "player": "12526",
+   "name": "Tetairoa McMillan",
+   "score": 863,
+   "gs": 25,
+   "pts": 331.7,
+   "ppg": 13.27,
+   "war": 0.33
   },
   {
    "player": "5927",
    "name": "Terry McLaurin",
-   "score": 856,
+   "score": 853,
    "gs": 32,
    "pts": 375.2,
    "ppg": 11.72,
-   "war": -0.01
+   "war": -0.05
   }
  ],
  "status": {
@@ -1332,7 +1348,7 @@
    "value": 408.1,
    "digits": 2,
    "rank": 77,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1340,26 +1356,26 @@
    "stat": "Games Started",
    "value": 31,
    "digits": 0,
-   "rank": 89,
-   "of": 426
+   "rank": 91,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.52,
+   "value": 0.47,
    "digits": 2,
-   "rank": 107,
-   "of": 426
+   "rank": 109,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 43.7,
+   "value": 39.9,
    "digits": 1,
-   "rank": 107,
-   "of": 426
+   "rank": 109,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1367,8 +1383,8 @@
    "stat": "PAA",
    "value": -12.0,
    "digits": 1,
-   "rank": 237,
-   "of": 426
+   "rank": 235,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1376,8 +1392,8 @@
    "stat": "Best Game",
    "value": 37.4,
    "digits": 2,
-   "rank": 44,
-   "of": 426
+   "rank": 47,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1385,17 +1401,17 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 13.16,
    "digits": 2,
-   "rank": 104,
-   "of": 258
+   "rank": 105,
+   "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 265.9,
+   "value": 278.5,
    "digits": 2,
-   "rank": 25,
-   "of": 515
+   "rank": 22,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1404,7 +1420,7 @@
    "value": 408.1,
    "digits": 2,
    "rank": 26,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1413,16 +1429,56 @@
    "value": 31,
    "digits": 0,
    "rank": 27,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.52,
+   "value": 0.47,
    "digits": 2,
-   "rank": 31,
-   "of": 129
+   "rank": 29,
+   "of": 130
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points",
+   "value": 94.5,
+   "digits": 2,
+   "rank": 22,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Games Started",
+   "value": 9,
+   "digits": 0,
+   "rank": 17,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "WAR",
+   "value": -0.08,
+   "digits": 2,
+   "rank": 64,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points, WRs",
+   "value": 94.5,
+   "digits": 2,
+   "rank": 9,
+   "of": 18,
+   "franchise": 1
   },
   {
    "group": "Franchise",
@@ -1450,7 +1506,7 @@
    "stat": "WAR",
    "value": 0.55,
    "digits": 2,
-   "rank": 12,
+   "rank": 13,
    "of": 40,
    "franchise": 6
   },
@@ -1463,46 +1519,6 @@
    "rank": 4,
    "of": 12,
    "franchise": 6
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points",
-   "value": 94.5,
-   "digits": 2,
-   "rank": 22,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Games Started",
-   "value": 9,
-   "digits": 0,
-   "rank": 17,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "WAR",
-   "value": -0.03,
-   "digits": 2,
-   "rank": 50,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points, WRs",
-   "value": 94.5,
-   "digits": 2,
-   "rank": 9,
-   "of": 18,
-   "franchise": 1
   },
   {
    "group": "Season",
@@ -1570,8 +1586,8 @@
    "stat": "Points",
    "value": 7.6,
    "digits": 2,
-   "rank": 211,
-   "of": 248,
+   "rank": 217,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1580,8 +1596,8 @@
    "stat": "Points",
    "value": 7.6,
    "digits": 2,
-   "rank": 55,
-   "of": 66,
+   "rank": 56,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1590,8 +1606,8 @@
    "stat": "Points, 2023",
    "value": 207.8,
    "digits": 2,
-   "rank": 120,
-   "of": 1025,
+   "rank": 128,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1600,8 +1616,8 @@
    "stat": "Points, 2024",
    "value": 129.7,
    "digits": 2,
-   "rank": 286,
-   "of": 1025,
+   "rank": 290,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1610,8 +1626,8 @@
    "stat": "Points, 2025",
    "value": 63.0,
    "digits": 2,
-   "rank": 508,
-   "of": 1025,
+   "rank": 517,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1620,16 +1636,16 @@
    "stat": "Points, 2026",
    "value": 7.6,
    "digits": 2,
-   "rank": 903,
-   "of": 1025,
+   "rank": 909,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 12.95,
-  "rank": 107,
-  "of": 426,
-  "war": 5.2,
+  "score": 12.45,
+  "rank": 106,
+  "of": 427,
+  "war": 4.7,
   "starts": 7.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1922,27 +1938,32 @@
    [
     "2026",
     7,
-    12.95
+    12.45
    ],
    [
     "2026",
     8,
-    12.95
+    12.45
    ],
    [
     "2026",
     9,
-    12.95
+    12.45
    ],
    [
     "2026",
     10,
-    12.95
+    12.45
    ],
    [
     "2026",
     11,
-    12.95
+    12.45
+   ],
+   [
+    "2026",
+    12,
+    12.45
    ]
   ],
   "benchmark": 100

@@ -93,7 +93,7 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": null,
-   "g": 11,
+   "g": 12,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 0.0,
@@ -106,7 +106,7 @@
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 31,
   "pts": 557.9,
   "bench_pts": 65.0,
@@ -1268,53 +1268,69 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-1-7",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "6801",
    "name": "Tee Higgins",
-   "score": 853,
+   "score": 840,
    "gs": 36,
    "pts": 595.5,
    "ppg": 16.54,
-   "war": 2.3
-  },
-  {
-   "player": "11632",
-   "name": "Malik Nabers",
-   "score": 826,
-   "gs": 27,
-   "pts": 450.8,
-   "ppg": 16.7,
-   "war": 1.82
+   "war": 1.84
   },
   {
    "player": "1479",
    "name": "Keenan Allen",
-   "score": 792,
+   "score": 788,
    "gs": 35,
    "pts": 547.16,
    "ppg": 15.63,
    "war": 1.67
   },
   {
+   "player": "11632",
+   "name": "Malik Nabers",
+   "score": 779,
+   "gs": 28,
+   "pts": 462.5,
+   "ppg": 16.52,
+   "war": 1.33
+  },
+  {
    "player": "5859",
    "name": "A.J. Brown",
-   "score": 771,
+   "score": 773,
    "gs": 40,
    "pts": 653.7,
    "ppg": 16.34,
-   "war": 2.26
+   "war": 2.17
   },
   {
    "player": "2216",
    "name": "Mike Evans",
-   "score": 747,
-   "gs": 41,
-   "pts": 663.6,
-   "ppg": 16.19,
-   "war": 2.23
+   "score": 717,
+   "gs": 42,
+   "pts": 669.5,
+   "ppg": 15.94,
+   "war": 1.86
   }
  ],
  "status": {
@@ -1330,7 +1346,7 @@
    "value": 557.9,
    "digits": 2,
    "rank": 54,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1338,8 +1354,8 @@
    "stat": "Games Started",
    "value": 31,
    "digits": 0,
-   "rank": 89,
-   "of": 426
+   "rank": 91,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1347,8 +1363,8 @@
    "stat": "WAR",
    "value": 2.2,
    "digits": 2,
-   "rank": 39,
-   "of": 426
+   "rank": 36,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1356,8 +1372,8 @@
    "stat": "VOR",
    "value": 186.6,
    "digits": 1,
-   "rank": 39,
-   "of": 426
+   "rank": 36,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1366,7 +1382,7 @@
    "value": 128.9,
    "digits": 1,
    "rank": 22,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1374,8 +1390,8 @@
    "stat": "Best Game",
    "value": 44.5,
    "digits": 2,
-   "rank": 14,
-   "of": 426
+   "rank": 15,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1383,8 +1399,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 18.0,
    "digits": 2,
-   "rank": 21,
-   "of": 258
+   "rank": 22,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1392,8 +1408,8 @@
    "stat": "Bench Points",
    "value": 65.0,
    "digits": 2,
-   "rank": 252,
-   "of": 515
+   "rank": 256,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1402,7 +1418,7 @@
    "value": 557.9,
    "digits": 2,
    "rank": 18,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1411,7 +1427,7 @@
    "value": 31,
    "digits": 0,
    "rank": 27,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1419,48 +1435,8 @@
    "stat": "WAR",
    "value": 2.2,
    "digits": 2,
-   "rank": 12,
-   "of": 129
-  },
-  {
-   "group": "Franchise",
-   "scope": "the dart side 🛸💍",
-   "stat": "Points",
-   "value": 455.1,
-   "digits": 2,
-   "rank": 5,
-   "of": 55,
-   "franchise": 7
-  },
-  {
-   "group": "Franchise",
-   "scope": "the dart side 🛸💍",
-   "stat": "Games Started",
-   "value": 24,
-   "digits": 0,
-   "rank": 9,
-   "of": 55,
-   "franchise": 7
-  },
-  {
-   "group": "Franchise",
-   "scope": "the dart side 🛸💍",
-   "stat": "WAR",
-   "value": 1.95,
-   "digits": 2,
-   "rank": 5,
-   "of": 55,
-   "franchise": 7
-  },
-  {
-   "group": "Franchise",
-   "scope": "the dart side 🛸💍",
-   "stat": "Points, WRs",
-   "value": 455.1,
-   "digits": 2,
-   "rank": 2,
-   "of": 14,
-   "franchise": 7
+   "rank": 8,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1469,7 +1445,7 @@
    "value": 102.8,
    "digits": 2,
    "rank": 21,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1479,7 +1455,7 @@
    "value": 7,
    "digits": 0,
    "rank": 23,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1488,8 +1464,8 @@
    "stat": "WAR",
    "value": 0.26,
    "digits": 2,
-   "rank": 18,
-   "of": 78,
+   "rank": 17,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1501,6 +1477,46 @@
    "rank": 8,
    "of": 18,
    "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "the dart side 🛸💍",
+   "stat": "Points",
+   "value": 455.1,
+   "digits": 2,
+   "rank": 5,
+   "of": 57,
+   "franchise": 7
+  },
+  {
+   "group": "Franchise",
+   "scope": "the dart side 🛸💍",
+   "stat": "Games Started",
+   "value": 24,
+   "digits": 0,
+   "rank": 9,
+   "of": 57,
+   "franchise": 7
+  },
+  {
+   "group": "Franchise",
+   "scope": "the dart side 🛸💍",
+   "stat": "WAR",
+   "value": 1.95,
+   "digits": 2,
+   "rank": 5,
+   "of": 57,
+   "franchise": 7
+  },
+  {
+   "group": "Franchise",
+   "scope": "the dart side 🛸💍",
+   "stat": "Points, WRs",
+   "value": 455.1,
+   "digits": 2,
+   "rank": 2,
+   "of": 15,
+   "franchise": 7
   },
   {
    "group": "Season",
@@ -1569,7 +1585,7 @@
    "value": 355.2,
    "digits": 2,
    "rank": 9,
-   "of": 1025,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1578,8 +1594,8 @@
    "stat": "Points, 2024",
    "value": 194.7,
    "digits": 2,
-   "rank": 147,
-   "of": 1025,
+   "rank": 155,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1588,15 +1604,15 @@
    "stat": "Points, 2025",
    "value": 8.0,
    "digits": 2,
-   "rank": 895,
-   "of": 1025,
+   "rank": 902,
+   "of": 1030,
    "season": "2025"
   }
  ],
  "hof": {
   "score": 36.75,
-  "rank": 37,
-  "of": 426,
+  "rank": 35,
+  "of": 427,
   "war": 22.0,
   "starts": 7.75,
   "black_ink": 1.0,
@@ -1910,6 +1926,11 @@
    [
     "2026",
     11,
+    36.75
+   ],
+   [
+    "2026",
+    12,
     36.75
    ]
   ],

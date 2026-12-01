@@ -112,29 +112,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "SF",
-   "g": 11,
-   "gs": 10,
-   "pts": 239.9,
+   "g": 12,
+   "gs": 11,
+   "pts": 260.3,
    "bench_pts": 0.0,
-   "ppg": 23.99,
+   "ppg": 23.66,
    "best": 47.6,
    "wins": 4,
-   "paa": 79.93,
-   "vor": 94.4,
-   "war": 1.12
+   "paa": 80.5,
+   "vor": 100.25,
+   "war": 1.18
   }
  ],
  "totals": {
-  "g": 62,
-  "gs": 46,
-  "pts": 1070.45,
+  "g": 63,
+  "gs": 47,
+  "pts": 1090.85,
   "bench_pts": 0.0,
-  "ppg": 23.27,
+  "ppg": 23.21,
   "best": 48.7,
   "wins": 24,
-  "paa": 421.73,
-  "vor": 580.87,
-  "war": 6.87
+  "paa": 422.3,
+  "vor": 586.72,
+  "war": 6.93
  },
  "nfl": [
   {
@@ -163,7 +163,7 @@
    "team": "SF",
    "g": 11,
    "pts": 260.3,
-   "rank": 2
+   "rank": 3
   }
  ],
  "history": [
@@ -1346,53 +1346,72 @@
    "paa": 1.22,
    "vor": 0.85,
    "war": 0.01004596571676769
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": "RB",
+   "started": true,
+   "pts": 20.4,
+   "proj": 19.27,
+   "won": false,
+   "paa": 0.57,
+   "vor": 5.85,
+   "war": 0.0691398816977541
   }
  ],
  "similar": [
   {
    "player": "9221",
    "name": "Jahmyr Gibbs",
-   "score": 809,
-   "gs": 54,
-   "pts": 1146.8,
-   "ppg": 21.24,
-   "war": 6.95
+   "score": 811,
+   "gs": 55,
+   "pts": 1197.1,
+   "ppg": 21.77,
+   "war": 7.38
   },
   {
    "player": "9509",
    "name": "Bijan Robinson",
-   "score": 640,
-   "gs": 56,
-   "pts": 1055.9,
-   "ppg": 18.86,
-   "war": 5.61
-  },
-  {
-   "player": "3198",
-   "name": "Derrick Henry",
-   "score": 455,
-   "gs": 59,
-   "pts": 1000.24,
-   "ppg": 16.95,
-   "war": 4.57
-  },
-  {
-   "player": "8150",
-   "name": "Kyren Williams",
-   "score": 444,
-   "gs": 48,
-   "pts": 842.3,
-   "ppg": 17.55,
-   "war": 4.06
+   "score": 661,
+   "gs": 57,
+   "pts": 1084.9,
+   "ppg": 19.03,
+   "war": 5.78
   },
   {
    "player": "8138",
    "name": "James Cook III",
-   "score": 434,
-   "gs": 50,
-   "pts": 864.9,
-   "ppg": 17.3,
-   "war": 4.03
+   "score": 451,
+   "gs": 51,
+   "pts": 887.6,
+   "ppg": 17.4,
+   "war": 4.12
+  },
+  {
+   "player": "8150",
+   "name": "Kyren Williams",
+   "score": 450,
+   "gs": 49,
+   "pts": 860.0,
+   "ppg": 17.55,
+   "war": 4.1
+  },
+  {
+   "player": "3198",
+   "name": "Derrick Henry",
+   "score": 449,
+   "gs": 60,
+   "pts": 1011.84,
+   "ppg": 16.86,
+   "war": 4.53
   }
  ],
  "status": {
@@ -1405,46 +1424,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 1070.45,
+   "value": 1090.85,
    "digits": 2,
    "rank": 3,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
-   "rank": 30,
-   "of": 426
+   "rank": 28,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 6.87,
+   "value": 6.93,
    "digits": 2,
    "rank": 3,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 580.9,
+   "value": 586.7,
    "digits": 1,
    "rank": 3,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 421.7,
+   "value": 422.3,
    "digits": 1,
    "rank": 1,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1453,22 +1472,22 @@
    "value": 48.7,
    "digits": 2,
    "rank": 6,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 23.27,
+   "value": 23.21,
    "digits": 2,
-   "rank": 2,
-   "of": 258
+   "rank": 1,
+   "of": 259
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 1070.45,
+   "value": 1090.85,
    "digits": 2,
    "rank": 2,
    "of": 100
@@ -1477,7 +1496,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
    "rank": 10,
    "of": 100
@@ -1486,7 +1505,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 6.87,
+   "value": 6.93,
    "digits": 2,
    "rank": 2,
    "of": 100
@@ -1498,7 +1517,7 @@
    "value": 197.2,
    "digits": 2,
    "rank": 8,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1508,7 +1527,7 @@
    "value": 11,
    "digits": 0,
    "rank": 17,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1518,7 +1537,7 @@
    "value": 1.04,
    "digits": 2,
    "rank": 3,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1535,41 +1554,81 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points",
-   "value": 631.35,
+   "value": 651.75,
    "digits": 2,
    "rank": 4,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 25,
+   "value": 26,
    "digits": 0,
-   "rank": 8,
-   "of": 69,
+   "rank": 7,
+   "of": 71,
    "franchise": 8
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 4.22,
+   "value": 4.28,
    "digits": 2,
    "rank": 1,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points, RBs",
-   "value": 631.35,
+   "value": 651.75,
    "digits": 2,
    "rank": 2,
    "of": 13,
    "franchise": 8
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points",
+   "value": 93.9,
+   "digits": 2,
+   "rank": 23,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Games Started",
+   "value": 4,
+   "digits": 0,
+   "rank": 35,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "WAR",
+   "value": 0.61,
+   "digits": 2,
+   "rank": 11,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points, RBs",
+   "value": 93.9,
+   "digits": 2,
+   "rank": 6,
+   "of": 17,
+   "franchise": 1
   },
   {
    "group": "Franchise",
@@ -1610,46 +1669,6 @@
    "rank": 5,
    "of": 12,
    "franchise": 9
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points",
-   "value": 93.9,
-   "digits": 2,
-   "rank": 23,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Games Started",
-   "value": 4,
-   "digits": 0,
-   "rank": 35,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "WAR",
-   "value": 0.61,
-   "digits": 2,
-   "rank": 12,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points, RBs",
-   "value": 93.9,
-   "digits": 2,
-   "rank": 6,
-   "of": 16,
-   "franchise": 1
   },
   {
    "group": "Season",
@@ -1715,20 +1734,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 239.9,
+   "value": 260.3,
    "digits": 2,
    "rank": 6,
-   "of": 248,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 239.9,
+   "value": 260.3,
    "digits": 2,
-   "rank": 2,
-   "of": 60,
+   "rank": 3,
+   "of": 61,
    "season": "2026"
   },
   {
@@ -1738,7 +1757,7 @@
    "value": 391.45,
    "digits": 2,
    "rank": 1,
-   "of": 1025,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1748,17 +1767,17 @@
    "value": 391.3,
    "digits": 2,
    "rank": 2,
-   "of": 1025,
+   "of": 1030,
    "season": "2023"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 239.9,
+   "value": 260.3,
    "digits": 2,
-   "rank": 73,
-   "of": 1025,
+   "rank": 56,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1767,17 +1786,17 @@
    "stat": "Points, 2024",
    "value": 47.8,
    "digits": 2,
-   "rank": 591,
-   "of": 1025,
+   "rank": 596,
+   "of": 1030,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 140.2,
+  "score": 141.05,
   "rank": 1,
-  "of": 426,
-  "war": 68.7,
-  "starts": 11.5,
+  "of": 427,
+  "war": 69.3,
+  "starts": 11.75,
   "black_ink": 18.0,
   "awards": 42.0,
   "history": [
@@ -2090,6 +2109,11 @@
     "2026",
     11,
     140.2
+   ],
+   [
+    "2026",
+    12,
+    141.05
    ]
   ],
   "benchmark": 100
@@ -2117,7 +2141,7 @@
    "list": "Career PAA",
    "scope": "league",
    "rank": 1,
-   "value": "421.73",
+   "value": "422.30",
    "href": "leaders.html",
    "player": "4034"
   },
@@ -2190,7 +2214,7 @@
    "list": "Career WAR",
    "scope": 8,
    "rank": 1,
-   "value": "4.22",
+   "value": "4.28",
    "href": "franchise.html?id=8#all-time-leaders",
    "player": "4034",
    "franchise": 8

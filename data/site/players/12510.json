@@ -40,7 +40,7 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": null,
-   "g": 11,
+   "g": 12,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 0.0,
@@ -53,7 +53,7 @@
   }
  ],
  "totals": {
-  "g": 28,
+  "g": 29,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": -1.6,
@@ -556,6 +556,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-5-6",
+   "kind": "regular",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -584,14 +600,14 @@
     "kinds": [
      "Inactive"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 12,
       "kind": "Inactive",
       "injury": "Illness",
-      "franchise": null,
-      "team": null
+      "franchise": 5,
+      "team": "St. Brown VS Board💍"
      }
     ]
    }
@@ -610,8 +626,13 @@
     "kinds": [
      "Inactive"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 5,
+      "team": "St. Brown VS Board💍"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

@@ -24,7 +24,7 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "NYJ",
-   "g": 11,
+   "g": 12,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 62.6,
@@ -37,7 +37,7 @@
   }
  ],
  "totals": {
-  "g": 11,
+  "g": 12,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 62.6,
@@ -54,7 +54,7 @@
    "team": "NYJ",
    "g": 6,
    "pts": 62.6,
-   "rank": 72
+   "rank": 73
   }
  ],
  "history": [
@@ -247,6 +247,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-2-9",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -261,8 +277,8 @@
    "stat": "Bench Points",
    "value": 62.6,
    "digits": 2,
-   "rank": 259,
-   "of": 515
+   "rank": 265,
+   "of": 517
   }
  ],
  "similar": [],
@@ -275,7 +291,7 @@
     "season": "2026",
     "nfl": "NYJ",
     "missed": 6,
-    "lost": 0.95,
+    "lost": 0.0,
     "injuries": [
      "Ankle"
     ],
@@ -291,7 +307,7 @@
      "IR",
      "Out"
     ],
-    "rostered": 5,
+    "rostered": 6,
     "games": [
      {
       "week": 2,
@@ -332,8 +348,8 @@
       "week": 12,
       "kind": "Out",
       "injury": "Ankle",
-      "franchise": null,
-      "team": null
+      "franchise": 2,
+      "team": "Storm FC"
      }
     ]
    }
@@ -362,7 +378,7 @@
      }
     ],
     "rostered": 4,
-    "lost": 0.76
+    "lost": 0.0
    },
    {
     "season": "2026",
@@ -384,8 +400,8 @@
       "team": "Storm FC"
      }
     ],
-    "rostered": 1,
-    "lost": 0.19
+    "rostered": 2,
+    "lost": 0.0
    }
   ],
   "now": {

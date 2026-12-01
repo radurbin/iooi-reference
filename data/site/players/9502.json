@@ -120,10 +120,10 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "HOU",
-   "g": 6,
+   "g": 7,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 38.5,
+   "bench_pts": 49.0,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -133,10 +133,10 @@
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 19,
   "pts": 232.3,
-  "bench_pts": 105.1,
+  "bench_pts": 115.6,
   "ppg": 12.23,
   "best": 29.6,
   "wins": 6,
@@ -1251,53 +1251,69 @@
    "pts": 7.2,
    "proj": 7.48,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 10.5,
+   "proj": 6.85,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "10222",
    "name": "Jayden Reed",
-   "score": 971,
+   "score": 974,
    "gs": 18,
    "pts": 222.6,
    "ppg": 12.37,
-   "war": 0.16
+   "war": 0.12
+  },
+  {
+   "player": "8148",
+   "name": "Jameson Williams",
+   "score": 951,
+   "gs": 20,
+   "pts": 252.4,
+   "ppg": 12.62,
+   "war": 0.22
   },
   {
    "player": "2309",
    "name": "Amari Cooper",
-   "score": 931,
+   "score": 930,
    "gs": 19,
    "pts": 217.2,
    "ppg": 11.43,
    "war": -0.14
   },
   {
-   "player": "8148",
-   "name": "Jameson Williams",
-   "score": 929,
-   "gs": 20,
-   "pts": 252.4,
-   "ppg": 12.62,
-   "war": 0.4
-  },
-  {
    "player": "4037",
    "name": "Chris Godwin Jr.",
-   "score": 889,
+   "score": 898,
    "gs": 19,
    "pts": 256.4,
    "ppg": 13.49,
-   "war": 0.39
+   "war": 0.25
   },
   {
-   "player": "8167",
-   "name": "Christian Watson",
-   "score": 886,
-   "gs": 24,
-   "pts": 281.4,
-   "ppg": 11.72,
-   "war": 0.17
+   "player": "4950",
+   "name": "Christian Kirk",
+   "score": 873,
+   "gs": 20,
+   "pts": 215.66,
+   "ppg": 10.78,
+   "war": -0.3
   }
  ],
  "status": {
@@ -1312,8 +1328,8 @@
    "stat": "Points",
    "value": 232.3,
    "digits": 2,
-   "rank": 137,
-   "of": 426
+   "rank": 139,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1321,8 +1337,8 @@
    "stat": "Games Started",
    "value": 19,
    "digits": 0,
-   "rank": 154,
-   "of": 426
+   "rank": 157,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1330,8 +1346,8 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 186,
-   "of": 426
+   "rank": 181,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1339,8 +1355,8 @@
    "stat": "VOR",
    "value": 4.8,
    "digits": 1,
-   "rank": 192,
-   "of": 426
+   "rank": 187,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1348,8 +1364,8 @@
    "stat": "PAA",
    "value": -21.2,
    "digits": 1,
-   "rank": 292,
-   "of": 426
+   "rank": 290,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1357,8 +1373,8 @@
    "stat": "Best Game",
    "value": 29.6,
    "digits": 2,
-   "rank": 112,
-   "of": 426
+   "rank": 114,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1366,17 +1382,17 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 12.23,
    "digits": 2,
-   "rank": 122,
-   "of": 258
+   "rank": 125,
+   "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 105.1,
+   "value": 115.6,
    "digits": 2,
-   "rank": 169,
-   "of": 515
+   "rank": 151,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1385,7 +1401,7 @@
    "value": 232.3,
    "digits": 2,
    "rank": 43,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1393,8 +1409,8 @@
    "stat": "Games Started",
    "value": 19,
    "digits": 0,
-   "rank": 45,
-   "of": 129
+   "rank": 46,
+   "of": 130
   },
   {
    "group": "Career",
@@ -1402,8 +1418,8 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 51,
-   "of": 129
+   "rank": 45,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1491,8 +1507,8 @@
    "stat": "Points, 2024",
    "value": 119.4,
    "digits": 2,
-   "rank": 316,
-   "of": 1025,
+   "rank": 323,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1501,15 +1517,15 @@
    "stat": "Points, 2023",
    "value": 112.9,
    "digits": 2,
-   "rank": 336,
-   "of": 1025,
+   "rank": 340,
+   "of": 1030,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 5.35,
-  "rank": 188,
-  "of": 426,
+  "rank": 187,
+  "of": 427,
   "war": 0.6,
   "starts": 4.75,
   "black_ink": 0.0,
@@ -1823,6 +1839,11 @@
    [
     "2026",
     11,
+    5.35
+   ],
+   [
+    "2026",
+    12,
     5.35
    ]
   ],

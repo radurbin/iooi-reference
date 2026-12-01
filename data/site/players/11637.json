@@ -56,7 +56,7 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "BUF",
-   "g": 11,
+   "g": 12,
    "gs": 1,
    "pts": 7.7,
    "bench_pts": 69.5,
@@ -64,12 +64,12 @@
    "best": 7.7,
    "wins": 0,
    "paa": -7.09,
-   "vor": -2.54,
-   "war": -0.03
+   "vor": -6.4,
+   "war": -0.08
   }
  ],
  "totals": {
-  "g": 45,
+  "g": 46,
   "gs": 8,
   "pts": 65.4,
   "bench_pts": 212.3,
@@ -77,8 +77,8 @@
   "best": 18.0,
   "wins": 3,
   "paa": -44.06,
-  "vor": -23.44,
-  "war": -0.28
+  "vor": -27.3,
+  "war": -0.32
  },
  "nfl": [
   {
@@ -763,8 +763,8 @@
    "proj": 11.16,
    "won": false,
    "paa": -7.09,
-   "vor": -2.54,
-   "war": -0.030019709318341102
+   "vor": -6.4,
+   "war": -0.07564021245566262
   },
   {
    "season": "2026",
@@ -861,49 +861,65 @@
    "pts": 3.7,
    "proj": 9.2,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": 6.28,
+   "won": false
   }
  ],
  "similar": [
   {
-   "player": "11646",
-   "name": "Jalen Coker",
-   "score": 927,
-   "gs": 11,
-   "pts": 83.9,
-   "ppg": 7.63,
-   "war": -0.37
-  },
-  {
    "player": "12514",
    "name": "Emeka Egbuka",
-   "score": 915,
+   "score": 916,
    "gs": 8,
    "pts": 74.3,
    "ppg": 9.29,
-   "war": -0.12
-  },
-  {
-   "player": "9754",
-   "name": "Quentin Johnston",
-   "score": 873,
-   "gs": 14,
-   "pts": 116.2,
-   "ppg": 8.3,
-   "war": -0.42
+   "war": -0.21
   },
   {
    "player": "7090",
    "name": "Darnell Mooney",
-   "score": 867,
+   "score": 871,
    "gs": 14,
    "pts": 107.8,
    "ppg": 7.7,
    "war": -0.52
   },
   {
+   "player": "11646",
+   "name": "Jalen Coker",
+   "score": 870,
+   "gs": 12,
+   "pts": 112.1,
+   "ppg": 9.34,
+   "war": -0.56
+  },
+  {
+   "player": "9754",
+   "name": "Quentin Johnston",
+   "score": 870,
+   "gs": 14,
+   "pts": 116.2,
+   "ppg": 8.3,
+   "war": -0.56
+  },
+  {
    "player": "8119",
    "name": "Jahan Dotson",
-   "score": 854,
+   "score": 855,
    "gs": 11,
    "pts": 73.5,
    "ppg": 6.68,
@@ -922,8 +938,8 @@
    "stat": "Points",
    "value": 65.4,
    "digits": 2,
-   "rank": 252,
-   "of": 426
+   "rank": 255,
+   "of": 427
   },
   {
    "group": "Career",
@@ -931,26 +947,26 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 242,
-   "of": 426
+   "rank": 245,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.28,
+   "value": -0.32,
    "digits": 2,
-   "rank": 372,
-   "of": 426
+   "rank": 380,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -23.4,
+   "value": -27.3,
    "digits": 1,
-   "rank": 373,
-   "of": 426
+   "rank": 382,
+   "of": 427
   },
   {
    "group": "Career",
@@ -959,7 +975,7 @@
    "value": -44.1,
    "digits": 1,
    "rank": 360,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -967,8 +983,8 @@
    "stat": "Best Game",
    "value": 18.0,
    "digits": 2,
-   "rank": 248,
-   "of": 426
+   "rank": 251,
+   "of": 427
   },
   {
    "group": "Career",
@@ -976,8 +992,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 8.18,
    "digits": 2,
-   "rank": 205,
-   "of": 258
+   "rank": 209,
+   "of": 259
   },
   {
    "group": "Career",
@@ -985,8 +1001,8 @@
    "stat": "Bench Points",
    "value": 212.3,
    "digits": 2,
-   "rank": 43,
-   "of": 515
+   "rank": 45,
+   "of": 517
   },
   {
    "group": "Career",
@@ -994,8 +1010,8 @@
    "stat": "Points",
    "value": 65.4,
    "digits": 2,
-   "rank": 70,
-   "of": 129
+   "rank": 71,
+   "of": 130
   },
   {
    "group": "Career",
@@ -1003,17 +1019,17 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 67,
-   "of": 129
+   "rank": 69,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.28,
+   "value": -0.32,
    "digits": 2,
    "rank": 112,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1021,7 +1037,7 @@
    "stat": "Points",
    "value": 65.4,
    "digits": 2,
-   "rank": 21,
+   "rank": 22,
    "of": 45,
    "franchise": 11
   },
@@ -1031,7 +1047,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 19,
+   "rank": 20,
    "of": 45,
    "franchise": 11
   },
@@ -1039,9 +1055,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": -0.27,
+   "value": -0.32,
    "digits": 2,
-   "rank": 40,
+   "rank": 41,
    "of": 45,
    "franchise": 11
   },
@@ -1101,8 +1117,8 @@
    "stat": "Points",
    "value": 7.7,
    "digits": 2,
-   "rank": 209,
-   "of": 248,
+   "rank": 215,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1111,8 +1127,8 @@
    "stat": "Points",
    "value": 7.7,
    "digits": 2,
-   "rank": 54,
-   "of": 66,
+   "rank": 55,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1121,8 +1137,8 @@
    "stat": "Points, 2024",
    "value": 38.1,
    "digits": 2,
-   "rank": 648,
-   "of": 1025,
+   "rank": 654,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1131,8 +1147,8 @@
    "stat": "Points, 2025",
    "value": 19.6,
    "digits": 2,
-   "rank": 774,
-   "of": 1025,
+   "rank": 779,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1141,15 +1157,15 @@
    "stat": "Points, 2026",
    "value": 7.7,
    "digits": 2,
-   "rank": 899,
-   "of": 1025,
+   "rank": 905,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 2.0,
-  "rank": 259,
-  "of": 426,
+  "rank": 260,
+  "of": 427,
   "war": 0.0,
   "starts": 2.0,
   "black_ink": 0.0,
@@ -1378,6 +1394,11 @@
    [
     "2026",
     11,
+    2.0
+   ],
+   [
+    "2026",
+    12,
     2.0
    ]
   ],

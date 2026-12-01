@@ -74,7 +74,7 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": null,
-   "g": 2,
+   "g": 3,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 0.0,
@@ -87,7 +87,7 @@
   }
  ],
  "totals": {
-  "g": 44,
+  "g": 45,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 164.7,
@@ -859,6 +859,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -873,8 +889,8 @@
    "stat": "Bench Points",
    "value": 164.7,
    "digits": 2,
-   "rank": 81,
-   "of": 515
+   "rank": 84,
+   "of": 517
   }
  ],
  "similar": [],
@@ -1045,7 +1061,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 9,
+    "rostered": 10,
     "games": [
      {
       "week": 1,
@@ -1121,8 +1137,8 @@
       "week": 12,
       "kind": "IR",
       "injury": "Knee - PCL",
-      "franchise": null,
-      "team": null
+      "franchise": 3,
+      "team": "Kolkata Kommies"
      }
     ]
    }
@@ -1237,7 +1253,7 @@
       "team": "Kolkata Kommies"
      }
     ],
-    "rostered": 9,
+    "rostered": 10,
     "lost": 0.0
    }
   ],

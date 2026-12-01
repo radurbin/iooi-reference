@@ -40,29 +40,29 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "CHI",
-   "g": 11,
-   "gs": 9,
-   "pts": 88.1,
+   "g": 12,
+   "gs": 10,
+   "pts": 87.6,
    "bench_pts": 7.1,
-   "ppg": 9.79,
+   "ppg": 8.76,
    "best": 19.9,
-   "wins": 5,
-   "paa": -11.05,
-   "vor": 8.27,
-   "war": 0.1
+   "wins": 6,
+   "paa": -19.46,
+   "vor": -1.1,
+   "war": -0.01
   }
  ],
  "totals": {
-  "g": 28,
-  "gs": 13,
-  "pts": 143.3,
+  "g": 29,
+  "gs": 14,
+  "pts": 142.8,
   "bench_pts": 93.4,
-  "ppg": 11.02,
+  "ppg": 10.2,
   "best": 21.4,
-  "wins": 7,
-  "paa": 8.8,
-  "vor": 27.31,
-  "war": 0.32
+  "wins": 8,
+  "paa": 0.39,
+  "vor": 17.94,
+  "war": 0.21
  },
  "nfl": [
   {
@@ -604,22 +604,41 @@
    "paa": 4.47,
    "vor": 3.03,
    "war": 0.035810913084477765
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-5-6",
+   "kind": "regular",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "TE",
+   "started": true,
+   "pts": -0.5,
+   "proj": 12.39,
+   "won": true,
+   "paa": -8.41,
+   "vor": -9.37,
+   "war": -0.11074199854836854
   }
  ],
  "similar": [
   {
    "player": "5001",
    "name": "Dalton Schultz",
-   "score": 932,
-   "gs": 16,
-   "pts": 176.7,
-   "ppg": 11.04,
-   "war": 0.34
+   "score": 887,
+   "gs": 17,
+   "pts": 188.3,
+   "ppg": 11.08,
+   "war": 0.37
   },
   {
    "player": "8111",
    "name": "Cade Otton",
-   "score": 926,
+   "score": 859,
    "gs": 11,
    "pts": 129.2,
    "ppg": 11.75,
@@ -628,29 +647,29 @@
   {
    "player": "12506",
    "name": "Harold Fannin Jr.",
-   "score": 897,
-   "gs": 17,
-   "pts": 191.95,
-   "ppg": 11.29,
-   "war": 0.47
+   "score": 849,
+   "gs": 18,
+   "pts": 202.95,
+   "ppg": 11.27,
+   "war": 0.5
+  },
+  {
+   "player": "3214",
+   "name": "Hunter Henry",
+   "score": 843,
+   "gs": 12,
+   "pts": 103.9,
+   "ppg": 8.66,
+   "war": -0.09
   },
   {
    "player": "12518",
    "name": "Tyler Warren",
-   "score": 863,
+   "score": 830,
    "gs": 18,
    "pts": 207.2,
    "ppg": 11.51,
    "war": 0.54
-  },
-  {
-   "player": "4144",
-   "name": "Jonnu Smith",
-   "score": 802,
-   "gs": 10,
-   "pts": 133.2,
-   "ppg": 13.32,
-   "war": 0.38
   }
  ],
  "status": {
@@ -663,46 +682,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 143.3,
+   "value": 142.8,
    "digits": 2,
-   "rank": 195,
-   "of": 426
+   "rank": 197,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 194,
-   "of": 426
+   "rank": 187,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.32,
+   "value": 0.21,
    "digits": 2,
-   "rank": 136,
-   "of": 426
+   "rank": 153,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 27.3,
+   "value": 17.9,
    "digits": 1,
-   "rank": 137,
-   "of": 426
+   "rank": 153,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 8.8,
+   "value": 0.4,
    "digits": 1,
-   "rank": 99,
-   "of": 426
+   "rank": 131,
+   "of": 427
   },
   {
    "group": "Career",
@@ -710,17 +729,17 @@
    "stat": "Best Game",
    "value": 21.4,
    "digits": 2,
-   "rank": 209,
-   "of": 426
+   "rank": 211,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 11.02,
+   "value": 10.2,
    "digits": 2,
-   "rank": 146,
-   "of": 258
+   "rank": 165,
+   "of": 259
   },
   {
    "group": "Career",
@@ -728,14 +747,14 @@
    "stat": "Bench Points",
    "value": 93.4,
    "digits": 2,
-   "rank": 188,
-   "of": 515
+   "rank": 192,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 143.3,
+   "value": 142.8,
    "digits": 2,
    "rank": 21,
    "of": 52
@@ -744,7 +763,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
    "rank": 21,
    "of": 52
@@ -753,46 +772,46 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 0.32,
-   "digits": 2,
-   "rank": 14,
-   "of": 52
-  },
-  {
-   "group": "Franchise",
-   "scope": "St. Brown VS Board💍",
-   "stat": "Points",
-   "value": 143.3,
+   "value": 0.21,
    "digits": 2,
    "rank": 17,
-   "of": 61,
+   "of": 52
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Points",
+   "value": 142.8,
+   "digits": 2,
+   "rank": 17,
+   "of": 62,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
    "rank": 14,
-   "of": 61,
+   "of": 62,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.33,
+   "value": 0.22,
    "digits": 2,
-   "rank": 16,
-   "of": 61,
+   "rank": 21,
+   "of": 62,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Points, TEs",
-   "value": 143.3,
+   "value": 142.8,
    "digits": 2,
    "rank": 3,
    "of": 8,
@@ -822,19 +841,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 88.1,
+   "value": 87.6,
    "digits": 2,
-   "rank": 73,
-   "of": 248,
+   "rank": 85,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 88.1,
+   "value": 87.6,
    "digits": 2,
-   "rank": 6,
+   "rank": 8,
    "of": 30,
    "season": "2026"
   },
@@ -842,10 +861,10 @@
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 88.1,
+   "value": 87.6,
    "digits": 2,
-   "rank": 398,
-   "of": 1025,
+   "rank": 411,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -854,17 +873,17 @@
    "stat": "Points, 2025",
    "value": 55.2,
    "digits": 2,
-   "rank": 553,
-   "of": 1025,
+   "rank": 556,
+   "of": 1030,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 6.45,
-  "rank": 174,
-  "of": 426,
-  "war": 3.2,
-  "starts": 3.25,
+  "score": 5.6,
+  "rank": 183,
+  "of": 427,
+  "war": 2.1,
+  "starts": 3.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1007,6 +1026,11 @@
     "2026",
     11,
     6.45
+   ],
+   [
+    "2026",
+    12,
+    5.6
    ]
   ],
   "benchmark": 100

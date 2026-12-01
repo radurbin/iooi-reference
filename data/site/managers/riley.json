@@ -66,13 +66,13 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "w": 10,
-   "l": 1,
+   "l": 2,
    "t": 0,
-   "pf": 1708.4,
-   "pa": 1357.0,
+   "pf": 1841.24,
+   "pa": 1499.16,
    "playoff_w": 0,
    "playoff_l": 0,
-   "pct": 0.909,
+   "pct": 0.833,
    "transactions": 36,
    "trades": 4,
    "partial_season": false,
@@ -81,13 +81,13 @@
  ],
  "totals": {
   "w": 35,
-  "l": 18,
+  "l": 19,
   "t": 0,
-  "pf": 7544.34,
-  "pa": 6650.12,
+  "pf": 7677.18,
+  "pa": 6792.28,
   "playoff_w": 7,
   "playoff_l": 2,
-  "pct": 0.66,
+  "pct": 0.648,
   "transactions": 165,
   "trades": 31
  },
@@ -103,65 +103,78 @@
     "name": "Josh Allen",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 62,
-    "gs": 58,
-    "pts": 1355.02,
+    "g": 63,
+    "gs": 59,
+    "pts": 1359.26,
     "best": 51.88,
     "wins": 40,
-    "vor": 602.92,
-    "war": 7.13
+    "vor": 593.39,
+    "war": 7.01
    },
    {
     "player": "8130",
     "name": "Trey McBride",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 55,
-    "gs": 45,
-    "pts": 763.4,
+    "g": 56,
+    "gs": 46,
+    "pts": 783.6,
     "best": 37.4,
     "wins": 33,
-    "vor": 339.45,
-    "war": 4.01
+    "vor": 350.78,
+    "war": 4.15
    },
    {
     "player": "4866",
     "name": "Saquon Barkley",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 51,
-    "gs": 44,
-    "pts": 730.9,
+    "g": 52,
+    "gs": 45,
+    "pts": 732.1,
     "best": 46.2,
     "wins": 32,
-    "vor": 291.67,
-    "war": 3.45
+    "vor": 278.32,
+    "war": 3.29
    },
    {
     "player": "2133",
     "name": "Davante Adams",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 56,
+    "g": 57,
     "gs": 40,
     "pts": 604.6,
     "best": 42.8,
     "wins": 30,
-    "vor": 151.7,
-    "war": 1.79
+    "vor": 132.4,
+    "war": 1.56
    },
    {
     "player": "8138",
     "name": "James Cook III",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 28,
-    "gs": 24,
-    "pts": 461.2,
+    "g": 29,
+    "gs": 25,
+    "pts": 483.9,
     "best": 33.6,
     "wins": 20,
-    "vor": 195.44,
-    "war": 2.31
+    "vor": 203.59,
+    "war": 2.41
+   },
+   {
+    "player": "8150",
+    "name": "Kyren Williams",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 29,
+    "gs": 25,
+    "pts": 424.6,
+    "best": 39.8,
+    "wins": 19,
+    "vor": 144.29,
+    "war": 1.71
    },
    {
     "player": "1373",
@@ -175,19 +188,6 @@
     "wins": 19,
     "vor": 25.1,
     "war": 0.3
-   },
-   {
-    "player": "8150",
-    "name": "Kyren Williams",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 28,
-    "gs": 24,
-    "pts": 406.9,
-    "best": 39.8,
-    "wins": 19,
-    "vor": 141.14,
-    "war": 1.67
    },
    {
     "player": "4137",
@@ -207,7 +207,7 @@
     "name": "Bryce Young",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 62,
+    "g": 63,
     "gs": 22,
     "pts": 309.18,
     "best": 31.64,
@@ -220,13 +220,26 @@
     "name": "T.J. Hockenson",
     "pos": "TE",
     "years": "2023-2025",
-    "g": 62,
+    "g": 63,
     "gs": 17,
     "pts": 226.9,
     "best": 30.4,
     "wins": 9,
     "vor": 52.12,
     "war": 0.62
+   },
+   {
+    "player": "8146",
+    "name": "Garrett Wilson",
+    "pos": "WR",
+    "years": "2025-2026",
+    "g": 29,
+    "gs": 16,
+    "pts": 224.6,
+    "best": 26.7,
+    "wins": 12,
+    "vor": 16.5,
+    "war": 0.2
    },
    {
     "player": "6803",
@@ -242,17 +255,17 @@
     "war": 0.22
    },
    {
-    "player": "8146",
-    "name": "Garrett Wilson",
+    "player": "6786",
+    "name": "CeeDee Lamb",
     "pos": "WR",
-    "years": "2025-2026",
-    "g": 28,
-    "gs": 15,
-    "pts": 213.2,
-    "best": 26.7,
-    "wins": 12,
-    "vor": 57.8,
-    "war": 0.68
+    "years": "2026",
+    "g": 9,
+    "gs": 9,
+    "pts": 201.8,
+    "best": 41.4,
+    "wins": 7,
+    "vor": 74.9,
+    "war": 0.89
    },
    {
     "player": "10937",
@@ -281,24 +294,11 @@
     "war": 0.16
    },
    {
-    "player": "6786",
-    "name": "CeeDee Lamb",
-    "pos": "WR",
-    "years": "2026",
-    "g": 8,
-    "gs": 8,
-    "pts": 181.4,
-    "best": 41.4,
-    "wins": 7,
-    "vor": 99.48,
-    "war": 1.18
-   },
-   {
     "player": "5947",
     "name": "Jakobi Meyers",
     "pos": "WR",
     "years": "2023-2025",
-    "g": 62,
+    "g": 63,
     "gs": 13,
     "pts": 164.3,
     "best": 20.5,
@@ -324,7 +324,7 @@
     "name": "Aaron Rodgers",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 21,
+    "g": 22,
     "gs": 9,
     "pts": 121.34,
     "best": 22.1,
@@ -337,7 +337,7 @@
     "name": "Tony Pollard",
     "pos": "RB",
     "years": "2023, 2026",
-    "g": 8,
+    "g": 9,
     "gs": 8,
     "pts": 113.0,
     "best": 24.8,
@@ -350,20 +350,20 @@
     "name": "Will Reichard",
     "pos": "K",
     "years": "2024-2026",
-    "g": 12,
-    "gs": 11,
-    "pts": 107.9,
+    "g": 13,
+    "gs": 12,
+    "pts": 111.9,
     "best": 20.1,
     "wins": 8,
-    "vor": 7.61,
-    "war": 0.09
+    "vor": 1.79,
+    "war": 0.02
    },
    {
     "player": "3321",
     "name": "Tyreek Hill",
     "pos": "WR",
     "years": "2024-2025",
-    "g": 35,
+    "g": 36,
     "gs": 7,
     "pts": 102.8,
     "best": 28.1,
@@ -376,13 +376,13 @@
     "name": "DK Metcalf",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 36,
+    "g": 37,
     "gs": 9,
     "pts": 94.5,
     "best": 16.5,
     "wins": 4,
-    "vor": -2.74,
-    "war": -0.03
+    "vor": -6.6,
+    "war": -0.08
    },
    {
     "player": "4034",
@@ -431,13 +431,13 @@
      "name": "Josh Allen",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 62,
-     "gs": 58,
-     "pts": 1355.02,
+     "g": 63,
+     "gs": 59,
+     "pts": 1359.26,
      "best": 51.88,
      "wins": 40,
-     "vor": 602.92,
-     "war": 7.13
+     "vor": 593.39,
+     "war": 7.01
     },
     {
      "player": "1373",
@@ -457,7 +457,7 @@
      "name": "Bryce Young",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 62,
+     "g": 63,
      "gs": 22,
      "pts": 309.18,
      "best": 31.64,
@@ -472,39 +472,39 @@
      "name": "Saquon Barkley",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 51,
-     "gs": 44,
-     "pts": 730.9,
+     "g": 52,
+     "gs": 45,
+     "pts": 732.1,
      "best": 46.2,
      "wins": 32,
-     "vor": 291.67,
-     "war": 3.45
+     "vor": 278.32,
+     "war": 3.29
     },
     {
      "player": "8138",
      "name": "James Cook III",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 28,
-     "gs": 24,
-     "pts": 461.2,
+     "g": 29,
+     "gs": 25,
+     "pts": 483.9,
      "best": 33.6,
      "wins": 20,
-     "vor": 195.44,
-     "war": 2.31
+     "vor": 203.59,
+     "war": 2.41
     },
     {
      "player": "8150",
      "name": "Kyren Williams",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 28,
-     "gs": 24,
-     "pts": 406.9,
+     "g": 29,
+     "gs": 25,
+     "pts": 424.6,
      "best": 39.8,
      "wins": 19,
-     "vor": 141.14,
-     "war": 1.67
+     "vor": 144.29,
+     "war": 1.71
     }
    ],
    "WR": [
@@ -513,13 +513,26 @@
      "name": "Davante Adams",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 56,
+     "g": 57,
      "gs": 40,
      "pts": 604.6,
      "best": 42.8,
      "wins": 30,
-     "vor": 151.7,
-     "war": 1.79
+     "vor": 132.4,
+     "war": 1.56
+    },
+    {
+     "player": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "years": "2025-2026",
+     "g": 29,
+     "gs": 16,
+     "pts": 224.6,
+     "best": 26.7,
+     "wins": 12,
+     "vor": 16.5,
+     "war": 0.2
     },
     {
      "player": "6803",
@@ -533,19 +546,6 @@
      "wins": 9,
      "vor": 18.3,
      "war": 0.22
-    },
-    {
-     "player": "8146",
-     "name": "Garrett Wilson",
-     "pos": "WR",
-     "years": "2025-2026",
-     "g": 28,
-     "gs": 15,
-     "pts": 213.2,
-     "best": 26.7,
-     "wins": 12,
-     "vor": 57.8,
-     "war": 0.68
     }
    ],
    "TE": [
@@ -554,20 +554,20 @@
      "name": "Trey McBride",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 55,
-     "gs": 45,
-     "pts": 763.4,
+     "g": 56,
+     "gs": 46,
+     "pts": 783.6,
      "best": 37.4,
      "wins": 33,
-     "vor": 339.45,
-     "war": 4.01
+     "vor": 350.78,
+     "war": 4.15
     },
     {
      "player": "5844",
      "name": "T.J. Hockenson",
      "pos": "TE",
      "years": "2023-2025",
-     "g": 62,
+     "g": 63,
      "gs": 17,
      "pts": 226.9,
      "best": 30.4,
@@ -608,13 +608,13 @@
      "name": "Will Reichard",
      "pos": "K",
      "years": "2024-2026",
-     "g": 12,
-     "gs": 11,
-     "pts": 107.9,
+     "g": 13,
+     "gs": 12,
+     "pts": 111.9,
      "best": 20.1,
      "wins": 8,
-     "vor": 7.61,
-     "war": 0.09
+     "vor": 1.79,
+     "war": 0.02
     },
     {
      "player": "7042",
@@ -680,13 +680,13 @@
    "name": "Josh Allen",
    "pos": "QB",
    "years": "2023-2026",
-   "g": 62,
-   "gs": 58,
-   "pts": 1355.02,
+   "g": 63,
+   "gs": 59,
+   "pts": 1359.26,
    "best": 51.88,
    "wins": 40,
-   "vor": 602.92,
-   "war": 7.13
+   "vor": 593.39,
+   "war": 7.01
   },
   {
    "slot": "RB",
@@ -694,13 +694,13 @@
    "name": "Saquon Barkley",
    "pos": "RB",
    "years": "2023-2026",
-   "g": 51,
-   "gs": 44,
-   "pts": 730.9,
+   "g": 52,
+   "gs": 45,
+   "pts": 732.1,
    "best": 46.2,
    "wins": 32,
-   "vor": 291.67,
-   "war": 3.45
+   "vor": 278.32,
+   "war": 3.29
   },
   {
    "slot": "RB",
@@ -708,13 +708,13 @@
    "name": "James Cook III",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 28,
-   "gs": 24,
-   "pts": 461.2,
+   "g": 29,
+   "gs": 25,
+   "pts": 483.9,
    "best": 33.6,
    "wins": 20,
-   "vor": 195.44,
-   "war": 2.31
+   "vor": 203.59,
+   "war": 2.41
   },
   {
    "slot": "WR",
@@ -722,27 +722,27 @@
    "name": "Davante Adams",
    "pos": "WR",
    "years": "2023-2026",
-   "g": 56,
+   "g": 57,
    "gs": 40,
    "pts": 604.6,
    "best": 42.8,
    "wins": 30,
-   "vor": 151.7,
-   "war": 1.79
+   "vor": 132.4,
+   "war": 1.56
   },
   {
    "slot": "WR",
-   "player": "6803",
-   "name": "Brandon Aiyuk",
+   "player": "8146",
+   "name": "Garrett Wilson",
    "pos": "WR",
-   "years": "2023-2024",
-   "g": 45,
-   "gs": 17,
-   "pts": 223.7,
-   "best": 26.6,
-   "wins": 9,
-   "vor": 18.3,
-   "war": 0.22
+   "years": "2025-2026",
+   "g": 29,
+   "gs": 16,
+   "pts": 224.6,
+   "best": 26.7,
+   "wins": 12,
+   "vor": 16.5,
+   "war": 0.2
   },
   {
    "slot": "TE",
@@ -750,13 +750,13 @@
    "name": "Trey McBride",
    "pos": "TE",
    "years": "2023-2026",
-   "g": 55,
-   "gs": 45,
-   "pts": 763.4,
+   "g": 56,
+   "gs": 46,
+   "pts": 783.6,
    "best": 37.4,
    "wins": 33,
-   "vor": 339.45,
-   "war": 4.01
+   "vor": 350.78,
+   "war": 4.15
   },
   {
    "slot": "FLEX",
@@ -764,13 +764,13 @@
    "name": "Kyren Williams",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 28,
-   "gs": 24,
-   "pts": 406.9,
+   "g": 29,
+   "gs": 25,
+   "pts": 424.6,
    "best": 39.8,
    "wins": 19,
-   "vor": 141.14,
-   "war": 1.67
+   "vor": 144.29,
+   "war": 1.71
   },
   {
    "slot": "SUPER_FLEX",
@@ -1261,10 +1261,10 @@
    "season": "2026",
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
-   "games": 34,
+   "games": 38,
    "players": 13,
-   "lost": 35.99,
-   "rank": 4,
+   "lost": 18.74,
+   "rank": 6,
    "of": 12
   }
  ],
@@ -1273,7 +1273,7 @@
    "player": "11583",
    "name": "Jonathon Brooks",
    "pos": "RB",
-   "missed": 24,
+   "missed": 25,
    "lost": 0.0,
    "injuries": [
     "Knee",
@@ -1471,6 +1471,44 @@
    ]
   },
   {
+   "player": "2133",
+   "name": "Davante Adams",
+   "pos": "WR",
+   "missed": 10,
+   "lost": 42.39,
+   "injuries": [
+    "Hamstring",
+    "Knee"
+   ],
+   "kinds": [
+    "Doubtful",
+    "IR",
+    "Out"
+   ],
+   "seasons": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2024",
+     "franchise": 1,
+     "team": "Mojo Dojo Casa Team"
+    },
+    {
+     "season": "2025",
+     "franchise": 1,
+     "team": "Mojo Dojo Casa Team"
+    },
+    {
+     "season": "2026",
+     "franchise": 1,
+     "team": "Mojo Dojo Casa Team 💍"
+    }
+   ]
+  },
+  {
    "player": "5844",
    "name": "T.J. Hockenson",
    "pos": "TE",
@@ -1517,49 +1555,11 @@
    ]
   },
   {
-   "player": "2133",
-   "name": "Davante Adams",
-   "pos": "WR",
-   "missed": 9,
-   "lost": 54.68,
-   "injuries": [
-    "Hamstring",
-    "Knee"
-   ],
-   "kinds": [
-    "Doubtful",
-    "IR",
-    "Out"
-   ],
-   "seasons": [
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "teams": [
-    {
-     "season": "2024",
-     "franchise": 1,
-     "team": "Mojo Dojo Casa Team"
-    },
-    {
-     "season": "2025",
-     "franchise": 1,
-     "team": "Mojo Dojo Casa Team"
-    },
-    {
-     "season": "2026",
-     "franchise": 1,
-     "team": "Mojo Dojo Casa Team 💍"
-    }
-   ]
-  },
-  {
    "player": "8146",
    "name": "Garrett Wilson",
    "pos": "WR",
    "missed": 9,
-   "lost": 33.82,
+   "lost": 30.64,
    "injuries": [
     "Knee",
     "Concussion"
@@ -1637,6 +1637,31 @@
    ]
   },
   {
+   "player": "12489",
+   "name": "RJ Harvey",
+   "pos": "RB",
+   "missed": 5,
+   "lost": 0.0,
+   "injuries": [
+    "Knee",
+    "Hamstring"
+   ],
+   "kinds": [
+    "IR",
+    "Questionable"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 1,
+     "team": "Mojo Dojo Casa Team 💍"
+    }
+   ]
+  },
+  {
    "player": "8135",
    "name": "Treylon Burks",
    "pos": "WR",
@@ -1707,29 +1732,6 @@
    "lost": 0.0,
    "injuries": [
     "Ankle"
-   ],
-   "kinds": [
-    "IR"
-   ],
-   "seasons": [
-    "2024"
-   ],
-   "teams": [
-    {
-     "season": "2024",
-     "franchise": 1,
-     "team": "Mojo Dojo Casa Team"
-    }
-   ]
-  },
-  {
-   "player": "9757",
-   "name": "Kendre Miller",
-   "pos": "RB",
-   "missed": 4,
-   "lost": 0.0,
-   "injuries": [
-    "Hamstring"
    ],
    "kinds": [
     "IR"

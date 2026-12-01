@@ -33,7 +33,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "MIA",
-   "g": 11,
+   "g": 12,
    "gs": 6,
    "pts": 76.8,
    "bench_pts": 32.04,
@@ -46,7 +46,7 @@
   }
  ],
  "totals": {
-  "g": 16,
+  "g": 17,
   "gs": 6,
   "pts": 76.8,
   "bench_pts": 70.4,
@@ -411,6 +411,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -425,8 +441,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 239,
-   "of": 426
+   "rank": 240,
+   "of": 427
   },
   {
    "group": "Career",
@@ -435,7 +451,7 @@
    "value": 6,
    "digits": 0,
    "rank": 270,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -443,8 +459,8 @@
    "stat": "WAR",
    "value": -0.07,
    "digits": 2,
-   "rank": 253,
-   "of": 426
+   "rank": 245,
+   "of": 427
   },
   {
    "group": "Career",
@@ -452,8 +468,8 @@
    "stat": "VOR",
    "value": -5.8,
    "digits": 1,
-   "rank": 258,
-   "of": 426
+   "rank": 251,
+   "of": 427
   },
   {
    "group": "Career",
@@ -461,8 +477,8 @@
    "stat": "PAA",
    "value": -27.9,
    "digits": 1,
-   "rank": 316,
-   "of": 426
+   "rank": 317,
+   "of": 427
   },
   {
    "group": "Career",
@@ -470,8 +486,8 @@
    "stat": "Best Game",
    "value": 26.82,
    "digits": 2,
-   "rank": 139,
-   "of": 426
+   "rank": 142,
+   "of": 427
   },
   {
    "group": "Career",
@@ -479,8 +495,8 @@
    "stat": "Bench Points",
    "value": 70.4,
    "digits": 2,
-   "rank": 239,
-   "of": 515
+   "rank": 242,
+   "of": 517
   },
   {
    "group": "Career",
@@ -516,7 +532,7 @@
    "value": 76.8,
    "digits": 2,
    "rank": 22,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -526,7 +542,7 @@
    "value": 6,
    "digits": 0,
    "rank": 24,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -535,8 +551,8 @@
    "stat": "WAR",
    "value": -0.07,
    "digits": 2,
-   "rank": 51,
-   "of": 69,
+   "rank": 52,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -546,7 +562,7 @@
    "value": 76.8,
    "digits": 2,
    "rank": 6,
-   "of": 10,
+   "of": 11,
    "franchise": 8
   },
   {
@@ -555,8 +571,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 90,
-   "of": 248,
+   "rank": 99,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -565,8 +581,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 21,
-   "of": 39,
+   "rank": 22,
+   "of": 41,
    "season": "2026"
   },
   {
@@ -575,16 +591,16 @@
    "stat": "Points, 2026",
    "value": 76.8,
    "digits": 2,
-   "rank": 445,
-   "of": 1025,
+   "rank": 454,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 285,
-  "of": 426,
+  "rank": 284,
+  "of": 427,
   "war": 0.0,
   "starts": 1.5,
   "black_ink": 0.0,
@@ -809,6 +825,11 @@
     "2026",
     11,
     1.5
+   ],
+   [
+    "2026",
+    12,
+    1.5
    ]
   ],
   "benchmark": 100
@@ -833,7 +854,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 2,
+    "rostered": 3,
     "games": [
      {
       "week": 10,
@@ -853,8 +874,8 @@
       "week": 12,
       "kind": "IR",
       "injury": "Groin",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -881,7 +902,7 @@
       "team": "BBL KIZZY"
      }
     ],
-    "rostered": 2,
+    "rostered": 3,
     "lost": 0.0
    }
   ],

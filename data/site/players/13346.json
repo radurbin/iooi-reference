@@ -24,7 +24,7 @@
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "nfl": "CLE",
-   "g": 11,
+   "g": 12,
    "gs": 3,
    "pts": 17.9,
    "bench_pts": 90.4,
@@ -32,12 +32,12 @@
    "best": 8.1,
    "wins": 0,
    "paa": -22.53,
-   "vor": -12.82,
-   "war": -0.15
+   "vor": -24.4,
+   "war": -0.29
   }
  ],
  "totals": {
-  "g": 11,
+  "g": 12,
   "gs": 3,
   "pts": 17.9,
   "bench_pts": 90.4,
@@ -45,8 +45,8 @@
   "best": 8.1,
   "wins": 0,
   "paa": -22.53,
-  "vor": -12.82,
-  "war": -0.15
+  "vor": -24.4,
+  "war": -0.29
  },
  "nfl": [
   {
@@ -54,7 +54,7 @@
    "team": "CLE",
    "g": 10,
    "pts": 108.3,
-   "rank": 34
+   "rank": 35
   }
  ],
  "history": [
@@ -120,8 +120,8 @@
    "proj": 10.11,
    "won": false,
    "paa": -5.52,
-   "vor": -2.14,
-   "war": -0.02529219603986219
+   "vor": -6.0,
+   "war": -0.07091269917718371
   },
   {
    "season": "2026",
@@ -187,8 +187,8 @@
    "proj": 10.91,
    "won": false,
    "paa": -6.39,
-   "vor": -3.04,
-   "war": -0.03592910091643974
+   "vor": -6.9,
+   "war": -0.08154960405376126
   },
   {
    "season": "2026",
@@ -238,8 +238,8 @@
    "proj": 10.73,
    "won": false,
    "paa": -10.62,
-   "vor": -7.64,
-   "war": -0.09029550361894724
+   "vor": -11.5,
+   "war": -0.13591600675626875
   },
   {
    "season": "2026",
@@ -256,6 +256,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-1-7",
+   "kind": "regular",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -270,8 +286,8 @@
    "stat": "Points",
    "value": 17.9,
    "digits": 2,
-   "rank": 329,
-   "of": 426
+   "rank": 330,
+   "of": 427
   },
   {
    "group": "Career",
@@ -279,26 +295,26 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 307,
-   "of": 426
+   "rank": 309,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.29,
    "digits": 2,
-   "rank": 323,
-   "of": 426
+   "rank": 372,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -12.8,
+   "value": -24.4,
    "digits": 1,
-   "rank": 327,
-   "of": 426
+   "rank": 374,
+   "of": 427
   },
   {
    "group": "Career",
@@ -306,8 +322,8 @@
    "stat": "PAA",
    "value": -22.5,
    "digits": 1,
-   "rank": 296,
-   "of": 426
+   "rank": 294,
+   "of": 427
   },
   {
    "group": "Career",
@@ -315,8 +331,8 @@
    "stat": "Best Game",
    "value": 8.1,
    "digits": 2,
-   "rank": 356,
-   "of": 426
+   "rank": 357,
+   "of": 427
   },
   {
    "group": "Career",
@@ -324,8 +340,8 @@
    "stat": "Bench Points",
    "value": 90.4,
    "digits": 2,
-   "rank": 201,
-   "of": 515
+   "rank": 203,
+   "of": 517
   },
   {
    "group": "Career",
@@ -334,7 +350,7 @@
    "value": 17.9,
    "digits": 2,
    "rank": 95,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -342,17 +358,17 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 85,
-   "of": 129
+   "rank": 86,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.29,
    "digits": 2,
-   "rank": 97,
-   "of": 129
+   "rank": 108,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -360,8 +376,8 @@
    "stat": "Points",
    "value": 17.9,
    "digits": 2,
-   "rank": 39,
-   "of": 55,
+   "rank": 40,
+   "of": 57,
    "franchise": 7
   },
   {
@@ -370,18 +386,18 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 31,
-   "of": 55,
+   "rank": 32,
+   "of": 57,
    "franchise": 7
   },
   {
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.29,
    "digits": 2,
-   "rank": 47,
-   "of": 55,
+   "rank": 53,
+   "of": 57,
    "franchise": 7
   },
   {
@@ -390,8 +406,8 @@
    "stat": "Points, WRs",
    "value": 17.9,
    "digits": 2,
-   "rank": 9,
-   "of": 14,
+   "rank": 10,
+   "of": 15,
    "franchise": 7
   },
   {
@@ -400,8 +416,8 @@
    "stat": "Points",
    "value": 17.9,
    "digits": 2,
-   "rank": 178,
-   "of": 248,
+   "rank": 184,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -410,8 +426,8 @@
    "stat": "Points",
    "value": 17.9,
    "digits": 2,
-   "rank": 46,
-   "of": 66,
+   "rank": 47,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -420,16 +436,16 @@
    "stat": "Points, 2026",
    "value": 17.9,
    "digits": 2,
-   "rank": 778,
-   "of": 1025,
+   "rank": 784,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.75,
-  "rank": 322,
-  "of": 426,
+  "rank": 323,
+  "of": 427,
   "war": 0.0,
   "starts": 0.75,
   "black_ink": 0.0,
@@ -489,6 +505,11 @@
     "2026",
     11,
     0.75
+   ],
+   [
+    "2026",
+    12,
+    0.75
    ]
   ],
   "benchmark": 100
@@ -511,14 +532,14 @@
     "kinds": [
      "Questionable"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 12,
       "kind": "Questionable",
       "injury": "Quadricep",
-      "franchise": null,
-      "team": null
+      "franchise": 7,
+      "team": "the dart side 🛸💍"
      }
     ]
    }
@@ -537,8 +558,13 @@
     "kinds": [
      "Questionable"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 7,
+      "team": "the dart side 🛸💍"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

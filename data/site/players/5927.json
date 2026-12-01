@@ -72,7 +72,7 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "WAS",
-   "g": 11,
+   "g": 12,
    "gs": 1,
    "pts": 3.7,
    "bench_pts": 42.3,
@@ -80,12 +80,12 @@
    "best": 3.7,
    "wins": 1,
    "paa": -8.7,
-   "vor": -6.54,
-   "war": -0.08
+   "vor": -10.4,
+   "war": -0.12
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 32,
   "pts": 375.2,
   "bench_pts": 183.1,
@@ -93,8 +93,8 @@
   "best": 27.3,
   "wins": 12,
   "paa": -55.37,
-  "vor": -0.69,
-  "war": -0.01
+  "vor": -4.55,
+  "war": -0.05
  },
  "nfl": [
   {
@@ -1160,8 +1160,8 @@
    "proj": 11.61,
    "won": true,
    "paa": -8.7,
-   "vor": -6.54,
-   "war": -0.07729484210313023
+   "vor": -10.4,
+   "war": -0.12291534524045175
   },
   {
    "season": "2026",
@@ -1242,53 +1242,69 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "4981",
    "name": "Calvin Ridley",
-   "score": 972,
+   "score": 975,
    "gs": 33,
    "pts": 381.8,
    "ppg": 11.57,
    "war": -0.1
   },
   {
-   "player": "9756",
-   "name": "Jordan Addison",
-   "score": 906,
-   "gs": 28,
-   "pts": 334.8,
-   "ppg": 11.96,
-   "war": 0.19
-  },
-  {
    "player": "11635",
    "name": "Ladd McConkey",
-   "score": 902,
-   "gs": 33,
-   "pts": 401.1,
-   "ppg": 12.15,
-   "war": 0.49
+   "score": 943,
+   "gs": 34,
+   "pts": 406.9,
+   "ppg": 11.97,
+   "war": 0.08
+  },
+  {
+   "player": "9756",
+   "name": "Jordan Addison",
+   "score": 924,
+   "gs": 29,
+   "pts": 334.8,
+   "ppg": 11.54,
+   "war": -0.21
   },
   {
    "player": "5846",
    "name": "DK Metcalf",
-   "score": 856,
+   "score": 853,
    "gs": 31,
    "pts": 408.1,
    "ppg": 13.16,
-   "war": 0.52
+   "war": 0.47
   },
   {
-   "player": "8134",
-   "name": "Khalil Shakir",
-   "score": 842,
-   "gs": 27,
-   "pts": 284.5,
-   "ppg": 10.54,
-   "war": -0.15
+   "player": "8167",
+   "name": "Christian Watson",
+   "score": 844,
+   "gs": 25,
+   "pts": 297.9,
+   "ppg": 11.92,
+   "war": -0.26
   }
  ],
  "status": {
@@ -1313,8 +1329,8 @@
    "stat": "Points",
    "value": 375.2,
    "digits": 2,
-   "rank": 85,
-   "of": 426
+   "rank": 87,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1323,25 +1339,25 @@
    "value": 32,
    "digits": 0,
    "rank": 86,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.05,
    "digits": 2,
-   "rank": 218,
-   "of": 426
+   "rank": 232,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -0.7,
+   "value": -4.5,
    "digits": 1,
-   "rank": 221,
-   "of": 426
+   "rank": 240,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1350,7 +1366,7 @@
    "value": -55.4,
    "digits": 1,
    "rank": 376,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1358,8 +1374,8 @@
    "stat": "Best Game",
    "value": 27.3,
    "digits": 2,
-   "rank": 132,
-   "of": 426
+   "rank": 135,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1367,8 +1383,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 11.72,
    "digits": 2,
-   "rank": 131,
-   "of": 258
+   "rank": 133,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1376,8 +1392,8 @@
    "stat": "Bench Points",
    "value": 183.1,
    "digits": 2,
-   "rank": 62,
-   "of": 515
+   "rank": 65,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1386,7 +1402,7 @@
    "value": 375.2,
    "digits": 2,
    "rank": 30,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1395,16 +1411,16 @@
    "value": 32,
    "digits": 0,
    "rank": 26,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.01,
+   "value": -0.05,
    "digits": 2,
-   "rank": 56,
-   "of": 129
+   "rank": 53,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1412,7 +1428,7 @@
    "stat": "Points",
    "value": 375.2,
    "digits": 2,
-   "rank": 4,
+   "rank": 5,
    "of": 68,
    "franchise": 3
   },
@@ -1430,9 +1446,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": -0.02,
+   "value": -0.06,
    "digits": 2,
-   "rank": 41,
+   "rank": 51,
    "of": 68,
    "franchise": 3
   },
@@ -1512,8 +1528,8 @@
    "stat": "Points",
    "value": 3.7,
    "digits": 2,
-   "rank": 225,
-   "of": 248,
+   "rank": 229,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1523,7 +1539,7 @@
    "value": 3.7,
    "digits": 2,
    "rank": 58,
-   "of": 66,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1532,8 +1548,8 @@
    "stat": "Points, 2024",
    "value": 199.8,
    "digits": 2,
-   "rank": 135,
-   "of": 1025,
+   "rank": 145,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1542,8 +1558,8 @@
    "stat": "Points, 2023",
    "value": 125.9,
    "digits": 2,
-   "rank": 297,
-   "of": 1025,
+   "rank": 302,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1552,8 +1568,8 @@
    "stat": "Points, 2025",
    "value": 45.8,
    "digits": 2,
-   "rank": 605,
-   "of": 1025,
+   "rank": 610,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1562,15 +1578,15 @@
    "stat": "Points, 2026",
    "value": 3.7,
    "digits": 2,
-   "rank": 956,
-   "of": 1025,
+   "rank": 960,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 8.0,
-  "rank": 154,
-  "of": 426,
+  "rank": 151,
+  "of": 427,
   "war": 0.0,
   "starts": 8.0,
   "black_ink": 0.0,
@@ -1885,6 +1901,11 @@
     "2026",
     11,
     8.0
+   ],
+   [
+    "2026",
+    12,
+    8.0
    ]
   ],
   "benchmark": 100
@@ -1987,7 +2008,7 @@
      "IR",
      "Questionable"
     ],
-    "rostered": 5,
+    "rostered": 6,
     "games": [
      {
       "week": 4,
@@ -2028,8 +2049,8 @@
       "week": 12,
       "kind": "IR",
       "injury": "Knee",
-      "franchise": null,
-      "team": null
+      "franchise": 3,
+      "team": "Kolkata Kommies"
      }
     ]
    }
@@ -2129,7 +2150,7 @@
       "team": "Kolkata Kommies"
      }
     ],
-    "rostered": 4,
+    "rostered": 5,
     "lost": 0.0
    }
   ],

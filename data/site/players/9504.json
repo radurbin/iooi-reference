@@ -81,7 +81,7 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "HOU",
-   "g": 1,
+   "g": 2,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 12.0,
@@ -94,7 +94,7 @@
   }
  ],
  "totals": {
-  "g": 46,
+  "g": 47,
   "gs": 1,
   "pts": 1.6,
   "bench_pts": 209.1,
@@ -931,6 +931,22 @@
    "pts": 12.0,
    "proj": 6.77,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -945,8 +961,8 @@
    "stat": "Points",
    "value": 1.6,
    "digits": 2,
-   "rank": 412,
-   "of": 426
+   "rank": 413,
+   "of": 427
   },
   {
    "group": "Career",
@@ -954,8 +970,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 365,
-   "of": 426
+   "rank": 366,
+   "of": 427
   },
   {
    "group": "Career",
@@ -963,8 +979,8 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 298,
-   "of": 426
+   "rank": 285,
+   "of": 427
   },
   {
    "group": "Career",
@@ -972,8 +988,8 @@
    "stat": "VOR",
    "value": -10.1,
    "digits": 1,
-   "rank": 300,
-   "of": 426
+   "rank": 286,
+   "of": 427
   },
   {
    "group": "Career",
@@ -981,8 +997,8 @@
    "stat": "PAA",
    "value": -11.5,
    "digits": 1,
-   "rank": 233,
-   "of": 426
+   "rank": 230,
+   "of": 427
   },
   {
    "group": "Career",
@@ -990,8 +1006,8 @@
    "stat": "Best Game",
    "value": 1.6,
    "digits": 2,
-   "rank": 410,
-   "of": 426
+   "rank": 411,
+   "of": 427
   },
   {
    "group": "Career",
@@ -999,8 +1015,8 @@
    "stat": "Bench Points",
    "value": 209.1,
    "digits": 2,
-   "rank": 44,
-   "of": 515
+   "rank": 47,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1008,8 +1024,8 @@
    "stat": "Points",
    "value": 1.6,
    "digits": 2,
-   "rank": 121,
-   "of": 129
+   "rank": 122,
+   "of": 130
   },
   {
    "group": "Career",
@@ -1018,7 +1034,7 @@
    "value": 1,
    "digits": 0,
    "rank": 104,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1026,8 +1042,8 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 84,
-   "of": 129
+   "rank": 73,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1055,7 +1071,7 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 33,
+   "rank": 32,
    "of": 45,
    "franchise": 11
   },
@@ -1095,16 +1111,16 @@
    "stat": "Points, 2024",
    "value": 1.6,
    "digits": 2,
-   "rank": 994,
-   "of": 1025,
+   "rank": 999,
+   "of": 1030,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 373,
-  "of": 426,
+  "rank": 374,
+  "of": 427,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -1419,6 +1435,11 @@
     "2026",
     11,
     0.25
+   ],
+   [
+    "2026",
+    12,
+    0.25
    ]
   ],
   "benchmark": 100
@@ -1553,14 +1574,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 12,
       "kind": "Out",
       "injury": "Hip",
-      "franchise": null,
-      "team": null
+      "franchise": 4,
+      "team": "Im Stroud Of You"
      }
     ]
    }
@@ -1716,8 +1737,13 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 4,
+      "team": "Im Stroud Of You"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

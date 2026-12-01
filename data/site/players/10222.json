@@ -72,7 +72,7 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "GB",
-   "g": 11,
+   "g": 12,
    "gs": 1,
    "pts": 5.0,
    "bench_pts": 1.4,
@@ -80,12 +80,12 @@
    "best": 5.0,
    "wins": 0,
    "paa": -8.69,
-   "vor": -5.24,
-   "war": -0.06
+   "vor": -9.1,
+   "war": -0.11
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 18,
   "pts": 222.6,
   "bench_pts": 196.9,
@@ -93,8 +93,8 @@
   "best": 33.1,
   "wins": 6,
   "paa": -26.33,
-  "vor": 13.71,
-  "war": 0.16
+  "vor": 9.85,
+  "war": 0.12
  },
  "nfl": [
   {
@@ -1015,8 +1015,8 @@
    "proj": 12.14,
    "won": false,
    "paa": -8.69,
-   "vor": -5.24,
-   "war": -0.06193042394807377
+   "vor": -9.1,
+   "war": -0.10755092708539528
   },
   {
    "season": "2026",
@@ -1177,13 +1177,29 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-10-12",
+   "kind": "regular",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "9502",
    "name": "Tank Dell",
-   "score": 971,
+   "score": 974,
    "gs": 19,
    "pts": 232.3,
    "ppg": 12.23,
@@ -1192,16 +1208,16 @@
   {
    "player": "8148",
    "name": "Jameson Williams",
-   "score": 934,
+   "score": 946,
    "gs": 20,
    "pts": 252.4,
    "ppg": 12.62,
-   "war": 0.4
+   "war": 0.22
   },
   {
    "player": "2309",
    "name": "Amari Cooper",
-   "score": 912,
+   "score": 914,
    "gs": 19,
    "pts": 217.2,
    "ppg": 11.43,
@@ -1210,16 +1226,16 @@
   {
    "player": "4037",
    "name": "Chris Godwin Jr.",
-   "score": 902,
+   "score": 906,
    "gs": 19,
    "pts": 256.4,
    "ppg": 13.49,
-   "war": 0.39
+   "war": 0.25
   },
   {
    "player": "5947",
    "name": "Jakobi Meyers",
-   "score": 887,
+   "score": 889,
    "gs": 13,
    "pts": 164.3,
    "ppg": 12.64,
@@ -1238,8 +1254,8 @@
    "stat": "Points",
    "value": 222.6,
    "digits": 2,
-   "rank": 142,
-   "of": 426
+   "rank": 144,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1247,26 +1263,26 @@
    "stat": "Games Started",
    "value": 18,
    "digits": 0,
-   "rank": 163,
-   "of": 426
+   "rank": 164,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.16,
+   "value": 0.12,
    "digits": 2,
    "rank": 166,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 13.7,
+   "value": 9.8,
    "digits": 1,
-   "rank": 166,
-   "of": 426
+   "rank": 167,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1275,7 +1291,7 @@
    "value": -26.3,
    "digits": 1,
    "rank": 310,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1283,8 +1299,8 @@
    "stat": "Best Game",
    "value": 33.1,
    "digits": 2,
-   "rank": 76,
-   "of": 426
+   "rank": 77,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1293,7 +1309,7 @@
    "value": 12.37,
    "digits": 2,
    "rank": 120,
-   "of": 258
+   "of": 259
   },
   {
    "group": "Career",
@@ -1301,8 +1317,8 @@
    "stat": "Bench Points",
    "value": 196.9,
    "digits": 2,
-   "rank": 53,
-   "of": 515
+   "rank": 55,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1311,7 +1327,7 @@
    "value": 222.6,
    "digits": 2,
    "rank": 44,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1320,16 +1336,16 @@
    "value": 18,
    "digits": 0,
    "rank": 49,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.16,
+   "value": 0.12,
    "digits": 2,
-   "rank": 44,
-   "of": 129
+   "rank": 42,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1338,7 +1354,7 @@
    "value": 222.6,
    "digits": 2,
    "rank": 12,
-   "of": 50,
+   "of": 51,
    "franchise": 12
   },
   {
@@ -1348,17 +1364,17 @@
    "value": 18,
    "digits": 0,
    "rank": 12,
-   "of": 50,
+   "of": 51,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.16,
+   "value": 0.11,
    "digits": 2,
-   "rank": 9,
-   "of": 50,
+   "rank": 13,
+   "of": 51,
    "franchise": 12
   },
   {
@@ -1437,8 +1453,8 @@
    "stat": "Points",
    "value": 5.0,
    "digits": 2,
-   "rank": 223,
-   "of": 248,
+   "rank": 228,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1448,7 +1464,7 @@
    "value": 5.0,
    "digits": 2,
    "rank": 57,
-   "of": 66,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1457,8 +1473,8 @@
    "stat": "Points, 2024",
    "value": 156.7,
    "digits": 2,
-   "rank": 229,
-   "of": 1025,
+   "rank": 233,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1467,8 +1483,8 @@
    "stat": "Points, 2023",
    "value": 47.4,
    "digits": 2,
-   "rank": 595,
-   "of": 1025,
+   "rank": 600,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1477,8 +1493,8 @@
    "stat": "Points, 2025",
    "value": 13.5,
    "digits": 2,
-   "rank": 826,
-   "of": 1025,
+   "rank": 833,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1487,16 +1503,16 @@
    "stat": "Points, 2026",
    "value": 5.0,
    "digits": 2,
-   "rank": 941,
-   "of": 1025,
+   "rank": 946,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 6.1,
-  "rank": 182,
-  "of": 426,
-  "war": 1.6,
+  "score": 5.7,
+  "rank": 181,
+  "of": 427,
+  "war": 1.2,
   "starts": 4.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1759,57 +1775,62 @@
    [
     "2026",
     1,
-    6.1
+    5.7
    ],
    [
     "2026",
     2,
-    6.1
+    5.7
    ],
    [
     "2026",
     3,
-    6.1
+    5.7
    ],
    [
     "2026",
     4,
-    6.1
+    5.7
    ],
    [
     "2026",
     5,
-    6.1
+    5.7
    ],
    [
     "2026",
     6,
-    6.1
+    5.7
    ],
    [
     "2026",
     7,
-    6.1
+    5.7
    ],
    [
     "2026",
     8,
-    6.1
+    5.7
    ],
    [
     "2026",
     9,
-    6.1
+    5.7
    ],
    [
     "2026",
     10,
-    6.1
+    5.7
    ],
    [
     "2026",
     11,
-    6.1
+    5.7
+   ],
+   [
+    "2026",
+    12,
+    5.7
    ]
   ],
   "benchmark": 100
@@ -1963,7 +1984,7 @@
      "IR",
      "Out"
     ],
-    "rostered": 8,
+    "rostered": 9,
     "games": [
      {
       "week": 3,
@@ -2025,8 +2046,8 @@
       "week": 12,
       "kind": "IR",
       "injury": "Neck",
-      "franchise": null,
-      "team": null
+      "franchise": 12,
+      "team": "Team Win One Game"
      }
     ]
    }
@@ -2117,7 +2138,7 @@
       "team": "Team Win One Game"
      }
     ],
-    "rostered": 8,
+    "rostered": 9,
     "lost": 0.0
    }
   ],

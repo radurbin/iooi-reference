@@ -81,10 +81,10 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "NE",
-   "g": 5,
+   "g": 6,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 38.5,
+   "bench_pts": 42.6,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -94,10 +94,10 @@
   }
  ],
  "totals": {
-  "g": 54,
+  "g": 55,
   "gs": 3,
   "pts": 26.6,
-  "bench_pts": 299.9,
+  "bench_pts": 304.0,
   "ppg": 8.87,
   "best": 11.9,
   "wins": 1,
@@ -132,7 +132,7 @@
    "team": "NE",
    "g": 11,
    "pts": 103.4,
-   "rank": 41
+   "rank": 42
   }
  ],
  "history": [
@@ -1041,6 +1041,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 4.1,
+   "proj": 7.93,
+   "won": true
   }
  ],
  "status": {
@@ -1055,8 +1071,8 @@
    "stat": "Points",
    "value": 26.6,
    "digits": 2,
-   "rank": 307,
-   "of": 426
+   "rank": 309,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1064,8 +1080,8 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 307,
-   "of": 426
+   "rank": 309,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1073,8 +1089,8 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 277,
-   "of": 426
+   "rank": 267,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1082,8 +1098,8 @@
    "stat": "VOR",
    "value": -8.5,
    "digits": 1,
-   "rank": 283,
-   "of": 426
+   "rank": 271,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1091,8 +1107,8 @@
    "stat": "PAA",
    "value": -10.1,
    "digits": 1,
-   "rank": 210,
-   "of": 426
+   "rank": 209,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1100,17 +1116,17 @@
    "stat": "Best Game",
    "value": 11.9,
    "digits": 2,
-   "rank": 322,
-   "of": 426
+   "rank": 323,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 299.9,
+   "value": 304.0,
    "digits": 2,
    "rank": 15,
-   "of": 515
+   "of": 517
   },
   {
    "group": "Career",
@@ -1119,7 +1135,7 @@
    "value": 26.6,
    "digits": 2,
    "rank": 88,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1127,8 +1143,8 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 85,
-   "of": 129
+   "rank": 86,
+   "of": 130
   },
   {
    "group": "Career",
@@ -1136,8 +1152,8 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 73,
-   "of": 129
+   "rank": 64,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1155,7 +1171,7 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 41,
+   "rank": 42,
    "of": 77,
    "franchise": 2
   },
@@ -1165,7 +1181,7 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 64,
+   "rank": 61,
    "of": 77,
    "franchise": 2
   },
@@ -1205,16 +1221,16 @@
    "stat": "Points, 2024",
    "value": 26.6,
    "digits": 2,
-   "rank": 704,
-   "of": 1025,
+   "rank": 709,
+   "of": 1030,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.75,
-  "rank": 322,
-  "of": 426,
+  "rank": 323,
+  "of": 427,
   "war": 0.0,
   "starts": 0.75,
   "black_ink": 0.0,
@@ -1528,6 +1544,11 @@
    [
     "2026",
     11,
+    0.75
+   ],
+   [
+    "2026",
+    12,
     0.75
    ]
   ],

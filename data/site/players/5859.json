@@ -76,7 +76,7 @@
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "NE",
-   "g": 11,
+   "g": 12,
    "gs": 2,
    "pts": 13.4,
    "bench_pts": 10.4,
@@ -84,12 +84,12 @@
    "best": 7.8,
    "wins": 2,
    "paa": -13.88,
-   "vor": -7.08,
-   "war": -0.08
+   "vor": -14.8,
+   "war": -0.17
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 40,
   "pts": 653.7,
   "bench_pts": 63.3,
@@ -97,8 +97,8 @@
   "best": 38.5,
   "wins": 19,
   "paa": 108.19,
-  "vor": 190.97,
-  "war": 2.26
+  "vor": 183.25,
+  "war": 2.17
  },
  "nfl": [
   {
@@ -1112,8 +1112,8 @@
    "proj": 16.86,
    "won": true,
    "paa": -8.09,
-   "vor": -4.64,
-   "war": -0.05483915403035539
+   "vor": -8.5,
+   "war": -0.10045965716767691
   },
   {
    "season": "2026",
@@ -1211,8 +1211,8 @@
    "proj": 14.92,
    "won": true,
    "paa": -5.79,
-   "vor": -2.44,
-   "war": -0.02883783099872137
+   "vor": -6.3,
+   "war": -0.07445833413604289
   },
   {
    "season": "2026",
@@ -1277,53 +1277,69 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-5-6",
+   "kind": "regular",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "2216",
    "name": "Mike Evans",
-   "score": 975,
-   "gs": 41,
-   "pts": 663.6,
-   "ppg": 16.19,
-   "war": 2.23
-  },
-  {
-   "player": "8137",
-   "name": "George Pickens",
-   "score": 922,
-   "gs": 43,
-   "pts": 673.1,
-   "ppg": 15.65,
-   "war": 2.29
+   "score": 924,
+   "gs": 42,
+   "pts": 669.5,
+   "ppg": 15.94,
+   "war": 1.86
   },
   {
    "player": "6801",
    "name": "Tee Higgins",
-   "score": 904,
+   "score": 888,
    "gs": 36,
    "pts": 595.5,
    "ppg": 16.54,
-   "war": 2.3
+   "war": 1.84
+  },
+  {
+   "player": "8137",
+   "name": "George Pickens",
+   "score": 881,
+   "gs": 44,
+   "pts": 684.8,
+   "ppg": 15.56,
+   "war": 1.81
   },
   {
    "player": "7569",
    "name": "Nico Collins",
-   "score": 879,
-   "gs": 44,
-   "pts": 719.1,
+   "score": 875,
+   "gs": 45,
+   "pts": 735.3,
    "ppg": 16.34,
-   "war": 2.65
+   "war": 2.31
   },
   {
    "player": "2133",
    "name": "Davante Adams",
-   "score": 856,
+   "score": 851,
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
-   "war": 2.15
+   "war": 1.92
   }
  ],
  "status": {
@@ -1348,8 +1364,8 @@
    "stat": "Points",
    "value": 653.7,
    "digits": 2,
-   "rank": 42,
-   "of": 426
+   "rank": 43,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1357,26 +1373,26 @@
    "stat": "Games Started",
    "value": 40,
    "digits": 0,
-   "rank": 51,
-   "of": 426
+   "rank": 54,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.26,
+   "value": 2.17,
    "digits": 2,
    "rank": 37,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 191.0,
+   "value": 183.2,
    "digits": 1,
    "rank": 37,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1384,8 +1400,8 @@
    "stat": "PAA",
    "value": 108.2,
    "digits": 1,
-   "rank": 28,
-   "of": 426
+   "rank": 29,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1393,8 +1409,8 @@
    "stat": "Best Game",
    "value": 38.5,
    "digits": 2,
-   "rank": 38,
-   "of": 426
+   "rank": 41,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1402,8 +1418,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 16.34,
    "digits": 2,
-   "rank": 46,
-   "of": 258
+   "rank": 44,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1411,8 +1427,8 @@
    "stat": "Bench Points",
    "value": 63.3,
    "digits": 2,
-   "rank": 256,
-   "of": 515
+   "rank": 263,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1421,7 +1437,7 @@
    "value": 653.7,
    "digits": 2,
    "rank": 12,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1429,17 +1445,17 @@
    "stat": "Games Started",
    "value": 40,
    "digits": 0,
-   "rank": 15,
-   "of": 129
+   "rank": 16,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 2.26,
+   "value": 2.17,
    "digits": 2,
-   "rank": 10,
-   "of": 129
+   "rank": 9,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1447,7 +1463,7 @@
    "stat": "Points",
    "value": 204.3,
    "digits": 2,
-   "rank": 12,
+   "rank": 13,
    "of": 68,
    "franchise": 3
   },
@@ -1467,7 +1483,7 @@
    "stat": "WAR",
    "value": 0.76,
    "digits": 2,
-   "rank": 9,
+   "rank": 8,
    "of": 68,
    "franchise": 3
   },
@@ -1505,9 +1521,9 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "WAR",
-   "value": 0.38,
+   "value": 0.29,
    "digits": 2,
-   "rank": 17,
+   "rank": 19,
    "of": 40,
    "franchise": 6
   },
@@ -1527,7 +1543,7 @@
    "stat": "Points",
    "value": 280.4,
    "digits": 2,
-   "rank": 7,
+   "rank": 8,
    "of": 74,
    "franchise": 10
   },
@@ -1557,7 +1573,7 @@
    "stat": "Points, WRs",
    "value": 280.4,
    "digits": 2,
-   "rank": 3,
+   "rank": 4,
    "of": 18,
    "franchise": 10
   },
@@ -1627,8 +1643,8 @@
    "stat": "Points",
    "value": 13.4,
    "digits": 2,
-   "rank": 192,
-   "of": 248,
+   "rank": 199,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1637,8 +1653,8 @@
    "stat": "Points",
    "value": 13.4,
    "digits": 2,
-   "rank": 51,
-   "of": 66,
+   "rank": 52,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1647,8 +1663,8 @@
    "stat": "Points, 2023",
    "value": 280.4,
    "digits": 2,
-   "rank": 36,
-   "of": 1025,
+   "rank": 37,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1657,8 +1673,8 @@
    "stat": "Points, 2024",
    "value": 204.3,
    "digits": 2,
-   "rank": 126,
-   "of": 1025,
+   "rank": 135,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1667,8 +1683,8 @@
    "stat": "Points, 2025",
    "value": 155.6,
    "digits": 2,
-   "rank": 231,
-   "of": 1025,
+   "rank": 236,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1677,16 +1693,16 @@
    "stat": "Points, 2026",
    "value": 13.4,
    "digits": 2,
-   "rank": 827,
-   "of": 1025,
+   "rank": 834,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 35.6,
+  "score": 34.7,
   "rank": 39,
-  "of": 426,
-  "war": 22.6,
+  "of": 427,
+  "war": 21.7,
   "starts": 10.0,
   "black_ink": 0.0,
   "awards": 3.0,
@@ -1949,57 +1965,62 @@
    [
     "2026",
     1,
-    35.65
+    35.15
    ],
    [
     "2026",
     2,
-    35.65
+    35.15
    ],
    [
     "2026",
     3,
-    35.65
+    35.15
    ],
    [
     "2026",
     4,
-    35.65
+    35.15
    ],
    [
     "2026",
     5,
-    35.65
+    35.15
    ],
    [
     "2026",
     6,
-    35.65
+    35.15
    ],
    [
     "2026",
     7,
-    35.6
+    34.7
    ],
    [
     "2026",
     8,
-    35.6
+    34.7
    ],
    [
     "2026",
     9,
-    35.6
+    34.7
    ],
    [
     "2026",
     10,
-    35.6
+    34.7
    ],
    [
     "2026",
     11,
-    35.6
+    34.7
+   ],
+   [
+    "2026",
+    12,
+    34.7
    ]
   ],
   "benchmark": 100
@@ -2098,7 +2119,7 @@
      "Out",
      "Questionable"
     ],
-    "rostered": 6,
+    "rostered": 7,
     "games": [
      {
       "week": 2,
@@ -2146,8 +2167,8 @@
       "week": 12,
       "kind": "IR",
       "injury": "Hamstring",
-      "franchise": null,
-      "team": null
+      "franchise": 6,
+      "team": "got that DAWG"
      }
     ]
    }
@@ -2262,8 +2283,13 @@
     "kinds": [
      "IR"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 6,
+      "team": "got that DAWG"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

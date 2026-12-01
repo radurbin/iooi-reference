@@ -81,10 +81,10 @@
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "SEA",
-   "g": 11,
+   "g": 12,
    "gs": 2,
    "pts": 24.84,
-   "bench_pts": 68.58,
+   "bench_pts": 85.32,
    "ppg": 12.42,
    "best": 13.62,
    "wins": 0,
@@ -94,10 +94,10 @@
   }
  ],
  "totals": {
-  "g": 45,
+  "g": 46,
   "gs": 23,
   "pts": 400.74,
-  "bench_pts": 203.78,
+  "bench_pts": 220.52,
   "ppg": 17.42,
   "best": 34.58,
   "wins": 9,
@@ -963,31 +963,47 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-5-6",
+   "kind": "regular",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 16.74,
+   "proj": 14.69,
+   "won": false
   }
  ],
  "similar": [
   {
-   "player": "11563",
-   "name": "Bo Nix",
-   "score": 937,
-   "gs": 26,
-   "pts": 442.52,
-   "ppg": 17.02,
-   "war": 1.42
-  },
-  {
    "player": "7591",
    "name": "Justin Fields",
-   "score": 924,
+   "score": 923,
    "gs": 24,
    "pts": 401.96,
    "ppg": 16.75,
    "war": 1.04
   },
   {
+   "player": "11563",
+   "name": "Bo Nix",
+   "score": 902,
+   "gs": 27,
+   "pts": 444.08,
+   "ppg": 16.45,
+   "war": 1.28
+  },
+  {
    "player": "1234",
    "name": "Russell Wilson",
-   "score": 854,
+   "score": 852,
    "gs": 23,
    "pts": 365.04,
    "ppg": 15.87,
@@ -996,7 +1012,7 @@
   {
    "player": "11564",
    "name": "Drake Maye",
-   "score": 825,
+   "score": 824,
    "gs": 26,
    "pts": 500.62,
    "ppg": 19.25,
@@ -1005,7 +1021,7 @@
   {
    "player": "5849",
    "name": "Kyler Murray",
-   "score": 819,
+   "score": 816,
    "gs": 27,
    "pts": 407.58,
    "ppg": 15.1,
@@ -1025,7 +1041,7 @@
    "value": 400.74,
    "digits": 2,
    "rank": 81,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1033,8 +1049,8 @@
    "stat": "Games Started",
    "value": 23,
    "digits": 0,
-   "rank": 129,
-   "of": 426
+   "rank": 132,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1042,8 +1058,8 @@
    "stat": "WAR",
    "value": 1.46,
    "digits": 2,
-   "rank": 60,
-   "of": 426
+   "rank": 58,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1051,8 +1067,8 @@
    "stat": "VOR",
    "value": 123.5,
    "digits": 1,
-   "rank": 60,
-   "of": 426
+   "rank": 58,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1060,8 +1076,8 @@
    "stat": "PAA",
    "value": 12.8,
    "digits": 1,
-   "rank": 90,
-   "of": 426
+   "rank": 88,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1069,8 +1085,8 @@
    "stat": "Best Game",
    "value": 34.58,
    "digits": 2,
-   "rank": 65,
-   "of": 426
+   "rank": 68,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1079,16 +1095,16 @@
    "value": 17.42,
    "digits": 2,
    "rank": 26,
-   "of": 258
+   "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 203.78,
+   "value": 220.52,
    "digits": 2,
-   "rank": 48,
-   "of": 515
+   "rank": 43,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1143,7 +1159,7 @@
    "stat": "WAR",
    "value": 0.34,
    "digits": 2,
-   "rank": 18,
+   "rank": 16,
    "of": 40,
    "franchise": 6
   },
@@ -1243,8 +1259,8 @@
    "stat": "Points",
    "value": 24.84,
    "digits": 2,
-   "rank": 168,
-   "of": 248,
+   "rank": 170,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1254,7 +1270,7 @@
    "value": 24.84,
    "digits": 2,
    "rank": 33,
-   "of": 39,
+   "of": 41,
    "season": "2026"
   },
   {
@@ -1263,8 +1279,8 @@
    "stat": "Points, 2024",
    "value": 231.3,
    "digits": 2,
-   "rank": 81,
-   "of": 1025,
+   "rank": 86,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1273,8 +1289,8 @@
    "stat": "Points, 2025",
    "value": 144.6,
    "digits": 2,
-   "rank": 250,
-   "of": 1025,
+   "rank": 255,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1283,15 +1299,15 @@
    "stat": "Points, 2026",
    "value": 24.84,
    "digits": 2,
-   "rank": 727,
-   "of": 1025,
+   "rank": 729,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 20.35,
-  "rank": 75,
-  "of": 426,
+  "rank": 72,
+  "of": 427,
   "war": 14.6,
   "starts": 5.75,
   "black_ink": 0.0,
@@ -1520,6 +1536,11 @@
    [
     "2026",
     11,
+    20.35
+   ],
+   [
+    "2026",
+    12,
     20.35
    ]
   ],

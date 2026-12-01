@@ -40,7 +40,7 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "ARI",
-   "g": 6,
+   "g": 7,
    "gs": 1,
    "pts": 3.2,
    "bench_pts": 0.0,
@@ -53,7 +53,7 @@
   }
  ],
  "totals": {
-  "g": 11,
+  "g": 12,
   "gs": 6,
   "pts": 61.0,
   "bench_pts": 0.0,
@@ -313,6 +313,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-2-9",
+   "kind": "regular",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -327,8 +343,8 @@
    "stat": "Points",
    "value": 61.0,
    "digits": 2,
-   "rank": 254,
-   "of": 426
+   "rank": 257,
+   "of": 427
   },
   {
    "group": "Career",
@@ -337,7 +353,7 @@
    "value": 6,
    "digits": 0,
    "rank": 270,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -345,8 +361,8 @@
    "stat": "WAR",
    "value": -0.31,
    "digits": 2,
-   "rank": 382,
-   "of": 426
+   "rank": 378,
+   "of": 427
   },
   {
    "group": "Career",
@@ -354,8 +370,8 @@
    "stat": "VOR",
    "value": -26.3,
    "digits": 1,
-   "rank": 382,
-   "of": 426
+   "rank": 378,
+   "of": 427
   },
   {
    "group": "Career",
@@ -364,7 +380,7 @@
    "value": -38.2,
    "digits": 1,
    "rank": 350,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -372,8 +388,8 @@
    "stat": "Best Game",
    "value": 24.0,
    "digits": 2,
-   "rank": 175,
-   "of": 426
+   "rank": 178,
+   "of": 427
   },
   {
    "group": "Career",
@@ -399,7 +415,7 @@
    "stat": "WAR",
    "value": -0.31,
    "digits": 2,
-   "rank": 92,
+   "rank": 93,
    "of": 100
   },
   {
@@ -418,7 +434,7 @@
    "stat": "Games Started",
    "value": 5,
    "digits": 0,
-   "rank": 30,
+   "rank": 32,
    "of": 77,
    "franchise": 2
   },
@@ -428,7 +444,7 @@
    "stat": "WAR",
    "value": -0.18,
    "digits": 2,
-   "rank": 70,
+   "rank": 67,
    "of": 77,
    "franchise": 2
   },
@@ -468,7 +484,7 @@
    "stat": "WAR",
    "value": -0.13,
    "digits": 2,
-   "rank": 51,
+   "rank": 50,
    "of": 68,
    "franchise": 9
   },
@@ -488,8 +504,8 @@
    "stat": "Points",
    "value": 61.0,
    "digits": 2,
-   "rank": 108,
-   "of": 248,
+   "rank": 116,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -498,8 +514,8 @@
    "stat": "Points",
    "value": 61.0,
    "digits": 2,
-   "rank": 28,
-   "of": 60,
+   "rank": 32,
+   "of": 61,
    "season": "2026"
   },
   {
@@ -508,16 +524,16 @@
    "stat": "Points, 2026",
    "value": 61.0,
    "digits": 2,
-   "rank": 516,
-   "of": 1025,
+   "rank": 524,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 285,
-  "of": 426,
+  "rank": 284,
+  "of": 427,
   "war": 0.0,
   "starts": 1.5,
   "black_ink": 0.0,
@@ -577,6 +593,11 @@
     "2026",
     11,
     1.5
+   ],
+   [
+    "2026",
+    12,
+    1.5
    ]
   ],
   "benchmark": 100
@@ -605,7 +626,7 @@
      "IR",
      "Out"
     ],
-    "rostered": 5,
+    "rostered": 6,
     "games": [
      {
       "week": 6,
@@ -646,8 +667,8 @@
       "week": 12,
       "kind": "IR",
       "injury": "Ankle",
-      "franchise": null,
-      "team": null
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
      }
     ]
    }
@@ -698,7 +719,7 @@
       "team": "Clandestine Ball Busters"
      }
     ],
-    "rostered": 3,
+    "rostered": 4,
     "lost": 0.0
    }
   ],

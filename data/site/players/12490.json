@@ -40,29 +40,29 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "JAX",
-   "g": 11,
-   "gs": 10,
+   "g": 12,
+   "gs": 11,
    "pts": 171.6,
    "bench_pts": 0.0,
-   "ppg": 17.16,
+   "ppg": 15.6,
    "best": 31.5,
    "wins": 2,
-   "paa": 12.5,
-   "vor": 26.1,
-   "war": 0.31
+   "paa": -7.33,
+   "vor": 11.55,
+   "war": 0.14
   }
  ],
  "totals": {
-  "g": 28,
-  "gs": 13,
+  "g": 29,
+  "gs": 14,
   "pts": 187.1,
   "bench_pts": 66.3,
-  "ppg": 14.39,
+  "ppg": 13.36,
   "best": 31.5,
   "wins": 5,
-  "paa": -10.77,
-  "vor": 15.83,
-  "war": 0.19
+  "paa": -30.6,
+  "vor": 1.28,
+  "war": 0.02
  },
  "nfl": [
   {
@@ -599,31 +599,32 @@
    "paa": -4.88,
    "vor": -5.25,
    "war": -0.06204861178003574
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-10-12",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": "RB",
+   "started": true,
+   "pts": 0.0,
+   "proj": null,
+   "won": false,
+   "paa": -19.83,
+   "vor": -14.55,
+   "war": -0.1719632955046705
   }
  ],
  "similar": [
   {
-   "player": "12481",
-   "name": "Cam Skattebo",
-   "score": 919,
-   "gs": 15,
-   "pts": 227.3,
-   "ppg": 15.15,
-   "war": 0.53
-  },
-  {
-   "player": "12507",
-   "name": "Omarion Hampton",
-   "score": 902,
-   "gs": 16,
-   "pts": 209.3,
-   "ppg": 13.08,
-   "war": 0.36
-  },
-  {
    "player": "8205",
    "name": "Isiah Pacheco",
-   "score": 880,
+   "score": 920,
    "gs": 15,
    "pts": 189.5,
    "ppg": 12.63,
@@ -632,20 +633,38 @@
   {
    "player": "8143",
    "name": "Jerome Ford",
-   "score": 877,
+   "score": 919,
    "gs": 12,
    "pts": 149.7,
    "ppg": 12.47,
    "war": 0.32
   },
   {
-   "player": "9753",
-   "name": "Zach Charbonnet",
-   "score": 852,
-   "gs": 8,
-   "pts": 101.95,
-   "ppg": 12.74,
-   "war": 0.25
+   "player": "12507",
+   "name": "Omarion Hampton",
+   "score": 915,
+   "gs": 17,
+   "pts": 231.4,
+   "ppg": 13.61,
+   "war": 0.45
+  },
+  {
+   "player": "11586",
+   "name": "Blake Corum",
+   "score": 913,
+   "gs": 11,
+   "pts": 137.5,
+   "ppg": 12.5,
+   "war": -0.2
+  },
+  {
+   "player": "12534",
+   "name": "Kyle Monangai",
+   "score": 897,
+   "gs": 14,
+   "pts": 164.0,
+   "ppg": 11.71,
+   "war": 0.09
   }
  ],
  "status": {
@@ -660,44 +679,44 @@
    "stat": "Points",
    "value": 187.1,
    "digits": 2,
-   "rank": 166,
-   "of": 426
+   "rank": 167,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 194,
-   "of": 426
+   "rank": 187,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.19,
+   "value": 0.02,
    "digits": 2,
-   "rank": 160,
-   "of": 426
+   "rank": 200,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 15.8,
+   "value": 1.3,
    "digits": 1,
-   "rank": 161,
-   "of": 426
+   "rank": 204,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -10.8,
+   "value": -30.6,
    "digits": 1,
-   "rank": 221,
-   "of": 426
+   "rank": 325,
+   "of": 427
   },
   {
    "group": "Career",
@@ -705,17 +724,17 @@
    "stat": "Best Game",
    "value": 31.5,
    "digits": 2,
-   "rank": 91,
-   "of": 426
+   "rank": 93,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.39,
+   "value": 13.36,
    "digits": 2,
-   "rank": 76,
-   "of": 258
+   "rank": 100,
+   "of": 259
   },
   {
    "group": "Career",
@@ -723,8 +742,8 @@
    "stat": "Bench Points",
    "value": 66.3,
    "digits": 2,
-   "rank": 248,
-   "of": 515
+   "rank": 252,
+   "of": 517
   },
   {
    "group": "Career",
@@ -739,18 +758,18 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 46,
+   "rank": 43,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.19,
+   "value": 0.02,
    "digits": 2,
-   "rank": 45,
+   "rank": 52,
    "of": 100
   },
   {
@@ -767,9 +786,9 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 17,
+   "rank": 16,
    "of": 74,
    "franchise": 10
   },
@@ -777,9 +796,9 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "WAR",
-   "value": 0.19,
+   "value": 0.02,
    "digits": 2,
-   "rank": 21,
+   "rank": 30,
    "of": 74,
    "franchise": 10
   },
@@ -819,8 +838,8 @@
    "stat": "Points",
    "value": 171.6,
    "digits": 2,
-   "rank": 34,
-   "of": 248,
+   "rank": 36,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -829,8 +848,8 @@
    "stat": "Points",
    "value": 171.6,
    "digits": 2,
-   "rank": 14,
-   "of": 60,
+   "rank": 15,
+   "of": 61,
    "season": "2026"
   },
   {
@@ -839,8 +858,8 @@
    "stat": "Points, 2026",
    "value": 171.6,
    "digits": 2,
-   "rank": 192,
-   "of": 1025,
+   "rank": 194,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -849,17 +868,17 @@
    "stat": "Points, 2025",
    "value": 15.5,
    "digits": 2,
-   "rank": 809,
-   "of": 1025,
+   "rank": 816,
+   "of": 1030,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 5.15,
-  "rank": 191,
-  "of": 426,
-  "war": 1.9,
-  "starts": 3.25,
+  "score": 3.7,
+  "rank": 213,
+  "of": 427,
+  "war": 0.2,
+  "starts": 3.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1002,6 +1021,11 @@
     "2026",
     11,
     5.15
+   ],
+   [
+    "2026",
+    12,
+    3.7
    ]
   ],
   "benchmark": 100
@@ -1048,7 +1072,7 @@
     "season": "2026",
     "nfl": "JAX",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 2.61,
     "injuries": [
      "Ankle"
     ],
@@ -1058,14 +1082,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 12,
       "kind": "Out",
       "injury": "Ankle",
-      "franchise": null,
-      "team": null
+      "franchise": 10,
+      "team": "Maddison Beer’s Boys"
      }
     ]
    }
@@ -1108,9 +1132,14 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 10,
+      "team": "Maddison Beer’s Boys"
+     }
+    ],
+    "rostered": 1,
+    "lost": 2.61
    }
   ],
   "now": {

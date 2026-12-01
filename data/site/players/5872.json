@@ -72,29 +72,29 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "SF",
-   "g": 11,
-   "gs": 2,
-   "pts": 23.5,
+   "g": 12,
+   "gs": 3,
+   "pts": 40.9,
    "bench_pts": 71.9,
-   "ppg": 11.75,
-   "best": 15.6,
-   "wins": 0,
-   "paa": -3.28,
-   "vor": 3.02,
-   "war": 0.04
+   "ppg": 13.63,
+   "best": 17.4,
+   "wins": 1,
+   "paa": 0.85,
+   "vor": -1.4,
+   "war": -0.02
   }
  ],
  "totals": {
-  "g": 62,
-  "gs": 37,
-  "pts": 511.15,
+  "g": 63,
+  "gs": 38,
+  "pts": 528.55,
   "bench_pts": 156.9,
-  "ppg": 13.81,
+  "ppg": 13.91,
   "best": 35.8,
-  "wins": 13,
-  "paa": 20.26,
-  "vor": 85.92,
-  "war": 1.02
+  "wins": 14,
+  "paa": 24.39,
+  "vor": 81.5,
+  "war": 0.96
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "SF",
    "g": 8,
    "pts": 112.8,
-   "rank": 30
+   "rank": 31
   }
  ],
  "history": [
@@ -1107,8 +1107,8 @@
    "proj": 11.44,
    "won": false,
    "paa": 1.98,
-   "vor": 5.36,
-   "war": 0.06334867793161744
+   "vor": 1.5,
+   "war": 0.017728174794295927
   },
   {
    "season": "2026",
@@ -1238,55 +1238,74 @@
    "proj": 9.13,
    "won": false,
    "paa": -5.26,
-   "vor": -2.34,
-   "war": -0.02765595267910164
+   "vor": -6.2,
+   "war": -0.07327645581642316
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": "WR",
+   "started": true,
+   "pts": 17.4,
+   "proj": 8.36,
+   "won": true,
+   "paa": 4.13,
+   "vor": 3.3,
+   "war": 0.03900198454745103
   }
  ],
  "similar": [
   {
    "player": "9997",
    "name": "Zay Flowers",
-   "score": 948,
-   "gs": 39,
-   "pts": 521.6,
-   "ppg": 13.37,
-   "war": 1.08
-  },
-  {
-   "player": "8146",
-   "name": "Garrett Wilson",
-   "score": 912,
+   "score": 941,
    "gs": 40,
-   "pts": 562.0,
-   "ppg": 14.05,
-   "war": 1.26
+   "pts": 543.8,
+   "ppg": 13.59,
+   "war": 0.76
   },
   {
    "player": "2449",
    "name": "Stefon Diggs",
-   "score": 900,
-   "gs": 35,
-   "pts": 519.32,
-   "ppg": 14.84,
-   "war": 1.34
+   "score": 923,
+   "gs": 36,
+   "pts": 532.92,
+   "ppg": 14.8,
+   "war": 1.06
+  },
+  {
+   "player": "8146",
+   "name": "Garrett Wilson",
+   "score": 922,
+   "gs": 41,
+   "pts": 573.4,
+   "ppg": 13.99,
+   "war": 0.78
   },
   {
    "player": "6819",
    "name": "Michael Pittman Jr.",
-   "score": 885,
+   "score": 865,
    "gs": 33,
    "pts": 445.1,
    "ppg": 13.49,
    "war": 0.72
   },
   {
-   "player": "7525",
-   "name": "DeVonta Smith",
-   "score": 832,
+   "player": "4983",
+   "name": "DJ Moore",
+   "score": 862,
    "gs": 44,
-   "pts": 607.9,
-   "ppg": 13.82,
-   "war": 1.25
+   "pts": 611.98,
+   "ppg": 13.91,
+   "war": 0.96
   }
  ],
  "status": {
@@ -1299,46 +1318,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 511.15,
+   "value": 528.55,
    "digits": 2,
    "rank": 64,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 37,
+   "value": 38,
    "digits": 0,
-   "rank": 63,
-   "of": 426
+   "rank": 62,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.02,
+   "value": 0.96,
    "digits": 2,
-   "rank": 76,
-   "of": 426
+   "rank": 75,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 85.9,
+   "value": 81.5,
    "digits": 1,
-   "rank": 76,
-   "of": 426
+   "rank": 75,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 20.3,
+   "value": 24.4,
    "digits": 1,
-   "rank": 74,
-   "of": 426
+   "rank": 69,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1346,17 +1365,17 @@
    "stat": "Best Game",
    "value": 35.8,
    "digits": 2,
-   "rank": 58,
-   "of": 426
+   "rank": 61,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.81,
+   "value": 13.91,
    "digits": 2,
-   "rank": 89,
-   "of": 258
+   "rank": 88,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1364,71 +1383,71 @@
    "stat": "Bench Points",
    "value": 156.9,
    "digits": 2,
-   "rank": 92,
-   "of": 515
+   "rank": 97,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 511.15,
+   "value": 528.55,
    "digits": 2,
    "rank": 22,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 37,
+   "value": 38,
    "digits": 0,
    "rank": 18,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 1.02,
+   "value": 0.96,
    "digits": 2,
-   "rank": 23,
-   "of": 129
+   "rank": 20,
+   "of": 130
   },
   {
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Points",
-   "value": 511.15,
+   "value": 528.55,
    "digits": 2,
-   "rank": 3,
-   "of": 83,
+   "rank": 2,
+   "of": 84,
    "franchise": 4
   },
   {
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Games Started",
-   "value": 37,
+   "value": 38,
    "digits": 0,
    "rank": 3,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": 1.02,
+   "value": 0.96,
    "digits": 2,
-   "rank": 4,
-   "of": 83,
+   "rank": 5,
+   "of": 84,
    "franchise": 4
   },
   {
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Points, WRs",
-   "value": 511.15,
+   "value": 528.55,
    "digits": 2,
    "rank": 1,
    "of": 20,
@@ -1498,20 +1517,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 23.5,
+   "value": 40.9,
    "digits": 2,
-   "rank": 170,
-   "of": 248,
+   "rank": 143,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 23.5,
+   "value": 40.9,
    "digits": 2,
-   "rank": 42,
-   "of": 66,
+   "rank": 37,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1520,8 +1539,8 @@
    "stat": "Points, 2023",
    "value": 222.6,
    "digits": 2,
-   "rank": 94,
-   "of": 1025,
+   "rank": 100,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1530,8 +1549,8 @@
    "stat": "Points, 2025",
    "value": 160.05,
    "digits": 2,
-   "rank": 218,
-   "of": 1025,
+   "rank": 223,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1540,27 +1559,27 @@
    "stat": "Points, 2024",
    "value": 105.0,
    "digits": 2,
-   "rank": 351,
-   "of": 1025,
+   "rank": 357,
+   "of": 1030,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 23.5,
+   "value": 40.9,
    "digits": 2,
-   "rank": 735,
-   "of": 1025,
+   "rank": 636,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 19.45,
-  "rank": 77,
-  "of": 426,
-  "war": 10.2,
-  "starts": 9.25,
+  "score": 19.1,
+  "rank": 76,
+  "of": 427,
+  "war": 9.6,
+  "starts": 9.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1832,47 +1851,52 @@
    [
     "2026",
     3,
-    19.4
+    19.0
    ],
    [
     "2026",
     4,
-    19.4
+    19.0
    ],
    [
     "2026",
     5,
-    19.4
+    19.0
    ],
    [
     "2026",
     6,
-    19.4
+    19.0
    ],
    [
     "2026",
     7,
-    19.4
+    19.0
    ],
    [
     "2026",
     8,
-    19.4
+    19.0
    ],
    [
     "2026",
     9,
-    19.4
+    19.0
    ],
    [
     "2026",
     10,
-    19.4
+    19.0
    ],
    [
     "2026",
     11,
-    19.45
+    18.45
+   ],
+   [
+    "2026",
+    12,
+    19.1
    ]
   ],
   "benchmark": 100
@@ -1968,7 +1992,7 @@
     "season": "2026",
     "nfl": "SF",
     "missed": 3,
-    "lost": 11.58,
+    "lost": 0.0,
     "injuries": [
      "Hamstring"
     ],
@@ -2096,7 +2120,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 11.58
+    "lost": 0.0
    }
   ],
   "now": {

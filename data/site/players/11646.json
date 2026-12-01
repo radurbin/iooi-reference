@@ -65,29 +65,29 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "CAR",
-   "g": 11,
-   "gs": 8,
-   "pts": 62.9,
+   "g": 12,
+   "gs": 9,
+   "pts": 91.1,
    "bench_pts": 33.8,
-   "ppg": 7.86,
-   "best": 15.7,
+   "ppg": 10.12,
+   "best": 28.2,
    "wins": 3,
-   "paa": -45.15,
-   "vor": -19.02,
-   "war": -0.22
+   "paa": -30.22,
+   "vor": -35.8,
+   "war": -0.42
   }
  ],
  "totals": {
-  "g": 36,
-  "gs": 11,
-  "pts": 83.9,
+  "g": 37,
+  "gs": 12,
+  "pts": 112.1,
   "bench_pts": 103.9,
-  "ppg": 7.63,
-  "best": 15.7,
+  "ppg": 9.34,
+  "best": 28.2,
   "wins": 3,
-  "paa": -62.73,
-  "vor": -30.92,
-  "war": -0.37
+  "paa": -47.8,
+  "vor": -47.7,
+  "war": -0.56
  },
  "nfl": [
   {
@@ -107,9 +107,9 @@
   {
    "season": "2026",
    "team": "CAR",
-   "g": 9,
-   "pts": 96.7,
-   "rank": 46
+   "g": 10,
+   "pts": 124.9,
+   "rank": 23
   }
  ],
  "history": [
@@ -601,8 +601,8 @@
    "proj": 12.9,
    "won": true,
    "paa": -0.68,
-   "vor": 4.36,
-   "war": 0.05152989473542016
+   "vor": 0.5,
+   "war": 0.005909391598098642
   },
   {
    "season": "2026",
@@ -620,8 +620,8 @@
    "proj": 14.7,
    "won": false,
    "paa": -9.82,
-   "vor": -6.44,
-   "war": -0.07611296378351051
+   "vor": -10.3,
+   "war": -0.12173346692083203
   },
   {
    "season": "2026",
@@ -671,8 +671,8 @@
    "proj": 12.88,
    "won": true,
    "paa": 3.3,
-   "vor": 5.46,
-   "war": 0.06453055625123717
+   "vor": 1.6,
+   "war": 0.018910053113915654
   },
   {
    "season": "2026",
@@ -690,8 +690,8 @@
    "proj": 15.66,
    "won": false,
    "paa": -11.69,
-   "vor": -8.34,
-   "war": -0.09856865185628534
+   "vor": -12.2,
+   "war": -0.14418915499360685
   },
   {
    "season": "2026",
@@ -709,8 +709,8 @@
    "proj": 15.94,
    "won": false,
    "paa": -2.04,
-   "vor": 0.86,
-   "war": 0.010164153548729663
+   "vor": -3.0,
+   "war": -0.035456349588591854
   },
   {
    "season": "2026",
@@ -728,8 +728,8 @@
    "proj": 13.77,
    "won": true,
    "paa": -6.94,
-   "vor": -3.54,
-   "war": -0.04183849251453838
+   "vor": -7.4,
+   "war": -0.0874589956518599
   },
   {
    "season": "2026",
@@ -747,8 +747,8 @@
    "proj": 13.2,
    "won": false,
    "paa": -12.82,
-   "vor": -9.84,
-   "war": -0.11629682665058126
+   "vor": -13.7,
+   "war": -0.16191732978790277
   },
   {
    "season": "2026",
@@ -766,55 +766,74 @@
    "proj": 12.93,
    "won": false,
    "paa": -4.46,
-   "vor": -1.54,
-   "war": -0.01820092612214382
+   "vor": -5.4,
+   "war": -0.06382142925946534
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-2-9",
+   "kind": "regular",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 28.2,
+   "proj": 11.04,
+   "won": false,
+   "paa": 14.93,
+   "vor": 14.1,
+   "war": 0.1666448430663817
   }
  ],
  "similar": [
   {
-   "player": "7090",
-   "name": "Darnell Mooney",
-   "score": 933,
-   "gs": 14,
-   "pts": 107.8,
-   "ppg": 7.7,
-   "war": -0.52
-  },
-  {
-   "player": "11637",
-   "name": "Keon Coleman",
-   "score": 927,
-   "gs": 8,
-   "pts": 65.4,
-   "ppg": 8.18,
-   "war": -0.28
-  },
-  {
-   "player": "9754",
-   "name": "Quentin Johnston",
-   "score": 918,
-   "gs": 14,
-   "pts": 116.2,
-   "ppg": 8.3,
-   "war": -0.42
-  },
-  {
-   "player": "8119",
-   "name": "Jahan Dotson",
-   "score": 906,
-   "gs": 11,
-   "pts": 73.5,
-   "ppg": 6.68,
-   "war": -0.74
-  },
-  {
    "player": "2374",
    "name": "Tyler Lockett",
-   "score": 872,
+   "score": 929,
    "gs": 15,
    "pts": 132.1,
    "ppg": 8.81,
    "war": -0.57
+  },
+  {
+   "player": "9754",
+   "name": "Quentin Johnston",
+   "score": 915,
+   "gs": 14,
+   "pts": 116.2,
+   "ppg": 8.3,
+   "war": -0.56
+  },
+  {
+   "player": "12514",
+   "name": "Emeka Egbuka",
+   "score": 895,
+   "gs": 8,
+   "pts": 74.3,
+   "ppg": 9.29,
+   "war": -0.21
+  },
+  {
+   "player": "10213",
+   "name": "Tre Tucker",
+   "score": 880,
+   "gs": 17,
+   "pts": 168.8,
+   "ppg": 9.93,
+   "war": -0.4
+  },
+  {
+   "player": "6943",
+   "name": "Gabe Davis",
+   "score": 879,
+   "gs": 12,
+   "pts": 129.1,
+   "ppg": 10.76,
+   "war": -0.23
   }
  ],
  "status": {
@@ -827,64 +846,64 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 83.9,
+   "value": 112.1,
    "digits": 2,
-   "rank": 234,
-   "of": 426
+   "rank": 221,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 11,
+   "value": 12,
    "digits": 0,
-   "rank": 215,
-   "of": 426
+   "rank": 206,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.37,
+   "value": -0.56,
    "digits": 2,
-   "rank": 392,
-   "of": 426
+   "rank": 403,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -30.9,
+   "value": -47.7,
    "digits": 1,
-   "rank": 392,
-   "of": 426
+   "rank": 404,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -62.7,
+   "value": -47.8,
    "digits": 1,
-   "rank": 390,
-   "of": 426
+   "rank": 364,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Best Game",
-   "value": 15.7,
+   "value": 28.2,
    "digits": 2,
-   "rank": 280,
-   "of": 426
+   "rank": 126,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 7.63,
+   "value": 9.34,
    "digits": 2,
-   "rank": 216,
-   "of": 258
+   "rank": 178,
+   "of": 259
   },
   {
    "group": "Career",
@@ -892,75 +911,35 @@
    "stat": "Bench Points",
    "value": 103.9,
    "digits": 2,
-   "rank": 170,
-   "of": 515
+   "rank": 171,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 83.9,
+   "value": 112.1,
    "digits": 2,
-   "rank": 66,
-   "of": 129
+   "rank": 64,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 11,
+   "value": 12,
    "digits": 0,
-   "rank": 62,
-   "of": 129
+   "rank": 59,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.37,
+   "value": -0.56,
    "digits": 2,
-   "rank": 118,
-   "of": 129
-  },
-  {
-   "group": "Franchise",
-   "scope": "Clandestine Ball Busters",
-   "stat": "Points",
-   "value": 76.8,
-   "digits": 2,
-   "rank": 23,
-   "of": 68,
-   "franchise": 9
-  },
-  {
-   "group": "Franchise",
-   "scope": "Clandestine Ball Busters",
-   "stat": "Games Started",
-   "value": 10,
-   "digits": 0,
-   "rank": 20,
-   "of": 68,
-   "franchise": 9
-  },
-  {
-   "group": "Franchise",
-   "scope": "Clandestine Ball Busters",
-   "stat": "WAR",
-   "value": -0.31,
-   "digits": 2,
-   "rank": 63,
-   "of": 68,
-   "franchise": 9
-  },
-  {
-   "group": "Franchise",
-   "scope": "Clandestine Ball Busters",
-   "stat": "Points, WRs",
-   "value": 76.8,
-   "digits": 2,
-   "rank": 8,
-   "of": 16,
-   "franchise": 9
+   "rank": 120,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -968,8 +947,8 @@
    "stat": "Points",
    "value": 7.1,
    "digits": 2,
-   "rank": 63,
-   "of": 78,
+   "rank": 64,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -978,8 +957,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 57,
-   "of": 78,
+   "rank": 58,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -989,7 +968,7 @@
    "value": -0.05,
    "digits": 2,
    "rank": 55,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1001,6 +980,46 @@
    "rank": 14,
    "of": 18,
    "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Clandestine Ball Busters",
+   "stat": "Points",
+   "value": 105.0,
+   "digits": 2,
+   "rank": 19,
+   "of": 68,
+   "franchise": 9
+  },
+  {
+   "group": "Franchise",
+   "scope": "Clandestine Ball Busters",
+   "stat": "Games Started",
+   "value": 11,
+   "digits": 0,
+   "rank": 18,
+   "of": 68,
+   "franchise": 9
+  },
+  {
+   "group": "Franchise",
+   "scope": "Clandestine Ball Busters",
+   "stat": "WAR",
+   "value": -0.51,
+   "digits": 2,
+   "rank": 65,
+   "of": 68,
+   "franchise": 9
+  },
+  {
+   "group": "Franchise",
+   "scope": "Clandestine Ball Busters",
+   "stat": "Points, WRs",
+   "value": 105.0,
+   "digits": 2,
+   "rank": 5,
+   "of": 16,
+   "franchise": 9
   },
   {
    "group": "Season",
@@ -1046,30 +1065,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 62.9,
+   "value": 91.1,
    "digits": 2,
-   "rank": 106,
-   "of": 248,
+   "rank": 77,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 62.9,
+   "value": 91.1,
    "digits": 2,
-   "rank": 29,
-   "of": 66,
+   "rank": 25,
+   "of": 67,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 62.9,
+   "value": 91.1,
    "digits": 2,
-   "rank": 512,
-   "of": 1025,
+   "rank": 394,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1078,8 +1097,8 @@
    "stat": "Points, 2025",
    "value": 13.9,
    "digits": 2,
-   "rank": 822,
-   "of": 1025,
+   "rank": 829,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1088,17 +1107,17 @@
    "stat": "Points, 2024",
    "value": 7.1,
    "digits": 2,
-   "rank": 914,
-   "of": 1025,
+   "rank": 920,
+   "of": 1030,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 2.75,
-  "rank": 236,
-  "of": 426,
+  "score": 3.0,
+  "rank": 229,
+  "of": 427,
   "war": 0.0,
-  "starts": 2.75,
+  "starts": 3.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1286,6 +1305,11 @@
     "2026",
     11,
     2.75
+   ],
+   [
+    "2026",
+    12,
+    3.0
    ]
   ],
   "benchmark": 100
@@ -1406,7 +1430,7 @@
     "season": "2026",
     "nfl": "CAR",
     "missed": 1,
-    "lost": 0.5,
+    "lost": 0.0,
     "injuries": [
      "Quadricep"
     ],
@@ -1502,7 +1526,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 0.5
+    "lost": 0.0
    }
   ],
   "now": null

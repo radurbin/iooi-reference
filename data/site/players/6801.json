@@ -72,7 +72,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "CIN",
-   "g": 11,
+   "g": 12,
    "gs": 10,
    "pts": 183.7,
    "bench_pts": 0.0,
@@ -80,12 +80,12 @@
    "best": 37.5,
    "wins": 5,
    "paa": 44.92,
-   "vor": 81.3,
-   "war": 0.96
+   "vor": 42.7,
+   "war": 0.5
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 36,
   "pts": 595.5,
   "bench_pts": 108.8,
@@ -93,8 +93,8 @@
   "best": 40.1,
   "wins": 24,
   "paa": 105.71,
-  "vor": 194.25,
-  "war": 2.3
+  "vor": 155.65,
+  "war": 1.84
  },
  "nfl": [
   {
@@ -1074,8 +1074,8 @@
    "proj": 16.13,
    "won": true,
    "paa": -4.79,
-   "vor": -1.34,
-   "war": -0.01583716948290436
+   "vor": -5.2,
+   "war": -0.061457672620225876
   },
   {
    "season": "2026",
@@ -1093,8 +1093,8 @@
    "proj": 13.84,
    "won": false,
    "paa": -0.78,
-   "vor": 4.26,
-   "war": 0.050348016415800424
+   "vor": 0.4,
+   "war": 0.004727513278478914
   },
   {
    "season": "2026",
@@ -1112,8 +1112,8 @@
    "proj": 13.54,
    "won": true,
    "paa": 7.38,
-   "vor": 10.76,
-   "war": 0.12717010719108277
+   "vor": 6.9,
+   "war": 0.08154960405376126
   },
   {
    "season": "2026",
@@ -1131,8 +1131,8 @@
    "proj": 16.55,
    "won": false,
    "paa": 12.05,
-   "vor": 16.46,
-   "war": 0.1945371714094073
+   "vor": 12.6,
+   "war": 0.14891666827208577
   },
   {
    "season": "2026",
@@ -1150,8 +1150,8 @@
    "proj": 14.8,
    "won": true,
    "paa": -10.59,
-   "vor": -6.04,
-   "war": -0.07138545050503159
+   "vor": -9.9,
+   "war": -0.11700595364235311
   },
   {
    "season": "2026",
@@ -1185,8 +1185,8 @@
    "proj": 15.04,
    "won": true,
    "paa": 13.21,
-   "vor": 16.56,
-   "war": 0.195719049729027
+   "vor": 12.7,
+   "war": 0.1500985465917055
   },
   {
    "season": "2026",
@@ -1204,8 +1204,8 @@
    "proj": 15.97,
    "won": true,
    "paa": 24.36,
-   "vor": 27.26,
-   "war": 0.32218002992833794
+   "vor": 23.4,
+   "war": 0.2765595267910164
   },
   {
    "season": "2026",
@@ -1223,8 +1223,8 @@
    "proj": 16.37,
    "won": false,
    "paa": 6.56,
-   "vor": 9.96,
-   "war": 0.11771508063412495
+   "vor": 6.1,
+   "war": 0.07209457749680342
   },
   {
    "season": "2026",
@@ -1242,8 +1242,8 @@
    "proj": 17.2,
    "won": false,
    "paa": -1.62,
-   "vor": 1.36,
-   "war": 0.016073545146828308
+   "vor": -2.5,
+   "war": -0.029546957990493207
   },
   {
    "season": "2026",
@@ -1261,42 +1261,58 @@
    "proj": 19.02,
    "won": false,
    "paa": -0.86,
-   "vor": 2.06,
-   "war": 0.024346693384166406
+   "vor": -1.8,
+   "war": -0.021273809753155112
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-4-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
-   "player": "5859",
-   "name": "A.J. Brown",
-   "score": 904,
-   "gs": 40,
-   "pts": 653.7,
-   "ppg": 16.34,
-   "war": 2.26
-  },
-  {
-   "player": "2216",
-   "name": "Mike Evans",
-   "score": 880,
-   "gs": 41,
-   "pts": 663.6,
-   "ppg": 16.19,
-   "war": 2.23
-  },
-  {
    "player": "1479",
    "name": "Keenan Allen",
-   "score": 862,
+   "score": 911,
    "gs": 35,
    "pts": 547.16,
    "ppg": 15.63,
    "war": 1.67
   },
   {
+   "player": "5859",
+   "name": "A.J. Brown",
+   "score": 888,
+   "gs": 40,
+   "pts": 653.7,
+   "ppg": 16.34,
+   "war": 2.17
+  },
+  {
+   "player": "2216",
+   "name": "Mike Evans",
+   "score": 860,
+   "gs": 42,
+   "pts": 669.5,
+   "ppg": 15.94,
+   "war": 1.86
+  },
+  {
    "player": "3321",
    "name": "Tyreek Hill",
-   "score": 853,
+   "score": 840,
    "gs": 31,
    "pts": 557.9,
    "ppg": 18.0,
@@ -1305,11 +1321,11 @@
   {
    "player": "8137",
    "name": "George Pickens",
-   "score": 834,
-   "gs": 43,
-   "pts": 673.1,
-   "ppg": 15.65,
-   "war": 2.29
+   "score": 813,
+   "gs": 44,
+   "pts": 684.8,
+   "ppg": 15.56,
+   "war": 1.81
   }
  ],
  "status": {
@@ -1324,8 +1340,8 @@
    "stat": "Points",
    "value": 595.5,
    "digits": 2,
-   "rank": 49,
-   "of": 426
+   "rank": 50,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1333,26 +1349,26 @@
    "stat": "Games Started",
    "value": 36,
    "digits": 0,
-   "rank": 67,
-   "of": 426
+   "rank": 68,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.3,
+   "value": 1.84,
    "digits": 2,
-   "rank": 35,
-   "of": 426
+   "rank": 48,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 194.2,
+   "value": 155.7,
    "digits": 1,
-   "rank": 35,
-   "of": 426
+   "rank": 48,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1360,8 +1376,8 @@
    "stat": "PAA",
    "value": 105.7,
    "digits": 1,
-   "rank": 29,
-   "of": 426
+   "rank": 30,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1369,8 +1385,8 @@
    "stat": "Best Game",
    "value": 40.1,
    "digits": 2,
-   "rank": 29,
-   "of": 426
+   "rank": 32,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1378,8 +1394,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 16.54,
    "digits": 2,
-   "rank": 40,
-   "of": 258
+   "rank": 38,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1387,8 +1403,8 @@
    "stat": "Bench Points",
    "value": 108.8,
    "digits": 2,
-   "rank": 162,
-   "of": 515
+   "rank": 164,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1397,7 +1413,7 @@
    "value": 595.5,
    "digits": 2,
    "rank": 16,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1406,16 +1422,16 @@
    "value": 36,
    "digits": 0,
    "rank": 20,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 2.3,
+   "value": 1.84,
    "digits": 2,
-   "rank": 8,
-   "of": 129
+   "rank": 12,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1424,7 +1440,7 @@
    "value": 595.5,
    "digits": 2,
    "rank": 5,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1434,17 +1450,17 @@
    "value": 36,
    "digits": 0,
    "rank": 3,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 2.29,
+   "value": 1.83,
    "digits": 2,
-   "rank": 6,
-   "of": 69,
+   "rank": 7,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1454,7 +1470,7 @@
    "value": 595.5,
    "digits": 2,
    "rank": 1,
-   "of": 15,
+   "of": 16,
    "franchise": 8
   },
   {
@@ -1523,8 +1539,8 @@
    "stat": "Points",
    "value": 183.7,
    "digits": 2,
-   "rank": 27,
-   "of": 248,
+   "rank": 32,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -1533,8 +1549,8 @@
    "stat": "Points",
    "value": 183.7,
    "digits": 2,
-   "rank": 6,
-   "of": 66,
+   "rank": 8,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1543,8 +1559,8 @@
    "stat": "Points, 2024",
    "value": 193.0,
    "digits": 2,
-   "rank": 150,
-   "of": 1025,
+   "rank": 158,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1553,8 +1569,8 @@
    "stat": "Points, 2026",
    "value": 183.7,
    "digits": 2,
-   "rank": 173,
-   "of": 1025,
+   "rank": 178,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1563,8 +1579,8 @@
    "stat": "Points, 2025",
    "value": 131.3,
    "digits": 2,
-   "rank": 282,
-   "of": 1025,
+   "rank": 287,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1573,16 +1589,16 @@
    "stat": "Points, 2023",
    "value": 87.5,
    "digits": 2,
-   "rank": 400,
-   "of": 1025,
+   "rank": 412,
+   "of": 1030,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 32.0,
-  "rank": 46,
-  "of": 426,
-  "war": 23.0,
+  "score": 27.4,
+  "rank": 56,
+  "of": 427,
+  "war": 18.4,
   "starts": 9.0,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1845,57 +1861,62 @@
    [
     "2026",
     1,
-    19.95
+    19.45
    ],
    [
     "2026",
     2,
-    20.7
+    19.8
    ],
    [
     "2026",
     3,
-    22.25
+    20.85
    ],
    [
     "2026",
     4,
-    24.4
+    22.6
    ],
    [
     "2026",
     5,
-    23.95
+    21.65
    ],
    [
     "2026",
     6,
-    23.95
+    21.65
    ],
    [
     "2026",
     7,
-    26.2
+    23.4
    ],
    [
     "2026",
     8,
-    29.65
+    26.45
    ],
    [
     "2026",
     9,
-    31.1
+    27.4
    ],
    [
     "2026",
     10,
-    31.45
+    27.35
    ],
    [
     "2026",
     11,
-    32.0
+    27.4
+   ],
+   [
+    "2026",
+    12,
+    27.4
    ]
   ],
   "benchmark": 100
@@ -2051,7 +2072,7 @@
     "season": "2026",
     "nfl": "CIN",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 4.27,
     "injuries": [
      "Hamstring"
     ],
@@ -2061,14 +2082,14 @@
     "kinds": [
      "Questionable"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 12,
       "kind": "Questionable",
       "injury": "Hamstring",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -2225,9 +2246,14 @@
     "kinds": [
      "Questionable"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 8,
+      "team": "BBL KIZZY"
+     }
+    ],
+    "rostered": 1,
+    "lost": 4.27
    }
   ],
   "now": {

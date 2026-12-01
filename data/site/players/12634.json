@@ -17,7 +17,7 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "SF",
-   "g": 2,
+   "g": 3,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 9.8,
@@ -30,7 +30,7 @@
   }
  ],
  "totals": {
-  "g": 2,
+  "g": 3,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 9.8,
@@ -101,6 +101,22 @@
    "pts": 2.9,
    "proj": 1.16,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-10-12",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -115,8 +131,8 @@
    "stat": "Bench Points",
    "value": 9.8,
    "digits": 2,
-   "rank": 442,
-   "of": 515
+   "rank": 445,
+   "of": 517
   }
  ],
  "similar": [],
@@ -215,14 +231,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 12,
       "kind": "Out",
       "injury": "Groin",
-      "franchise": null,
-      "team": null
+      "franchise": 10,
+      "team": "Maddison Beer’s Boys"
      }
     ]
    }
@@ -266,8 +282,13 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 10,
+      "team": "Maddison Beer’s Boys"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

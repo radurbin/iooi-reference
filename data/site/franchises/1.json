@@ -128,14 +128,14 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "w": 10,
-   "l": 1,
+   "l": 2,
    "t": 0,
-   "pf": 1708.4,
-   "pa": 1357.0,
-   "max_pf": 1954.29,
-   "all_play_w": 90,
-   "all_play_l": 31,
-   "expected_w": 8.18,
+   "pf": 1841.24,
+   "pa": 1499.16,
+   "max_pf": 2129.15,
+   "all_play_w": 94,
+   "all_play_l": 38,
+   "expected_w": 8.55,
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
@@ -144,20 +144,20 @@
    "transactions": 36,
    "trades": 4,
    "seed": 1,
-   "efficiency": 0.8742,
-   "luck": 1.82,
-   "ppg": 155.31,
-   "pct": 0.909,
+   "efficiency": 0.8648,
+   "luck": 1.45,
+   "ppg": 153.44,
+   "pct": 0.833,
    "result": null
   }
  ],
  "totals": {
   "w": 35,
-  "l": 18,
+  "l": 19,
   "t": 0,
-  "pct": 0.66,
-  "pf": 7544.34,
-  "pa": 6650.12,
+  "pct": 0.648,
+  "pf": 7677.18,
+  "pa": 6792.28,
   "transactions": 165,
   "trades": 31,
   "toilet_w": 0,
@@ -177,66 +177,79 @@
     "player": "4984",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 62,
-    "gs": 58,
-    "pts": 1355.02,
+    "g": 63,
+    "gs": 59,
+    "pts": 1359.26,
     "best": 51.88,
     "wins": 40,
-    "paa": 383.0,
-    "vor": 602.92,
-    "war": 7.13
+    "paa": 373.1,
+    "vor": 593.39,
+    "war": 7.01
    },
    {
     "player": "8130",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 55,
-    "gs": 45,
-    "pts": 763.4,
+    "g": 56,
+    "gs": 46,
+    "pts": 783.6,
     "best": 37.4,
     "wins": 33,
-    "paa": 278.66,
-    "vor": 339.45,
-    "war": 4.01
+    "paa": 290.95,
+    "vor": 350.78,
+    "war": 4.15
    },
    {
     "player": "4866",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 51,
-    "gs": 44,
-    "pts": 730.9,
+    "g": 52,
+    "gs": 45,
+    "pts": 732.1,
     "best": 46.2,
     "wins": 32,
-    "paa": 95.35,
-    "vor": 291.67,
-    "war": 3.45
+    "paa": 76.72,
+    "vor": 278.32,
+    "war": 3.29
    },
    {
     "player": "2133",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 56,
+    "g": 57,
     "gs": 40,
     "pts": 604.6,
     "best": 42.8,
     "wins": 30,
     "paa": 67.94,
-    "vor": 151.7,
-    "war": 1.79
+    "vor": 132.4,
+    "war": 1.56
    },
    {
     "player": "8138",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 28,
-    "gs": 24,
-    "pts": 461.2,
+    "g": 29,
+    "gs": 25,
+    "pts": 483.9,
     "best": 33.6,
     "wins": 20,
-    "paa": 103.85,
-    "vor": 195.44,
-    "war": 2.31
+    "paa": 106.72,
+    "vor": 203.59,
+    "war": 2.41
+   },
+   {
+    "player": "8150",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 29,
+    "gs": 25,
+    "pts": 424.6,
+    "best": 39.8,
+    "wins": 19,
+    "paa": 46.2,
+    "vor": 144.29,
+    "war": 1.71
    },
    {
     "player": "1373",
@@ -250,19 +263,6 @@
     "paa": -90.22,
     "vor": 25.1,
     "war": 0.3
-   },
-   {
-    "player": "8150",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 28,
-    "gs": 24,
-    "pts": 406.9,
-    "best": 39.8,
-    "wins": 19,
-    "paa": 48.33,
-    "vor": 141.14,
-    "war": 1.67
    },
    {
     "player": "4137",
@@ -281,7 +281,7 @@
     "player": "9228",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 62,
+    "g": 63,
     "gs": 22,
     "pts": 309.18,
     "best": 31.64,
@@ -294,7 +294,7 @@
     "player": "5844",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 62,
+    "g": 63,
     "gs": 17,
     "pts": 226.9,
     "best": 30.4,
@@ -302,6 +302,19 @@
     "paa": 43.6,
     "vor": 52.12,
     "war": 0.62
+   },
+   {
+    "player": "8146",
+    "pos": "WR",
+    "years": "2025-2026",
+    "g": 29,
+    "gs": 16,
+    "pts": 224.6,
+    "best": 26.7,
+    "wins": 12,
+    "paa": 4.77,
+    "vor": 16.5,
+    "war": 0.2
    },
    {
     "player": "6803",
@@ -317,17 +330,17 @@
     "war": 0.22
    },
    {
-    "player": "8146",
+    "player": "6786",
     "pos": "WR",
-    "years": "2025-2026",
-    "g": 28,
-    "gs": 15,
-    "pts": 213.2,
-    "best": 26.7,
-    "wins": 12,
-    "paa": 6.64,
-    "vor": 57.8,
-    "war": 0.68
+    "years": "2026",
+    "g": 9,
+    "gs": 9,
+    "pts": 201.8,
+    "best": 41.4,
+    "wins": 7,
+    "paa": 79.94,
+    "vor": 74.9,
+    "war": 0.89
    },
    {
     "player": "10937",
@@ -356,23 +369,10 @@
     "war": 0.16
    },
    {
-    "player": "6786",
-    "pos": "WR",
-    "years": "2026",
-    "g": 8,
-    "gs": 8,
-    "pts": 181.4,
-    "best": 41.4,
-    "wins": 7,
-    "paa": 72.81,
-    "vor": 99.48,
-    "war": 1.18
-   },
-   {
     "player": "5947",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 62,
+    "g": 63,
     "gs": 13,
     "pts": 164.3,
     "best": 20.5,
@@ -398,7 +398,7 @@
     "player": "96",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 21,
+    "g": 22,
     "gs": 9,
     "pts": 121.34,
     "best": 22.1,
@@ -411,7 +411,7 @@
     "player": "5967",
     "pos": "RB",
     "years": "2023, 2026",
-    "g": 8,
+    "g": 9,
     "gs": 8,
     "pts": 113.0,
     "best": 24.8,
@@ -424,20 +424,20 @@
     "player": "11792",
     "pos": "K",
     "years": "2024-2026",
-    "g": 12,
-    "gs": 11,
-    "pts": 107.9,
+    "g": 13,
+    "gs": 12,
+    "pts": 111.9,
     "best": 20.1,
     "wins": 8,
-    "paa": 4.32,
-    "vor": 7.61,
-    "war": 0.09
+    "paa": -2.19,
+    "vor": 1.79,
+    "war": 0.02
    },
    {
     "player": "3321",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 35,
+    "g": 36,
     "gs": 7,
     "pts": 102.8,
     "best": 28.1,
@@ -450,14 +450,14 @@
     "player": "5846",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 36,
+    "g": 37,
     "gs": 9,
     "pts": 94.5,
     "best": 16.5,
     "wins": 4,
     "paa": -30.48,
-    "vor": -2.74,
-    "war": -0.03
+    "vor": -6.6,
+    "war": -0.08
    },
    {
     "player": "4034",
@@ -505,14 +505,14 @@
      "player": "4984",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 62,
-     "gs": 58,
-     "pts": 1355.02,
+     "g": 63,
+     "gs": 59,
+     "pts": 1359.26,
      "best": 51.88,
      "wins": 40,
-     "paa": 383.0,
-     "vor": 602.92,
-     "war": 7.13
+     "paa": 373.1,
+     "vor": 593.39,
+     "war": 7.01
     },
     {
      "player": "1373",
@@ -531,7 +531,7 @@
      "player": "9228",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 62,
+     "g": 63,
      "gs": 22,
      "pts": 309.18,
      "best": 31.64,
@@ -546,40 +546,40 @@
      "player": "4866",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 51,
-     "gs": 44,
-     "pts": 730.9,
+     "g": 52,
+     "gs": 45,
+     "pts": 732.1,
      "best": 46.2,
      "wins": 32,
-     "paa": 95.35,
-     "vor": 291.67,
-     "war": 3.45
+     "paa": 76.72,
+     "vor": 278.32,
+     "war": 3.29
     },
     {
      "player": "8138",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 28,
-     "gs": 24,
-     "pts": 461.2,
+     "g": 29,
+     "gs": 25,
+     "pts": 483.9,
      "best": 33.6,
      "wins": 20,
-     "paa": 103.85,
-     "vor": 195.44,
-     "war": 2.31
+     "paa": 106.72,
+     "vor": 203.59,
+     "war": 2.41
     },
     {
      "player": "8150",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 28,
-     "gs": 24,
-     "pts": 406.9,
+     "g": 29,
+     "gs": 25,
+     "pts": 424.6,
      "best": 39.8,
      "wins": 19,
-     "paa": 48.33,
-     "vor": 141.14,
-     "war": 1.67
+     "paa": 46.2,
+     "vor": 144.29,
+     "war": 1.71
     }
    ],
    "WR": [
@@ -587,14 +587,27 @@
      "player": "2133",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 56,
+     "g": 57,
      "gs": 40,
      "pts": 604.6,
      "best": 42.8,
      "wins": 30,
      "paa": 67.94,
-     "vor": 151.7,
-     "war": 1.79
+     "vor": 132.4,
+     "war": 1.56
+    },
+    {
+     "player": "8146",
+     "pos": "WR",
+     "years": "2025-2026",
+     "g": 29,
+     "gs": 16,
+     "pts": 224.6,
+     "best": 26.7,
+     "wins": 12,
+     "paa": 4.77,
+     "vor": 16.5,
+     "war": 0.2
     },
     {
      "player": "6803",
@@ -608,19 +621,6 @@
      "paa": -3.53,
      "vor": 18.3,
      "war": 0.22
-    },
-    {
-     "player": "8146",
-     "pos": "WR",
-     "years": "2025-2026",
-     "g": 28,
-     "gs": 15,
-     "pts": 213.2,
-     "best": 26.7,
-     "wins": 12,
-     "paa": 6.64,
-     "vor": 57.8,
-     "war": 0.68
     }
    ],
    "TE": [
@@ -628,20 +628,20 @@
      "player": "8130",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 55,
-     "gs": 45,
-     "pts": 763.4,
+     "g": 56,
+     "gs": 46,
+     "pts": 783.6,
      "best": 37.4,
      "wins": 33,
-     "paa": 278.66,
-     "vor": 339.45,
-     "war": 4.01
+     "paa": 290.95,
+     "vor": 350.78,
+     "war": 4.15
     },
     {
      "player": "5844",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 62,
+     "g": 63,
      "gs": 17,
      "pts": 226.9,
      "best": 30.4,
@@ -682,14 +682,14 @@
      "player": "11792",
      "pos": "K",
      "years": "2024-2026",
-     "g": 12,
-     "gs": 11,
-     "pts": 107.9,
+     "g": 13,
+     "gs": 12,
+     "pts": 111.9,
      "best": 20.1,
      "wins": 8,
-     "paa": 4.32,
-     "vor": 7.61,
-     "war": 0.09
+     "paa": -2.19,
+     "vor": 1.79,
+     "war": 0.02
     },
     {
      "player": "7042",
@@ -756,8 +756,8 @@
    "signings": 24,
    "adds": 32,
    "releases": 30,
-   "gs": 71,
-   "pts": 1020.06
+   "gs": 72,
+   "pts": 1040.26
   },
   {
    "season": "2024",
@@ -786,8 +786,8 @@
    "signings": 23,
    "adds": 27,
    "releases": 27,
-   "gs": 22,
-   "pts": 160.2
+   "gs": 25,
+   "pts": 195.2
   }
  ],
  "best_games": [
@@ -1276,7 +1276,7 @@
    "list": "Career Points",
    "scope": 1,
    "rank": 1,
-   "value": "1355.02",
+   "value": "1359.26",
    "href": "franchise.html?id=1#all-time-leaders",
    "player": "4984",
    "franchise": 1
@@ -1285,7 +1285,7 @@
    "list": "Career Starts",
    "scope": 1,
    "rank": 1,
-   "value": "58",
+   "value": "59",
    "href": "franchise.html?id=1#all-time-leaders",
    "player": "4984",
    "franchise": 1
@@ -1294,7 +1294,7 @@
    "list": "Career WAR",
    "scope": 1,
    "rank": 1,
-   "value": "7.12",
+   "value": "7.01",
    "href": "franchise.html?id=1#all-time-leaders",
    "player": "4984",
    "franchise": 1
@@ -1394,21 +1394,21 @@
    {
     "season": "2026",
     "team": "Mojo Dojo Casa Team 💍",
-    "games": 34,
+    "games": 38,
     "players": 13,
-    "lost": 35.99,
-    "rank": 4,
+    "lost": 18.74,
+    "rank": 6,
     "games_rank": 6,
     "of": 12,
     "worst": {
      "player": "2133",
      "name": "Davante Adams",
      "pos": "WR",
-     "missed": 4,
-     "lost": 28.04
+     "missed": 5,
+     "lost": 15.75
     },
     "w": 10,
-    "l": 1
+    "l": 2
    }
   ],
   "players": [
@@ -1416,7 +1416,7 @@
     "player": "11583",
     "name": "Jonathon Brooks",
     "pos": "RB",
-    "missed": 24,
+    "missed": 25,
     "lost": 0.0,
     "injuries": [
      "Knee",
@@ -1532,6 +1532,27 @@
     ]
    },
    {
+    "player": "2133",
+    "name": "Davante Adams",
+    "pos": "WR",
+    "missed": 10,
+    "lost": 42.39,
+    "injuries": [
+     "Hamstring",
+     "Knee"
+    ],
+    "kinds": [
+     "Doubtful",
+     "IR",
+     "Out"
+    ],
+    "seasons": [
+     "2024",
+     "2025",
+     "2026"
+    ]
+   },
+   {
     "player": "5844",
     "name": "T.J. Hockenson",
     "pos": "TE",
@@ -1556,32 +1577,11 @@
     ]
    },
    {
-    "player": "2133",
-    "name": "Davante Adams",
-    "pos": "WR",
-    "missed": 9,
-    "lost": 54.68,
-    "injuries": [
-     "Hamstring",
-     "Knee"
-    ],
-    "kinds": [
-     "Doubtful",
-     "IR",
-     "Out"
-    ],
-    "seasons": [
-     "2024",
-     "2025",
-     "2026"
-    ]
-   },
-   {
     "player": "8146",
     "name": "Garrett Wilson",
     "pos": "WR",
     "missed": 9,
-    "lost": 33.82,
+    "lost": 30.64,
     "injuries": [
      "Knee",
      "Concussion"
@@ -1630,6 +1630,24 @@
     ],
     "seasons": [
      "2023"
+    ]
+   },
+   {
+    "player": "12489",
+    "name": "RJ Harvey",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 0.0,
+    "injuries": [
+     "Knee",
+     "Hamstring"
+    ],
+    "kinds": [
+     "IR",
+     "Questionable"
+    ],
+    "seasons": [
+     "2026"
     ]
    },
    {
@@ -1686,31 +1704,15 @@
     "seasons": [
      "2024"
     ]
-   },
-   {
-    "player": "9757",
-    "name": "Kendre Miller",
-    "pos": "RB",
-    "missed": 4,
-    "lost": 0.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "seasons": [
-     "2024"
-    ]
    }
   ],
   "total": {
    "franchise": 1,
    "name": "Mojo Dojo Casa Team 💍",
-   "games": 209,
-   "lost": 266.02,
+   "games": 213,
+   "lost": 248.77,
    "seasons": 4,
-   "per_season": 66.51,
+   "per_season": 62.19,
    "worst": "2025"
   }
  }

@@ -72,29 +72,29 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "PHI",
-   "g": 11,
-   "gs": 5,
-   "pts": 79.6,
+   "g": 12,
+   "gs": 6,
+   "pts": 122.6,
    "bench_pts": 0.0,
-   "ppg": 15.92,
-   "best": 29.2,
-   "wins": 3,
-   "paa": 11.45,
-   "vor": 28.4,
-   "war": 0.34
+   "ppg": 20.43,
+   "best": 43.0,
+   "wins": 4,
+   "paa": 41.18,
+   "vor": 38.0,
+   "war": 0.45
   }
  ],
  "totals": {
-  "g": 62,
-  "gs": 44,
-  "pts": 607.9,
+  "g": 63,
+  "gs": 45,
+  "pts": 650.9,
   "bench_pts": 85.3,
-  "ppg": 13.82,
-  "best": 33.3,
-  "wins": 25,
-  "paa": 14.16,
-  "vor": 105.6,
-  "war": 1.25
+  "ppg": 14.46,
+  "best": 43.0,
+  "wins": 26,
+  "paa": 43.89,
+  "vor": 115.2,
+  "war": 1.36
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "PHI",
    "g": 6,
    "pts": 122.6,
-   "rank": 24
+   "rank": 25
   }
  ],
  "history": [
@@ -1146,8 +1146,8 @@
    "proj": 15.7,
    "won": false,
    "paa": -5.39,
-   "vor": -1.94,
-   "war": -0.022928439400622728
+   "vor": -5.8,
+   "war": -0.06854894253794425
   },
   {
    "season": "2026",
@@ -1165,8 +1165,8 @@
    "proj": 14.74,
    "won": false,
    "paa": 13.92,
-   "vor": 18.96,
-   "war": 0.2240841293999005
+   "vor": 15.1,
+   "war": 0.17846362626257897
   },
   {
    "season": "2026",
@@ -1184,8 +1184,8 @@
    "proj": 15.26,
    "won": true,
    "paa": -1.12,
-   "vor": 2.26,
-   "war": 0.026710450023405857
+   "vor": -1.6,
+   "war": -0.018910053113915654
   },
   {
    "season": "2026",
@@ -1235,8 +1235,8 @@
    "proj": 11.9,
    "won": true,
    "paa": 8.1,
-   "vor": 10.26,
-   "war": 0.12126071559298413
+   "vor": 6.4,
+   "war": 0.07564021245566262
   },
   {
    "season": "2026",
@@ -1318,55 +1318,74 @@
    "proj": 13.61,
    "won": true,
    "paa": -4.06,
-   "vor": -1.14,
-   "war": -0.013473412843664902
+   "vor": -5.0,
+   "war": -0.059093915980986414
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-2-9",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "WR",
+   "started": true,
+   "pts": 43.0,
+   "proj": 14.13,
+   "won": true,
+   "paa": 29.73,
+   "vor": 28.9,
+   "war": 0.3415628343701015
   }
  ],
  "similar": [
   {
+   "player": "8144",
+   "name": "Chris Olave",
+   "score": 951,
+   "gs": 43,
+   "pts": 639.4,
+   "ppg": 14.87,
+   "war": 1.36
+  },
+  {
    "player": "4983",
    "name": "DJ Moore",
-   "score": 991,
+   "score": 906,
    "gs": 44,
    "pts": 611.98,
    "ppg": 13.91,
-   "war": 1.28
+   "war": 0.96
   },
   {
-   "player": "8146",
-   "name": "Garrett Wilson",
-   "score": 910,
-   "gs": 40,
-   "pts": 562.0,
-   "ppg": 14.05,
-   "war": 1.26
+   "player": "8137",
+   "name": "George Pickens",
+   "score": 879,
+   "gs": 44,
+   "pts": 684.8,
+   "ppg": 15.56,
+   "war": 1.81
   },
   {
    "player": "8112",
    "name": "Drake London",
-   "score": 885,
-   "gs": 49,
-   "pts": 668.05,
-   "ppg": 13.63,
-   "war": 1.38
+   "score": 866,
+   "gs": 50,
+   "pts": 686.35,
+   "ppg": 13.73,
+   "war": 0.97
   },
   {
-   "player": "8144",
-   "name": "Chris Olave",
-   "score": 884,
-   "gs": 42,
-   "pts": 619.5,
-   "ppg": 14.75,
-   "war": 1.74
-  },
-  {
-   "player": "9997",
-   "name": "Zay Flowers",
-   "score": 865,
-   "gs": 39,
-   "pts": 521.6,
-   "ppg": 13.37,
-   "war": 1.08
+   "player": "2133",
+   "name": "Davante Adams",
+   "score": 863,
+   "gs": 46,
+   "pts": 708.7,
+   "ppg": 15.41,
+   "war": 1.92
   }
  ],
  "status": {
@@ -1379,64 +1398,64 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 607.9,
+   "value": 650.9,
    "digits": 2,
-   "rank": 47,
-   "of": 426
+   "rank": 46,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 44,
+   "value": 45,
    "digits": 0,
-   "rank": 40,
-   "of": 426
+   "rank": 37,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.25,
+   "value": 1.36,
    "digits": 2,
-   "rank": 69,
-   "of": 426
+   "rank": 59,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 105.6,
+   "value": 115.2,
    "digits": 1,
-   "rank": 69,
-   "of": 426
+   "rank": 59,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 14.2,
+   "value": 43.9,
    "digits": 1,
-   "rank": 83,
-   "of": 426
+   "rank": 56,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Best Game",
-   "value": 33.3,
+   "value": 43.0,
    "digits": 2,
-   "rank": 73,
-   "of": 426
+   "rank": 22,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.82,
+   "value": 14.46,
    "digits": 2,
-   "rank": 88,
-   "of": 258
+   "rank": 72,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1444,35 +1463,35 @@
    "stat": "Bench Points",
    "value": 85.3,
    "digits": 2,
-   "rank": 213,
-   "of": 515
+   "rank": 218,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 607.9,
+   "value": 650.9,
    "digits": 2,
-   "rank": 15,
-   "of": 129
+   "rank": 13,
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 44,
+   "value": 45,
    "digits": 0,
    "rank": 7,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 1.25,
+   "value": 1.36,
    "digits": 2,
-   "rank": 21,
-   "of": 129
+   "rank": 15,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1481,7 +1500,7 @@
    "value": 178.9,
    "digits": 2,
    "rank": 10,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1491,7 +1510,7 @@
    "value": 12,
    "digits": 0,
    "rank": 15,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1500,8 +1519,8 @@
    "stat": "WAR",
    "value": 0.46,
    "digits": 2,
-   "rank": 12,
-   "of": 83,
+   "rank": 10,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1521,7 +1540,7 @@
    "value": 162.6,
    "digits": 2,
    "rank": 16,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1531,7 +1550,7 @@
    "value": 13,
    "digits": 0,
    "rank": 16,
-   "of": 69,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1540,8 +1559,8 @@
    "stat": "WAR",
    "value": 0.29,
    "digits": 2,
-   "rank": 18,
-   "of": 69,
+   "rank": 16,
+   "of": 71,
    "franchise": 8
   },
   {
@@ -1551,48 +1570,8 @@
    "value": 162.6,
    "digits": 2,
    "rank": 4,
-   "of": 15,
+   "of": 16,
    "franchise": 8
-  },
-  {
-   "group": "Franchise",
-   "scope": "Storm FC",
-   "stat": "Points",
-   "value": 79.6,
-   "digits": 2,
-   "rank": 28,
-   "of": 77,
-   "franchise": 2
-  },
-  {
-   "group": "Franchise",
-   "scope": "Storm FC",
-   "stat": "Games Started",
-   "value": 5,
-   "digits": 0,
-   "rank": 30,
-   "of": 77,
-   "franchise": 2
-  },
-  {
-   "group": "Franchise",
-   "scope": "Storm FC",
-   "stat": "WAR",
-   "value": 0.34,
-   "digits": 2,
-   "rank": 16,
-   "of": 77,
-   "franchise": 2
-  },
-  {
-   "group": "Franchise",
-   "scope": "Storm FC",
-   "stat": "Points, WRs",
-   "value": 79.6,
-   "digits": 2,
-   "rank": 8,
-   "of": 20,
-   "franchise": 2
   },
   {
    "group": "Franchise",
@@ -1600,8 +1579,8 @@
    "stat": "Points",
    "value": 186.8,
    "digits": 2,
-   "rank": 14,
-   "of": 78,
+   "rank": 15,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1611,7 +1590,7 @@
    "value": 14,
    "digits": 0,
    "rank": 14,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1621,7 +1600,7 @@
    "value": 0.16,
    "digits": 2,
    "rank": 26,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
@@ -1630,9 +1609,49 @@
    "stat": "Points, WRs",
    "value": 186.8,
    "digits": 2,
-   "rank": 4,
+   "rank": 5,
    "of": 18,
    "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Storm FC",
+   "stat": "Points",
+   "value": 122.6,
+   "digits": 2,
+   "rank": 24,
+   "of": 77,
+   "franchise": 2
+  },
+  {
+   "group": "Franchise",
+   "scope": "Storm FC",
+   "stat": "Games Started",
+   "value": 6,
+   "digits": 0,
+   "rank": 27,
+   "of": 77,
+   "franchise": 2
+  },
+  {
+   "group": "Franchise",
+   "scope": "Storm FC",
+   "stat": "WAR",
+   "value": 0.45,
+   "digits": 2,
+   "rank": 14,
+   "of": 77,
+   "franchise": 2
+  },
+  {
+   "group": "Franchise",
+   "scope": "Storm FC",
+   "stat": "Points, WRs",
+   "value": 122.6,
+   "digits": 2,
+   "rank": 6,
+   "of": 20,
+   "franchise": 2
   },
   {
    "group": "Season",
@@ -1698,20 +1717,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 79.6,
+   "value": 122.6,
    "digits": 2,
-   "rank": 84,
-   "of": 248,
+   "rank": 60,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 79.6,
+   "value": 122.6,
    "digits": 2,
-   "rank": 26,
-   "of": 66,
+   "rank": 20,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -1720,8 +1739,8 @@
    "stat": "Points, 2023",
    "value": 186.8,
    "digits": 2,
-   "rank": 164,
-   "of": 1025,
+   "rank": 169,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1730,8 +1749,8 @@
    "stat": "Points, 2024",
    "value": 178.9,
    "digits": 2,
-   "rank": 181,
-   "of": 1025,
+   "rank": 184,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1740,27 +1759,27 @@
    "stat": "Points, 2025",
    "value": 162.6,
    "digits": 2,
-   "rank": 213,
-   "of": 1025,
+   "rank": 218,
+   "of": 1030,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 79.6,
+   "value": 122.6,
    "digits": 2,
-   "rank": 429,
-   "of": 1025,
+   "rank": 311,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 23.5,
-  "rank": 67,
-  "of": 426,
-  "war": 12.5,
-  "starts": 11.0,
+  "score": 24.85,
+  "rank": 61,
+  "of": 427,
+  "war": 13.6,
+  "starts": 11.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2022,63 +2041,85 @@
    [
     "2026",
     1,
-    18.9
+    18.4
    ],
    [
     "2026",
     2,
-    21.35
+    20.45
    ],
    [
     "2026",
     3,
-    21.9
+    20.5
    ],
    [
     "2026",
     4,
-    21.9
+    20.5
    ],
    [
     "2026",
     5,
-    21.9
+    20.5
    ],
    [
     "2026",
     6,
-    23.35
+    21.55
    ],
    [
     "2026",
     7,
-    23.35
+    21.55
    ],
    [
     "2026",
     8,
-    23.35
+    21.55
    ],
    [
     "2026",
     9,
-    23.35
+    21.55
    ],
    [
     "2026",
     10,
-    23.35
+    21.55
    ],
    [
     "2026",
     11,
-    23.5
+    21.2
+   ],
+   [
+    "2026",
+    12,
+    24.85
    ]
   ],
   "benchmark": 100
  },
  "black_ink": null,
- "records_held": [],
+ "records_held": [
+  {
+   "list": "Best Player Game",
+   "scope": 2,
+   "rank": 1,
+   "value": "43.00",
+   "href": "franchise.html?id=2#franchise-records",
+   "player": "7525",
+   "season": "2026",
+   "week": 12,
+   "game": "2026-12-2-9",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ]
+  }
+ ],
  "injuries": {
   "seasons": [
    {
@@ -2128,7 +2169,7 @@
     "season": "2026",
     "nfl": "PHI",
     "missed": 5,
-    "lost": 50.95,
+    "lost": 31.65,
     "injuries": [
      "Hamstring"
     ],
@@ -2250,7 +2291,7 @@
      }
     ],
     "rostered": 2,
-    "lost": 20.38
+    "lost": 12.66
    },
    {
     "season": "2026",
@@ -2274,7 +2315,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 30.57
+    "lost": 18.99
    }
   ],
   "now": {

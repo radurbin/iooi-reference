@@ -88,29 +88,29 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "PIT",
-   "g": 10,
-   "gs": 6,
-   "pts": 68.6,
+   "g": 11,
+   "gs": 7,
+   "pts": 69.7,
    "bench_pts": 15.8,
-   "ppg": 11.43,
+   "ppg": 9.96,
    "best": 21.6,
-   "wins": 4,
-   "paa": 5.64,
-   "vor": 15.38,
-   "war": 0.18
+   "wins": 5,
+   "paa": -1.17,
+   "vor": 7.61,
+   "war": 0.09
   }
  ],
  "totals": {
-  "g": 54,
-  "gs": 20,
-  "pts": 188.4,
+  "g": 55,
+  "gs": 21,
+  "pts": 189.5,
   "bench_pts": 178.5,
-  "ppg": 9.42,
+  "ppg": 9.02,
   "best": 21.6,
-  "wins": 9,
-  "paa": -19.26,
-  "vor": -7.76,
-  "war": -0.09
+  "wins": 10,
+  "paa": -26.07,
+  "vor": -15.53,
+  "war": -0.18
  },
  "nfl": [
   {
@@ -1131,40 +1131,32 @@
    "paa": 1.67,
    "vor": 0.23,
    "war": 0.0027183201351253755
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-2-9",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "TE",
+   "started": true,
+   "pts": 1.1,
+   "proj": 7.18,
+   "won": true,
+   "paa": -6.81,
+   "vor": -7.77,
+   "war": -0.09183194543445289
   }
  ],
  "similar": [
   {
-   "player": "5001",
-   "name": "Dalton Schultz",
-   "score": 819,
-   "gs": 16,
-   "pts": 176.7,
-   "ppg": 11.04,
-   "war": 0.34
-  },
-  {
-   "player": "12506",
-   "name": "Harold Fannin Jr.",
-   "score": 793,
-   "gs": 17,
-   "pts": 191.95,
-   "ppg": 11.29,
-   "war": 0.47
-  },
-  {
-   "player": "3214",
-   "name": "Hunter Henry",
-   "score": 790,
-   "gs": 11,
-   "pts": 95.1,
-   "ppg": 8.65,
-   "war": -0.09
-  },
-  {
    "player": "2505",
    "name": "Darren Waller",
-   "score": 789,
+   "score": 830,
    "gs": 23,
    "pts": 171.1,
    "ppg": 7.44,
@@ -1173,11 +1165,38 @@
   {
    "player": "12517",
    "name": "Colston Loveland",
-   "score": 788,
-   "gs": 13,
-   "pts": 143.3,
-   "ppg": 11.02,
-   "war": 0.32
+   "score": 810,
+   "gs": 14,
+   "pts": 142.8,
+   "ppg": 10.2,
+   "war": 0.21
+  },
+  {
+   "player": "6826",
+   "name": "Cole Kmet",
+   "score": 806,
+   "gs": 22,
+   "pts": 161.0,
+   "ppg": 7.32,
+   "war": -0.74
+  },
+  {
+   "player": "3214",
+   "name": "Hunter Henry",
+   "score": 805,
+   "gs": 12,
+   "pts": 103.9,
+   "ppg": 8.66,
+   "war": -0.09
+  },
+  {
+   "player": "5001",
+   "name": "Dalton Schultz",
+   "score": 777,
+   "gs": 17,
+   "pts": 188.3,
+   "ppg": 11.08,
+   "war": 0.37
   }
  ],
  "status": {
@@ -1190,46 +1209,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 188.4,
+   "value": 189.5,
    "digits": 2,
-   "rank": 164,
-   "of": 426
+   "rank": 162,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 20,
+   "value": 21,
    "digits": 0,
    "rank": 146,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.09,
+   "value": -0.18,
    "digits": 2,
-   "rank": 268,
-   "of": 426
+   "rank": 325,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -7.8,
+   "value": -15.5,
    "digits": 1,
-   "rank": 272,
-   "of": 426
+   "rank": 329,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -19.3,
+   "value": -26.1,
    "digits": 1,
-   "rank": 285,
-   "of": 426
+   "rank": 308,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1237,17 +1256,17 @@
    "stat": "Best Game",
    "value": 21.6,
    "digits": 2,
-   "rank": 205,
-   "of": 426
+   "rank": 208,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 9.42,
+   "value": 9.02,
    "digits": 2,
-   "rank": 176,
-   "of": 258
+   "rank": 187,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1255,14 +1274,14 @@
    "stat": "Bench Points",
    "value": 178.5,
    "digits": 2,
-   "rank": 66,
-   "of": 515
+   "rank": 70,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 188.4,
+   "value": 189.5,
    "digits": 2,
    "rank": 17,
    "of": 52
@@ -1271,7 +1290,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 20,
+   "value": 21,
    "digits": 0,
    "rank": 15,
    "of": 52
@@ -1280,9 +1299,9 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.09,
+   "value": -0.18,
    "digits": 2,
-   "rank": 29,
+   "rank": 37,
    "of": 52
   },
   {
@@ -1291,8 +1310,8 @@
    "stat": "Points",
    "value": 12.2,
    "digits": 2,
-   "rank": 59,
-   "of": 83,
+   "rank": 61,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1302,7 +1321,7 @@
    "value": 3,
    "digits": 0,
    "rank": 45,
-   "of": 83,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1311,8 +1330,8 @@
    "stat": "WAR",
    "value": -0.22,
    "digits": 2,
-   "rank": 71,
-   "of": 83,
+   "rank": 70,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1329,7 +1348,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 68.6,
+   "value": 69.7,
    "digits": 2,
    "rank": 29,
    "of": 77,
@@ -1339,9 +1358,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 6,
+   "value": 7,
    "digits": 0,
-   "rank": 26,
+   "rank": 25,
    "of": 77,
    "franchise": 2
   },
@@ -1349,9 +1368,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 0.18,
+   "value": 0.09,
    "digits": 2,
-   "rank": 24,
+   "rank": 28,
    "of": 77,
    "franchise": 2
   },
@@ -1359,7 +1378,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, TEs",
-   "value": 68.6,
+   "value": 69.7,
    "digits": 2,
    "rank": 3,
    "of": 6,
@@ -1372,7 +1391,7 @@
    "value": 107.6,
    "digits": 2,
    "rank": 20,
-   "of": 55,
+   "of": 57,
    "franchise": 7
   },
   {
@@ -1382,7 +1401,7 @@
    "value": 11,
    "digits": 0,
    "rank": 20,
-   "of": 55,
+   "of": 57,
    "franchise": 7
   },
   {
@@ -1391,8 +1410,8 @@
    "stat": "WAR",
    "value": -0.05,
    "digits": 2,
-   "rank": 36,
-   "of": 55,
+   "rank": 38,
+   "of": 57,
    "franchise": 7
   },
   {
@@ -1449,19 +1468,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 68.6,
+   "value": 69.7,
    "digits": 2,
-   "rank": 100,
-   "of": 248,
+   "rank": 106,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 68.6,
+   "value": 69.7,
    "digits": 2,
-   "rank": 11,
+   "rank": 12,
    "of": 30,
    "season": "2026"
   },
@@ -1471,18 +1490,18 @@
    "stat": "Points, 2024",
    "value": 72.2,
    "digits": 2,
-   "rank": 472,
-   "of": 1025,
+   "rank": 479,
+   "of": 1030,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 68.6,
+   "value": 69.7,
    "digits": 2,
-   "rank": 487,
-   "of": 1025,
+   "rank": 489,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1491,17 +1510,17 @@
    "stat": "Points, 2023",
    "value": 47.6,
    "digits": 2,
-   "rank": 593,
-   "of": 1025,
+   "rank": 598,
+   "of": 1030,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 5.0,
-  "rank": 194,
-  "of": 426,
+  "score": 5.25,
+  "rank": 188,
+  "of": 427,
   "war": 0.0,
-  "starts": 5.0,
+  "starts": 5.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1814,6 +1833,11 @@
     "2026",
     11,
     5.0
+   ],
+   [
+    "2026",
+    12,
+    5.25
    ]
   ],
   "benchmark": 100

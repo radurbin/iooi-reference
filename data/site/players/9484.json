@@ -81,29 +81,29 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "GB",
-   "g": 11,
-   "gs": 9,
-   "pts": 92.3,
+   "g": 12,
+   "gs": 10,
+   "pts": 96.45,
    "bench_pts": 2.9,
-   "ppg": 10.26,
+   "ppg": 9.65,
    "best": 18.1,
-   "wins": 7,
-   "paa": -12.08,
-   "vor": 12.47,
-   "war": 0.15
+   "wins": 8,
+   "paa": -15.84,
+   "vor": 7.75,
+   "war": 0.09
   }
  ],
  "totals": {
-  "g": 47,
-  "gs": 21,
-  "pts": 248.4,
+  "g": 48,
+  "gs": 22,
+  "pts": 252.55,
   "bench_pts": 152.3,
-  "ppg": 11.83,
+  "ppg": 11.48,
   "best": 33.3,
-  "wins": 13,
-  "paa": 17.94,
-  "vor": 55.75,
-  "war": 0.66
+  "wins": 14,
+  "paa": 14.18,
+  "vor": 51.03,
+  "war": 0.6
  },
  "nfl": [
   {
@@ -989,53 +989,72 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": "TE",
+   "started": true,
+   "pts": 4.15,
+   "proj": 10.69,
+   "won": true,
+   "paa": -3.76,
+   "vor": -4.72,
+   "war": -0.055784656686051176
   }
  ],
  "similar": [
   {
    "player": "12518",
    "name": "Tyler Warren",
-   "score": 916,
+   "score": 908,
    "gs": 18,
    "pts": 207.2,
    "ppg": 11.51,
    "war": 0.54
   },
   {
-   "player": "4033",
-   "name": "David Njoku",
-   "score": 892,
-   "gs": 20,
-   "pts": 261.4,
-   "ppg": 13.07,
-   "war": 0.76
-  },
-  {
-   "player": "12506",
-   "name": "Harold Fannin Jr.",
-   "score": 881,
-   "gs": 17,
-   "pts": 191.95,
-   "ppg": 11.29,
-   "war": 0.47
-  },
-  {
    "player": "4066",
    "name": "Evan Engram",
-   "score": 874,
+   "score": 905,
    "gs": 25,
    "pts": 280.4,
    "ppg": 11.22,
    "war": 0.3
   },
   {
-   "player": "5844",
-   "name": "T.J. Hockenson",
-   "score": 853,
+   "player": "12506",
+   "name": "Harold Fannin Jr.",
+   "score": 902,
+   "gs": 18,
+   "pts": 202.95,
+   "ppg": 11.27,
+   "war": 0.5
+  },
+  {
+   "player": "5001",
+   "name": "Dalton Schultz",
+   "score": 866,
    "gs": 17,
-   "pts": 226.9,
-   "ppg": 13.35,
-   "war": 0.62
+   "pts": 188.3,
+   "ppg": 11.08,
+   "war": 0.37
+  },
+  {
+   "player": "4033",
+   "name": "David Njoku",
+   "score": 858,
+   "gs": 20,
+   "pts": 261.4,
+   "ppg": 13.07,
+   "war": 0.76
   }
  ],
  "status": {
@@ -1048,46 +1067,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 248.4,
+   "value": 252.55,
    "digits": 2,
-   "rank": 131,
-   "of": 426
+   "rank": 130,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 21,
+   "value": 22,
    "digits": 0,
-   "rank": 145,
-   "of": 426
+   "rank": 139,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.66,
+   "value": 0.6,
    "digits": 2,
    "rank": 98,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 55.8,
+   "value": 51.0,
    "digits": 1,
    "rank": 98,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 17.9,
+   "value": 14.2,
    "digits": 1,
-   "rank": 75,
-   "of": 426
+   "rank": 80,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1095,17 +1114,17 @@
    "stat": "Best Game",
    "value": 33.3,
    "digits": 2,
-   "rank": 73,
-   "of": 426
+   "rank": 76,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 11.83,
+   "value": 11.48,
    "digits": 2,
-   "rank": 128,
-   "of": 258
+   "rank": 139,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1113,14 +1132,14 @@
    "stat": "Bench Points",
    "value": 152.3,
    "digits": 2,
-   "rank": 96,
-   "of": 515
+   "rank": 102,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 248.4,
+   "value": 252.55,
    "digits": 2,
    "rank": 13,
    "of": 52
@@ -1129,18 +1148,18 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 21,
+   "value": 22,
    "digits": 0,
-   "rank": 14,
+   "rank": 13,
    "of": 52
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 0.66,
+   "value": 0.6,
    "digits": 2,
-   "rank": 7,
+   "rank": 8,
    "of": 52
   },
   {
@@ -1149,8 +1168,8 @@
    "stat": "Points",
    "value": 6.7,
    "digits": 2,
-   "rank": 69,
-   "of": 83,
+   "rank": 70,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1159,8 +1178,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 61,
-   "of": 83,
+   "rank": 62,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1169,8 +1188,8 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 42,
-   "of": 83,
+   "rank": 41,
+   "of": 84,
    "franchise": 4
   },
   {
@@ -1187,7 +1206,7 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Points",
-   "value": 92.3,
+   "value": 96.45,
    "digits": 2,
    "rank": 24,
    "of": 68,
@@ -1197,9 +1216,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Games Started",
-   "value": 9,
+   "value": 10,
    "digits": 0,
-   "rank": 23,
+   "rank": 20,
    "of": 68,
    "franchise": 3
   },
@@ -1207,9 +1226,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 0.15,
+   "value": 0.09,
    "digits": 2,
-   "rank": 23,
+   "rank": 29,
    "of": 68,
    "franchise": 3
   },
@@ -1217,11 +1236,51 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Points, TEs",
-   "value": 92.3,
+   "value": 96.45,
    "digits": 2,
    "rank": 2,
    "of": 4,
    "franchise": 3
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points",
+   "value": 17.3,
+   "digits": 2,
+   "rank": 50,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Games Started",
+   "value": 1,
+   "digits": 0,
+   "rank": 58,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "WAR",
+   "value": 0.09,
+   "digits": 2,
+   "rank": 35,
+   "of": 79,
+   "franchise": 1
+  },
+  {
+   "group": "Franchise",
+   "scope": "Mojo Dojo Casa Team 💍",
+   "stat": "Points, TEs",
+   "value": 17.3,
+   "digits": 2,
+   "rank": 3,
+   "of": 3,
+   "franchise": 1
   },
   {
    "group": "Franchise",
@@ -1249,7 +1308,7 @@
    "stat": "WAR",
    "value": 0.47,
    "digits": 2,
-   "rank": 15,
+   "rank": 14,
    "of": 40,
    "franchise": 6
   },
@@ -1262,46 +1321,6 @@
    "rank": 2,
    "of": 6,
    "franchise": 6
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points",
-   "value": 17.3,
-   "digits": 2,
-   "rank": 48,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Games Started",
-   "value": 1,
-   "digits": 0,
-   "rank": 57,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "WAR",
-   "value": 0.09,
-   "digits": 2,
-   "rank": 34,
-   "of": 78,
-   "franchise": 1
-  },
-  {
-   "group": "Franchise",
-   "scope": "Mojo Dojo Casa Team 💍",
-   "stat": "Points, TEs",
-   "value": 17.3,
-   "digits": 2,
-   "rank": 3,
-   "of": 3,
-   "franchise": 1
   },
   {
    "group": "Season",
@@ -1367,17 +1386,17 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 92.3,
+   "value": 96.45,
    "digits": 2,
-   "rank": 67,
-   "of": 248,
+   "rank": 73,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 92.3,
+   "value": 96.45,
    "digits": 2,
    "rank": 5,
    "of": 30,
@@ -1389,18 +1408,18 @@
    "stat": "Points, 2025",
    "value": 117.2,
    "digits": 2,
-   "rank": 322,
-   "of": 1025,
+   "rank": 327,
+   "of": 1030,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 92.3,
+   "value": 96.45,
    "digits": 2,
-   "rank": 383,
-   "of": 1025,
+   "rank": 379,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1409,8 +1428,8 @@
    "stat": "Points, 2024",
    "value": 32.2,
    "digits": 2,
-   "rank": 677,
-   "of": 1025,
+   "rank": 682,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1419,17 +1438,17 @@
    "stat": "Points, 2023",
    "value": 6.7,
    "digits": 2,
-   "rank": 919,
-   "of": 1025,
+   "rank": 925,
+   "of": 1030,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 11.85,
-  "rank": 111,
-  "of": 426,
-  "war": 6.6,
-  "starts": 5.25,
+  "score": 11.5,
+  "rank": 112,
+  "of": 427,
+  "war": 6.0,
+  "starts": 5.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1682,6 +1701,11 @@
     "2026",
     11,
     11.85
+   ],
+   [
+    "2026",
+    12,
+    11.5
    ]
   ],
   "benchmark": 100

@@ -56,29 +56,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "PIT",
-   "g": 7,
+   "g": 8,
    "gs": 1,
    "pts": 0.0,
-   "bench_pts": 7.3,
+   "bench_pts": 12.0,
    "ppg": 0.0,
    "best": 0.0,
    "wins": 0,
    "paa": -14.79,
-   "vor": -10.24,
-   "war": -0.12
+   "vor": -14.1,
+   "war": -0.17
   }
  ],
  "totals": {
-  "g": 26,
+  "g": 27,
   "gs": 1,
   "pts": 0.0,
-  "bench_pts": 9.0,
+  "bench_pts": 13.7,
   "ppg": 0.0,
   "best": 0.0,
   "wins": 0,
   "paa": -14.79,
-  "vor": -10.24,
-  "war": -0.12
+  "vor": -14.1,
+  "war": -0.17
  },
  "nfl": [
   {
@@ -450,8 +450,8 @@
    "proj": 9.02,
    "won": false,
    "paa": -14.79,
-   "vor": -10.24,
-   "war": -0.12102433992906018
+   "vor": -14.1,
+   "war": -0.1666448430663817
   },
   {
    "season": "2026",
@@ -548,6 +548,22 @@
    "pts": 7.3,
    "proj": 5.28,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-10-12",
+   "kind": "regular",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": null,
+   "started": false,
+   "pts": 4.7,
+   "proj": 3.77,
+   "won": true
   }
  ],
  "status": {
@@ -562,8 +578,8 @@
    "stat": "Points",
    "value": 0.0,
    "digits": 2,
-   "rank": 419,
-   "of": 426
+   "rank": 420,
+   "of": 427
   },
   {
    "group": "Career",
@@ -571,26 +587,26 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 365,
-   "of": 426
+   "rank": 366,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.17,
    "digits": 2,
-   "rank": 298,
-   "of": 426
+   "rank": 320,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -10.2,
+   "value": -14.1,
    "digits": 1,
-   "rank": 301,
-   "of": 426
+   "rank": 320,
+   "of": 427
   },
   {
    "group": "Career",
@@ -598,8 +614,8 @@
    "stat": "PAA",
    "value": -14.8,
    "digits": 1,
-   "rank": 263,
-   "of": 426
+   "rank": 260,
+   "of": 427
   },
   {
    "group": "Career",
@@ -607,17 +623,17 @@
    "stat": "Best Game",
    "value": 0.0,
    "digits": 2,
-   "rank": 419,
-   "of": 426
+   "rank": 420,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 9.0,
+   "value": 13.7,
    "digits": 2,
-   "rank": 448,
-   "of": 515
+   "rank": 425,
+   "of": 517
   },
   {
    "group": "Career",
@@ -625,8 +641,8 @@
    "stat": "Points",
    "value": 0.0,
    "digits": 2,
-   "rank": 123,
-   "of": 129
+   "rank": 124,
+   "of": 130
   },
   {
    "group": "Career",
@@ -635,16 +651,16 @@
    "value": 1,
    "digits": 0,
    "rank": 104,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.17,
    "digits": 2,
-   "rank": 84,
-   "of": 129
+   "rank": 90,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -652,8 +668,8 @@
    "stat": "Points",
    "value": 0.0,
    "digits": 2,
-   "rank": 49,
-   "of": 50,
+   "rank": 50,
+   "of": 51,
    "franchise": 12
   },
   {
@@ -663,17 +679,17 @@
    "value": 1,
    "digits": 0,
    "rank": 41,
-   "of": 50,
+   "of": 51,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.17,
    "digits": 2,
-   "rank": 31,
-   "of": 50,
+   "rank": 32,
+   "of": 51,
    "franchise": 12
   },
   {
@@ -692,8 +708,8 @@
    "stat": "Points",
    "value": 0.0,
    "digits": 2,
-   "rank": 241,
-   "of": 248,
+   "rank": 246,
+   "of": 253,
    "season": "2026"
   },
   {
@@ -702,8 +718,8 @@
    "stat": "Points",
    "value": 0.0,
    "digits": 2,
-   "rank": 63,
-   "of": 66,
+   "rank": 64,
+   "of": 67,
    "season": "2026"
   },
   {
@@ -712,16 +728,16 @@
    "stat": "Points, 2026",
    "value": 0.0,
    "digits": 2,
-   "rank": 1007,
-   "of": 1025,
+   "rank": 1012,
+   "of": 1030,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 373,
-  "of": 426,
+  "rank": 374,
+  "of": 427,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -950,6 +966,11 @@
    [
     "2026",
     11,
+    0.25
+   ],
+   [
+    "2026",
+    12,
     0.25
    ]
   ],

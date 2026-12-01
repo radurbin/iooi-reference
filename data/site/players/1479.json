@@ -76,10 +76,10 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "IND/SF",
-   "g": 11,
+   "g": 12,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 102.0,
+   "bench_pts": 105.3,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -89,10 +89,10 @@
   }
  ],
  "totals": {
-  "g": 62,
+  "g": 63,
   "gs": 35,
   "pts": 547.16,
-  "bench_pts": 191.2,
+  "bench_pts": 194.5,
   "ppg": 15.63,
   "best": 45.46,
   "wins": 18,
@@ -127,7 +127,7 @@
    "team": "IND/SF",
    "g": 11,
    "pts": 105.3,
-   "rank": 37
+   "rank": 38
   }
  ],
  "history": [
@@ -1241,53 +1241,69 @@
    "pts": 6.8,
    "proj": 5.61,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-3-11",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": null,
+   "started": false,
+   "pts": 3.3,
+   "proj": 6.41,
+   "won": false
   }
  ],
  "similar": [
   {
-   "player": "2449",
-   "name": "Stefon Diggs",
-   "score": 914,
-   "gs": 35,
-   "pts": 519.32,
-   "ppg": 14.84,
-   "war": 1.34
-  },
-  {
    "player": "6801",
    "name": "Tee Higgins",
-   "score": 862,
+   "score": 911,
    "gs": 36,
    "pts": 595.5,
    "ppg": 16.54,
-   "war": 2.3
+   "war": 1.84
   },
   {
-   "player": "8144",
-   "name": "Chris Olave",
-   "score": 836,
-   "gs": 42,
-   "pts": 619.5,
-   "ppg": 14.75,
-   "war": 1.74
+   "player": "2449",
+   "name": "Stefon Diggs",
+   "score": 870,
+   "gs": 36,
+   "pts": 532.92,
+   "ppg": 14.8,
+   "war": 1.06
   },
   {
-   "player": "8146",
-   "name": "Garrett Wilson",
-   "score": 835,
+   "player": "5859",
+   "name": "A.J. Brown",
+   "score": 825,
    "gs": 40,
-   "pts": 562.0,
-   "ppg": 14.05,
-   "war": 1.26
+   "pts": 653.7,
+   "ppg": 16.34,
+   "war": 2.17
   },
   {
-   "player": "5872",
-   "name": "Deebo Samuel Sr.",
+   "player": "11632",
+   "name": "Malik Nabers",
+   "score": 822,
+   "gs": 28,
+   "pts": 462.5,
+   "ppg": 16.52,
+   "war": 1.33
+  },
+  {
+   "player": "2216",
+   "name": "Mike Evans",
    "score": 819,
-   "gs": 37,
-   "pts": 511.15,
-   "ppg": 13.81,
-   "war": 1.02
+   "gs": 42,
+   "pts": 669.5,
+   "ppg": 15.94,
+   "war": 1.86
   }
  ],
  "status": {
@@ -1302,8 +1318,8 @@
    "stat": "Points",
    "value": 547.16,
    "digits": 2,
-   "rank": 55,
-   "of": 426
+   "rank": 57,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1311,8 +1327,8 @@
    "stat": "Games Started",
    "value": 35,
    "digits": 0,
-   "rank": 70,
-   "of": 426
+   "rank": 73,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1321,7 +1337,7 @@
    "value": 1.67,
    "digits": 2,
    "rank": 54,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1330,7 +1346,7 @@
    "value": 141.3,
    "digits": 1,
    "rank": 54,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1338,8 +1354,8 @@
    "stat": "PAA",
    "value": 60.9,
    "digits": 1,
-   "rank": 43,
-   "of": 426
+   "rank": 45,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1347,8 +1363,8 @@
    "stat": "Best Game",
    "value": 45.46,
    "digits": 2,
-   "rank": 11,
-   "of": 426
+   "rank": 12,
+   "of": 427
   },
   {
    "group": "Career",
@@ -1357,16 +1373,16 @@
    "value": 15.63,
    "digits": 2,
    "rank": 56,
-   "of": 258
+   "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 191.2,
+   "value": 194.5,
    "digits": 2,
-   "rank": 55,
-   "of": 515
+   "rank": 56,
+   "of": 517
   },
   {
    "group": "Career",
@@ -1375,7 +1391,7 @@
    "value": 547.16,
    "digits": 2,
    "rank": 19,
-   "of": 129
+   "of": 130
   },
   {
    "group": "Career",
@@ -1383,8 +1399,8 @@
    "stat": "Games Started",
    "value": 35,
    "digits": 0,
-   "rank": 21,
-   "of": 129
+   "rank": 22,
+   "of": 130
   },
   {
    "group": "Career",
@@ -1392,8 +1408,8 @@
    "stat": "WAR",
    "value": 1.67,
    "digits": 2,
-   "rank": 16,
-   "of": 129
+   "rank": 14,
+   "of": 130
   },
   {
    "group": "Franchise",
@@ -1411,7 +1427,7 @@
    "stat": "Games Started",
    "value": 35,
    "digits": 0,
-   "rank": 6,
+   "rank": 7,
    "of": 45,
    "franchise": 11
   },
@@ -1421,7 +1437,7 @@
    "stat": "WAR",
    "value": 1.67,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 45,
    "franchise": 11
   },
@@ -1501,8 +1517,8 @@
    "stat": "Points, 2023",
    "value": 278.86,
    "digits": 2,
-   "rank": 40,
-   "of": 1025,
+   "rank": 41,
+   "of": 1030,
    "season": "2023"
   },
   {
@@ -1511,8 +1527,8 @@
    "stat": "Points, 2024",
    "value": 139.2,
    "digits": 2,
-   "rank": 264,
-   "of": 1025,
+   "rank": 267,
+   "of": 1030,
    "season": "2024"
   },
   {
@@ -1521,15 +1537,15 @@
    "stat": "Points, 2025",
    "value": 129.1,
    "digits": 2,
-   "rank": 288,
-   "of": 1025,
+   "rank": 293,
+   "of": 1030,
    "season": "2025"
   }
  ],
  "hof": {
   "score": 31.45,
-  "rank": 48,
-  "of": 426,
+  "rank": 47,
+  "of": 427,
   "war": 16.7,
   "starts": 8.75,
   "black_ink": 0.0,
@@ -1843,6 +1859,11 @@
    [
     "2026",
     11,
+    31.45
+   ],
+   [
+    "2026",
+    12,
     31.45
    ]
   ],

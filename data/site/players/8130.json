@@ -79,29 +79,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "ARI",
-   "g": 11,
-   "gs": 11,
-   "pts": 187.9,
+   "g": 12,
+   "gs": 12,
+   "pts": 208.1,
    "bench_pts": 0.0,
-   "ppg": 17.08,
+   "ppg": 17.34,
    "best": 27.1,
    "wins": 10,
-   "paa": 68.56,
-   "vor": 90.33,
-   "war": 1.07
+   "paa": 80.85,
+   "vor": 101.66,
+   "war": 1.2
   }
  ],
  "totals": {
-  "g": 55,
-  "gs": 45,
-  "pts": 763.4,
+  "g": 56,
+  "gs": 46,
+  "pts": 783.6,
   "bench_pts": 73.1,
-  "ppg": 16.96,
+  "ppg": 17.03,
   "best": 37.4,
   "wins": 33,
-  "paa": 278.66,
-  "vor": 339.45,
-  "war": 4.01
+  "paa": 290.95,
+  "vor": 350.78,
+  "war": 4.15
  },
  "nfl": [
   {
@@ -1177,22 +1177,41 @@
    "paa": 7.47,
    "vor": 6.03,
    "war": 0.07126726267306963
+  },
+  {
+   "season": "2026",
+   "week": 12,
+   "date": "2026-11-25",
+   "game": "2026-12-1-7",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": "TE",
+   "started": true,
+   "pts": 20.2,
+   "proj": 15.3,
+   "won": false,
+   "paa": 12.29,
+   "vor": 11.33,
+   "war": 0.13390681361291523
   }
  ],
  "similar": [
   {
    "player": "4217",
    "name": "George Kittle",
-   "score": 695,
-   "gs": 46,
-   "pts": 694.3,
-   "ppg": 15.09,
-   "war": 2.92
+   "score": 673,
+   "gs": 47,
+   "pts": 707.8,
+   "ppg": 15.06,
+   "war": 2.97
   },
   {
    "player": "11604",
    "name": "Brock Bowers",
-   "score": 488,
+   "score": 448,
    "gs": 34,
    "pts": 528.7,
    "ppg": 15.55,
@@ -1201,7 +1220,7 @@
   {
    "player": "1466",
    "name": "Travis Kelce",
-   "score": 311,
+   "score": 286,
    "gs": 55,
    "pts": 674.25,
    "ppg": 12.26,
@@ -1210,11 +1229,11 @@
   {
    "player": "10859",
    "name": "Sam LaPorta",
-   "score": 167,
-   "gs": 45,
-   "pts": 533.3,
-   "ppg": 11.85,
-   "war": 1.11
+   "score": 153,
+   "gs": 46,
+   "pts": 547.7,
+   "ppg": 11.91,
+   "war": 1.17
   },
   {
    "player": "4033",
@@ -1236,46 +1255,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 763.4,
+   "value": 783.6,
    "digits": 2,
    "rank": 26,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 45,
+   "value": 46,
    "digits": 0,
-   "rank": 34,
-   "of": 426
+   "rank": 33,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 4.01,
+   "value": 4.15,
    "digits": 2,
-   "rank": 15,
-   "of": 426
+   "rank": 11,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 339.4,
+   "value": 350.8,
    "digits": 1,
-   "rank": 15,
-   "of": 426
+   "rank": 11,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 278.7,
+   "value": 290.9,
    "digits": 1,
    "rank": 8,
-   "of": 426
+   "of": 427
   },
   {
    "group": "Career",
@@ -1283,17 +1302,17 @@
    "stat": "Best Game",
    "value": 37.4,
    "digits": 2,
-   "rank": 44,
-   "of": 426
+   "rank": 47,
+   "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 16.96,
+   "value": 17.03,
    "digits": 2,
-   "rank": 33,
-   "of": 258
+   "rank": 32,
+   "of": 259
   },
   {
    "group": "Career",
@@ -1301,14 +1320,14 @@
    "stat": "Bench Points",
    "value": 73.1,
    "digits": 2,
-   "rank": 237,
-   "of": 515
+   "rank": 239,
+   "of": 517
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 763.4,
+   "value": 783.6,
    "digits": 2,
    "rank": 1,
    "of": 52
@@ -1317,7 +1336,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 45,
+   "value": 46,
    "digits": 0,
    "rank": 4,
    "of": 52
@@ -1326,7 +1345,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 4.01,
+   "value": 4.15,
    "digits": 2,
    "rank": 1,
    "of": 52
@@ -1335,37 +1354,37 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 763.4,
+   "value": 783.6,
    "digits": 2,
    "rank": 2,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 45,
+   "value": 46,
    "digits": 0,
    "rank": 2,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 4.01,
+   "value": 4.14,
    "digits": 2,
    "rank": 2,
-   "of": 78,
+   "of": 79,
    "franchise": 1
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, TEs",
-   "value": 763.4,
+   "value": 783.6,
    "digits": 2,
    "rank": 1,
    "of": 3,
@@ -1435,17 +1454,17 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 187.9,
+   "value": 208.1,
    "digits": 2,
-   "rank": 24,
-   "of": 248,
+   "rank": 22,
+   "of": 253,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 187.9,
+   "value": 208.1,
    "digits": 2,
    "rank": 1,
    "of": 30,
@@ -1458,7 +1477,7 @@
    "value": 302.4,
    "digits": 2,
    "rank": 27,
-   "of": 1025,
+   "of": 1030,
    "season": "2025"
   },
   {
@@ -1467,18 +1486,18 @@
    "stat": "Points, 2024",
    "value": 230.3,
    "digits": 2,
-   "rank": 83,
-   "of": 1025,
+   "rank": 88,
+   "of": 1030,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 187.9,
+   "value": 208.1,
    "digits": 2,
-   "rank": 160,
-   "of": 1025,
+   "rank": 127,
+   "of": 1030,
    "season": "2026"
   },
   {
@@ -1487,17 +1506,17 @@
    "stat": "Points, 2023",
    "value": 42.8,
    "digits": 2,
-   "rank": 618,
-   "of": 1025,
+   "rank": 622,
+   "of": 1030,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 69.35,
-  "rank": 8,
-  "of": 426,
-  "war": 40.1,
-  "starts": 11.25,
+  "score": 71.0,
+  "rank": 7,
+  "of": 427,
+  "war": 41.5,
+  "starts": 11.5,
   "black_ink": 2.0,
   "awards": 16.0,
   "history": [
@@ -1810,6 +1829,11 @@
     "2026",
     11,
     69.35
+   ],
+   [
+    "2026",
+    12,
+    71.0
    ]
   ],
   "benchmark": 100
