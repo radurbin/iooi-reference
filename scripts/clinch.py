@@ -61,6 +61,63 @@ def fits(need, games):
     return True
 
 
+def out_by_record(wins, games, spots):
+    """{franchise: True} for teams that cannot finish in the top `spots` by wins however the games left go.
+
+    Each team is tested at its best: it wins every game it has left, so its ceiling is its wins plus its games left.
+    A team is out by record only when `spots` teams must finish with more wins than that ceiling. A team that could
+    only tie for the last place is left alive: points break ties in record and have no ceiling, so that is the 6th
+    seed's question, not this one."""
+    out = {}
+    for f in wins:
+        mine = sum(1 for a, b in games if f in (a, b))
+        best = wins[f] + mine
+        rest = [(a, b) for a, b in games if f not in (a, b)]
+        room = {t: best - wins[t] for t in wins if t != f}   # wins a team can still take without passing best
+        above = {t for t, n in room.items() if n < 0}        # already past f's ceiling
+        if len(above) >= spots:
+            out[f] = True
+            continue
+        # Teams beyond `above` that we may let pass f's ceiling, one fewer than the spots he could still take.
+        others = sorted(t for t in room if t not in above)
+        limit = spots - 1 - len(above)
+        alive = False
+        for k in range(limit + 1):
+            for group in combinations(others, k):
+                allowed = above | set(group)
+                need = [(a, b) for a, b in rest if a not in allowed and b not in allowed]
+                if fits_room({t: room[t] for t in room if t not in allowed}, need):
+                    alive = True
+                    break
+            if alive:
+                break
+        out[f] = not alive
+    return out
+
+
+def fits_room(room, games):
+    """Can each game's win go to one of its two teams without any team taking more than its room? (Augmenting paths.)"""
+    slots = [t for t, n in room.items() for _ in range(max(0, n))]
+    owner = [None] * len(games)   # the slot that takes each game's win
+    if len(slots) < len(games):
+        return False
+
+    def place(s, seen):
+        t = slots[s]
+        for i, (a, b) in enumerate(games):
+            if t not in (a, b) or i in seen:
+                continue
+            seen.add(i)
+            if owner[i] is None or place(owner[i], seen):
+                owner[i] = s
+                return True
+        return False
+
+    for s in range(len(slots)):
+        place(s, set())
+    return all(o is not None for o in owner)
+
+
 def status(wins, games, spots):
     """{franchise: {"playoffs", "bye"}} for these wins and games left. Each team is tested at its worst: it loses every game left."""
     out = {}
@@ -112,7 +169,7 @@ def season_status(season, standings, games):
         return None
     if not left:
         # The regular season is over: the seeds are final.
-        return {"now": {r["franchise"]: {"playoffs": r["seed"] <= 6, "bye": r["seed"] <= BYE} for r in standings}, "new": {}, "paths": {}, "week": None, "points_seed": False, "by_record": {}}
+        return {"now": {r["franchise"]: {"playoffs": r["seed"] <= 6, "bye": r["seed"] <= BYE} for r in standings}, "new": {}, "paths": {}, "week": None, "points_seed": False, "by_record": {}, "out_by_record": {}}
     later = [p for w in sorted(left) for p in left[w]]
     now = status(wins, later, spots)
 
@@ -152,7 +209,9 @@ def season_status(season, standings, games):
     points_seed = not after and int(season) >= 2026
     # Who can still make the top five by record: some result leaves fewer than five teams with more wins (a tie can go either way).
     by_record = {f: any(sum(1 for o in result if result[o] > result[f]) < spots for _, result, _ in outcomes) for f in wins} if points_seed else {}
-    return {"now": now, "new": new, "paths": paths, "week": week, "points_seed": points_seed, "by_record": by_record}
+    # Who is already out of a top-five record (the sixth seed on points can still be theirs).
+    out_record = out_by_record(wins, later, spots)
+    return {"now": now, "new": new, "paths": paths, "week": week, "points_seed": points_seed, "by_record": by_record, "out_by_record": out_record}
 
 
 def clinch_path(f, key, games, outcomes, k, pf, last_week):

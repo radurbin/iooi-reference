@@ -1158,7 +1158,7 @@ def young_sexy_changes(season, week, players):
     return "; ".join(found) + " ([[x:young_sexy.html|the race]])."
 
 
-def last_week_honors(games, players, records, reached, logs, stints, team_runs=(), player_runs=(), stretch=None):
+def last_week_honors(games, players, records, reached, logs, stints, team_runs=(), player_runs=(), stretch=None, seasons=None, clinch_data=None):
     """Accolades from the most recent completed week, as lines for the front page."""
     if not games:
         return None
@@ -1210,6 +1210,13 @@ def last_week_honors(games, players, records, reached, logs, stints, team_runs=(
     gap = (left.get("max_points") or left["points"]) - left["points"]
     if gap > 0:
         lines.append({"label": "Most Left on the Bench", "text": f"{f(left)} left {gap:.2f} points out of the lineup {box(g)}."})
+    # Playoff berths clinched in the week: how many the franchise has now, and whether they are on a run.
+    if clinch_data and seasons and mine[0]["kind"] == "regular":
+        team_of = {side["franchise"]: side["team"] for side, _ in sides}
+        berths = [f"[[f:{fid}|{team_of.get(fid, fid)}]] clinched a playoff spot, {playoff_berth_text(fid, seasons, season)}"
+                  for fid, what in sorted(clinch_data["new"].items()) if "playoffs" in what]
+        if berths:
+            lines.append({"label": "Playoff Berths", "text": "; ".join(berths) + "."})
     # Records set: one clause per performance, naming every list it now tops.
     moves, history = list_moves(season, week, logs, stints)
     in_week = lambda r: r and r["season"] == season and r["week"] == week
@@ -1285,7 +1292,7 @@ def last_week_honors(games, players, records, reached, logs, stints, team_runs=(
     return {"season": season, "week": week, "kind": mine[0]["kind"], "lines": lines}
 
 
-def home(league, seasons, players, careers, picks, honors, clinched=None):
+def home(league, seasons, players, careers, picks, honors, clinch_data=None):
     """The front page's top panels: a dozen faces, the standings, and the lottery as it stands.
 
     The faces follow the calendar: the season's leading scorers while it is played; once it is over, the champion's
@@ -1320,7 +1327,9 @@ def home(league, seasons, players, careers, picks, honors, clinched=None):
                         for pid, p in players.items() if p.get("birth_date") and p["pos"] != "DEF"
                         and (p["status"]["code"] == "rostered" or (p["status"]["code"] == "free_agent" and p.get("gs")))), key=lambda b: b["birth_date"][5:])
     if season != league["current_season"]:
-        clinched = None
+        clinch_data = None
+    clinched = (clinch_data or {}).get("now") or {}
+    out_record = (clinch_data or {}).get("out_by_record") or {}
     lottery = None
     if draft not in {d["season"] for d in league["drafts"]}:
         # From the 2027 draft the odds follow Max PF, lowest first (5th Amendment); before that, regular-season standing.
@@ -1332,7 +1341,8 @@ def home(league, seasons, players, careers, picks, honors, clinched=None):
                             for r, odds in zip(out, LOTTERY_ODDS)]}
     return {"season": season, "status": s["status"], "weeks_played": s["weeks_played"], "faces": faces, "birthdays": birthdays,
             "standings": [{**{k: r[k] for k in ("seed", "franchise", "team", "w", "l", "pf", "finish", "result")},
-                           **({"clinched": c} if (c := clinch_word((clinched or {}).get(r["franchise"]))) else {})} for r in s["standings"]],
+                           **({"clinched": c} if (c := clinch_word(clinched.get(r["franchise"]))) else {}),
+                           **({"out_by_record": True} if out_record.get(r["franchise"]) and not clinch_word(clinched.get(r["franchise"])) else {})} for r in s["standings"]],
             "lottery": lottery, "last_week": honors}
 
 
@@ -1344,13 +1354,51 @@ def clinch_word(st):
 CLINCH_GOAL = {"playoffs": "a playoff spot", "bye": "a first-round bye"}
 
 
-def clinch_notes(fid, name, clinch_data, standings):
+def playoff_history(fid, seasons, season):
+    """The seasons before `season` in which a franchise made the Dynasty Playoffs (a top-six seed), newest last."""
+    season = str(season)
+    made = []
+    for year in sorted(seasons):
+        if year >= season:
+            break
+        s = seasons[year]
+        if s["status"] != "complete":
+            continue
+        row = next((r for r in s["standings"] if r["franchise"] == fid), None)
+        if row and row["seed"] <= 6:
+            made.append(year)
+    return made
+
+
+def playoff_berth_text(fid, seasons, season):
+    """How this season's playoff berth reads: the first ever, another in a run of them, or the first since a year."""
+    season = str(season)
+    made = playoff_history(fid, seasons, season)
+    if not made:
+        return "the franchise's first playoff berth"
+    total = len(made) + 1
+    run = 1
+    for year in range(int(season) - 1, 0, -1):
+        if str(year) not in made:
+            break
+        run += 1
+    if run == total:
+        return f"their {ordinal(total)} straight playoff berth"
+    if run > 1:
+        return f"their {ordinal(total)} playoff berth, the {ordinal(run)} in a row"
+    return f"their {ordinal(total)} playoff berth, the first since {made[-1]}"
+
+
+def clinch_notes(fid, name, clinch_data, standings, seasons, season):
     """Storylines: what the team clinched last week, and the results this week that would clinch."""
     team = lambda f: f"[[f:{f}|{standings[f]['team']}]]"
     notes = []
+    berth = playoff_berth_text(fid, seasons, season)
     new = clinch_data["new"].get(fid) or []
     if new:
-        notes.append(f"{name} clinched {CLINCH_GOAL['bye' if 'bye' in new else 'playoffs']} last week.")
+        line = f"{name} clinched {CLINCH_GOAL['bye' if 'bye' in new else 'playoffs']} last week"
+        notes.append(line + (f", {berth}." if "playoffs" in new else "."))
+    open_berth = not clinch_data["now"][fid]["playoffs"]   # a berth clinched this week is new, so worth counting
     for key in ("bye", "playoffs"):
         path = clinch_data["paths"].get(fid, {}).get(key)
         if not path:
@@ -1358,10 +1406,14 @@ def clinch_notes(fid, name, clinch_data, standings):
         goal = CLINCH_GOAL[key]
         ties = tie_text(path["ties"], team)
         if path["options"]:
-            notes.append(f"{name} clinch {goal} with {clinch_options(path['options'], team)}."
-                         + (f" A tie in record would go to points for, where going into the week they {ties}." if ties else ""))
+            line = f"{name} clinch {goal} with {clinch_options(path['options'], team)}."
+            line += f" A tie in record would go to points for, where going into the week they {ties}." if ties else ""
         else:
-            notes.append(f"{name} can still earn {goal} with a win, but only by winning a tie in record on points for, where going into the week they {ties}.")
+            line = f"{name} can still earn {goal} with a win, but only by winning a tie in record on points for, where going into the week they {ties}."
+        if open_berth:
+            line += f" It would be {berth}."
+            open_berth = False
+        notes.append(line)
     return notes
 
 
@@ -1648,7 +1700,7 @@ def this_week(league, players, files, seasons, games, streak_data, rivalry_data,
                 if mine and mine["n"] >= 3 and not (run and (run["n"], run["won"]) == (mine["n"], mine["won"])):
                     notes.append(streak_note(f"[[m:{slug}]]", "has", mine, " as a manager"))
             if clinch_data and kind == "regular":
-                notes.extend(clinch_notes(x["franchise"], name, clinch_data, standings))
+                notes.extend(clinch_notes(x["franchise"], name, clinch_data, standings, seasons, season))
                 if clinch_data["points_seed"]:
                     notes.extend(points_seed_notes(x["franchise"], name, clinch_data, standings, projected))
             if x["l"] == 0 and x["w"] >= 3:
@@ -2095,12 +2147,12 @@ def main():
         e["hof"] = hof_score(e.get("player") or e.get("became"))
     dump(path, split)
     stints = {m["id"]: load(SITE / "managers" / f"{m['id']}.json")["stints"] for m in league["managers"]}
-    honors = last_week_honors(games, players, load(SITE / "records.json"), streak_data["milestones"]["reached"], logs, stints,
-                              streak_data["franchises"]["current"], player_runs, streak_data["stretches"])
     import clinch
     current = seasons[league["current_season"]]
     clinch_data = clinch.season_status(league["current_season"], current["standings"], games) if current["status"] != "complete" else None
-    dump(SITE / "home.json", home(league, seasons, players, careers, picks, honors, clinch_data and clinch_data["now"]))
+    honors = last_week_honors(games, players, load(SITE / "records.json"), streak_data["milestones"]["reached"], logs, stints,
+                              streak_data["franchises"]["current"], player_runs, streak_data["stretches"], seasons, clinch_data)
+    dump(SITE / "home.json", home(league, seasons, players, careers, picks, honors, clinch_data))
     week_data = this_week(league, players, files, seasons, games, streak_data, rivalry_data, waiver_log, every_milestone, fastest_hits, clinch_data, player_runs, done_starts)
     dump(SITE / "week.json", week_data)
     for fid, rows in remaining_schedule(league, seasons, games, week_data).items():
