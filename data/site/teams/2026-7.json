@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 37,
+  "transactions": 39,
   "trades": 3,
   "seed": 6,
   "efficiency": 0.8877,
@@ -906,6 +906,38 @@
    "paa": -6.42,
    "vor": -8.55,
    "war": -0.1
+  },
+  {
+   "player": "GB",
+   "pos": "DEF",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
+   "player": "11618",
+   "pos": "WR",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1781,7 +1813,7 @@
    "managers": [
     "anargha"
    ],
-   "until": null,
+   "until": "2026-12-01",
    "g": 1,
    "gs": 1,
    "pts": 16.0,
@@ -1800,6 +1832,40 @@
    ],
    "until": null,
    "g": 1,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-01",
+   "season": "2026",
+   "type": "claim",
+   "player": "GB",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "managers": [
+    "anargha"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-02",
+   "season": "2026",
+   "type": "signing",
+   "player": "11618",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "managers": [
+    "anargha"
+   ],
+   "until": null,
+   "g": 0,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2198,6 +2264,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-01",
+   "season": "2026",
+   "player": "NYJ",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "managers": [
+    "anargha"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2206,6 +2286,7 @@
   "10955": "Chad Ryland",
   "11603": "AJ Barner",
   "11604": "Brock Bowers",
+  "11618": "Jalen McMillan",
   "11635": "Ladd McConkey",
   "12505": "Jalen Royals",
   "12508": "Jaxson Dart",
@@ -2237,6 +2318,7 @@
   "9493": "Puka Nacua",
   "CHI": "Chicago Bears",
   "CLE": "Cleveland Browns",
+  "GB": "Green Bay Packers",
   "IND": "Indianapolis Colts",
   "KC": "Kansas City Chiefs",
   "LAR": "Los Angeles Rams",
@@ -2398,8 +2480,8 @@
    "opp_record": "4-8",
    "opp_seed": 9,
    "chance": 0.619,
-   "proj": 117.17,
-   "opp_proj": 123.21
+   "proj": 126.69,
+   "opp_proj": 114.93
   },
   {
    "week": 14,

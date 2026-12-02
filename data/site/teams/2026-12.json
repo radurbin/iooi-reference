@@ -27,7 +27,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 41,
+  "transactions": 42,
   "trades": 4,
   "seed": 11,
   "efficiency": 0.874,
@@ -892,6 +892,22 @@
    "paa": 0.0,
    "vor": 0.0,
    "war": 0.0
+  },
+  {
+   "player": "BUF",
+   "pos": "DEF",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1681,12 +1697,29 @@
    "managers": [
     "charlie"
    ],
-   "until": null,
+   "until": "2026-12-01",
    "g": 1,
    "gs": 1,
    "pts": 20.0,
    "wins": 1,
    "best": 20.0
+  },
+  {
+   "date": "2026-12-01",
+   "season": "2026",
+   "type": "claim",
+   "player": "BUF",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -2095,6 +2128,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-01",
+   "season": "2026",
+   "player": "WAS",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2137,6 +2184,7 @@
   "8155": "Breece Hall",
   "8188": "Tyquan Thornton",
   "BAL": "Baltimore Ravens",
+  "BUF": "Buffalo Bills",
   "CHI": "Chicago Bears",
   "GB": "Green Bay Packers",
   "NE": "New England Patriots",
@@ -2280,8 +2328,8 @@
    "opp_record": "8-4",
    "opp_seed": 3,
    "chance": 0.247,
-   "proj": 101.12,
-   "opp_proj": 147.95
+   "proj": 94.08,
+   "opp_proj": 148.46
   },
   {
    "week": 14,

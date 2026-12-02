@@ -27,7 +27,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 38,
+  "transactions": 39,
   "trades": 5,
   "seed": 9,
   "efficiency": 0.8524,
@@ -907,6 +907,22 @@
    "paa": 0.0,
    "vor": 0.0,
    "war": 0.0
+  },
+  {
+   "player": "12524",
+   "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1778,7 +1794,7 @@
     "tanner",
     "joe"
    ],
-   "until": null,
+   "until": "2026-12-01",
    "g": 2,
    "gs": 1,
    "pts": 5.4,
@@ -1798,6 +1814,24 @@
    ],
    "until": null,
    "g": 1,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-01",
+   "season": "2026",
+   "type": "claim",
+   "player": "12524",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "managers": [
+    "tanner",
+    "joe"
+   ],
+   "until": null,
+   "g": 0,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2198,6 +2232,21 @@
   {
    "date": "2026-12-01",
    "season": "2026",
+   "player": "11199",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "managers": [
+    "tanner",
+    "joe"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
+  },
+  {
+   "date": "2026-12-01",
+   "season": "2026",
    "player": "5119",
    "franchise": 9,
    "team": "Clandestine Ball Busters",
@@ -2239,6 +2288,7 @@
   "11646": "Jalen Coker",
   "11655": "Tyrone Tracy Jr.",
   "11783": "Ryan Flournoy",
+  "12524": "Shedeur Sanders",
   "12530": "Travis Hunter",
   "12718": "Konata Mumpfield",
   "13273": "Josh Cuevas",
@@ -2393,8 +2443,8 @@
    "opp_record": "5-7",
    "opp_seed": 6,
    "chance": 0.381,
-   "proj": 123.21,
-   "opp_proj": 117.17
+   "proj": 114.93,
+   "opp_proj": 126.69
   },
   {
    "week": 14,
