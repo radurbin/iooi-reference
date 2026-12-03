@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 32,
+  "transactions": 33,
   "trades": 7,
   "seed": 4,
   "efficiency": 0.8737,
@@ -831,6 +831,22 @@
    "paa": -8.25,
    "vor": -7.55,
    "war": -0.09
+  },
+  {
+   "player": "CIN",
+   "pos": "DEF",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1650,12 +1666,29 @@
    "managers": [
     "alex"
    ],
-   "until": null,
+   "until": "2026-12-02",
    "g": 1,
    "gs": 1,
    "pts": 8.0,
    "wins": 1,
    "best": 8.0
+  },
+  {
+   "date": "2026-12-02",
+   "season": "2026",
+   "type": "signing",
+   "player": "CIN",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -1982,6 +2015,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-02",
+   "season": "2026",
+   "player": "NYG",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2017,6 +2064,7 @@
   "8151": "Kenneth Walker III",
   "8167": "Christian Watson",
   "9508": "Tyjae Spears",
+  "CIN": "Cincinnati Bengals",
   "DAL": "Dallas Cowboys",
   "IND": "Indianapolis Colts",
   "KC": "Kansas City Chiefs",
@@ -2178,8 +2226,8 @@
    "opp_record": "9-3",
    "opp_seed": 2,
    "chance": 0.431,
-   "proj": 140.66,
-   "opp_proj": 142.45
+   "proj": 147.48,
+   "opp_proj": 142.34
   },
   {
    "week": 14,
