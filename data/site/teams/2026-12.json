@@ -290,8 +290,8 @@
    "bench_pts": 5.7,
    "wins": 3,
    "paa": -11.81,
-   "vor": -16.4,
-   "war": -0.19
+   "vor": 17.08,
+   "war": 0.2
   },
   {
    "player": "13337",
@@ -350,8 +350,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": -5.28,
-   "vor": -10.5,
-   "war": -0.12
+   "vor": 15.54,
+   "war": 0.18
   },
   {
    "player": "10859",
@@ -410,8 +410,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 28.41,
-   "vor": 28.7,
-   "war": 0.34
+   "vor": 39.86,
+   "war": 0.47
   },
   {
    "player": "8136",
@@ -485,8 +485,8 @@
    "bench_pts": 61.7,
    "wins": 2,
    "paa": -16.05,
-   "vor": -17.1,
-   "war": -0.2
+   "vor": -2.22,
+   "war": -0.03
   },
   {
    "player": "2020",
@@ -560,8 +560,8 @@
    "bench_pts": 34.2,
    "wins": 2,
    "paa": -24.09,
-   "vor": -24.9,
-   "war": -0.29
+   "vor": -13.74,
+   "war": -0.16
   },
   {
    "player": "5012",
@@ -635,8 +635,8 @@
    "bench_pts": 1.4,
    "wins": 0,
    "paa": -8.69,
-   "vor": -9.1,
-   "war": -0.11
+   "vor": -5.38,
+   "war": -0.06
   },
   {
    "player": "GB",
@@ -665,8 +665,8 @@
    "bench_pts": 6.6,
    "wins": 0,
    "paa": -10.5,
-   "vor": -12.2,
-   "war": -0.14
+   "vor": -8.48,
+   "war": -0.1
   },
   {
    "player": "8122",
@@ -725,8 +725,8 @@
    "bench_pts": 12.0,
    "wins": 0,
    "paa": -14.79,
-   "vor": -14.1,
-   "war": -0.17
+   "vor": -10.38,
+   "war": -0.12
   },
   {
    "player": "10218",
@@ -755,8 +755,8 @@
    "bench_pts": 3.2,
    "wins": 0,
    "paa": -13.59,
-   "vor": -14.1,
-   "war": -0.17
+   "vor": -10.38,
+   "war": -0.12
   },
   {
    "player": "6768",
@@ -1187,7 +1187,7 @@
    "pts_team": 97.2,
    "starts_league": 5,
    "pts_league": 97.2,
-   "nfl_pts": 148.6
+   "nfl_pts": 156.2
   },
   {
    "round": 2,
@@ -1225,7 +1225,7 @@
    "pts_team": 0.0,
    "starts_league": 0,
    "pts_league": 0.0,
-   "nfl_pts": 0.0
+   "nfl_pts": 8.6
   },
   {
    "round": 4,
@@ -2328,8 +2328,8 @@
    "opp_record": "8-4",
    "opp_seed": 3,
    "chance": 0.247,
-   "proj": 108.94,
-   "opp_proj": 147.63
+   "proj": 109.41,
+   "opp_proj": 149.43
   },
   {
    "week": 14,
@@ -2343,11 +2343,46 @@
  "injuries": {
   "games": 35,
   "players": 14,
-  "lost": 2.53,
-  "rank": 10,
+  "lost": 10.48,
+  "rank": 11,
   "games_rank": 9,
   "of": 12,
   "rows": [
+   {
+    "player": "13279",
+    "name": "Carnell Tate",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 5.06,
+    "injuries": [
+     "Shoulder"
+    ],
+    "weeks": [
+     8,
+     10
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 9
+   },
+   {
+    "player": "2449",
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "missed": 1,
+    "lost": 2.89,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     5
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 7
+   },
    {
     "player": "4017",
     "name": "Deshaun Watson",
@@ -2470,24 +2505,6 @@
     "gs": 3
    },
    {
-    "player": "13279",
-    "name": "Carnell Tate",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 0.0,
-    "injuries": [
-     "Shoulder"
-    ],
-    "weeks": [
-     8,
-     10
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 9
-   },
-   {
     "player": "13477",
     "name": "Colbie Young",
     "pos": "WR",
@@ -2576,23 +2593,6 @@
      "Out"
     ],
     "gs": 6
-   },
-   {
-    "player": "2449",
-    "name": "Stefon Diggs",
-    "pos": "WR",
-    "missed": 1,
-    "lost": 0.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     5
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 7
    },
    {
     "player": "8122",

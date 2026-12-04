@@ -320,8 +320,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 19.09,
-   "vor": 15.3,
-   "war": 0.18
+   "vor": 56.22,
+   "war": 0.66
   },
   {
    "player": "8144",
@@ -335,8 +335,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 31.56,
-   "vor": 28.6,
-   "war": 0.34
+   "vor": 65.8,
+   "war": 0.78
   },
   {
    "player": "11646",
@@ -350,8 +350,8 @@
    "bench_pts": 33.8,
    "wins": 3,
    "paa": -30.22,
-   "vor": -35.8,
-   "war": -0.42
+   "vor": -2.32,
+   "war": -0.03
   },
   {
    "player": "11584",
@@ -470,8 +470,8 @@
    "bench_pts": 100.6,
    "wins": 1,
    "paa": -16.72,
-   "vor": -17.4,
-   "war": -0.21
+   "vor": -6.24,
+   "war": -0.07
   },
   {
    "player": "12530",
@@ -485,8 +485,8 @@
    "bench_pts": 91.95,
    "wins": 0,
    "paa": -4.16,
-   "vor": -5.95,
-   "war": -0.07
+   "vor": 1.49,
+   "war": 0.02
   },
   {
    "player": "GB",
@@ -2443,8 +2443,8 @@
    "opp_record": "5-7",
    "opp_seed": 6,
    "chance": 0.381,
-   "proj": 114.75,
-   "opp_proj": 123.11
+   "proj": 115.4,
+   "opp_proj": 121.97
   },
   {
    "week": 14,
@@ -2458,11 +2458,45 @@
  "injuries": {
   "games": 20,
   "players": 8,
-  "lost": 0.88,
+  "lost": 6.22,
   "rank": 12,
   "games_rank": 11,
   "of": 12,
   "rows": [
+   {
+    "player": "10232",
+    "name": "Michael Wilson",
+    "pos": "WR",
+    "missed": 1,
+    "lost": 3.23,
+    "injuries": [
+     "Neck"
+    ],
+    "weeks": [
+     12
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 0
+   },
+   {
+    "player": "11646",
+    "name": "Jalen Coker",
+    "pos": "WR",
+    "missed": 1,
+    "lost": 2.11,
+    "injuries": [
+     "Quadricep"
+    ],
+    "weeks": [
+     4
+    ],
+    "kinds": [
+     "Questionable"
+    ],
+    "gs": 9
+   },
    {
     "player": "10236",
     "name": "Dalton Kincaid",
@@ -2559,40 +2593,6 @@
     ],
     "kinds": [
      "Doubtful"
-    ],
-    "gs": 0
-   },
-   {
-    "player": "11646",
-    "name": "Jalen Coker",
-    "pos": "WR",
-    "missed": 1,
-    "lost": 0.0,
-    "injuries": [
-     "Quadricep"
-    ],
-    "weeks": [
-     4
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 9
-   },
-   {
-    "player": "10232",
-    "name": "Michael Wilson",
-    "pos": "WR",
-    "missed": 1,
-    "lost": 0.0,
-    "injuries": [
-     "Neck"
-    ],
-    "weeks": [
-     12
-    ],
-    "kinds": [
-     "IR"
     ],
     "gs": 0
    },

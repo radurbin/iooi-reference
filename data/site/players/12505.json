@@ -622,6 +622,31 @@
       "team": "brock bow to me 😤"
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "KC",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Ankle"
+    ],
+    "weeks": [
+     13
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -649,13 +674,30 @@
     ],
     "rostered": 3,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "KC",
+    "injury": "Ankle",
+    "kinds": [
+     "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

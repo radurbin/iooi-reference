@@ -304,8 +304,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 81.4,
-   "vor": 78.6,
-   "war": 0.93
+   "vor": 104.64,
+   "war": 1.24
   },
   {
    "player": "8228",
@@ -379,8 +379,8 @@
    "bench_pts": 36.5,
    "wins": 4,
    "paa": -11.51,
-   "vor": -12.72,
-   "war": -0.15
+   "vor": 13.32,
+   "war": 0.16
   },
   {
    "player": "3451",
@@ -409,8 +409,8 @@
    "bench_pts": 12.6,
    "wins": 3,
    "paa": -44.21,
-   "vor": -47.3,
-   "war": -0.56
+   "vor": -17.54,
+   "war": -0.21
   },
   {
    "player": "2306",
@@ -499,8 +499,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": 6.63,
-   "vor": 5.8,
-   "war": 0.07
+   "vor": 9.52,
+   "war": 0.11
   },
   {
    "player": "13346",
@@ -514,8 +514,8 @@
    "bench_pts": 90.4,
    "wins": 0,
    "paa": -22.53,
-   "vor": -24.4,
-   "war": -0.29
+   "vor": -13.24,
+   "war": -0.16
   },
   {
    "player": "3214",
@@ -679,8 +679,8 @@
    "bench_pts": 5.0,
    "wins": 0,
    "paa": -10.76,
-   "vor": -11.7,
-   "war": -0.14
+   "vor": -7.98,
+   "war": -0.09
   },
   {
    "player": "13272",
@@ -874,8 +874,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -13.22,
-   "vor": -14.1,
-   "war": -0.17
+   "vor": -10.38,
+   "war": -0.12
   },
   {
    "player": "4147",
@@ -2480,8 +2480,8 @@
    "opp_record": "4-8",
    "opp_seed": 9,
    "chance": 0.619,
-   "proj": 123.11,
-   "opp_proj": 114.75
+   "proj": 121.97,
+   "opp_proj": 115.4
   },
   {
    "week": 14,
@@ -2495,11 +2495,33 @@
  "injuries": {
   "games": 40,
   "players": 12,
-  "lost": 110.37,
+  "lost": 128.44,
   "rank": 1,
   "games_rank": 5,
   "of": 12,
   "rows": [
+   {
+    "player": "9493",
+    "name": "Puka Nacua",
+    "pos": "WR",
+    "missed": 3,
+    "lost": 44.85,
+    "injuries": [
+     "Hip",
+     "Knee"
+    ],
+    "weeks": [
+     2,
+     3,
+     10
+    ],
+    "kinds": [
+     "Doubtful",
+     "IR",
+     "Questionable"
+    ],
+    "gs": 7
+   },
    {
     "player": "11604",
     "name": "Brock Bowers",
@@ -2522,28 +2544,6 @@
      "Questionable"
     ],
     "gs": 9
-   },
-   {
-    "player": "9493",
-    "name": "Puka Nacua",
-    "pos": "WR",
-    "missed": 3,
-    "lost": 33.69,
-    "injuries": [
-     "Hip",
-     "Knee"
-    ],
-    "weeks": [
-     2,
-     3,
-     10
-    ],
-    "kinds": [
-     "Doubtful",
-     "IR",
-     "Questionable"
-    ],
-    "gs": 7
    },
    {
     "player": "12508",
@@ -2590,6 +2590,41 @@
      "IR"
     ],
     "gs": 4
+   },
+   {
+    "player": "10232",
+    "name": "Michael Wilson",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 6.46,
+    "injuries": [
+     "Neck"
+    ],
+    "weeks": [
+     10,
+     11
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 7
+   },
+   {
+    "player": "13346",
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "missed": 1,
+    "lost": 0.45,
+    "injuries": [
+     "Quadricep"
+    ],
+    "weeks": [
+     12
+    ],
+    "kinds": [
+     "Questionable"
+    ],
+    "gs": 3
    },
    {
     "player": "6819",
@@ -2658,24 +2693,6 @@
     "gs": 8
    },
    {
-    "player": "10232",
-    "name": "Michael Wilson",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 0.0,
-    "injuries": [
-     "Neck"
-    ],
-    "weeks": [
-     10,
-     11
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 7
-   },
-   {
     "player": "8210",
     "name": "Chig Okonkwo",
     "pos": "TE",
@@ -2691,23 +2708,6 @@
      "Out"
     ],
     "gs": 0
-   },
-   {
-    "player": "13346",
-    "name": "Denzel Boston",
-    "pos": "WR",
-    "missed": 1,
-    "lost": 0.0,
-    "injuries": [
-     "Quadricep"
-    ],
-    "weeks": [
-     12
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 3
    },
    {
     "player": "13319",

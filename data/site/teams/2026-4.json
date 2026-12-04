@@ -289,8 +289,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": 6.94,
-   "vor": 2.7,
-   "war": 0.03
+   "vor": 43.62,
+   "war": 0.52
   },
   {
    "player": "12501",
@@ -304,8 +304,8 @@
    "bench_pts": 25.9,
    "wins": 3,
    "paa": 32.1,
-   "vor": 29.6,
-   "war": 0.35
+   "vor": 63.08,
+   "war": 0.75
   },
   {
    "player": "6797",
@@ -394,8 +394,8 @@
    "bench_pts": 73.0,
    "wins": 2,
    "paa": -32.73,
-   "vor": -34.3,
-   "war": -0.41
+   "vor": -11.98,
+   "war": -0.14
   },
   {
    "player": "8408",
@@ -439,8 +439,8 @@
    "bench_pts": 71.9,
    "wins": 1,
    "paa": 0.85,
-   "vor": -1.4,
-   "war": -0.02
+   "vor": 9.76,
+   "war": 0.12
   },
   {
    "player": "2505",
@@ -469,8 +469,8 @@
    "bench_pts": 90.2,
    "wins": 2,
    "paa": -9.11,
-   "vor": -11.8,
-   "war": -0.14
+   "vor": -0.64,
+   "war": -0.01
   },
   {
    "player": "CLE",
@@ -529,8 +529,8 @@
    "bench_pts": 56.4,
    "wins": 1,
    "paa": -25.32,
-   "vor": -27.2,
-   "war": -0.32
+   "vor": -16.04,
+   "war": -0.19
   },
   {
    "player": "650",
@@ -1960,8 +1960,8 @@
    "opp_record": "2-10",
    "opp_seed": 12,
    "chance": 0.573,
-   "proj": 65.19,
-   "opp_proj": 99.19
+   "proj": 81.89,
+   "opp_proj": 98.44
   },
   {
    "week": 14,
@@ -1975,17 +1975,36 @@
  "injuries": {
   "games": 36,
   "players": 9,
-  "lost": 1.68,
-  "rank": 11,
+  "lost": 20.46,
+  "rank": 7,
   "games_rank": 7,
   "of": 12,
   "rows": [
+   {
+    "player": "5872",
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "missed": 3,
+    "lost": 11.16,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     6,
+     7,
+     9
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 3
+   },
    {
     "player": "9487",
     "name": "Parker Washington",
     "pos": "WR",
     "missed": 1,
-    "lost": 1.68,
+    "lost": 5.4,
     "injuries": [
      "Shoulder"
     ],
@@ -1996,6 +2015,32 @@
      "Out"
     ],
     "gs": 11
+   },
+   {
+    "player": "8142",
+    "name": "Alec Pierce",
+    "pos": "WR",
+    "missed": 10,
+    "lost": 3.9,
+    "injuries": [
+     "Heel"
+    ],
+    "weeks": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 0
    },
    {
     "player": "13302",
@@ -2017,32 +2062,6 @@
      8,
      9,
      10
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 0
-   },
-   {
-    "player": "8142",
-    "name": "Alec Pierce",
-    "pos": "WR",
-    "missed": 10,
-    "lost": 0.0,
-    "injuries": [
-     "Heel"
-    ],
-    "weeks": [
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12
     ],
     "kinds": [
      "IR"
@@ -2090,25 +2109,6 @@
      "IR"
     ],
     "gs": 5
-   },
-   {
-    "player": "5872",
-    "name": "Deebo Samuel Sr.",
-    "pos": "WR",
-    "missed": 3,
-    "lost": 0.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     6,
-     7,
-     9
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 3
    },
    {
     "player": "6797",

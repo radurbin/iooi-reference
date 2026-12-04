@@ -319,8 +319,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 34.09,
-   "vor": 29.8,
-   "war": 0.35
+   "vor": 70.72,
+   "war": 0.84
   },
   {
    "player": "9997",
@@ -334,8 +334,8 @@
    "bench_pts": 15.5,
    "wins": 7,
    "paa": 28.65,
-   "vor": 23.2,
-   "war": 0.27
+   "vor": 60.4,
+   "war": 0.71
   },
   {
    "player": "9224",
@@ -379,8 +379,8 @@
    "bench_pts": 16.9,
    "wins": 2,
    "paa": 3.73,
-   "vor": 2.2,
-   "war": 0.03
+   "vor": 28.24,
+   "war": 0.33
   },
   {
    "player": "5022",
@@ -439,8 +439,8 @@
    "bench_pts": 97.8,
    "wins": 4,
    "paa": -1.26,
-   "vor": -4.5,
-   "war": -0.05
+   "vor": 10.38,
+   "war": 0.12
   },
   {
    "player": "9479",
@@ -484,8 +484,8 @@
    "bench_pts": 10.4,
    "wins": 2,
    "paa": -13.88,
-   "vor": -14.8,
-   "war": -0.17
+   "vor": -7.36,
+   "war": -0.09
   },
   {
    "player": "PHI",
@@ -1505,8 +1505,8 @@
    "opp_record": "6-6",
    "opp_seed": 7,
    "chance": 0.605,
-   "proj": 132.62,
-   "opp_proj": 132.04
+   "proj": 132.23,
+   "opp_proj": 131.58
   },
   {
    "week": 14,
@@ -1520,17 +1520,37 @@
  "injuries": {
   "games": 41,
   "players": 11,
-  "lost": 7.35,
-  "rank": 9,
+  "lost": 25.95,
+  "rank": 6,
   "games_rank": 2,
   "of": 12,
   "rows": [
+   {
+    "player": "2216",
+    "name": "Mike Evans",
+    "pos": "WR",
+    "missed": 3,
+    "lost": 13.02,
+    "injuries": [
+     "Ribs",
+     "Achilles"
+    ],
+    "weeks": [
+     7,
+     9,
+     10
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 7
+   },
    {
     "player": "8137",
     "name": "George Pickens",
     "pos": "WR",
     "missed": 1,
-    "lost": 2.71,
+    "lost": 6.43,
     "injuries": [
      "Hamstring"
     ],
@@ -1547,7 +1567,7 @@
     "name": "Zay Flowers",
     "pos": "WR",
     "missed": 1,
-    "lost": 2.24,
+    "lost": 5.96,
     "injuries": [
      "Hamstring"
     ],
@@ -1558,26 +1578,6 @@
      "Doubtful"
     ],
     "gs": 10
-   },
-   {
-    "player": "2216",
-    "name": "Mike Evans",
-    "pos": "WR",
-    "missed": 3,
-    "lost": 1.86,
-    "injuries": [
-     "Ribs",
-     "Achilles"
-    ],
-    "weeks": [
-     7,
-     9,
-     10
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 7
    },
    {
     "player": "5022",

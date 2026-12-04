@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 33,
+  "transactions": 34,
   "trades": 7,
   "seed": 4,
   "efficiency": 0.8737,
@@ -289,8 +289,8 @@
    "bench_pts": 0.0,
    "wins": 7,
    "paa": 50.31,
-   "vor": 46.5,
-   "war": 0.55
+   "vor": 87.42,
+   "war": 1.03
   },
   {
    "player": "1166",
@@ -349,8 +349,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 41.18,
-   "vor": 38.0,
-   "war": 0.45
+   "vor": 60.32,
+   "war": 0.71
   },
   {
    "player": "12507",
@@ -379,8 +379,8 @@
    "bench_pts": 24.5,
    "wins": 4,
    "paa": -13.71,
-   "vor": -15.7,
-   "war": -0.19
+   "vor": 10.34,
+   "war": 0.12
   },
   {
    "player": "7600",
@@ -424,8 +424,8 @@
    "bench_pts": 57.7,
    "wins": 4,
    "paa": -13.11,
-   "vor": -15.6,
-   "war": -0.18
+   "vor": 3.0,
+   "war": 0.04
   },
   {
    "player": "KC",
@@ -559,8 +559,8 @@
    "bench_pts": 84.01,
    "wins": 2,
    "paa": -9.48,
-   "vor": -9.3,
-   "war": -0.11
+   "vor": -1.86,
+   "war": -0.02
   },
   {
    "player": "2307",
@@ -604,8 +604,8 @@
    "bench_pts": 30.8,
    "wins": 1,
    "paa": -11.06,
-   "vor": -12.0,
-   "war": -0.14
+   "vor": -8.28,
+   "war": -0.1
   },
   {
    "player": "12487",
@@ -833,7 +833,7 @@
    "war": -0.09
   },
   {
-   "player": "CIN",
+   "player": "TB",
    "pos": "DEF",
    "nfl": null,
    "g": 0,
@@ -1683,6 +1683,23 @@
    "managers": [
     "alex"
    ],
+   "until": "2026-12-03",
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-03",
+   "season": "2026",
+   "type": "signing",
+   "player": "TB",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
    "until": null,
    "g": 0,
    "gs": 0,
@@ -2029,6 +2046,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-03",
+   "season": "2026",
+   "player": "CIN",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2064,13 +2095,13 @@
   "8151": "Kenneth Walker III",
   "8167": "Christian Watson",
   "9508": "Tyjae Spears",
-  "CIN": "Cincinnati Bengals",
   "DAL": "Dallas Cowboys",
   "IND": "Indianapolis Colts",
   "KC": "Kansas City Chiefs",
   "LAC": "Los Angeles Chargers",
   "LAR": "Los Angeles Rams",
-  "NYG": "New York Giants"
+  "NYG": "New York Giants",
+  "TB": "Tampa Bay Buccaneers"
  },
  "best_games": [
   {
@@ -2226,8 +2257,8 @@
    "opp_record": "9-3",
    "opp_seed": 2,
    "chance": 0.431,
-   "proj": 147.48,
-   "opp_proj": 142.34
+   "proj": 147.64,
+   "opp_proj": 151.37
   },
   {
    "week": 14,
@@ -2241,37 +2272,17 @@
  "injuries": {
   "games": 48,
   "players": 13,
-  "lost": 76.84,
+  "lost": 97.0,
   "rank": 2,
   "games_rank": 1,
   "of": 12,
   "rows": [
    {
-    "player": "8151",
-    "name": "Kenneth Walker III",
-    "pos": "RB",
-    "missed": 3,
-    "lost": 35.97,
-    "injuries": [
-     "Groin"
-    ],
-    "weeks": [
-     10,
-     11,
-     12
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "gs": 8
-   },
-   {
     "player": "7525",
     "name": "DeVonta Smith",
     "pos": "WR",
     "missed": 5,
-    "lost": 31.65,
+    "lost": 50.25,
     "injuries": [
      "Hamstring"
     ],
@@ -2286,6 +2297,26 @@
      "Out"
     ],
     "gs": 6
+   },
+   {
+    "player": "8151",
+    "name": "Kenneth Walker III",
+    "pos": "RB",
+    "missed": 3,
+    "lost": 34.11,
+    "injuries": [
+     "Groin"
+    ],
+    "weeks": [
+     10,
+     11,
+     12
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 8
    },
    {
     "player": "11566",
@@ -2304,6 +2335,47 @@
      "Out"
     ],
     "gs": 9
+   },
+   {
+    "player": "4983",
+    "name": "DJ Moore",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 3.12,
+    "injuries": [
+     "Shoulder"
+    ],
+    "weeks": [
+     5,
+     6
+    ],
+    "kinds": [
+     "Questionable"
+    ],
+    "gs": 7
+   },
+   {
+    "player": "13276",
+    "name": "Omar Cooper Jr.",
+    "pos": "WR",
+    "missed": 6,
+    "lost": 0.3,
+    "injuries": [
+     "Ankle"
+    ],
+    "weeks": [
+     2,
+     3,
+     4,
+     5,
+     11,
+     12
+    ],
+    "kinds": [
+     "IR",
+     "Out"
+    ],
+    "gs": 0
    },
    {
     "player": "12487",
@@ -2351,29 +2423,6 @@
      "IR"
     ],
     "gs": 1
-   },
-   {
-    "player": "13276",
-    "name": "Omar Cooper Jr.",
-    "pos": "WR",
-    "missed": 6,
-    "lost": 0.0,
-    "injuries": [
-     "Ankle"
-    ],
-    "weeks": [
-     2,
-     3,
-     4,
-     5,
-     11,
-     12
-    ],
-    "kinds": [
-     "IR",
-     "Out"
-    ],
-    "gs": 0
    },
    {
     "player": "11625",
@@ -2435,24 +2484,6 @@
      "Out"
     ],
     "gs": 0
-   },
-   {
-    "player": "4983",
-    "name": "DJ Moore",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 0.0,
-    "injuries": [
-     "Shoulder"
-    ],
-    "weeks": [
-     5,
-     6
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 7
    },
    {
     "player": "2307",
