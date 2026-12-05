@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 34,
+  "transactions": 35,
   "trades": 7,
   "seed": 4,
   "efficiency": 0.8737,
@@ -833,6 +833,22 @@
    "war": -0.09
   },
   {
+   "player": "829",
+   "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
    "player": "TB",
    "pos": "DEF",
    "nfl": null,
@@ -1615,7 +1631,7 @@
    "managers": [
     "alex"
    ],
-   "until": null,
+   "until": "2026-12-04",
    "g": 4,
    "gs": 0,
    "pts": 0.0,
@@ -1695,6 +1711,23 @@
    "season": "2026",
    "type": "signing",
    "player": "TB",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-04",
+   "season": "2026",
+   "type": "signing",
+   "player": "829",
    "franchise": 2,
    "team": "Storm FC",
    "managers": [
@@ -2060,6 +2093,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-04",
+   "season": "2026",
+   "player": "12493",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2094,6 +2141,7 @@
   "8132": "Tyler Allgeier",
   "8151": "Kenneth Walker III",
   "8167": "Christian Watson",
+  "829": "Andy Dalton",
   "9508": "Tyjae Spears",
   "DAL": "Dallas Cowboys",
   "IND": "Indianapolis Colts",
@@ -2257,8 +2305,8 @@
    "opp_record": "9-3",
    "opp_seed": 2,
    "chance": 0.431,
-   "proj": 147.64,
-   "opp_proj": 151.37
+   "proj": 146.62,
+   "opp_proj": 149.85
   },
   {
    "week": 14,
