@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 35,
+  "transactions": 37,
   "trades": 7,
   "seed": 4,
   "efficiency": 0.8737,
@@ -833,8 +833,24 @@
    "war": -0.09
   },
   {
-   "player": "829",
-   "pos": "QB",
+   "player": "2747",
+   "pos": "K",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
+   "player": "9511",
+   "pos": "RB",
    "nfl": null,
    "g": 0,
    "gs": 0,
@@ -1597,7 +1613,7 @@
    "managers": [
     "alex"
    ],
-   "until": null,
+   "until": "2026-12-06",
    "g": 4,
    "gs": 4,
    "pts": 40.9,
@@ -1728,6 +1744,40 @@
    "season": "2026",
    "type": "signing",
    "player": "829",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "until": "2026-12-06",
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "type": "signing",
+   "player": "2747",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "type": "signing",
+   "player": "9511",
    "franchise": 2,
    "team": "Storm FC",
    "managers": [
@@ -2107,6 +2157,34 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "player": "7839",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "player": "829",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2133,6 +2211,7 @@
   "13545": "Trey Smack",
   "1945": "Chris Boswell",
   "2307": "Marcus Mariota",
+  "2747": "Jason Myers",
   "4983": "DJ Moore",
   "7525": "DeVonta Smith",
   "7600": "Pat Freiermuth",
@@ -2141,8 +2220,8 @@
   "8132": "Tyler Allgeier",
   "8151": "Kenneth Walker III",
   "8167": "Christian Watson",
-  "829": "Andy Dalton",
   "9508": "Tyjae Spears",
+  "9511": "Keaton Mitchell",
   "DAL": "Dallas Cowboys",
   "IND": "Indianapolis Colts",
   "KC": "Kansas City Chiefs",
@@ -2305,8 +2384,8 @@
    "opp_record": "9-3",
    "opp_seed": 2,
    "chance": 0.431,
-   "proj": 146.62,
-   "opp_proj": 149.85
+   "proj": 149.03,
+   "opp_proj": 151.72
   },
   {
    "week": 14,
