@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 11,
+  "transactions": 12,
   "trades": 3,
   "seed": 5,
   "efficiency": 0.9011,
@@ -274,8 +274,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 92.55,
-   "vor": 113.55,
-   "war": 1.34
+   "vor": 155.79,
+   "war": 1.84
   },
   {
    "player": "6770",
@@ -319,8 +319,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 34.09,
-   "vor": 70.72,
-   "war": 0.84
+   "vor": 69.62,
+   "war": 0.82
   },
   {
    "player": "9997",
@@ -334,8 +334,8 @@
    "bench_pts": 15.5,
    "wins": 7,
    "paa": 28.65,
-   "vor": 60.4,
-   "war": 0.71
+   "vor": 59.4,
+   "war": 0.7
   },
   {
    "player": "9224",
@@ -349,8 +349,8 @@
    "bench_pts": 0.0,
    "wins": 7,
    "paa": -24.7,
-   "vor": -1.65,
-   "war": -0.02
+   "vor": 40.59,
+   "war": 0.48
   },
   {
    "player": "11786",
@@ -364,8 +364,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 31.22,
-   "vor": 26.28,
-   "war": 0.31
+   "vor": 30.13,
+   "war": 0.36
   },
   {
    "player": "2216",
@@ -379,7 +379,7 @@
    "bench_pts": 16.9,
    "wins": 2,
    "paa": 3.73,
-   "vor": 28.24,
+   "vor": 27.54,
    "war": 0.33
   },
   {
@@ -394,8 +394,8 @@
    "bench_pts": 9.8,
    "wins": 5,
    "paa": -10.61,
-   "vor": 1.54,
-   "war": 0.02
+   "vor": -10.62,
+   "war": -0.13
   },
   {
    "player": "HOU",
@@ -409,7 +409,7 @@
    "bench_pts": 19.0,
    "wins": 4,
    "paa": 12.02,
-   "vor": 20.25,
+   "vor": 20.5,
    "war": 0.24
   },
   {
@@ -424,8 +424,8 @@
    "bench_pts": 81.5,
    "wins": 2,
    "paa": -5.1,
-   "vor": -4.7,
-   "war": -0.06
+   "vor": 10.66,
+   "war": 0.13
   },
   {
    "player": "8148",
@@ -439,7 +439,7 @@
    "bench_pts": 97.8,
    "wins": 4,
    "paa": -1.26,
-   "vor": 10.38,
+   "vor": 9.98,
    "war": 0.12
   },
   {
@@ -454,8 +454,8 @@
    "bench_pts": 43.0,
    "wins": 2,
    "paa": -18.03,
-   "vor": -9.38,
-   "war": -0.11
+   "vor": -15.46,
+   "war": -0.18
   },
   {
    "player": "4943",
@@ -484,7 +484,7 @@
    "bench_pts": 10.4,
    "wins": 2,
    "paa": -13.88,
-   "vor": -7.36,
+   "vor": -7.56,
    "war": -0.09
   },
   {
@@ -499,7 +499,7 @@
    "bench_pts": 35.0,
    "wins": 3,
    "paa": -30.9,
-   "vor": -39.85,
+   "vor": -39.5,
    "war": -0.47
   },
   {
@@ -514,8 +514,8 @@
    "bench_pts": 6.6,
    "wins": 0,
    "paa": -2.4,
-   "vor": -3.55,
-   "war": -0.04
+   "vor": 0.29,
+   "war": 0.0
   },
   {
    "player": "6083",
@@ -529,7 +529,7 @@
    "bench_pts": 46.5,
    "wins": 1,
    "paa": -0.97,
-   "vor": -1.22,
+   "vor": -0.87,
    "war": -0.01
   },
   {
@@ -666,6 +666,22 @@
    "paa": 0.0,
    "vor": 0.0,
    "war": 0.0
+  },
+  {
+   "player": "1339",
+   "pos": "TE",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -871,7 +887,7 @@
    "pts_team": 0.0,
    "starts_league": 0,
    "pts_league": 0.0,
-   "nfl_pts": 2.3
+   "nfl_pts": 2.8
   },
   {
    "round": 2,
@@ -890,7 +906,7 @@
    "pts_team": 0.0,
    "starts_league": 0,
    "pts_league": 0.0,
-   "nfl_pts": 16.8
+   "nfl_pts": 21.2
   },
   {
    "round": 2,
@@ -1087,12 +1103,29 @@
    "managers": [
     "makenzy"
    ],
-   "until": null,
+   "until": "2026-12-06",
    "g": 6,
    "gs": 1,
    "pts": 8.6,
    "wins": 1,
    "best": 8.6
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "type": "signing",
+   "player": "1339",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "managers": [
+    "makenzy"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -1207,6 +1240,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "player": "6083",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "managers": [
+    "makenzy"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -1219,6 +1266,7 @@
   "13320": "Zachariah Branch",
   "13347": "Demond Claiborne",
   "13353": "Chris Brazzell II",
+  "1339": "Zach Ertz",
   "13401": "Michael Trigg",
   "2216": "Mike Evans",
   "4039": "Cooper Kupp",
@@ -1505,8 +1553,8 @@
    "opp_record": "6-6",
    "opp_seed": 7,
    "chance": 0.605,
-   "proj": 132.42,
-   "opp_proj": 132.14
+   "proj": 132.55,
+   "opp_proj": 132.19
   },
   {
    "week": 14,
@@ -1520,8 +1568,8 @@
  "injuries": {
   "games": 41,
   "players": 11,
-  "lost": 25.95,
-  "rank": 6,
+  "lost": 23.14,
+  "rank": 8,
   "games_rank": 2,
   "of": 12,
   "rows": [
@@ -1530,7 +1578,7 @@
     "name": "Mike Evans",
     "pos": "WR",
     "missed": 3,
-    "lost": 13.02,
+    "lost": 10.95,
     "injuries": [
      "Ribs",
      "Achilles"
@@ -1550,7 +1598,7 @@
     "name": "George Pickens",
     "pos": "WR",
     "missed": 1,
-    "lost": 6.43,
+    "lost": 6.33,
     "injuries": [
      "Hamstring"
     ],
@@ -1567,7 +1615,7 @@
     "name": "Zay Flowers",
     "pos": "WR",
     "missed": 1,
-    "lost": 5.96,
+    "lost": 5.86,
     "injuries": [
      "Hamstring"
     ],
@@ -1578,24 +1626,6 @@
      "Doubtful"
     ],
     "gs": 10
-   },
-   {
-    "player": "5022",
-    "name": "Dallas Goedert",
-    "pos": "TE",
-    "missed": 2,
-    "lost": 0.54,
-    "injuries": [
-     "Knee"
-    ],
-    "weeks": [
-     3,
-     4
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 8
    },
    {
     "player": "8205",
@@ -1731,6 +1761,24 @@
      "Out"
     ],
     "gs": 0
+   },
+   {
+    "player": "5022",
+    "name": "Dallas Goedert",
+    "pos": "TE",
+    "missed": 2,
+    "lost": 0.0,
+    "injuries": [
+     "Knee"
+    ],
+    "weeks": [
+     3,
+     4
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 8
    },
    {
     "player": "12498",

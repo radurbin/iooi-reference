@@ -84,7 +84,7 @@
    "best": 7.8,
    "wins": 2,
    "paa": -13.88,
-   "vor": -7.36,
+   "vor": -7.56,
    "war": -0.09
   }
  ],
@@ -97,7 +97,7 @@
   "best": 38.5,
   "wins": 19,
   "paa": 108.19,
-  "vor": 190.69,
+  "vor": 190.49,
   "war": 2.25
  },
  "nfl": [
@@ -127,7 +127,7 @@
    "team": "NE",
    "g": 4,
    "pts": 23.8,
-   "rank": 122
+   "rank": 125
   }
  ],
  "history": [
@@ -1112,8 +1112,8 @@
    "proj": 16.86,
    "won": true,
    "paa": -8.09,
-   "vor": -4.78,
-   "war": -0.05649378367782302
+   "vor": -4.88,
+   "war": -0.05767566199744274
   },
   {
    "season": "2026",
@@ -1211,8 +1211,8 @@
    "proj": 14.92,
    "won": true,
    "paa": -5.79,
-   "vor": -2.58,
-   "war": -0.030492460646188994
+   "vor": -2.68,
+   "war": -0.03167433896580872
   },
   {
    "season": "2026",
@@ -1303,7 +1303,7 @@
    "gs": 42,
    "pts": 669.5,
    "ppg": 15.94,
-   "war": 2.17
+   "war": 2.16
   },
   {
    "player": "6801",
@@ -1312,7 +1312,7 @@
    "gs": 36,
    "pts": 595.5,
    "ppg": 16.54,
-   "war": 2.28
+   "war": 2.27
   },
   {
    "player": "8137",
@@ -1321,16 +1321,16 @@
    "gs": 44,
    "pts": 684.8,
    "ppg": 15.56,
-   "war": 2.29
+   "war": 2.28
   },
   {
    "player": "8144",
    "name": "Chris Olave",
-   "score": 859,
+   "score": 858,
    "gs": 43,
    "pts": 639.4,
    "ppg": 14.87,
-   "war": 1.84
+   "war": 1.83
   },
   {
    "player": "2133",
@@ -1339,7 +1339,7 @@
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
-   "war": 2.14
+   "war": 2.13
   }
  ],
  "status": {
@@ -1382,16 +1382,16 @@
    "stat": "WAR",
    "value": 2.25,
    "digits": 2,
-   "rank": 38,
+   "rank": 40,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 190.7,
+   "value": 190.5,
    "digits": 1,
-   "rank": 38,
+   "rank": 40,
    "of": 427
   },
   {
@@ -1483,7 +1483,7 @@
    "stat": "WAR",
    "value": 0.76,
    "digits": 2,
-   "rank": 9,
+   "rank": 10,
    "of": 68,
    "franchise": 3
   },
@@ -2099,7 +2099,7 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 7,
+    "missed": 8,
     "lost": 0.0,
     "injuries": [
      "Hamstring",
@@ -2112,7 +2112,8 @@
      5,
      8,
      9,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR",
@@ -2169,6 +2170,13 @@
       "injury": "Hamstring",
       "franchise": 6,
       "team": "got that DAWG"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2273,11 +2281,12 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 12,
+    "to": 13,
     "weeks": [
-     12
+     12,
+     13
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "NE",
     "injury": "Hamstring",
     "kinds": [
@@ -2297,7 +2306,7 @@
    "status": "IR",
    "injury": "Hamstring",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

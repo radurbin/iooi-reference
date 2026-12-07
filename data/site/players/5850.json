@@ -80,8 +80,8 @@
    "best": 25.3,
    "wins": 2,
    "paa": -0.4,
-   "vor": 3.75,
-   "war": 0.04
+   "vor": 15.27,
+   "war": 0.18
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 32.0,
   "wins": 32,
   "paa": 59.89,
-  "vor": 246.2,
-  "war": 2.91
+  "vor": 257.72,
+  "war": 3.05
  },
  "nfl": [
   {
@@ -121,9 +121,9 @@
   {
    "season": "2026",
    "team": "GB",
-   "g": 3,
-   "pts": 47.4,
-   "rank": 58
+   "g": 4,
+   "pts": 59.9,
+   "rank": 53
   }
  ],
  "history": [
@@ -1207,8 +1207,8 @@
    "proj": 13.14,
    "won": true,
    "paa": 3.63,
-   "vor": 6.65,
-   "war": 0.07859490825471194
+   "vor": 10.49,
+   "war": 0.1239790357281095
   },
   {
    "season": "2026",
@@ -1226,8 +1226,8 @@
    "proj": 17.54,
    "won": true,
    "paa": 8.6,
-   "vor": 10.75,
-   "war": 0.1270519193591208
+   "vor": 14.59,
+   "war": 0.17243604683251837
   },
   {
    "season": "2026",
@@ -1245,8 +1245,8 @@
    "proj": 16.77,
    "won": false,
    "paa": -12.63,
-   "vor": -13.65,
-   "war": -0.16132639062809292
+   "vor": -9.81,
+   "war": -0.11594226315469536
   },
   {
    "season": "2026",
@@ -1301,47 +1301,47 @@
   {
    "player": "8151",
    "name": "Kenneth Walker III",
-   "score": 954,
+   "score": 944,
    "gs": 45,
    "pts": 714.45,
    "ppg": 15.88,
-   "war": 2.94
+   "war": 3.3
   },
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 905,
+   "score": 914,
    "gs": 49,
    "pts": 709.01,
    "ppg": 14.47,
-   "war": 2.55
-  },
-  {
-   "player": "6813",
-   "name": "Jonathan Taylor",
-   "score": 844,
-   "gs": 51,
-   "pts": 814.5,
-   "ppg": 15.97,
-   "war": 3.22
+   "war": 2.83
   },
   {
    "player": "7588",
    "name": "Javonte Williams",
-   "score": 841,
+   "score": 893,
    "gs": 46,
    "pts": 656.8,
    "ppg": 14.28,
-   "war": 1.84
+   "war": 2.38
   },
   {
    "player": "6790",
    "name": "D'Andre Swift",
-   "score": 830,
+   "score": 846,
    "gs": 53,
    "pts": 761.5,
    "ppg": 14.37,
-   "war": 2.36
+   "war": 2.86
+  },
+  {
+   "player": "6813",
+   "name": "Jonathan Taylor",
+   "score": 825,
+   "gs": 51,
+   "pts": 814.5,
+   "ppg": 15.97,
+   "war": 3.76
   }
  ],
  "status": {
@@ -1372,18 +1372,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.91,
+   "value": 3.05,
    "digits": 2,
-   "rank": 27,
+   "rank": 26,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 246.2,
+   "value": 257.7,
    "digits": 1,
-   "rank": 27,
+   "rank": 26,
    "of": 427
   },
   {
@@ -1444,7 +1444,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 2.91,
+   "value": 3.05,
    "digits": 2,
    "rank": 12,
    "of": 100
@@ -1473,9 +1473,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 2.91,
+   "value": 3.05,
    "digits": 2,
-   "rank": 4,
+   "rank": 3,
    "of": 71,
    "franchise": 8
   },
@@ -1611,10 +1611,10 @@
   }
  ],
  "hof": {
-  "score": 40.35,
-  "rank": 30,
+  "score": 41.75,
+  "rank": 31,
   "of": 427,
-  "war": 29.1,
+  "war": 30.5,
   "starts": 11.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1907,32 +1907,32 @@
    [
     "2026",
     7,
-    40.15
+    40.65
    ],
    [
     "2026",
     8,
-    41.7
+    42.6
    ],
    [
     "2026",
     9,
-    40.35
+    41.75
    ],
    [
     "2026",
     10,
-    40.35
+    41.75
    ],
    [
     "2026",
     11,
-    40.35
+    41.75
    ],
    [
     "2026",
     12,
-    40.35
+    41.75
    ]
   ],
   "benchmark": 100
@@ -2012,7 +2012,7 @@
     "season": "2026",
     "nfl": "GB",
     "missed": 2,
-    "lost": 2.52,
+    "lost": 8.52,
     "injuries": [
      "Finger"
     ],
@@ -2113,7 +2113,7 @@
      }
     ],
     "rostered": 2,
-    "lost": 2.52
+    "lost": 8.52
    }
   ],
   "now": null

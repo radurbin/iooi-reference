@@ -139,7 +139,7 @@
    "team": "ATL",
    "g": 6,
    "pts": 58.4,
-   "rank": 52
+   "rank": 55
   }
  ],
  "history": [
@@ -1249,20 +1249,20 @@
   {
    "player": "12495",
    "name": "Ollie Gordon II",
-   "score": 931,
+   "score": 945,
    "gs": 17,
    "pts": 113.6,
    "ppg": 6.68,
-   "war": -0.74
+   "war": -0.51
   },
   {
-   "player": "9511",
-   "name": "Keaton Mitchell",
-   "score": 884,
-   "gs": 8,
-   "pts": 58.5,
-   "ppg": 7.31,
-   "war": -0.26
+   "player": "6151",
+   "name": "Miles Sanders",
+   "score": 885,
+   "gs": 16,
+   "pts": 82.5,
+   "ppg": 5.16,
+   "war": -1.03
   },
   {
    "player": "12469",
@@ -1274,22 +1274,22 @@
    "war": -0.28
   },
   {
-   "player": "6151",
-   "name": "Miles Sanders",
-   "score": 882,
-   "gs": 16,
-   "pts": 82.5,
-   "ppg": 5.16,
-   "war": -1.03
+   "player": "9511",
+   "name": "Keaton Mitchell",
+   "score": 884,
+   "gs": 8,
+   "pts": 58.5,
+   "ppg": 7.31,
+   "war": -0.22
   },
   {
    "player": "6130",
    "name": "Devin Singletary",
-   "score": 880,
+   "score": 879,
    "gs": 16,
    "pts": 131.9,
    "ppg": 8.24,
-   "war": -0.45
+   "war": -0.31
   }
  ],
  "status": {
@@ -1394,7 +1394,7 @@
    "stat": "WAR",
    "value": -0.42,
    "digits": 2,
-   "rank": 95,
+   "rank": 96,
    "of": 100
   },
   {
@@ -1423,7 +1423,7 @@
    "stat": "WAR",
    "value": -0.37,
    "digits": 2,
-   "rank": 42,
+   "rank": 43,
    "of": 51,
    "franchise": 12
   },
@@ -1463,7 +1463,7 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 41,
+   "rank": 42,
    "of": 62,
    "franchise": 5
   },
@@ -1570,7 +1570,7 @@
  ],
  "hof": {
   "score": 3.5,
-  "rank": 217,
+  "rank": 221,
   "of": 427,
   "war": 0.0,
   "starts": 3.5,
@@ -1978,7 +1978,7 @@
    {
     "season": "2026",
     "nfl": "ATL",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Hamstring"
@@ -1988,7 +1988,8 @@
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR",
@@ -2030,6 +2031,13 @@
       "injury": "Hamstring",
       "franchise": 9,
       "team": "Clandestine Ball Busters"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2107,15 +2115,16 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 12,
+    "to": 13,
     "weeks": [
      7,
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
-    "missed": 5,
+    "missed": 6,
     "nfl": "ATL",
     "injury": "Hamstring",
     "kinds": [
@@ -2136,7 +2145,7 @@
    "status": "IR",
    "injury": "Hamstring",
    "since": null,
-   "streak": 5
+   "streak": 6
   }
  }
 }

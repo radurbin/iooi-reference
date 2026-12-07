@@ -89,8 +89,8 @@
    "best": 7.9,
    "wins": 1,
    "paa": -18.61,
-   "vor": -13.7,
-   "war": -0.16
+   "vor": -6.02,
+   "war": -0.07
   }
  ],
  "totals": {
@@ -102,8 +102,8 @@
   "best": 33.9,
   "wins": 7,
   "paa": 5.24,
-  "vor": 99.87,
-  "war": 1.18
+  "vor": 107.55,
+  "war": 1.27
  },
  "nfl": [
   {
@@ -130,9 +130,9 @@
   {
    "season": "2026",
    "team": "PIT",
-   "g": 8,
-   "pts": 70.5,
-   "rank": 43
+   "g": 9,
+   "pts": 71.0,
+   "rank": 46
   }
  ],
  "history": [
@@ -974,8 +974,8 @@
    "proj": 10.38,
    "won": false,
    "paa": -6.28,
-   "vor": -6.65,
-   "war": -0.07859490825471194
+   "vor": -2.81,
+   "war": -0.03321078078131437
   },
   {
    "season": "2026",
@@ -993,55 +993,55 @@
    "proj": 8.86,
    "won": true,
    "paa": -12.33,
-   "vor": -7.05,
-   "war": -0.08332242153319085
+   "vor": -3.21,
+   "war": -0.03793829405979328
   }
  ],
  "similar": [
   {
+   "player": "12481",
+   "name": "Cam Skattebo",
+   "score": 925,
+   "gs": 16,
+   "pts": 235.9,
+   "ppg": 14.74,
+   "war": 0.91
+  },
+  {
    "player": "8228",
    "name": "Jaylen Warren",
-   "score": 897,
+   "score": 918,
    "gs": 23,
    "pts": 325.5,
    "ppg": 14.15,
-   "war": 0.71
+   "war": 1.21
+  },
+  {
+   "player": "12507",
+   "name": "Omarion Hampton",
+   "score": 900,
+   "gs": 17,
+   "pts": 231.4,
+   "ppg": 13.61,
+   "war": 0.81
   },
   {
    "player": "2749",
    "name": "Raheem Mostert",
-   "score": 892,
+   "score": 889,
    "gs": 15,
    "pts": 238.3,
    "ppg": 15.89,
    "war": 0.97
   },
   {
-   "player": "12481",
-   "name": "Cam Skattebo",
-   "score": 886,
-   "gs": 16,
-   "pts": 235.9,
-   "ppg": 14.74,
-   "war": 0.46
-  },
-  {
    "player": "4137",
    "name": "James Conner",
-   "score": 882,
+   "score": 888,
    "gs": 24,
    "pts": 360.2,
    "ppg": 15.01,
    "war": 1.55
-  },
-  {
-   "player": "12507",
-   "name": "Omarion Hampton",
-   "score": 872,
-   "gs": 17,
-   "pts": 231.4,
-   "ppg": 13.61,
-   "war": 0.45
   }
  ],
  "status": {
@@ -1072,18 +1072,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.18,
+   "value": 1.27,
    "digits": 2,
-   "rank": 71,
+   "rank": 69,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 99.9,
+   "value": 107.5,
    "digits": 1,
-   "rank": 71,
+   "rank": 69,
    "of": 427
   },
   {
@@ -1144,9 +1144,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.18,
+   "value": 1.27,
    "digits": 2,
-   "rank": 25,
+   "rank": 26,
    "of": 100
   },
   {
@@ -1173,9 +1173,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.16,
+   "value": -0.07,
    "digits": 2,
-   "rank": 65,
+   "rank": 50,
    "of": 84,
    "franchise": 4
   },
@@ -1321,10 +1321,10 @@
   }
  ],
  "hof": {
-  "score": 16.55,
-  "rank": 88,
+  "score": 17.45,
+  "rank": 84,
   "of": 427,
-  "war": 11.8,
+  "war": 12.7,
   "starts": 4.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1552,12 +1552,12 @@
    [
     "2026",
     11,
-    17.1
+    17.6
    ],
    [
     "2026",
     12,
-    16.55
+    17.45
    ]
   ],
   "benchmark": 100
@@ -1678,6 +1678,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Out",
+   "injury": "Concussion",
+   "since": null,
+   "streak": 0
+  }
  }
 }

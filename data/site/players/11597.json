@@ -84,7 +84,7 @@
    "team": "NYG",
    "g": 8,
    "pts": 21.3,
-   "rank": 62
+   "rank": 65
   }
  ],
  "history": [
@@ -685,7 +685,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 186,
+   "rank": 192,
    "of": 427
   },
   {
@@ -694,7 +694,7 @@
    "stat": "VOR",
    "value": 5.5,
    "digits": 1,
-   "rank": 186,
+   "rank": 192,
    "of": 427
   },
   {
@@ -748,7 +748,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 18,
+   "rank": 17,
    "of": 52
   },
   {
@@ -1146,17 +1146,20 @@
    {
     "season": "2026",
     "nfl": "NYG",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
-     "Neck"
+     "Neck",
+     "Shoulder"
     ],
     "weeks": [
      6,
-     7
+     7,
+     13
     ],
     "kinds": [
      "Doubtful",
+     "Inactive",
      "Out"
     ],
     "rostered": 0,
@@ -1172,6 +1175,13 @@
       "week": 7,
       "kind": "Doubtful",
       "injury": "Neck",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
+      "kind": "Inactive",
+      "injury": "Shoulder",
       "franchise": null,
       "team": null
      }
@@ -1240,6 +1250,23 @@
     "kinds": [
      "Doubtful",
      "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "NYG",
+    "injury": "Shoulder",
+    "kinds": [
+     "Inactive"
     ],
     "teams": [],
     "rostered": 0,

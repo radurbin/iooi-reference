@@ -54,7 +54,7 @@
    "team": "CHI",
    "g": 4,
    "pts": 3.0,
-   "rank": 119
+   "rank": 122
   }
  ],
  "history": [
@@ -125,7 +125,7 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 276,
+   "rank": 279,
    "of": 427
   },
   {
@@ -134,7 +134,7 @@
    "stat": "VOR",
    "value": -8.8,
    "digits": 1,
-   "rank": 288,
+   "rank": 293,
    "of": 427
   },
   {
@@ -179,7 +179,7 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 72,
+   "rank": 77,
    "of": 100
   },
   {
@@ -208,7 +208,7 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 57,
+   "rank": 59,
    "of": 84,
    "franchise": 4
   },
@@ -256,7 +256,7 @@
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 374,
+  "rank": 375,
   "of": 427,
   "war": 0.0,
   "starts": 0.25,
@@ -423,7 +423,7 @@
    {
     "season": "2026",
     "nfl": "CHI",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Wrist"
@@ -431,7 +431,8 @@
     "weeks": [
      9,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -454,6 +455,13 @@
      },
      {
       "week": 12,
+      "kind": "IR",
+      "injury": "Wrist",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Wrist",
       "franchise": null,
@@ -483,13 +491,14 @@
    {
     "season": "2026",
     "from": 9,
-    "to": 12,
+    "to": 13,
     "weeks": [
      9,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "CHI",
     "injury": "Wrist",
     "kinds": [

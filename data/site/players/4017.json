@@ -100,7 +100,7 @@
    "team": "CLE",
    "g": 10,
    "pts": 163.02,
-   "rank": 18
+   "rank": 20
   }
  ],
  "history": [
@@ -883,7 +883,7 @@
    "stat": "WAR",
    "value": -0.19,
    "digits": 2,
-   "rank": 341,
+   "rank": 350,
    "of": 427
   },
   {
@@ -892,7 +892,7 @@
    "stat": "VOR",
    "value": -16.0,
    "digits": 1,
-   "rank": 343,
+   "rank": 351,
    "of": 427
   },
   {
@@ -1131,7 +1131,7 @@
  ],
  "hof": {
   "score": 3.5,
-  "rank": 217,
+  "rank": 221,
   "of": 427,
   "war": 0.0,
   "starts": 3.5,
@@ -1796,15 +1796,18 @@
    {
     "season": "2026",
     "nfl": "CLE",
-    "missed": 1,
+    "missed": 2,
     "lost": 2.53,
     "injuries": [
-     "Concussion"
+     "Concussion",
+     "Knee - ACL"
     ],
     "weeks": [
-     9
+     9,
+     13
     ],
     "kinds": [
+     "IR",
      "Questionable"
     ],
     "rostered": 1,
@@ -1815,6 +1818,13 @@
       "injury": "Concussion",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Knee - ACL",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1977,13 +1987,30 @@
     ],
     "rostered": 1,
     "lost": 2.53
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "CLE",
+    "injury": "Knee - ACL",
+    "kinds": [
+     "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Knee - ACL",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

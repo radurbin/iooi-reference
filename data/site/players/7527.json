@@ -171,7 +171,7 @@
    "team": "SF",
    "g": 4,
    "pts": 17.8,
-   "rank": 49
+   "rank": 51
   }
  ],
  "history": [
@@ -1124,7 +1124,7 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 61,
+   "rank": 63,
    "of": 84,
    "franchise": 4
   },
@@ -1204,7 +1204,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 30,
+   "rank": 31,
    "of": 71,
    "franchise": 8
   },
@@ -1341,7 +1341,7 @@
  ],
  "hof": {
   "score": 3.0,
-  "rank": 231,
+  "rank": 234,
   "of": 427,
   "war": 0.0,
   "starts": 3.0,
@@ -1694,6 +1694,31 @@
       "team": null
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "SF",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Ankle"
+    ],
+    "weeks": [
+     13
+    ],
+    "kinds": [
+     "Questionable"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 13,
+      "kind": "Questionable",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -1707,6 +1732,23 @@
     "missed": 1,
     "nfl": "SF",
     "injury": "Knee",
+    "kinds": [
+     "Questionable"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "SF",
+    "injury": "Ankle",
     "kinds": [
      "Questionable"
     ],

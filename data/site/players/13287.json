@@ -32,8 +32,8 @@
    "best": 24.0,
    "wins": 2,
    "paa": -24.7,
-   "vor": -14.95,
-   "war": -0.18
+   "vor": 4.25,
+   "war": 0.05
   },
   {
    "season": "2026",
@@ -48,8 +48,8 @@
    "best": 3.2,
    "wins": 0,
    "paa": -13.5,
-   "vor": -11.35,
-   "war": -0.13
+   "vor": -7.51,
+   "war": -0.09
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 24.0,
   "wins": 2,
   "paa": -38.2,
-  "vor": -26.3,
-  "war": -0.31
+  "vor": -3.26,
+  "war": -0.04
  },
  "nfl": [
   {
@@ -70,7 +70,7 @@
    "team": "ARI",
    "g": 6,
    "pts": 61.0,
-   "rank": 49
+   "rank": 52
   }
  ],
  "history": [
@@ -136,8 +136,8 @@
    "proj": 12.92,
    "won": false,
    "paa": -5.83,
-   "vor": -0.45,
-   "war": -0.005318452438288778
+   "vor": 3.39,
+   "war": 0.04006567503510879
   },
   {
    "season": "2026",
@@ -155,8 +155,8 @@
    "proj": 13.8,
    "won": false,
    "paa": -4.98,
-   "vor": -6.15,
-   "war": -0.0726855166566133
+   "vor": -2.31,
+   "war": -0.027301389183215726
   },
   {
    "season": "2026",
@@ -174,8 +174,8 @@
    "proj": 15.86,
    "won": true,
    "paa": 7.76,
-   "vor": 9.45,
-   "war": 0.11168750120406432
+   "vor": 13.29,
+   "war": 0.15707162867746188
   },
   {
    "season": "2026",
@@ -193,8 +193,8 @@
    "proj": 17.54,
    "won": false,
    "paa": -9.6,
-   "vor": -6.65,
-   "war": -0.07859490825471194
+   "vor": -2.81,
+   "war": -0.03321078078131437
   },
   {
    "season": "2026",
@@ -212,8 +212,8 @@
    "proj": 14.04,
    "won": true,
    "paa": -12.05,
-   "vor": -11.15,
-   "war": -0.13177943263759972
+   "vor": -7.31,
+   "war": -0.08639530516420214
   },
   {
    "season": "2026",
@@ -263,8 +263,8 @@
    "proj": null,
    "won": false,
    "paa": -13.5,
-   "vor": -11.35,
-   "war": -0.13414318927683916
+   "vor": -7.51,
+   "war": -0.08875906180344159
   },
   {
    "season": "2026",
@@ -359,18 +359,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.31,
+   "value": -0.04,
    "digits": 2,
-   "rank": 383,
+   "rank": 238,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -26.3,
+   "value": -3.3,
    "digits": 1,
-   "rank": 383,
+   "rank": 241,
    "of": 427
   },
   {
@@ -413,9 +413,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.31,
+   "value": -0.04,
    "digits": 2,
-   "rank": 93,
+   "rank": 67,
    "of": 100
   },
   {
@@ -442,9 +442,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": -0.18,
+   "value": 0.05,
    "digits": 2,
-   "rank": 70,
+   "rank": 33,
    "of": 77,
    "franchise": 2
   },
@@ -482,9 +482,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.09,
    "digits": 2,
-   "rank": 51,
+   "rank": 45,
    "of": 68,
    "franchise": 9
   },
@@ -542,37 +542,37 @@
    [
     "2026",
     1,
-    0.25
+    0.65
    ],
    [
     "2026",
     2,
-    0.5
+    0.6
    ],
    [
     "2026",
     3,
-    1.05
+    2.45
    ],
    [
     "2026",
     4,
-    1.0
+    2.4
    ],
    [
     "2026",
     5,
-    1.25
+    1.75
    ],
    [
     "2026",
     6,
-    1.25
+    1.75
    ],
    [
     "2026",
     7,
-    1.25
+    1.75
    ],
    [
     "2026",
@@ -609,7 +609,7 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 6,
+    "missed": 7,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -620,7 +620,8 @@
      9,
      10,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR",
@@ -669,6 +670,13 @@
       "injury": "Ankle",
       "franchise": 9,
       "team": "Clandestine Ball Busters"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -700,14 +708,15 @@
    {
     "season": "2026",
     "from": 9,
-    "to": 12,
+    "to": 13,
     "weeks": [
      9,
      10,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "ARI",
     "injury": "Ankle",
     "kinds": [
@@ -727,7 +736,7 @@
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 4
+   "streak": 5
   }
  }
 }

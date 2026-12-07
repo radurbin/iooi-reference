@@ -54,7 +54,7 @@
    "team": "ARI",
    "g": 1,
    "pts": 0.52,
-   "rank": 61
+   "rank": 65
   }
  ],
  "history": [
@@ -301,7 +301,7 @@
    "stat": "WAR",
    "value": -0.32,
    "digits": 2,
-   "rank": 385,
+   "rank": 387,
    "of": 427
   },
   {
@@ -310,7 +310,7 @@
    "stat": "VOR",
    "value": -27.0,
    "digits": 1,
-   "rank": 386,
+   "rank": 387,
    "of": 427
   },
   {
@@ -509,7 +509,7 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Back"
@@ -519,7 +519,8 @@
      7,
      8,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "Inactive",
@@ -562,6 +563,13 @@
       "injury": "Back",
       "franchise": 7,
       "team": "the dart side 🛸💍"
+     },
+     {
+      "week": 13,
+      "kind": "Out",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -595,12 +603,13 @@
    {
     "season": "2026",
     "from": 11,
-    "to": 12,
+    "to": 13,
     "weeks": [
      11,
-     12
+     12,
+     13
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "ARI",
     "injury": "Back",
     "kinds": [
@@ -621,7 +630,7 @@
    "status": "Out",
    "injury": "Back",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

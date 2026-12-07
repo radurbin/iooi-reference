@@ -128,7 +128,7 @@
    "team": "PHI",
    "g": 5,
    "pts": 82.32,
-   "rank": 30
+   "rank": 31
   }
  ],
  "history": [
@@ -1432,7 +1432,7 @@
    "stat": "WAR",
    "value": 4.26,
    "digits": 2,
-   "rank": 11,
+   "rank": 13,
    "of": 427
   },
   {
@@ -1441,7 +1441,7 @@
    "stat": "VOR",
    "value": 360.5,
    "digits": 1,
-   "rank": 11,
+   "rank": 13,
    "of": 427
   },
   {
@@ -2018,7 +2018,7 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 6,
+    "missed": 7,
     "lost": 16.14,
     "injuries": [
      "Calf"
@@ -2029,7 +2029,8 @@
      8,
      9,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -2077,6 +2078,13 @@
       "injury": "Calf",
       "franchise": 5,
       "team": "St. Brown VS Board💍"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Calf",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2107,16 +2115,17 @@
    {
     "season": "2026",
     "from": 6,
-    "to": 12,
+    "to": 13,
     "weeks": [
      6,
      7,
      8,
      9,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 6,
+    "missed": 7,
     "nfl": "PHI",
     "injury": "Calf",
     "kinds": [
@@ -2136,7 +2145,7 @@
    "status": "IR",
    "injury": "Calf",
    "since": null,
-   "streak": 6
+   "streak": 7
   }
  }
 }

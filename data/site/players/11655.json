@@ -118,7 +118,7 @@
    "team": "NYG",
    "g": 7,
    "pts": 33.8,
-   "rank": 70
+   "rank": 71
   }
  ],
  "history": [
@@ -775,7 +775,7 @@
    "stat": "WAR",
    "value": 0.12,
    "digits": 2,
-   "rank": 173,
+   "rank": 177,
    "of": 427
   },
   {
@@ -784,7 +784,7 @@
    "stat": "VOR",
    "value": 10.0,
    "digits": 1,
-   "rank": 173,
+   "rank": 179,
    "of": 427
   },
   {
@@ -838,7 +838,7 @@
    "stat": "WAR",
    "value": 0.12,
    "digits": 2,
-   "rank": 46,
+   "rank": 52,
    "of": 100
   },
   {
@@ -867,7 +867,7 @@
    "stat": "WAR",
    "value": 0.12,
    "digits": 2,
-   "rank": 32,
+   "rank": 33,
    "of": 79,
    "franchise": 1
   },
@@ -1196,7 +1196,7 @@
    {
     "season": "2026",
     "nfl": "NYG",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Hamstring"
@@ -1205,7 +1205,8 @@
      9,
      10,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -1235,6 +1236,13 @@
      },
      {
       "week": 12,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Hamstring",
       "franchise": null,
@@ -1271,14 +1279,15 @@
    {
     "season": "2026",
     "from": 9,
-    "to": 12,
+    "to": 13,
     "weeks": [
      9,
      10,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "NYG",
     "injury": "Hamstring",
     "kinds": [

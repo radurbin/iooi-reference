@@ -57,7 +57,7 @@
    "best": 12.2,
    "wins": 2,
    "paa": -9.48,
-   "vor": -1.86,
+   "vor": -2.06,
    "war": -0.02
   }
  ],
@@ -70,7 +70,7 @@
   "best": 12.2,
   "wins": 3,
   "paa": -38.38,
-  "vor": -23.06,
+  "vor": -23.26,
   "war": -0.27
  },
  "nfl": [
@@ -93,7 +93,7 @@
    "team": "MIA",
    "g": 11,
    "pts": 102.91,
-   "rank": 45
+   "rank": 46
   }
  ],
  "history": [
@@ -754,8 +754,8 @@
    "proj": 11.58,
    "won": true,
    "paa": -2.59,
-   "vor": 1.82,
-   "war": 0.021510185417079056
+   "vor": 1.72,
+   "war": 0.020328307097459326
   },
   {
    "season": "2026",
@@ -789,8 +789,8 @@
    "proj": 9.76,
    "won": true,
    "paa": -6.89,
-   "vor": -3.68,
-   "war": -0.04349312216200601
+   "vor": -3.78,
+   "war": -0.04467500048162573
   },
   {
    "season": "2026",
@@ -903,14 +903,14 @@
    "stat": "WAR",
    "value": -0.27,
    "digits": 2,
-   "rank": 371,
+   "rank": 370,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -23.1,
+   "value": -23.3,
    "digits": 1,
    "rank": 372,
    "of": 427
@@ -1358,6 +1358,31 @@
       "team": "Storm FC"
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "MIA",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Knee - ACL"
+    ],
+    "weeks": [
+     13
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Knee - ACL",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -1385,13 +1410,30 @@
     ],
     "rostered": 3,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "MIA",
+    "injury": "Knee - ACL",
+    "kinds": [
+     "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Knee - ACL",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

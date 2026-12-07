@@ -100,7 +100,7 @@
    "team": "CAR",
    "g": 5,
    "pts": 8.4,
-   "rank": 167
+   "rank": 169
   }
  ],
  "history": [
@@ -815,7 +815,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 229,
+   "rank": 235,
    "of": 427
   },
   {
@@ -824,7 +824,7 @@
    "stat": "VOR",
    "value": -2.5,
    "digits": 1,
-   "rank": 230,
+   "rank": 235,
    "of": 427
   },
   {
@@ -907,7 +907,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 37,
+   "rank": 38,
    "of": 71,
    "franchise": 8
   },
@@ -1261,7 +1261,7 @@
    {
     "season": "2026",
     "nfl": "CAR",
-    "missed": 6,
+    "missed": 7,
     "lost": 0.0,
     "injuries": [
      "Knee"
@@ -1272,7 +1272,8 @@
      6,
      7,
      8,
-     9
+     9,
+     13
     ],
     "kinds": [
      "IR",
@@ -1317,6 +1318,13 @@
      },
      {
       "week": 9,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Knee",
       "franchise": null,
@@ -1398,6 +1406,23 @@
      }
     ],
     "rostered": 3,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "CAR",
+    "injury": "Knee",
+    "kinds": [
+     "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
     "lost": 0.0
    }
   ],

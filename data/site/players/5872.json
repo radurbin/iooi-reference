@@ -80,8 +80,8 @@
    "best": 17.4,
    "wins": 1,
    "paa": 0.85,
-   "vor": 9.76,
-   "war": 0.12
+   "vor": 9.46,
+   "war": 0.11
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 35.8,
   "wins": 14,
   "paa": 24.39,
-  "vor": 92.66,
-  "war": 1.1
+  "vor": 92.36,
+  "war": 1.09
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "SF",
    "g": 8,
    "pts": 112.8,
-   "rank": 32
+   "rank": 41
   }
  ],
  "history": [
@@ -1107,8 +1107,8 @@
    "proj": 11.44,
    "won": false,
    "paa": 1.98,
-   "vor": 5.22,
-   "war": 0.061694048284149816
+   "vor": 5.12,
+   "war": 0.06051216996453009
   },
   {
    "season": "2026",
@@ -1238,8 +1238,8 @@
    "proj": 9.13,
    "won": false,
    "paa": -5.26,
-   "vor": -2.48,
-   "war": -0.029310582326569263
+   "vor": -2.58,
+   "war": -0.030492460646188994
   },
   {
    "season": "2026",
@@ -1257,8 +1257,8 @@
    "proj": 8.36,
    "won": true,
    "paa": 4.13,
-   "vor": 7.02,
-   "war": 0.08296785803730493
+   "vor": 6.92,
+   "war": 0.0817859797176852
   }
  ],
  "similar": [
@@ -1269,7 +1269,7 @@
    "gs": 40,
    "pts": 543.8,
    "ppg": 13.59,
-   "war": 1.2
+   "war": 1.19
   },
   {
    "player": "8146",
@@ -1278,7 +1278,7 @@
    "gs": 41,
    "pts": 573.4,
    "ppg": 13.99,
-   "war": 1.26
+   "war": 1.25
   },
   {
    "player": "2449",
@@ -1287,7 +1287,7 @@
    "gs": 36,
    "pts": 532.92,
    "ppg": 14.8,
-   "war": 1.37
+   "war": 1.36
   },
   {
    "player": "4983",
@@ -1301,7 +1301,7 @@
   {
    "player": "6819",
    "name": "Michael Pittman Jr.",
-   "score": 857,
+   "score": 858,
    "gs": 33,
    "pts": 445.1,
    "ppg": 13.49,
@@ -1336,18 +1336,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.1,
+   "value": 1.09,
    "digits": 2,
-   "rank": 73,
+   "rank": 75,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 92.7,
+   "value": 92.4,
    "digits": 1,
-   "rank": 73,
+   "rank": 75,
    "of": 427
   },
   {
@@ -1408,7 +1408,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 1.1,
+   "value": 1.09,
    "digits": 2,
    "rank": 23,
    "of": 130
@@ -1437,7 +1437,7 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": 1.1,
+   "value": 1.09,
    "digits": 2,
    "rank": 3,
    "of": 84,
@@ -1575,10 +1575,10 @@
   }
  ],
  "hof": {
-  "score": 20.5,
-  "rank": 74,
+  "score": 20.4,
+  "rank": 76,
   "of": 427,
-  "war": 11.0,
+  "war": 10.9,
   "starts": 9.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1896,7 +1896,7 @@
    [
     "2026",
     12,
-    20.5
+    20.4
    ]
   ],
   "benchmark": 100
@@ -1991,15 +1991,17 @@
    {
     "season": "2026",
     "nfl": "SF",
-    "missed": 3,
-    "lost": 11.16,
+    "missed": 4,
+    "lost": 10.86,
     "injuries": [
-     "Hamstring"
+     "Hamstring",
+     "Shoulder"
     ],
     "weeks": [
      6,
      7,
-     9
+     9,
+     13
     ],
     "kinds": [
      "Out"
@@ -2026,6 +2028,13 @@
       "injury": "Hamstring",
       "franchise": 4,
       "team": "Im Stroud Of You"
+     },
+     {
+      "week": 13,
+      "kind": "Out",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2120,14 +2129,31 @@
      }
     ],
     "rostered": 3,
-    "lost": 11.16
+    "lost": 10.86
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "SF",
+    "injury": "Shoulder",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Shoulder",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

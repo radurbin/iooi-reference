@@ -80,8 +80,8 @@
    "best": 15.0,
    "wins": 0,
    "paa": -20.28,
-   "vor": -19.45,
-   "war": -0.23
+   "vor": -7.93,
+   "war": -0.09
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 19.8,
   "wins": 4,
   "paa": -92.78,
-  "vor": -38.17,
-  "war": -0.45
+  "vor": -26.65,
+  "war": -0.31
  },
  "nfl": [
   {
@@ -121,9 +121,9 @@
   {
    "season": "2026",
    "team": "NYG",
-   "g": 8,
-   "pts": 49.5,
-   "rank": 57
+   "g": 9,
+   "pts": 61.5,
+   "rank": 51
   }
  ],
  "history": [
@@ -813,8 +813,8 @@
    "proj": 4.82,
    "won": false,
    "paa": -12.18,
-   "vor": -13.35,
-   "war": -0.15778075566923372
+   "vor": -9.51,
+   "war": -0.11239662819583617
   },
   {
    "season": "2026",
@@ -896,8 +896,8 @@
    "proj": 4.77,
    "won": false,
    "paa": -2.57,
-   "vor": 0.45,
-   "war": 0.005318452438288778
+   "vor": 4.29,
+   "war": 0.05070257991168635
   },
   {
    "season": "2026",
@@ -931,8 +931,8 @@
    "proj": 15.9,
    "won": false,
    "paa": -5.53,
-   "vor": -6.55,
-   "war": -0.0774130299350922
+   "vor": -2.71,
+   "war": -0.03202890246169464
   },
   {
    "season": "2026",
@@ -987,25 +987,34 @@
   {
    "player": "12495",
    "name": "Ollie Gordon II",
-   "score": 895,
+   "score": 899,
    "gs": 17,
    "pts": 113.6,
    "ppg": 6.68,
-   "war": -0.74
+   "war": -0.51
   },
   {
    "player": "12533",
    "name": "Jacory Croskey-Merritt",
-   "score": 883,
+   "score": 885,
    "gs": 18,
    "pts": 174.0,
    "ppg": 9.67,
-   "war": 0.02
+   "war": 0.15
+  },
+  {
+   "player": "5248",
+   "name": "Gus Edwards",
+   "score": 880,
+   "gs": 13,
+   "pts": 129.2,
+   "ppg": 9.94,
+   "war": -0.02
   },
   {
    "player": "8154",
    "name": "Brian Robinson Jr.",
-   "score": 880,
+   "score": 879,
    "gs": 14,
    "pts": 90.1,
    "ppg": 6.44,
@@ -1018,16 +1027,7 @@
    "gs": 12,
    "pts": 117.65,
    "ppg": 9.8,
-   "war": -0.17
-  },
-  {
-   "player": "5248",
-   "name": "Gus Edwards",
-   "score": 872,
-   "gs": 13,
-   "pts": 129.2,
-   "ppg": 9.94,
-   "war": -0.02
+   "war": 0.01
   }
  ],
  "status": {
@@ -1058,18 +1058,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.45,
+   "value": -0.31,
    "digits": 2,
-   "rank": 399,
+   "rank": 383,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -38.2,
+   "value": -26.6,
    "digits": 1,
-   "rank": 399,
+   "rank": 386,
    "of": 427
   },
   {
@@ -1130,9 +1130,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.45,
+   "value": -0.31,
    "digits": 2,
-   "rank": 96,
+   "rank": 95,
    "of": 100
   },
   {
@@ -1159,9 +1159,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.23,
+   "value": -0.09,
    "digits": 2,
-   "rank": 38,
+   "rank": 27,
    "of": 51,
    "franchise": 12
   },
@@ -1308,7 +1308,7 @@
  ],
  "hof": {
   "score": 4.0,
-  "rank": 212,
+  "rank": 215,
   "of": 427,
   "war": 0.0,
   "starts": 4.0,

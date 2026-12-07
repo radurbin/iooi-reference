@@ -89,7 +89,7 @@
    "best": 5.2,
    "wins": 1,
    "paa": -16.42,
-   "vor": -11.16,
+   "vor": -11.36,
    "war": -0.13
   }
  ],
@@ -102,7 +102,7 @@
   "best": 5.2,
   "wins": 2,
   "paa": -38.06,
-  "vor": -28.66,
+  "vor": -28.86,
   "war": -0.34
  },
  "nfl": [
@@ -132,7 +132,7 @@
    "team": "PHI",
    "g": 6,
    "pts": 53.4,
-   "rank": 83
+   "rank": 86
   }
  ],
  "history": [
@@ -593,8 +593,8 @@
    "proj": 9.35,
    "won": true,
    "paa": -8.42,
-   "vor": -5.18,
-   "war": -0.06122129695630193
+   "vor": -5.28,
+   "war": -0.06240317527592166
   },
   {
    "season": "2026",
@@ -644,8 +644,8 @@
    "proj": 4.8,
    "won": false,
    "paa": -8.0,
-   "vor": -5.98,
-   "war": -0.07067632351325975
+   "vor": -6.08,
+   "war": -0.07185820183287948
   }
  ],
  "status": {
@@ -677,14 +677,14 @@
    "stat": "WAR",
    "value": -0.34,
    "digits": 2,
-   "rank": 389,
+   "rank": 390,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -28.7,
+   "value": -28.9,
    "digits": 1,
    "rank": 390,
    "of": 427
@@ -1201,7 +1201,7 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -1211,7 +1211,8 @@
      8,
      9,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR",
@@ -1249,6 +1250,13 @@
      },
      {
       "week": 12,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Ankle",
       "franchise": null,
@@ -1313,15 +1321,16 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 12,
+    "to": 13,
     "weeks": [
      7,
      8,
      9,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 5,
+    "missed": 6,
     "nfl": "PHI",
     "injury": "Ankle",
     "kinds": [

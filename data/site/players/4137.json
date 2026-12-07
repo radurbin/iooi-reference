@@ -1092,45 +1092,45 @@
  ],
  "similar": [
   {
+   "player": "8228",
+   "name": "Jaylen Warren",
+   "score": 925,
+   "gs": 23,
+   "pts": 325.5,
+   "ppg": 14.15,
+   "war": 1.21
+  },
+  {
    "player": "12527",
    "name": "Ashton Jeanty",
-   "score": 926,
+   "score": 921,
    "gs": 24,
    "pts": 386.0,
    "ppg": 16.08,
-   "war": 1.35
-  },
-  {
-   "player": "7021",
-   "name": "Rico Dowdle",
-   "score": 882,
-   "gs": 19,
-   "pts": 278.6,
-   "ppg": 14.66,
-   "war": 1.18
+   "war": 1.85
   },
   {
    "player": "7611",
    "name": "Rhamondre Stevenson",
-   "score": 876,
+   "score": 892,
    "gs": 28,
    "pts": 386.1,
    "ppg": 13.79,
-   "war": 1.02
+   "war": 1.25
   },
   {
-   "player": "8228",
-   "name": "Jaylen Warren",
-   "score": 871,
-   "gs": 23,
-   "pts": 325.5,
-   "ppg": 14.15,
-   "war": 0.71
+   "player": "7021",
+   "name": "Rico Dowdle",
+   "score": 888,
+   "gs": 19,
+   "pts": 278.6,
+   "ppg": 14.66,
+   "war": 1.27
   },
   {
    "player": "4018",
    "name": "Joe Mixon",
-   "score": 842,
+   "score": 844,
    "gs": 28,
    "pts": 460.3,
    "ppg": 16.44,
@@ -1166,7 +1166,7 @@
    "stat": "WAR",
    "value": 1.55,
    "digits": 2,
-   "rank": 59,
+   "rank": 60,
    "of": 427
   },
   {
@@ -1175,7 +1175,7 @@
    "stat": "VOR",
    "value": 131.1,
    "digits": 1,
-   "rank": 59,
+   "rank": 60,
    "of": 427
   },
   {
@@ -1238,7 +1238,7 @@
    "stat": "WAR",
    "value": 1.55,
    "digits": 2,
-   "rank": 22,
+   "rank": 24,
    "of": 100
   },
   {
@@ -1374,7 +1374,7 @@
  ],
  "hof": {
   "score": 25.5,
-  "rank": 65,
+  "rank": 67,
   "of": 427,
   "war": 15.5,
   "starts": 6.0,
@@ -1876,8 +1876,8 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 12,
-    "lost": 0.0,
+    "missed": 13,
+    "lost": 0.39,
     "injuries": [
      "Foot"
     ],
@@ -1893,7 +1893,8 @@
      9,
      10,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -1983,6 +1984,13 @@
       "injury": "Foot",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Foot",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2054,7 +2062,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 12,
+    "to": 13,
     "weeks": [
      1,
      2,
@@ -2067,9 +2075,10 @@
      9,
      10,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 12,
+    "missed": 13,
     "nfl": "ARI",
     "injury": "Foot",
     "kinds": [
@@ -2082,7 +2091,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 0.0
+    "lost": 0.39
    }
   ],
   "now": null

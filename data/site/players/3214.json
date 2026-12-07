@@ -91,8 +91,8 @@
    "best": 5.6,
    "wins": 0,
    "paa": -3.07,
-   "vor": -3.27,
-   "war": -0.04
+   "vor": -4.79,
+   "war": -0.06
   },
   {
    "season": "2026",
@@ -107,8 +107,8 @@
    "best": 8.8,
    "wins": 1,
    "paa": -3.2,
-   "vor": -0.44,
-   "war": -0.01
+   "vor": -3.48,
+   "war": -0.04
   }
  ],
  "totals": {
@@ -120,8 +120,8 @@
   "best": 14.5,
   "wins": 9,
   "paa": -29.49,
-  "vor": -7.41,
-  "war": -0.09
+  "vor": -11.97,
+  "war": -0.14
  },
  "nfl": [
   {
@@ -148,9 +148,9 @@
   {
    "season": "2026",
    "team": "NE",
-   "g": 11,
-   "pts": 97.6,
-   "rank": 13
+   "g": 12,
+   "pts": 108.9,
+   "rank": 11
   }
  ],
  "history": [
@@ -216,6 +216,12 @@
    "from": null,
    "from_team": null,
    "trade": null
+  },
+  {
+   "date": "2026-12-06",
+   "type": "released",
+   "from": 7,
+   "from_team": "the dart side 🛸💍"
   }
  ],
  "nicknames": [],
@@ -1054,8 +1060,8 @@
    "proj": 9.4,
    "won": false,
    "paa": -3.07,
-   "vor": -3.27,
-   "war": -0.038647421051565115
+   "vor": -4.79,
+   "war": -0.05661197150978499
   },
   {
    "season": "2026",
@@ -1073,8 +1079,8 @@
    "proj": 10.23,
    "won": false,
    "paa": -4.09,
-   "vor": -0.37,
-   "war": -0.004372949782592995
+   "vor": -1.89,
+   "war": -0.022337500240812866
   },
   {
    "season": "2026",
@@ -1236,15 +1242,15 @@
    "proj": 10.2,
    "won": true,
    "paa": 0.89,
-   "vor": -0.07,
-   "war": -0.0008273148237338099
+   "vor": -1.59,
+   "war": -0.01879186528195368
   }
  ],
  "similar": [
   {
    "player": "1339",
    "name": "Zach Ertz",
-   "score": 910,
+   "score": 909,
    "gs": 8,
    "pts": 66.3,
    "ppg": 8.29,
@@ -1253,20 +1259,20 @@
   {
    "player": "7002",
    "name": "Juwan Johnson",
-   "score": 875,
+   "score": 874,
    "gs": 10,
    "pts": 73.3,
    "ppg": 7.33,
-   "war": -0.21
+   "war": -0.26
   },
   {
    "player": "12517",
    "name": "Colston Loveland",
-   "score": 843,
+   "score": 853,
    "gs": 14,
    "pts": 142.8,
    "ppg": 10.2,
-   "war": 0.21
+   "war": 0.03
   },
   {
    "player": "12493",
@@ -1275,21 +1281,20 @@
    "gs": 8,
    "pts": 57.15,
    "ppg": 7.14,
-   "war": -0.18
+   "war": -0.2
   },
   {
    "player": "7600",
    "name": "Pat Freiermuth",
-   "score": 805,
+   "score": 802,
    "gs": 21,
    "pts": 189.5,
    "ppg": 9.02,
-   "war": -0.18
+   "war": -0.31
   }
  ],
  "status": {
-  "code": "rostered",
-  "franchise": 7
+  "code": "free_agent"
  },
  "split_draft": null,
  "ranks": [
@@ -1315,18 +1320,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.09,
+   "value": -0.14,
    "digits": 2,
-   "rank": 269,
+   "rank": 321,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -7.4,
+   "value": -12.0,
    "digits": 1,
-   "rank": 270,
+   "rank": 326,
    "of": 427
   },
   {
@@ -1387,9 +1392,9 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.09,
+   "value": -0.14,
    "digits": 2,
-   "rank": 29,
+   "rank": 34,
    "of": 52
   },
   {
@@ -1416,9 +1421,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.04,
+   "value": -0.06,
    "digits": 2,
-   "rank": 43,
+   "rank": 47,
    "of": 84,
    "franchise": 4
   },
@@ -1458,7 +1463,7 @@
    "stat": "WAR",
    "value": 0.01,
    "digits": 2,
-   "rank": 27,
+   "rank": 26,
    "of": 40,
    "franchise": 6
   },
@@ -1496,9 +1501,9 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": -0.06,
+   "value": -0.09,
    "digits": 2,
-   "rank": 41,
+   "rank": 42,
    "of": 57,
    "franchise": 7
   },
@@ -1635,7 +1640,7 @@
  ],
  "hof": {
   "score": 7.0,
-  "rank": 163,
+  "rank": 166,
   "of": 427,
   "war": 0.0,
   "starts": 3.0,

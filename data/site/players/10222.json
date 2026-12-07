@@ -80,7 +80,7 @@
    "best": 5.0,
    "wins": 0,
    "paa": -8.69,
-   "vor": -5.38,
+   "vor": -5.48,
    "war": -0.06
   }
  ],
@@ -93,7 +93,7 @@
   "best": 33.1,
   "wins": 6,
   "paa": -26.33,
-  "vor": 13.57,
+  "vor": 13.47,
   "war": 0.16
  },
  "nfl": [
@@ -1015,8 +1015,8 @@
    "proj": 12.14,
    "won": false,
    "paa": -8.69,
-   "vor": -5.38,
-   "war": -0.06358505359554138
+   "vor": -5.48,
+   "war": -0.06476693191516111
   },
   {
    "season": "2026",
@@ -1208,11 +1208,11 @@
   {
    "player": "8148",
    "name": "Jameson Williams",
-   "score": 935,
+   "score": 936,
    "gs": 20,
    "pts": 252.4,
    "ppg": 12.62,
-   "war": 0.4
+   "war": 0.39
   },
   {
    "player": "2309",
@@ -1272,16 +1272,16 @@
    "stat": "WAR",
    "value": 0.16,
    "digits": 2,
-   "rank": 164,
+   "rank": 168,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 13.6,
+   "value": 13.5,
    "digits": 1,
-   "rank": 164,
+   "rank": 169,
    "of": 427
   },
   {
@@ -1510,7 +1510,7 @@
  ],
  "hof": {
   "score": 6.1,
-  "rank": 181,
+  "rank": 185,
   "of": 427,
   "war": 1.6,
   "starts": 4.5,
@@ -1964,7 +1964,7 @@
    {
     "season": "2026",
     "nfl": "GB",
-    "missed": 9,
+    "missed": 10,
     "lost": 0.0,
     "injuries": [
      "Neck"
@@ -1978,7 +1978,8 @@
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR",
@@ -2048,6 +2049,13 @@
       "injury": "Neck",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Neck",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2109,7 +2117,7 @@
    {
     "season": "2026",
     "from": 3,
-    "to": 12,
+    "to": 13,
     "weeks": [
      3,
      4,
@@ -2119,9 +2127,10 @@
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
-    "missed": 9,
+    "missed": 10,
     "nfl": "GB",
     "injury": "Neck",
     "kinds": [
@@ -2146,7 +2155,7 @@
    "status": "IR",
    "injury": "Neck",
    "since": null,
-   "streak": 9
+   "streak": 10
   }
  }
 }

@@ -102,7 +102,7 @@
    "team": "NE",
    "g": 10,
    "pts": 188.5,
-   "rank": 13
+   "rank": 14
   }
  ],
  "history": [
@@ -1029,7 +1029,7 @@
    "stat": "WAR",
    "value": 2.13,
    "digits": 2,
-   "rank": 43,
+   "rank": 46,
    "of": 427
   },
   {
@@ -1038,7 +1038,7 @@
    "stat": "VOR",
    "value": 180.1,
    "digits": 1,
-   "rank": 43,
+   "rank": 47,
    "of": 427
   },
   {
@@ -1237,7 +1237,7 @@
  ],
  "hof": {
   "score": 30.8,
-  "rank": 49,
+  "rank": 52,
   "of": 427,
   "war": 21.3,
   "starts": 6.5,
@@ -1484,13 +1484,14 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 1,
+    "missed": 2,
     "lost": 5.08,
     "injuries": [
      "Fibula"
     ],
     "weeks": [
-     12
+     12,
+     13
     ],
     "kinds": [
      "Out"
@@ -1503,6 +1504,13 @@
       "injury": "Fibula",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 13,
+      "kind": "Out",
+      "injury": "Fibula",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1511,11 +1519,12 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 12,
+    "to": 13,
     "weeks": [
-     12
+     12,
+     13
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "NE",
     "injury": "Fibula",
     "kinds": [
@@ -1535,7 +1544,7 @@
    "status": "Out",
    "injury": "Ankle",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

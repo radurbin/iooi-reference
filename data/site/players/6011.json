@@ -100,7 +100,7 @@
    "team": "ARI",
    "g": 2,
    "pts": 26.66,
-   "rank": 42
+   "rank": 46
   }
  ],
  "history": [
@@ -730,7 +730,7 @@
    "stat": "WAR",
    "value": -0.18,
    "digits": 2,
-   "rank": 336,
+   "rank": 346,
    "of": 427
   },
   {
@@ -739,7 +739,7 @@
    "stat": "VOR",
    "value": -14.8,
    "digits": 1,
-   "rank": 336,
+   "rank": 346,
    "of": 427
   },
   {
@@ -978,7 +978,7 @@
  ],
  "hof": {
   "score": 3.25,
-  "rank": 226,
+  "rank": 228,
   "of": 427,
   "war": 0.0,
   "starts": 3.25,
@@ -1367,7 +1367,7 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Elbow"
@@ -1375,7 +1375,8 @@
     "weeks": [
      10,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -1398,6 +1399,13 @@
      },
      {
       "week": 12,
+      "kind": "IR",
+      "injury": "Elbow",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Elbow",
       "franchise": null,
@@ -1453,13 +1461,14 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 12,
+    "to": 13,
     "weeks": [
      10,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "ARI",
     "injury": "Elbow",
     "kinds": [

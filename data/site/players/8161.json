@@ -84,7 +84,7 @@
    "team": "MIA",
    "g": 8,
    "pts": 108.84,
-   "rank": 26
+   "rank": 27
   }
  ],
  "history": [
@@ -459,7 +459,7 @@
    "stat": "WAR",
    "value": -0.07,
    "digits": 2,
-   "rank": 253,
+   "rank": 259,
    "of": 427
   },
   {
@@ -468,7 +468,7 @@
    "stat": "VOR",
    "value": -5.8,
    "digits": 1,
-   "rank": 259,
+   "rank": 263,
    "of": 427
   },
   {
@@ -551,7 +551,7 @@
    "stat": "WAR",
    "value": -0.07,
    "digits": 2,
-   "rank": 52,
+   "rank": 56,
    "of": 71,
    "franchise": 8
   },
@@ -841,7 +841,7 @@
    {
     "season": "2026",
     "nfl": "MIA",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Groin"
@@ -849,7 +849,8 @@
     "weeks": [
      10,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -876,6 +877,13 @@
       "injury": "Groin",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Groin",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -884,13 +892,14 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 12,
+    "to": 13,
     "weeks": [
      10,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "MIA",
     "injury": "Groin",
     "kinds": [
@@ -910,7 +919,7 @@
    "status": "IR",
    "injury": "Groin",
    "since": null,
-   "streak": 3
+   "streak": 4
   }
  }
 }

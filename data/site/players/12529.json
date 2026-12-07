@@ -48,8 +48,8 @@
    "best": 5.2,
    "wins": 1,
    "paa": -10.25,
-   "vor": -9.35,
-   "war": -0.11
+   "vor": -5.51,
+   "war": -0.07
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 32.3,
   "wins": 7,
   "paa": -32.84,
-  "vor": 27.36,
-  "war": 0.32
+  "vor": 31.2,
+  "war": 0.37
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "NE",
    "g": 6,
    "pts": 39.0,
-   "rank": 67
+   "rank": 69
   }
  ],
  "history": [
@@ -503,8 +503,8 @@
    "proj": 11.96,
    "won": true,
    "paa": -10.25,
-   "vor": -9.35,
-   "war": -0.1105056228844446
+   "vor": -5.51,
+   "war": -0.06512149541104703
   },
   {
    "season": "2026",
@@ -623,25 +623,34 @@
   {
    "player": "8408",
    "name": "Jordan Mason",
-   "score": 946,
+   "score": 965,
    "gs": 13,
    "pts": 143.0,
    "ppg": 11.0,
-   "war": -0.02
+   "war": 0.2
   },
   {
    "player": "12534",
    "name": "Kyle Monangai",
-   "score": 946,
+   "score": 955,
    "gs": 14,
    "pts": 164.0,
    "ppg": 11.71,
-   "war": 0.09
+   "war": 0.37
+  },
+  {
+   "player": "7567",
+   "name": "Kenny Gainwell",
+   "score": 938,
+   "gs": 14,
+   "pts": 148.5,
+   "ppg": 10.61,
+   "war": 0.18
   },
   {
    "player": "5987",
    "name": "Alexander Mattison",
-   "score": 934,
+   "score": 932,
    "gs": 12,
    "pts": 126.6,
    "ppg": 10.55,
@@ -650,20 +659,11 @@
   {
    "player": "8143",
    "name": "Jerome Ford",
-   "score": 932,
+   "score": 931,
    "gs": 12,
    "pts": 149.7,
    "ppg": 12.47,
    "war": 0.32
-  },
-  {
-   "player": "7567",
-   "name": "Kenny Gainwell",
-   "score": 925,
-   "gs": 14,
-   "pts": 148.5,
-   "ppg": 10.61,
-   "war": -0.04
   }
  ],
  "status": {
@@ -694,18 +694,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.32,
+   "value": 0.37,
    "digits": 2,
-   "rank": 136,
+   "rank": 131,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 27.4,
+   "value": 31.2,
    "digits": 1,
-   "rank": 136,
+   "rank": 132,
    "of": 427
   },
   {
@@ -766,9 +766,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.32,
+   "value": 0.37,
    "digits": 2,
-   "rank": 39,
+   "rank": 43,
    "of": 100
   },
   {
@@ -795,9 +795,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.32,
+   "value": 0.36,
    "digits": 2,
-   "rank": 16,
+   "rank": 15,
    "of": 62,
    "franchise": 5
   },
@@ -873,10 +873,10 @@
   }
  ],
  "hof": {
-  "score": 6.2,
-  "rank": 179,
+  "score": 6.7,
+  "rank": 170,
   "of": 427,
-  "war": 3.2,
+  "war": 3.7,
   "starts": 3.0,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -989,42 +989,42 @@
    [
     "2026",
     5,
-    6.2
+    6.7
    ],
    [
     "2026",
     6,
-    6.2
+    6.7
    ],
    [
     "2026",
     7,
-    6.2
+    6.7
    ],
    [
     "2026",
     8,
-    6.2
+    6.7
    ],
    [
     "2026",
     9,
-    6.2
+    6.7
    ],
    [
     "2026",
     10,
-    6.2
+    6.7
    ],
    [
     "2026",
     11,
-    6.2
+    6.7
    ],
    [
     "2026",
     12,
-    6.2
+    6.7
    ]
   ],
   "benchmark": 100
@@ -1036,7 +1036,7 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Illness",
@@ -1047,7 +1047,8 @@
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR",
@@ -1090,6 +1091,13 @@
       "injury": "Illness",
       "franchise": 5,
       "team": "St. Brown VS Board💍"
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Illness",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1120,14 +1128,15 @@
    {
     "season": "2026",
     "from": 8,
-    "to": 12,
+    "to": 13,
     "weeks": [
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "NE",
     "injury": "Illness",
     "kinds": [
@@ -1149,7 +1158,7 @@
    "status": "IR",
    "injury": "Illness",
    "since": null,
-   "streak": 4
+   "streak": 5
   }
  }
 }

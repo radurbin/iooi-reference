@@ -73,8 +73,8 @@
    "best": 1.1,
    "wins": 0,
    "paa": -15.6,
-   "vor": -13.45,
-   "war": -0.16
+   "vor": -9.61,
+   "war": -0.11
   }
  ],
  "totals": {
@@ -86,8 +86,8 @@
   "best": 6.7,
   "wins": 1,
   "paa": -27.56,
-  "vor": -17.53,
-  "war": -0.21
+  "vor": -13.69,
+  "war": -0.16
  },
  "nfl": [
   {
@@ -109,7 +109,7 @@
    "team": "ARI",
    "g": 11,
    "pts": 43.45,
-   "rank": 63
+   "rank": 65
   }
  ],
  "history": [
@@ -333,8 +333,8 @@
    "proj": null,
    "won": false,
    "paa": -15.6,
-   "vor": -13.45,
-   "war": -0.15896263398885346
+   "vor": -9.61,
+   "war": -0.11357850651545588
   },
   {
    "season": "2026",
@@ -429,18 +429,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.16,
    "digits": 2,
-   "rank": 354,
+   "rank": 333,
    "of": 427
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -17.5,
+   "value": -13.7,
    "digits": 1,
-   "rank": 354,
+   "rank": 338,
    "of": 427
   },
   {
@@ -492,9 +492,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.16,
    "digits": 2,
-   "rank": 82,
+   "rank": 84,
    "of": 100
   },
   {
@@ -523,7 +523,7 @@
    "stat": "WAR",
    "value": -0.02,
    "digits": 2,
-   "rank": 44,
+   "rank": 43,
    "of": 68,
    "franchise": 3
   },
@@ -561,9 +561,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.16,
+   "value": -0.11,
    "digits": 2,
-   "rank": 35,
+   "rank": 29,
    "of": 51,
    "franchise": 12
   },
@@ -603,7 +603,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 32,
+   "rank": 33,
    "of": 68,
    "franchise": 9
   },
@@ -956,13 +956,15 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
-     "Concussion"
+     "Concussion",
+     "Back"
     ],
     "weeks": [
-     9
+     9,
+     13
     ],
     "kinds": [
      "Out"
@@ -975,6 +977,13 @@
       "injury": "Concussion",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 13,
+      "kind": "Out",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1051,13 +1060,30 @@
     ],
     "rostered": 1,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 13,
+    "to": 13,
+    "weeks": [
+     13
+    ],
+    "missed": 1,
+    "nfl": "ARI",
+    "injury": "Back",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Back",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }
