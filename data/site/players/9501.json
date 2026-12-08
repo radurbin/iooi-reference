@@ -81,10 +81,10 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "NE",
-   "g": 6,
+   "g": 7,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 42.6,
+   "bench_pts": 55.2,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -94,10 +94,10 @@
   }
  ],
  "totals": {
-  "g": 55,
+  "g": 56,
   "gs": 3,
   "pts": 26.6,
-  "bench_pts": 304.0,
+  "bench_pts": 316.6,
   "ppg": 8.87,
   "best": 11.9,
   "wins": 1,
@@ -1057,6 +1057,22 @@
    "pts": 4.1,
    "proj": 7.93,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-2-3",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": null,
+   "started": false,
+   "pts": 12.6,
+   "proj": 7.6,
+   "won": false
   }
  ],
  "status": {
@@ -1071,8 +1087,8 @@
    "stat": "Points",
    "value": 26.6,
    "digits": 2,
-   "rank": 309,
-   "of": 427
+   "rank": 310,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1080,8 +1096,8 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 309,
-   "of": 427
+   "rank": 311,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1090,7 +1106,7 @@
    "value": -0.1,
    "digits": 2,
    "rank": 279,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1098,8 +1114,8 @@
    "stat": "VOR",
    "value": -8.5,
    "digits": 1,
-   "rank": 286,
-   "of": 427
+   "rank": 287,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1107,8 +1123,8 @@
    "stat": "PAA",
    "value": -10.1,
    "digits": 1,
-   "rank": 209,
-   "of": 427
+   "rank": 210,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1116,17 +1132,17 @@
    "stat": "Best Game",
    "value": 11.9,
    "digits": 2,
-   "rank": 323,
-   "of": 427
+   "rank": 324,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 304.0,
+   "value": 316.6,
    "digits": 2,
    "rank": 15,
-   "of": 517
+   "of": 518
   },
   {
    "group": "Career",
@@ -1161,7 +1177,7 @@
    "stat": "Points",
    "value": 26.6,
    "digits": 2,
-   "rank": 44,
+   "rank": 45,
    "of": 77,
    "franchise": 2
   },
@@ -1221,16 +1237,16 @@
    "stat": "Points, 2024",
    "value": 26.6,
    "digits": 2,
-   "rank": 709,
-   "of": 1030,
+   "rank": 717,
+   "of": 1034,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.75,
-  "rank": 323,
-  "of": 427,
+  "rank": 325,
+  "of": 428,
   "war": 0.0,
   "starts": 0.75,
   "black_ink": 0.0,
@@ -1550,6 +1566,11 @@
     "2026",
     12,
     0.75
+   ],
+   [
+    "2026",
+    13,
+    0.75
    ]
   ],
   "benchmark": 100
@@ -1647,6 +1668,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Ankle",
+   "since": null,
+   "streak": 0
+  }
  }
 }

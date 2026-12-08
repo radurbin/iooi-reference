@@ -66,13 +66,29 @@
    "paa": 0.0,
    "vor": 0.0,
    "war": 0.0
+  },
+  {
+   "season": "2026",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "nfl": "TEN",
+   "g": 1,
+   "gs": 0,
+   "pts": 0.0,
+   "bench_pts": 10.4,
+   "ppg": null,
+   "best": null,
+   "wins": 0,
+   "paa": 0.0,
+   "vor": 0.0,
+   "war": 0.0
   }
  ],
  "totals": {
-  "g": 19,
+  "g": 20,
   "gs": 2,
   "pts": 13.0,
-  "bench_pts": 91.7,
+  "bench_pts": 102.1,
   "ppg": 6.5,
   "best": 9.2,
   "wins": 1,
@@ -93,7 +109,7 @@
    "team": "TEN",
    "g": 12,
    "pts": 82.9,
-   "rank": 56
+   "rank": 57
   }
  ],
  "history": [
@@ -471,6 +487,22 @@
    "pts": 5.7,
    "proj": 10.14,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-4-10",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 10.4,
+   "proj": 7.38,
+   "won": true
   }
  ],
  "status": {
@@ -485,8 +517,8 @@
    "stat": "Points",
    "value": 13.0,
    "digits": 2,
-   "rank": 351,
-   "of": 427
+   "rank": 352,
+   "of": 428
   },
   {
    "group": "Career",
@@ -494,8 +526,8 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 336,
-   "of": 427
+   "rank": 337,
+   "of": 428
   },
   {
    "group": "Career",
@@ -504,7 +536,7 @@
    "value": -0.1,
    "digits": 2,
    "rank": 279,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -512,8 +544,8 @@
    "stat": "VOR",
    "value": -8.2,
    "digits": 1,
-   "rank": 280,
-   "of": 427
+   "rank": 281,
+   "of": 428
   },
   {
    "group": "Career",
@@ -521,8 +553,8 @@
    "stat": "PAA",
    "value": -14.0,
    "digits": 1,
-   "rank": 254,
-   "of": 427
+   "rank": 256,
+   "of": 428
   },
   {
    "group": "Career",
@@ -530,17 +562,17 @@
    "stat": "Best Game",
    "value": 9.2,
    "digits": 2,
-   "rank": 343,
-   "of": 427
+   "rank": 345,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 91.7,
+   "value": 102.1,
    "digits": 2,
-   "rank": 199,
-   "of": 517
+   "rank": 177,
+   "of": 518
   },
   {
    "group": "Career",
@@ -557,7 +589,7 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 96,
+   "rank": 97,
    "of": 130
   },
   {
@@ -595,7 +627,7 @@
    "stat": "WAR",
    "value": -0.1,
    "digits": 2,
-   "rank": 48,
+   "rank": 47,
    "of": 68,
    "franchise": 9
   },
@@ -635,8 +667,8 @@
    "stat": "Points, 2025",
    "value": 13.0,
    "digits": 2,
-   "rank": 840,
-   "of": 1030,
+   "rank": 845,
+   "of": 1034,
    "season": "2025"
   }
  ],
@@ -644,7 +676,7 @@
  "hof": {
   "score": 0.5,
   "rank": 348,
-  "of": 427,
+  "of": 428,
   "war": 0.0,
   "starts": 0.5,
   "black_ink": 0.0,
@@ -793,6 +825,11 @@
    [
     "2026",
     12,
+    0.5
+   ],
+   [
+    "2026",
+    13,
     0.5
    ]
   ],

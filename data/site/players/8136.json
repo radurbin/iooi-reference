@@ -88,29 +88,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "WAS",
-   "g": 9,
-   "gs": 6,
+   "g": 10,
+   "gs": 7,
    "pts": 51.6,
    "bench_pts": 3.0,
-   "ppg": 8.6,
+   "ppg": 7.37,
    "best": 16.4,
    "wins": 2,
-   "paa": -40.45,
-   "vor": -12.66,
-   "war": -0.15
+   "paa": -53.27,
+   "vor": -23.37,
+   "war": -0.28
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 32,
+  "g": 64,
+  "gs": 33,
   "pts": 429.4,
   "bench_pts": 230.8,
-  "ppg": 13.42,
+  "ppg": 13.01,
   "best": 27.9,
   "wins": 14,
-  "paa": -17.62,
-  "vor": 113.72,
-  "war": 1.34
+  "paa": -30.44,
+  "vor": 103.01,
+  "war": 1.22
  },
  "nfl": [
   {
@@ -1297,52 +1297,71 @@
    "pts": 3.0,
    "proj": 5.27,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-5-12",
+   "kind": "regular",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": "SUPER_FLEX",
+   "started": true,
+   "pts": 0.0,
+   "proj": 5.77,
+   "won": false,
+   "paa": -12.82,
+   "vor": -10.71,
+   "war": -0.12657916803127292
   }
  ],
  "similar": [
   {
-   "player": "7611",
-   "name": "Rhamondre Stevenson",
-   "score": 922,
-   "gs": 28,
-   "pts": 386.1,
-   "ppg": 13.79,
-   "war": 1.25
-  },
-  {
    "player": "4199",
    "name": "Aaron Jones Sr.",
-   "score": 921,
+   "score": 945,
    "gs": 32,
    "pts": 396.55,
    "ppg": 12.39,
    "war": 1.02
   },
   {
-   "player": "4137",
-   "name": "James Conner",
-   "score": 827,
-   "gs": 24,
-   "pts": 360.2,
-   "ppg": 15.01,
-   "war": 1.55
+   "player": "7611",
+   "name": "Rhamondre Stevenson",
+   "score": 912,
+   "gs": 29,
+   "pts": 403.4,
+   "ppg": 13.91,
+   "war": 1.33
   },
   {
    "player": "8228",
    "name": "Jaylen Warren",
    "score": 825,
-   "gs": 23,
-   "pts": 325.5,
-   "ppg": 14.15,
-   "war": 1.21
+   "gs": 24,
+   "pts": 339.0,
+   "ppg": 14.12,
+   "war": 1.25
+  },
+  {
+   "player": "7528",
+   "name": "Najee Harris",
+   "score": 814,
+   "gs": 29,
+   "pts": 323.5,
+   "ppg": 11.16,
+   "war": 0.41
   },
   {
    "player": "9224",
    "name": "Chase Brown",
-   "score": 821,
-   "gs": 37,
-   "pts": 541.5,
-   "ppg": 14.64,
+   "score": 801,
+   "gs": 38,
+   "pts": 552.2,
+   "ppg": 14.53,
    "war": 2.19
   }
  ],
@@ -1359,43 +1378,43 @@
    "value": 429.4,
    "digits": 2,
    "rank": 76,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 32,
+   "value": 33,
    "digits": 0,
-   "rank": 86,
-   "of": 427
+   "rank": 83,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.34,
+   "value": 1.22,
    "digits": 2,
-   "rank": 66,
-   "of": 427
+   "rank": 71,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 113.7,
+   "value": 103.0,
    "digits": 1,
-   "rank": 66,
-   "of": 427
+   "rank": 71,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -17.6,
+   "value": -30.4,
    "digits": 1,
-   "rank": 276,
-   "of": 427
+   "rank": 325,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1403,16 +1422,16 @@
    "stat": "Best Game",
    "value": 27.9,
    "digits": 2,
-   "rank": 130,
-   "of": 427
+   "rank": 133,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.42,
+   "value": 13.01,
    "digits": 2,
-   "rank": 99,
+   "rank": 109,
    "of": 259
   },
   {
@@ -1421,8 +1440,8 @@
    "stat": "Bench Points",
    "value": 230.8,
    "digits": 2,
-   "rank": 40,
-   "of": 517
+   "rank": 41,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1437,7 +1456,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 32,
+   "value": 33,
    "digits": 0,
    "rank": 20,
    "of": 100
@@ -1446,9 +1465,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.34,
+   "value": 1.22,
    "digits": 2,
-   "rank": 25,
+   "rank": 27,
    "of": 100
   },
   {
@@ -1458,27 +1477,27 @@
    "value": 51.6,
    "digits": 2,
    "rank": 24,
-   "of": 51,
+   "of": 52,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Games Started",
-   "value": 6,
+   "value": 7,
    "digits": 0,
-   "rank": 27,
-   "of": 51,
+   "rank": 25,
+   "of": 52,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.28,
    "digits": 2,
-   "rank": 37,
-   "of": 51,
+   "rank": 40,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -1597,8 +1616,8 @@
    "stat": "Points",
    "value": 51.6,
    "digits": 2,
-   "rank": 128,
-   "of": 253,
+   "rank": 133,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1607,7 +1626,7 @@
    "stat": "Points",
    "value": 51.6,
    "digits": 2,
-   "rank": 34,
+   "rank": 37,
    "of": 61,
    "season": "2026"
   },
@@ -1617,8 +1636,8 @@
    "stat": "Points, 2023",
    "value": 208.4,
    "digits": 2,
-   "rank": 124,
-   "of": 1030,
+   "rank": 129,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1627,8 +1646,8 @@
    "stat": "Points, 2024",
    "value": 88.4,
    "digits": 2,
-   "rank": 405,
-   "of": 1030,
+   "rank": 412,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1637,8 +1656,8 @@
    "stat": "Points, 2025",
    "value": 81.0,
    "digits": 2,
-   "rank": 435,
-   "of": 1030,
+   "rank": 441,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1647,17 +1666,17 @@
    "stat": "Points, 2026",
    "value": 51.6,
    "digits": 2,
-   "rank": 574,
-   "of": 1030,
+   "rank": 579,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 21.4,
-  "rank": 75,
-  "of": 427,
-  "war": 13.4,
-  "starts": 8.0,
+  "score": 20.45,
+  "rank": 77,
+  "of": 428,
+  "war": 12.2,
+  "starts": 8.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1975,6 +1994,11 @@
     "2026",
     12,
     21.4
+   ],
+   [
+    "2026",
+    13,
+    20.45
    ]
   ],
   "benchmark": 100

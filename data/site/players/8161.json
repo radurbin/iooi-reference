@@ -33,7 +33,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "MIA",
-   "g": 12,
+   "g": 13,
    "gs": 6,
    "pts": 76.8,
    "bench_pts": 32.04,
@@ -41,12 +41,12 @@
    "best": 26.82,
    "wins": 3,
    "paa": -27.95,
-   "vor": -5.82,
-   "war": -0.07
+   "vor": -0.9,
+   "war": -0.01
   }
  ],
  "totals": {
-  "g": 17,
+  "g": 18,
   "gs": 6,
   "pts": 76.8,
   "bench_pts": 70.4,
@@ -54,8 +54,8 @@
   "best": 26.82,
   "wins": 3,
   "paa": -27.95,
-  "vor": -5.82,
-  "war": -0.07
+  "vor": -0.9,
+  "war": -0.01
  },
  "nfl": [
   {
@@ -250,8 +250,8 @@
    "proj": 18.55,
    "won": false,
    "paa": -5.06,
-   "vor": -1.09,
-   "war": -0.01288247368385504
+   "vor": -0.27,
+   "war": -0.0031910714629732667
   },
   {
    "season": "2026",
@@ -269,8 +269,8 @@
    "proj": 16.15,
    "won": true,
    "paa": -6.42,
-   "vor": -2.87,
-   "war": -0.033919907773086205
+   "vor": -2.05,
+   "war": -0.02422850555220443
   },
   {
    "season": "2026",
@@ -288,8 +288,8 @@
    "proj": 12.99,
    "won": false,
    "paa": -12.52,
-   "vor": -11.07,
-   "war": -0.13083392998190393
+   "vor": -10.25,
+   "war": -0.12114252776102216
   },
   {
    "season": "2026",
@@ -307,8 +307,8 @@
    "proj": 15.63,
    "won": true,
    "paa": -0.11,
-   "vor": 5.91,
-   "war": 0.06984900868952594
+   "vor": 6.73,
+   "war": 0.07954041091040773
   },
   {
    "season": "2026",
@@ -342,8 +342,8 @@
    "proj": 15.14,
    "won": true,
    "paa": 8.53,
-   "vor": 13.05,
-   "war": 0.15423512071037457
+   "vor": 13.87,
+   "war": 0.1639265229312563
   },
   {
    "season": "2026",
@@ -377,8 +377,8 @@
    "proj": 17.85,
    "won": false,
    "paa": -12.37,
-   "vor": -9.75,
-   "war": -0.11523313616292351
+   "vor": -8.93,
+   "war": -0.10554173394204173
   },
   {
    "season": "2026",
@@ -427,6 +427,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -442,7 +458,7 @@
    "value": 76.8,
    "digits": 2,
    "rank": 240,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -451,25 +467,25 @@
    "value": 6,
    "digits": 0,
    "rank": 270,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.07,
+   "value": -0.01,
    "digits": 2,
-   "rank": 259,
-   "of": 427
+   "rank": 223,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -5.8,
+   "value": -0.9,
    "digits": 1,
-   "rank": 263,
-   "of": 427
+   "rank": 227,
+   "of": 428
   },
   {
    "group": "Career",
@@ -477,8 +493,8 @@
    "stat": "PAA",
    "value": -27.9,
    "digits": 1,
-   "rank": 317,
-   "of": 427
+   "rank": 316,
+   "of": 428
   },
   {
    "group": "Career",
@@ -486,8 +502,8 @@
    "stat": "Best Game",
    "value": 26.82,
    "digits": 2,
-   "rank": 142,
-   "of": 427
+   "rank": 145,
+   "of": 428
   },
   {
    "group": "Career",
@@ -495,8 +511,8 @@
    "stat": "Bench Points",
    "value": 70.4,
    "digits": 2,
-   "rank": 242,
-   "of": 517
+   "rank": 247,
+   "of": 518
   },
   {
    "group": "Career",
@@ -505,7 +521,7 @@
    "value": 76.8,
    "digits": 2,
    "rank": 42,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -514,16 +530,16 @@
    "value": 6,
    "digits": 0,
    "rank": 43,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.07,
+   "value": -0.01,
    "digits": 2,
-   "rank": 49,
-   "of": 68
+   "rank": 47,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -549,9 +565,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": -0.07,
+   "value": -0.01,
    "digits": 2,
-   "rank": 56,
+   "rank": 35,
    "of": 71,
    "franchise": 8
   },
@@ -571,8 +587,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 99,
-   "of": 253,
+   "rank": 104,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -582,7 +598,7 @@
    "value": 76.8,
    "digits": 2,
    "rank": 22,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -591,16 +607,16 @@
    "stat": "Points, 2026",
    "value": 76.8,
    "digits": 2,
-   "rank": 454,
-   "of": 1030,
+   "rank": 459,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 287,
-  "of": 427,
+  "rank": 288,
+  "of": 428,
   "war": 0.0,
   "starts": 1.5,
   "black_ink": 0.0,
@@ -804,12 +820,12 @@
    [
     "2026",
     7,
-    1.75
+    2.15
    ],
    [
     "2026",
     8,
-    1.75
+    2.15
    ],
    [
     "2026",
@@ -830,6 +846,11 @@
     "2026",
     12,
     1.5
+   ],
+   [
+    "2026",
+    13,
+    1.5
    ]
   ],
   "benchmark": 100
@@ -842,7 +863,7 @@
     "season": "2026",
     "nfl": "MIA",
     "missed": 4,
-    "lost": 0.0,
+    "lost": 2.64,
     "injuries": [
      "Groin"
     ],
@@ -855,7 +876,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 3,
+    "rostered": 4,
     "games": [
      {
       "week": 10,
@@ -882,8 +903,8 @@
       "week": 13,
       "kind": "IR",
       "injury": "Groin",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -911,8 +932,8 @@
       "team": "BBL KIZZY"
      }
     ],
-    "rostered": 3,
-    "lost": 0.0
+    "rostered": 4,
+    "lost": 2.64
    }
   ],
   "now": {

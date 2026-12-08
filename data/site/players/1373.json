@@ -114,15 +114,15 @@
    "best": 23.68,
    "wins": 0,
    "paa": -3.92,
-   "vor": 6.62,
-   "war": 0.08
+   "vor": 8.26,
+   "war": 0.1
   },
   {
    "season": "2026",
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "nfl": "NYJ",
-   "g": 1,
+   "g": 2,
    "gs": 1,
    "pts": 13.72,
    "bench_pts": 0.0,
@@ -130,12 +130,12 @@
    "best": 13.72,
    "wins": 1,
    "paa": -0.42,
-   "vor": -0.05,
-   "war": -0.0
+   "vor": 0.77,
+   "war": 0.01
   }
  ],
  "totals": {
-  "g": 61,
+  "g": 62,
   "gs": 35,
   "pts": 481.56,
   "bench_pts": 279.12,
@@ -143,8 +143,8 @@
   "best": 29.96,
   "wins": 21,
   "paa": -107.6,
-  "vor": 27.17,
-  "war": 0.32
+  "vor": 29.63,
+  "war": 0.35
  },
  "nfl": [
   {
@@ -1219,8 +1219,8 @@
    "proj": 13.47,
    "won": false,
    "paa": -9.31,
-   "vor": -3.29,
-   "war": -0.03888379671548906
+   "vor": -2.47,
+   "war": -0.029192394494607293
   },
   {
    "season": "2026",
@@ -1254,8 +1254,8 @@
    "proj": 15.75,
    "won": false,
    "paa": 5.39,
-   "vor": 9.91,
-   "war": 0.11712414147431507
+   "vor": 10.73,
+   "war": 0.12681554369519685
   },
   {
    "season": "2026",
@@ -1337,55 +1337,71 @@
    "proj": 18.1,
    "won": true,
    "paa": -0.42,
-   "vor": -0.05,
-   "war": -0.0005909391598098642
+   "vor": 0.77,
+   "war": 0.00910046306107191
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-7-9",
+   "kind": "regular",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "1166",
    "name": "Kirk Cousins",
-   "score": 874,
-   "gs": 34,
-   "pts": 519.98,
-   "ppg": 15.29,
-   "war": 0.81
+   "score": 846,
+   "gs": 35,
+   "pts": 542.26,
+   "ppg": 15.49,
+   "war": 1.03
   },
   {
    "player": "5849",
    "name": "Kyler Murray",
-   "score": 819,
+   "score": 820,
    "gs": 27,
    "pts": 407.58,
    "ppg": 15.1,
-   "war": 0.86
+   "war": 0.92
   },
   {
    "player": "96",
    "name": "Aaron Rodgers",
-   "score": 787,
+   "score": 790,
    "gs": 24,
    "pts": 322.32,
    "ppg": 13.43,
-   "war": 0.36
-  },
-  {
-   "player": "5870",
-   "name": "Daniel Jones",
-   "score": 755,
-   "gs": 22,
-   "pts": 314.82,
-   "ppg": 14.31,
-   "war": 0.46
+   "war": 0.38
   },
   {
    "player": "9228",
    "name": "Bryce Young",
-   "score": 755,
+   "score": 778,
+   "gs": 23,
+   "pts": 329.38,
+   "ppg": 14.32,
+   "war": 0.38
+  },
+  {
+   "player": "5870",
+   "name": "Daniel Jones",
+   "score": 759,
    "gs": 22,
-   "pts": 309.18,
-   "ppg": 14.05,
-   "war": 0.2
+   "pts": 314.82,
+   "ppg": 14.31,
+   "war": 0.48
   }
  ],
  "status": {
@@ -1401,7 +1417,7 @@
    "value": 481.56,
    "digits": 2,
    "rank": 67,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1409,26 +1425,26 @@
    "stat": "Games Started",
    "value": 35,
    "digits": 0,
-   "rank": 73,
-   "of": 427
+   "rank": 75,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.32,
+   "value": 0.35,
    "digits": 2,
-   "rank": 141,
-   "of": 427
+   "rank": 139,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 27.2,
+   "value": 29.6,
    "digits": 1,
-   "rank": 142,
-   "of": 427
+   "rank": 139,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1436,8 +1452,8 @@
    "stat": "PAA",
    "value": -107.6,
    "digits": 1,
-   "rank": 422,
-   "of": 427
+   "rank": 423,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1445,8 +1461,8 @@
    "stat": "Best Game",
    "value": 29.96,
    "digits": 2,
-   "rank": 111,
-   "of": 427
+   "rank": 112,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1463,8 +1479,8 @@
    "stat": "Bench Points",
    "value": 279.12,
    "digits": 2,
-   "rank": 21,
-   "of": 517
+   "rank": 23,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1473,7 +1489,7 @@
    "value": 481.56,
    "digits": 2,
    "rank": 19,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -1481,17 +1497,17 @@
    "stat": "Games Started",
    "value": 35,
    "digits": 0,
-   "rank": 16,
-   "of": 68
+   "rank": 17,
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.32,
+   "value": 0.35,
    "digits": 2,
-   "rank": 30,
-   "of": 68
+   "rank": 31,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -1519,7 +1535,7 @@
    "stat": "WAR",
    "value": 0.31,
    "digits": 2,
-   "rank": 17,
+   "rank": 18,
    "of": 79,
    "franchise": 1
   },
@@ -1557,9 +1573,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": 0.03,
+   "value": 0.05,
    "digits": 2,
-   "rank": 26,
+   "rank": 23,
    "of": 68,
    "franchise": 9
   },
@@ -1579,8 +1595,8 @@
    "stat": "Points",
    "value": 13.72,
    "digits": 2,
-   "rank": 43,
-   "of": 57,
+   "rank": 44,
+   "of": 58,
    "franchise": 7
   },
   {
@@ -1589,18 +1605,18 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 44,
-   "of": 57,
+   "rank": 46,
+   "of": 58,
    "franchise": 7
   },
   {
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": 0.0,
+   "value": 0.01,
    "digits": 2,
-   "rank": 34,
-   "of": 57,
+   "rank": 33,
+   "of": 58,
    "franchise": 7
   },
   {
@@ -1679,8 +1695,8 @@
    "stat": "Points",
    "value": 47.88,
    "digits": 2,
-   "rank": 133,
-   "of": 253,
+   "rank": 138,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1689,8 +1705,8 @@
    "stat": "Points",
    "value": 47.88,
    "digits": 2,
-   "rank": 29,
-   "of": 41,
+   "rank": 30,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1699,8 +1715,8 @@
    "stat": "Points, 2024",
    "value": 209.32,
    "digits": 2,
-   "rank": 123,
-   "of": 1030,
+   "rank": 127,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1709,8 +1725,8 @@
    "stat": "Points, 2023",
    "value": 158.16,
    "digits": 2,
-   "rank": 228,
-   "of": 1030,
+   "rank": 233,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1719,8 +1735,8 @@
    "stat": "Points, 2025",
    "value": 66.2,
    "digits": 2,
-   "rank": 503,
-   "of": 1030,
+   "rank": 507,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1729,16 +1745,16 @@
    "stat": "Points, 2026",
    "value": 47.88,
    "digits": 2,
-   "rank": 595,
-   "of": 1030,
+   "rank": 600,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 15.95,
+  "score": 16.25,
   "rank": 95,
-  "of": 427,
-  "war": 3.2,
+  "of": 428,
+  "war": 3.5,
   "starts": 8.75,
   "black_ink": 0.0,
   "awards": 4.0,
@@ -2021,42 +2037,47 @@
    [
     "2026",
     5,
-    14.25
+    14.35
    ],
    [
     "2026",
     6,
-    14.25
+    14.35
    ],
    [
     "2026",
     7,
-    15.7
+    15.9
    ],
    [
     "2026",
     8,
-    15.7
+    15.9
    ],
    [
     "2026",
     9,
-    15.7
+    15.9
    ],
    [
     "2026",
     10,
-    15.7
+    15.9
    ],
    [
     "2026",
     11,
-    15.7
+    15.9
    ],
    [
     "2026",
     12,
-    15.95
+    16.25
+   ],
+   [
+    "2026",
+    13,
+    16.25
    ]
   ],
   "benchmark": 100

@@ -441,8 +441,8 @@
    "stat": "Points",
    "value": 3.0,
    "digits": 2,
-   "rank": 394,
-   "of": 427
+   "rank": 395,
+   "of": 428
   },
   {
    "group": "Career",
@@ -450,8 +450,8 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 309,
-   "of": 427
+   "rank": 311,
+   "of": 428
   },
   {
    "group": "Career",
@@ -459,8 +459,8 @@
    "stat": "WAR",
    "value": -0.29,
    "digits": 2,
-   "rank": 377,
-   "of": 427
+   "rank": 379,
+   "of": 428
   },
   {
    "group": "Career",
@@ -468,8 +468,8 @@
    "stat": "VOR",
    "value": -24.1,
    "digits": 1,
-   "rank": 377,
-   "of": 427
+   "rank": 379,
+   "of": 428
   },
   {
    "group": "Career",
@@ -477,8 +477,8 @@
    "stat": "PAA",
    "value": -22.6,
    "digits": 1,
-   "rank": 295,
-   "of": 427
+   "rank": 293,
+   "of": 428
   },
   {
    "group": "Career",
@@ -486,8 +486,8 @@
    "stat": "Best Game",
    "value": 1.5,
    "digits": 2,
-   "rank": 412,
-   "of": 427
+   "rank": 413,
+   "of": 428
   },
   {
    "group": "Career",
@@ -495,8 +495,8 @@
    "stat": "Bench Points",
    "value": 36.6,
    "digits": 2,
-   "rank": 344,
-   "of": 517
+   "rank": 348,
+   "of": 518
   },
   {
    "group": "Career",
@@ -522,7 +522,7 @@
    "stat": "WAR",
    "value": -0.29,
    "digits": 2,
-   "rank": 41,
+   "rank": 42,
    "of": 52
   },
   {
@@ -531,7 +531,7 @@
    "stat": "Points",
    "value": 3.0,
    "digits": 2,
-   "rank": 67,
+   "rank": 68,
    "of": 77,
    "franchise": 2
   },
@@ -591,16 +591,16 @@
    "stat": "Points, 2025",
    "value": 3.0,
    "digits": 2,
-   "rank": 972,
-   "of": 1030,
+   "rank": 976,
+   "of": 1034,
    "season": "2025"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.75,
-  "rank": 323,
-  "of": 427,
+  "rank": 325,
+  "of": 428,
   "war": 0.0,
   "starts": 0.75,
   "black_ink": 0.0,
@@ -750,6 +750,11 @@
     "2026",
     12,
     0.75
+   ],
+   [
+    "2026",
+    13,
+    0.75
    ]
   ],
   "benchmark": 100
@@ -802,7 +807,7 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Shoulder"
@@ -812,7 +817,8 @@
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -853,6 +859,13 @@
       "injury": "Shoulder",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 13,
+      "kind": "IR",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -885,15 +898,16 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 12,
+    "to": 13,
     "weeks": [
      7,
      8,
      9,
      10,
-     12
+     12,
+     13
     ],
-    "missed": 5,
+    "missed": 6,
     "nfl": "SEA",
     "injury": "Shoulder",
     "kinds": [

@@ -66,13 +66,13 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "pf": 1617.19,
-   "pa": 1731.27,
+   "pf": 1732.61,
+   "pa": 1886.85,
    "playoff_w": 0,
    "playoff_l": 0,
-   "pct": 0.417,
+   "pct": 0.385,
    "transactions": 43,
    "trades": 7,
    "partial_season": false,
@@ -81,13 +81,13 @@
  ],
  "totals": {
   "w": 37,
-  "l": 17,
+  "l": 18,
   "t": 0,
-  "pf": 7501.37,
-  "pa": 6901.67,
+  "pf": 7616.79,
+  "pa": 7057.25,
   "playoff_w": 3,
   "playoff_l": 3,
-  "pct": 0.685,
+  "pct": 0.673,
   "transactions": 160,
   "trades": 21
  },
@@ -103,26 +103,39 @@
     "name": "George Kittle",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 63,
-    "gs": 47,
-    "pts": 707.8,
+    "g": 64,
+    "gs": 48,
+    "pts": 722.6,
     "best": 27.7,
     "wins": 31,
-    "vor": 236.32,
-    "war": 2.79
+    "vor": 240.73,
+    "war": 2.85
    },
    {
     "player": "5850",
     "name": "Josh Jacobs",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 63,
-    "gs": 45,
-    "pts": 685.5,
+    "g": 64,
+    "gs": 46,
+    "pts": 698.0,
     "best": 32.0,
     "wins": 32,
-    "vor": 257.72,
-    "war": 3.05
+    "vor": 259.51,
+    "war": 3.07
+   },
+   {
+    "player": "4034",
+    "name": "Christian McCaffrey",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 30,
+    "gs": 27,
+    "pts": 678.05,
+    "best": 47.6,
+    "wins": 16,
+    "vor": 420.68,
+    "war": 4.97
    },
    {
     "player": "4881",
@@ -138,24 +151,11 @@
     "war": 3.1
    },
    {
-    "player": "4034",
-    "name": "Christian McCaffrey",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 29,
-    "gs": 26,
-    "pts": 651.75,
-    "best": 47.6,
-    "wins": 16,
-    "vor": 405.09,
-    "war": 4.79
-   },
-   {
     "player": "6801",
     "name": "Tee Higgins",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 63,
+    "g": 64,
     "gs": 36,
     "pts": 595.5,
     "best": 40.1,
@@ -181,20 +181,20 @@
     "name": "Drake Maye",
     "pos": "QB",
     "years": "2024-2026",
-    "g": 46,
+    "g": 47,
     "gs": 26,
     "pts": 500.62,
     "best": 40.16,
     "wins": 19,
-    "vor": 180.09,
-    "war": 2.13
+    "vor": 187.47,
+    "war": 2.22
    },
    {
     "player": "8155",
     "name": "Breece Hall",
     "pos": "RB",
     "years": "2023-2024, 2026",
-    "g": 41,
+    "g": 42,
     "gs": 31,
     "pts": 474.65,
     "best": 43.1,
@@ -220,20 +220,20 @@
     "name": "Rashee Rice",
     "pos": "WR",
     "years": "2023-2024, 2026",
-    "g": 46,
-    "gs": 16,
-    "pts": 213.5,
+    "g": 47,
+    "gs": 17,
+    "pts": 222.7,
     "best": 29.1,
     "wins": 9,
-    "vor": 35.33,
-    "war": 0.42
+    "vor": 34.05,
+    "war": 0.4
    },
    {
     "player": "12518",
     "name": "Tyler Warren",
     "pos": "TE",
     "years": "2025-2026",
-    "g": 29,
+    "g": 30,
     "gs": 18,
     "pts": 207.2,
     "best": 21.5,
@@ -272,13 +272,13 @@
     "name": "Daniel Jones",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 29,
+    "g": 30,
     "gs": 13,
     "pts": 193.08,
     "best": 23.18,
     "wins": 9,
-    "vor": 39.26,
-    "war": 0.46
+    "vor": 40.9,
+    "war": 0.48
    },
    {
     "player": "DEN",
@@ -307,6 +307,19 @@
     "war": 0.29
    },
    {
+    "player": "7569",
+    "name": "Nico Collins",
+    "pos": "WR",
+    "years": "2026",
+    "g": 13,
+    "gs": 10,
+    "pts": 151.7,
+    "best": 30.8,
+    "wins": 3,
+    "vor": 46.9,
+    "war": 0.55
+   },
+   {
     "player": "2747",
     "name": "Jason Myers",
     "pos": "K",
@@ -318,19 +331,6 @@
     "wins": 9,
     "vor": 16.45,
     "war": 0.19
-   },
-   {
-    "player": "7569",
-    "name": "Nico Collins",
-    "pos": "WR",
-    "years": "2026",
-    "g": 12,
-    "gs": 9,
-    "pts": 147.2,
-    "best": 30.8,
-    "wins": 3,
-    "vor": 52.88,
-    "war": 0.62
    },
    {
     "player": "1426",
@@ -376,13 +376,13 @@
     "name": "Malik Willis",
     "pos": "QB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 6,
     "pts": 76.8,
     "best": 26.82,
     "wins": 3,
-    "vor": -5.82,
-    "war": -0.07
+    "vor": -0.9,
+    "war": -0.01
    },
    {
     "player": "BUF",
@@ -402,7 +402,7 @@
     "name": "David Montgomery",
     "pos": "RB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 5,
     "pts": 67.1,
     "best": 30.9,
@@ -444,13 +444,13 @@
      "name": "Drake Maye",
      "pos": "QB",
      "years": "2024-2026",
-     "g": 46,
+     "g": 47,
      "gs": 26,
      "pts": 500.62,
      "best": 40.16,
      "wins": 19,
-     "vor": 180.09,
-     "war": 2.13
+     "vor": 187.47,
+     "war": 2.22
     },
     {
      "player": "421",
@@ -472,26 +472,26 @@
      "name": "Josh Jacobs",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 63,
-     "gs": 45,
-     "pts": 685.5,
+     "g": 64,
+     "gs": 46,
+     "pts": 698.0,
      "best": 32.0,
      "wins": 32,
-     "vor": 257.72,
-     "war": 3.05
+     "vor": 259.51,
+     "war": 3.07
     },
     {
      "player": "4034",
      "name": "Christian McCaffrey",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 29,
-     "gs": 26,
-     "pts": 651.75,
+     "g": 30,
+     "gs": 27,
+     "pts": 678.05,
      "best": 47.6,
      "wins": 16,
-     "vor": 405.09,
-     "war": 4.79
+     "vor": 420.68,
+     "war": 4.97
     },
     {
      "player": "4035",
@@ -513,7 +513,7 @@
      "name": "Tee Higgins",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 63,
+     "g": 64,
      "gs": 36,
      "pts": 595.5,
      "best": 40.1,
@@ -539,13 +539,13 @@
      "name": "Rashee Rice",
      "pos": "WR",
      "years": "2023-2024, 2026",
-     "g": 46,
-     "gs": 16,
-     "pts": 213.5,
+     "g": 47,
+     "gs": 17,
+     "pts": 222.7,
      "best": 29.1,
      "wins": 9,
-     "vor": 35.33,
-     "war": 0.42
+     "vor": 34.05,
+     "war": 0.4
     }
    ],
    "TE": [
@@ -554,20 +554,20 @@
      "name": "George Kittle",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 63,
-     "gs": 47,
-     "pts": 707.8,
+     "g": 64,
+     "gs": 48,
+     "pts": 722.6,
      "best": 27.7,
      "wins": 31,
-     "vor": 236.32,
-     "war": 2.79
+     "vor": 240.73,
+     "war": 2.85
     },
     {
      "player": "12518",
      "name": "Tyler Warren",
      "pos": "TE",
      "years": "2025-2026",
-     "g": 29,
+     "g": 30,
      "gs": 18,
      "pts": 207.2,
      "best": 21.5,
@@ -694,13 +694,13 @@
    "name": "Josh Jacobs",
    "pos": "RB",
    "years": "2023-2026",
-   "g": 63,
-   "gs": 45,
-   "pts": 685.5,
+   "g": 64,
+   "gs": 46,
+   "pts": 698.0,
    "best": 32.0,
    "wins": 32,
-   "vor": 257.72,
-   "war": 3.05
+   "vor": 259.51,
+   "war": 3.07
   },
   {
    "slot": "RB",
@@ -708,13 +708,13 @@
    "name": "Christian McCaffrey",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 29,
-   "gs": 26,
-   "pts": 651.75,
+   "g": 30,
+   "gs": 27,
+   "pts": 678.05,
    "best": 47.6,
    "wins": 16,
-   "vor": 405.09,
-   "war": 4.79
+   "vor": 420.68,
+   "war": 4.97
   },
   {
    "slot": "WR",
@@ -722,7 +722,7 @@
    "name": "Tee Higgins",
    "pos": "WR",
    "years": "2023-2026",
-   "g": 63,
+   "g": 64,
    "gs": 36,
    "pts": 595.5,
    "best": 40.1,
@@ -750,13 +750,13 @@
    "name": "George Kittle",
    "pos": "TE",
    "years": "2023-2026",
-   "g": 63,
-   "gs": 47,
-   "pts": 707.8,
+   "g": 64,
+   "gs": 48,
+   "pts": 722.6,
    "best": 27.7,
    "wins": 31,
-   "vor": 236.32,
-   "war": 2.79
+   "vor": 240.73,
+   "war": 2.85
   },
   {
    "slot": "FLEX",
@@ -778,13 +778,13 @@
    "name": "Drake Maye",
    "pos": "QB",
    "years": "2024-2026",
-   "g": 46,
+   "g": 47,
    "gs": 26,
    "pts": 500.62,
    "best": 40.16,
    "wins": 19,
-   "vor": 180.09,
-   "war": 2.13
+   "vor": 187.47,
+   "war": 2.22
   },
   {
    "slot": "K",
@@ -1263,10 +1263,10 @@
    "season": "2026",
    "franchise": 8,
    "team": "BBL KIZZY",
-   "games": 41,
-   "players": 14,
-   "lost": 42.39,
-   "rank": 5,
+   "games": 47,
+   "players": 16,
+   "lost": 81.83,
+   "rank": 4,
    "of": 12
   }
  ],
@@ -1338,8 +1338,8 @@
    "player": "6801",
    "name": "Tee Higgins",
    "pos": "WR",
-   "missed": 12,
-   "lost": 52.5,
+   "missed": 13,
+   "lost": 60.39,
    "injuries": [
     "Hamstring",
     "Quadricep",
@@ -1381,6 +1381,29 @@
    ]
   },
   {
+   "player": "12484",
+   "name": "Jayden Higgins",
+   "pos": "WR",
+   "missed": 12,
+   "lost": 0.0,
+   "injuries": [
+    "Knee - ACL"
+   ],
+   "kinds": [
+    "IR"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 8,
+     "team": "BBL KIZZY"
+    }
+   ]
+  },
+  {
    "player": "96",
    "name": "Aaron Rodgers",
    "pos": "QB",
@@ -1401,29 +1424,6 @@
      "season": "2023",
      "franchise": 8,
      "team": "Breece is the Word"
-    }
-   ]
-  },
-  {
-   "player": "12484",
-   "name": "Jayden Higgins",
-   "pos": "WR",
-   "missed": 11,
-   "lost": 0.0,
-   "injuries": [
-    "Knee - ACL"
-   ],
-   "kinds": [
-    "IR"
-   ],
-   "seasons": [
-    "2026"
-   ],
-   "teams": [
-    {
-     "season": "2026",
-     "franchise": 8,
-     "team": "BBL KIZZY"
     }
    ]
   },
@@ -1464,7 +1464,7 @@
    "name": "Zach Charbonnet",
    "pos": "RB",
    "missed": 8,
-   "lost": 2.31,
+   "lost": 24.5,
    "injuries": [
     "Knee",
     "Foot"
@@ -1646,6 +1646,29 @@
    ]
   },
   {
+   "player": "8161",
+   "name": "Malik Willis",
+   "pos": "QB",
+   "missed": 4,
+   "lost": 2.64,
+   "injuries": [
+    "Groin"
+   ],
+   "kinds": [
+    "IR"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 8,
+     "team": "BBL KIZZY"
+    }
+   ]
+  },
+  {
    "player": "5892",
    "name": "David Montgomery",
    "pos": "RB",
@@ -1690,29 +1713,6 @@
      "season": "2023",
      "franchise": 8,
      "team": "Breece is the Word"
-    }
-   ]
-  },
-  {
-   "player": "4137",
-   "name": "James Conner",
-   "pos": "RB",
-   "missed": 3,
-   "lost": 19.56,
-   "injuries": [
-    "Foot"
-   ],
-   "kinds": [
-    "IR"
-   ],
-   "seasons": [
-    "2025"
-   ],
-   "teams": [
-    {
-     "season": "2025",
-     "franchise": 8,
-     "team": "BBL KIZZY"
     }
    ]
   }

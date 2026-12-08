@@ -61,7 +61,7 @@
    "team": "SEA",
    "g": 10,
    "pts": 41.7,
-   "rank": 66
+   "rank": 67
   }
  ],
  "history": [
@@ -111,8 +111,8 @@
    "stat": "Bench Points",
    "value": 2.9,
    "digits": 2,
-   "rank": 501,
-   "of": 517
+   "rank": 502,
+   "of": 518
   }
  ],
  "similar": [],
@@ -181,13 +181,14 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Knee - MCL"
     ],
     "weeks": [
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -196,6 +197,13 @@
     "games": [
      {
       "week": 12,
+      "kind": "IR",
+      "injury": "Knee - MCL",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Knee - MCL",
       "franchise": null,
@@ -229,11 +237,12 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 12,
+    "to": 13,
     "weeks": [
-     12
+     12,
+     13
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "SEA",
     "injury": "Knee - MCL",
     "kinds": [

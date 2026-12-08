@@ -15,13 +15,13 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "t": 0,
-   "pf": 1305.06,
-   "pa": 1625.11,
+   "pf": 1406.32,
+   "pa": 1777.19,
    "playoff_w": 0,
    "playoff_l": 0,
-   "pct": 0.333,
+   "pct": 0.308,
    "transactions": 43,
    "trades": 4,
    "partial_season": false,
@@ -30,13 +30,13 @@
  ],
  "totals": {
   "w": 4,
-  "l": 8,
+  "l": 9,
   "t": 0,
-  "pf": 1305.06,
-  "pa": 1625.11,
+  "pf": 1406.32,
+  "pa": 1777.19,
   "playoff_w": 0,
   "playoff_l": 0,
-  "pct": 0.333,
+  "pct": 0.308,
   "transactions": 43,
   "trades": 4
  },
@@ -46,11 +46,24 @@
  "leaders": {
   "overall": [
    {
+    "player": "13279",
+    "name": "Carnell Tate",
+    "pos": "WR",
+    "years": "2026",
+    "g": 13,
+    "gs": 10,
+    "pts": 141.2,
+    "best": 30.7,
+    "wins": 3,
+    "vor": 36.4,
+    "war": 0.43
+   },
+   {
     "player": "12481",
     "name": "Cam Skattebo",
     "pos": "RB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 10,
     "pts": 125.0,
     "best": 29.0,
@@ -59,108 +72,95 @@
     "war": 0.21
    },
    {
-    "player": "13279",
-    "name": "Carnell Tate",
-    "pos": "WR",
+    "player": "4892",
+    "name": "Baker Mayfield",
+    "pos": "QB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 9,
-    "pts": 110.5,
-    "best": 22.1,
-    "wins": 3,
-    "vor": 16.18,
-    "war": 0.19
+    "pts": 108.94,
+    "best": 20.06,
+    "wins": 2,
+    "vor": -7.61,
+    "war": -0.09
    },
    {
     "player": "13337",
     "name": "Emmett Johnson",
     "pos": "RB",
     "years": "2026",
-    "g": 12,
-    "gs": 5,
-    "pts": 97.2,
+    "g": 13,
+    "gs": 6,
+    "pts": 104.8,
     "best": 37.3,
     "wins": 4,
-    "vor": 43.65,
-    "war": 0.52
-   },
-   {
-    "player": "4892",
-    "name": "Baker Mayfield",
-    "pos": "QB",
-    "years": "2026",
-    "g": 12,
-    "gs": 8,
-    "pts": 88.88,
-    "best": 19.68,
-    "wins": 2,
-    "vor": -21.28,
-    "war": -0.25
+    "vor": 40.54,
+    "war": 0.48
    },
    {
     "player": "11539",
     "name": "Jake Bates",
     "pos": "K",
     "years": "2026",
-    "g": 12,
-    "gs": 9,
-    "pts": 88.7,
+    "g": 13,
+    "gs": 10,
+    "pts": 95.9,
     "best": 18.8,
     "wins": 4,
-    "vor": 3.47,
-    "war": 0.04
+    "vor": 1.2,
+    "war": 0.01
    },
    {
     "player": "2449",
     "name": "Stefon Diggs",
     "pos": "WR",
     "years": "2026",
-    "g": 9,
-    "gs": 7,
-    "pts": 88.2,
+    "g": 10,
+    "gs": 8,
+    "pts": 94.2,
     "best": 20.3,
     "wins": 4,
-    "vor": 14.84,
-    "war": 0.18
+    "vor": 10.36,
+    "war": 0.12
    },
    {
     "player": "10859",
     "name": "Sam LaPorta",
     "pos": "TE",
     "years": "2026",
-    "g": 9,
-    "gs": 8,
-    "pts": 85.0,
+    "g": 10,
+    "gs": 9,
+    "pts": 90.3,
     "best": 22.4,
     "wins": 4,
-    "vor": 1.88,
-    "war": 0.02
+    "vor": -3.21,
+    "war": -0.04
    },
    {
     "player": "4017",
     "name": "Deshaun Watson",
     "pos": "QB",
     "years": "2026",
-    "g": 9,
+    "g": 10,
     "gs": 5,
     "pts": 76.66,
     "best": 22.18,
     "wins": 3,
-    "vor": 7.81,
-    "war": 0.09
+    "vor": 11.91,
+    "war": 0.14
    },
    {
     "player": "5849",
     "name": "Kyler Murray",
     "pos": "QB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 6,
     "pts": 76.48,
     "best": 20.3,
     "wins": 1,
-    "vor": -6.14,
-    "war": -0.07
+    "vor": -1.22,
+    "war": -0.01
    },
    {
     "player": "6786",
@@ -180,13 +180,26 @@
     "name": "Rachaad White",
     "pos": "RB",
     "years": "2026",
-    "g": 9,
-    "gs": 6,
+    "g": 10,
+    "gs": 7,
     "pts": 51.6,
     "best": 16.4,
     "wins": 2,
-    "vor": -12.66,
-    "war": -0.15
+    "vor": -23.37,
+    "war": -0.28
+   },
+   {
+    "player": "7553",
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "years": "2026",
+    "g": 13,
+    "gs": 6,
+    "pts": 47.7,
+    "best": 23.0,
+    "wins": 0,
+    "vor": -14.64,
+    "war": -0.17
    },
    {
     "player": "8155",
@@ -215,24 +228,11 @@
     "war": -0.14
    },
    {
-    "player": "7553",
-    "name": "Kyle Pitts Sr.",
-    "pos": "TE",
-    "years": "2026",
-    "g": 12,
-    "gs": 5,
-    "pts": 40.3,
-    "best": 23.0,
-    "wins": 0,
-    "vor": -11.65,
-    "war": -0.14
-   },
-   {
     "player": "13301",
     "name": "Antonio Williams",
     "pos": "WR",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 4,
     "pts": 39.3,
     "best": 21.2,
@@ -241,30 +241,30 @@
     "war": -0.03
    },
    {
+    "player": "6130",
+    "name": "Devin Singletary",
+    "pos": "RB",
+    "years": "2026",
+    "g": 12,
+    "gs": 4,
+    "pts": 36.2,
+    "best": 15.0,
+    "wins": 0,
+    "vor": -6.64,
+    "war": -0.08
+   },
+   {
     "player": "2020",
     "name": "Cairo Santos",
     "pos": "K",
     "years": "2026",
-    "g": 7,
+    "g": 8,
     "gs": 3,
     "pts": 35.4,
     "best": 15.2,
     "wins": 0,
     "vor": 6.99,
     "war": 0.08
-   },
-   {
-    "player": "6130",
-    "name": "Devin Singletary",
-    "pos": "RB",
-    "years": "2026",
-    "g": 11,
-    "gs": 3,
-    "pts": 24.2,
-    "best": 15.0,
-    "wins": 0,
-    "vor": -7.93,
-    "war": -0.09
    },
    {
     "player": "5854",
@@ -276,8 +276,8 @@
     "pts": 21.4,
     "best": 21.4,
     "wins": 0,
-    "vor": 7.63,
-    "war": 0.09
+    "vor": 8.45,
+    "war": 0.1
    },
    {
     "player": "WAS",
@@ -297,7 +297,7 @@
     "name": "Brian Thomas Jr.",
     "pos": "WR",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 3,
     "pts": 17.4,
     "best": 9.7,
@@ -310,7 +310,7 @@
     "name": "Mark Andrews",
     "pos": "TE",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 3,
     "pts": 17.1,
     "best": 10.9,
@@ -341,8 +341,8 @@
     "pts": 7.14,
     "best": 7.14,
     "wins": 1,
-    "vor": -20.4,
-    "war": -0.24
+    "vor": -18.76,
+    "war": -0.22
    },
    {
     "player": "NE",
@@ -362,7 +362,7 @@
     "name": "Jayden Reed",
     "pos": "WR",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 1,
     "pts": 5.0,
     "best": 5.0,
@@ -378,39 +378,39 @@
      "name": "Baker Mayfield",
      "pos": "QB",
      "years": "2026",
-     "g": 12,
-     "gs": 8,
-     "pts": 88.88,
-     "best": 19.68,
+     "g": 13,
+     "gs": 9,
+     "pts": 108.94,
+     "best": 20.06,
      "wins": 2,
-     "vor": -21.28,
-     "war": -0.25
+     "vor": -7.61,
+     "war": -0.09
     },
     {
      "player": "4017",
      "name": "Deshaun Watson",
      "pos": "QB",
      "years": "2026",
-     "g": 9,
+     "g": 10,
      "gs": 5,
      "pts": 76.66,
      "best": 22.18,
      "wins": 3,
-     "vor": 7.81,
-     "war": 0.09
+     "vor": 11.91,
+     "war": 0.14
     },
     {
      "player": "5849",
      "name": "Kyler Murray",
      "pos": "QB",
      "years": "2026",
-     "g": 12,
+     "g": 13,
      "gs": 6,
      "pts": 76.48,
      "best": 20.3,
      "wins": 1,
-     "vor": -6.14,
-     "war": -0.07
+     "vor": -1.22,
+     "war": -0.01
     }
    ],
    "RB": [
@@ -419,7 +419,7 @@
      "name": "Cam Skattebo",
      "pos": "RB",
      "years": "2026",
-     "g": 12,
+     "g": 13,
      "gs": 10,
      "pts": 125.0,
      "best": 29.0,
@@ -432,26 +432,26 @@
      "name": "Emmett Johnson",
      "pos": "RB",
      "years": "2026",
-     "g": 12,
-     "gs": 5,
-     "pts": 97.2,
+     "g": 13,
+     "gs": 6,
+     "pts": 104.8,
      "best": 37.3,
      "wins": 4,
-     "vor": 43.65,
-     "war": 0.52
+     "vor": 40.54,
+     "war": 0.48
     },
     {
      "player": "8136",
      "name": "Rachaad White",
      "pos": "RB",
      "years": "2026",
-     "g": 9,
-     "gs": 6,
+     "g": 10,
+     "gs": 7,
      "pts": 51.6,
      "best": 16.4,
      "wins": 2,
-     "vor": -12.66,
-     "war": -0.15
+     "vor": -23.37,
+     "war": -0.28
     }
    ],
    "WR": [
@@ -460,26 +460,26 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "years": "2026",
-     "g": 12,
-     "gs": 9,
-     "pts": 110.5,
-     "best": 22.1,
+     "g": 13,
+     "gs": 10,
+     "pts": 141.2,
+     "best": 30.7,
      "wins": 3,
-     "vor": 16.18,
-     "war": 0.19
+     "vor": 36.4,
+     "war": 0.43
     },
     {
      "player": "2449",
      "name": "Stefon Diggs",
      "pos": "WR",
      "years": "2026",
-     "g": 9,
-     "gs": 7,
-     "pts": 88.2,
+     "g": 10,
+     "gs": 8,
+     "pts": 94.2,
      "best": 20.3,
      "wins": 4,
-     "vor": 14.84,
-     "war": 0.18
+     "vor": 10.36,
+     "war": 0.12
     },
     {
      "player": "6786",
@@ -501,33 +501,33 @@
      "name": "Sam LaPorta",
      "pos": "TE",
      "years": "2026",
-     "g": 9,
-     "gs": 8,
-     "pts": 85.0,
+     "g": 10,
+     "gs": 9,
+     "pts": 90.3,
      "best": 22.4,
      "wins": 4,
-     "vor": 1.88,
-     "war": 0.02
+     "vor": -3.21,
+     "war": -0.04
     },
     {
      "player": "7553",
      "name": "Kyle Pitts Sr.",
      "pos": "TE",
      "years": "2026",
-     "g": 12,
-     "gs": 5,
-     "pts": 40.3,
+     "g": 13,
+     "gs": 6,
+     "pts": 47.7,
      "best": 23.0,
      "wins": 0,
-     "vor": -11.65,
-     "war": -0.14
+     "vor": -14.64,
+     "war": -0.17
     },
     {
      "player": "5012",
      "name": "Mark Andrews",
      "pos": "TE",
      "years": "2026",
-     "g": 12,
+     "g": 13,
      "gs": 3,
      "pts": 17.1,
      "best": 10.9,
@@ -542,20 +542,20 @@
      "name": "Jake Bates",
      "pos": "K",
      "years": "2026",
-     "g": 12,
-     "gs": 9,
-     "pts": 88.7,
+     "g": 13,
+     "gs": 10,
+     "pts": 95.9,
      "best": 18.8,
      "wins": 4,
-     "vor": 3.47,
-     "war": 0.04
+     "vor": 1.2,
+     "war": 0.01
     },
     {
      "player": "2020",
      "name": "Cairo Santos",
      "pos": "K",
      "years": "2026",
-     "g": 7,
+     "g": 8,
      "gs": 3,
      "pts": 35.4,
      "best": 15.2,
@@ -614,13 +614,13 @@
    "name": "Baker Mayfield",
    "pos": "QB",
    "years": "2026",
-   "g": 12,
-   "gs": 8,
-   "pts": 88.88,
-   "best": 19.68,
+   "g": 13,
+   "gs": 9,
+   "pts": 108.94,
+   "best": 20.06,
    "wins": 2,
-   "vor": -21.28,
-   "war": -0.25
+   "vor": -7.61,
+   "war": -0.09
   },
   {
    "slot": "RB",
@@ -628,7 +628,7 @@
    "name": "Cam Skattebo",
    "pos": "RB",
    "years": "2026",
-   "g": 12,
+   "g": 13,
    "gs": 10,
    "pts": 125.0,
    "best": 29.0,
@@ -642,13 +642,13 @@
    "name": "Emmett Johnson",
    "pos": "RB",
    "years": "2026",
-   "g": 12,
-   "gs": 5,
-   "pts": 97.2,
+   "g": 13,
+   "gs": 6,
+   "pts": 104.8,
    "best": 37.3,
    "wins": 4,
-   "vor": 43.65,
-   "war": 0.52
+   "vor": 40.54,
+   "war": 0.48
   },
   {
    "slot": "WR",
@@ -656,13 +656,13 @@
    "name": "Carnell Tate",
    "pos": "WR",
    "years": "2026",
-   "g": 12,
-   "gs": 9,
-   "pts": 110.5,
-   "best": 22.1,
+   "g": 13,
+   "gs": 10,
+   "pts": 141.2,
+   "best": 30.7,
    "wins": 3,
-   "vor": 16.18,
-   "war": 0.19
+   "vor": 36.4,
+   "war": 0.43
   },
   {
    "slot": "WR",
@@ -670,13 +670,13 @@
    "name": "Stefon Diggs",
    "pos": "WR",
    "years": "2026",
-   "g": 9,
-   "gs": 7,
-   "pts": 88.2,
+   "g": 10,
+   "gs": 8,
+   "pts": 94.2,
    "best": 20.3,
    "wins": 4,
-   "vor": 14.84,
-   "war": 0.18
+   "vor": 10.36,
+   "war": 0.12
   },
   {
    "slot": "TE",
@@ -684,13 +684,13 @@
    "name": "Sam LaPorta",
    "pos": "TE",
    "years": "2026",
-   "g": 9,
-   "gs": 8,
-   "pts": 85.0,
+   "g": 10,
+   "gs": 9,
+   "pts": 90.3,
    "best": 22.4,
    "wins": 4,
-   "vor": 1.88,
-   "war": 0.02
+   "vor": -3.21,
+   "war": -0.04
   },
   {
    "slot": "FLEX",
@@ -712,13 +712,13 @@
    "name": "Deshaun Watson",
    "pos": "QB",
    "years": "2026",
-   "g": 9,
+   "g": 10,
    "gs": 5,
    "pts": 76.66,
    "best": 22.18,
    "wins": 3,
-   "vor": 7.81,
-   "war": 0.09
+   "vor": 11.91,
+   "war": 0.14
   },
   {
    "slot": "K",
@@ -726,13 +726,13 @@
    "name": "Jake Bates",
    "pos": "K",
    "years": "2026",
-   "g": 12,
-   "gs": 9,
-   "pts": 88.7,
+   "g": 13,
+   "gs": 10,
+   "pts": 95.9,
    "best": 18.8,
    "wins": 4,
-   "vor": 3.47,
-   "war": 0.04
+   "vor": 1.2,
+   "war": 0.01
   },
   {
    "slot": "DEF",
@@ -771,6 +771,17 @@
    "week": 2,
    "franchise": 12,
    "team": "Happy Feet"
+  },
+  {
+   "player": "13279",
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "pts": 30.7,
+   "game": "2026-13-5-12",
+   "season": "2026",
+   "week": 13,
+   "franchise": 12,
+   "team": "Team Win One Game"
   },
   {
    "player": "12481",
@@ -938,6 +949,17 @@
    "team": "Happy Feet"
   },
   {
+   "player": "4892",
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "pts": 20.06,
+   "game": "2026-13-5-12",
+   "season": "2026",
+   "week": 13,
+   "franchise": 12,
+   "team": "Team Win One Game"
+  },
+  {
    "player": "WAS",
    "name": "Washington Commanders",
    "pos": "DEF",
@@ -1002,28 +1024,6 @@
    "week": 4,
    "franchise": 12,
    "team": "Team Win One Game"
-  },
-  {
-   "player": "4017",
-   "name": "Deshaun Watson",
-   "pos": "QB",
-   "pts": 17.8,
-   "game": "2026-12-10-12",
-   "season": "2026",
-   "week": 12,
-   "franchise": 12,
-   "team": "Team Win One Game"
-  },
-  {
-   "player": "CHI",
-   "name": "Chicago Bears",
-   "pos": "DEF",
-   "pts": 17.0,
-   "game": "2026-11-8-12",
-   "season": "2026",
-   "week": 11,
-   "franchise": 12,
-   "team": "Team Win One Game"
   }
  ],
  "records_held": [
@@ -1048,10 +1048,10 @@
    "season": "2026",
    "franchise": 12,
    "team": "Team Win One Game",
-   "games": 35,
-   "players": 14,
-   "lost": 22.55,
-   "rank": 9,
+   "games": 40,
+   "players": 15,
+   "lost": 28.51,
+   "rank": 8,
    "of": 12
   }
  ],
@@ -1060,7 +1060,7 @@
    "player": "10222",
    "name": "Jayden Reed",
    "pos": "WR",
-   "missed": 9,
+   "missed": 10,
    "lost": 0.0,
    "injuries": [
     "Neck"
@@ -1207,6 +1207,56 @@
    ]
   },
   {
+   "player": "4017",
+   "name": "Deshaun Watson",
+   "pos": "QB",
+   "missed": 2,
+   "lost": 6.7,
+   "injuries": [
+    "Concussion",
+    "Knee - ACL"
+   ],
+   "kinds": [
+    "IR",
+    "Questionable"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 12,
+     "team": "Team Win One Game"
+    }
+   ]
+  },
+  {
+   "player": "12481",
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "missed": 2,
+   "lost": 3.58,
+   "injuries": [
+    "Hamstring",
+    "Calf"
+   ],
+   "kinds": [
+    "Doubtful",
+    "Out"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 12,
+     "team": "Team Win One Game"
+    }
+   ]
+  },
+  {
    "player": "13477",
    "name": "Colbie Young",
    "pos": "WR",
@@ -1278,16 +1328,17 @@
    ]
   },
   {
-   "player": "4017",
-   "name": "Deshaun Watson",
-   "pos": "QB",
-   "missed": 1,
-   "lost": 2.53,
+   "player": "8122",
+   "name": "Zonovan Knight",
+   "pos": "RB",
+   "missed": 2,
+   "lost": 0.0,
    "injuries": [
-    "Concussion"
+    "Concussion",
+    "Back"
    ],
    "kinds": [
-    "Questionable"
+    "Out"
    ],
    "seasons": [
     "2026"
@@ -1324,16 +1375,16 @@
    ]
   },
   {
-   "player": "12481",
-   "name": "Cam Skattebo",
-   "pos": "RB",
+   "player": "13301",
+   "name": "Antonio Williams",
+   "pos": "WR",
    "missed": 1,
-   "lost": 1.79,
+   "lost": 0.0,
    "injuries": [
-    "Hamstring"
+    "Knee"
    ],
    "kinds": [
-    "Doubtful"
+    "Out"
    ],
    "seasons": [
     "2026"
@@ -1354,29 +1405,6 @@
    "lost": 0.0,
    "injuries": [
     "Shoulder"
-   ],
-   "kinds": [
-    "Out"
-   ],
-   "seasons": [
-    "2026"
-   ],
-   "teams": [
-    {
-     "season": "2026",
-     "franchise": 12,
-     "team": "Team Win One Game"
-    }
-   ]
-  },
-  {
-   "player": "8122",
-   "name": "Zonovan Knight",
-   "pos": "RB",
-   "missed": 1,
-   "lost": 0.0,
-   "injuries": [
-    "Concussion"
    ],
    "kinds": [
     "Out"

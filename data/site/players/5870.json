@@ -104,7 +104,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "IND",
-   "g": 12,
+   "g": 13,
    "gs": 2,
    "pts": 17.46,
    "bench_pts": 78.2,
@@ -112,12 +112,12 @@
    "best": 9.14,
    "wins": 1,
    "paa": -16.25,
-   "vor": -10.08,
-   "war": -0.12
+   "vor": -8.44,
+   "war": -0.1
   }
  ],
  "totals": {
-  "g": 52,
+  "g": 53,
   "gs": 22,
   "pts": 314.82,
   "bench_pts": 201.04,
@@ -125,8 +125,8 @@
   "best": 30.74,
   "wins": 12,
   "paa": -54.93,
-  "vor": 38.6,
-  "war": 0.46
+  "vor": 40.24,
+  "war": 0.48
  },
  "nfl": [
   {
@@ -959,8 +959,8 @@
    "proj": 13.84,
    "won": true,
    "paa": -9.35,
-   "vor": -4.63,
-   "war": -0.05472096619839342
+   "vor": -3.81,
+   "war": -0.04502956397751165
   },
   {
    "season": "2026",
@@ -1010,8 +1010,8 @@
    "proj": 16.59,
    "won": false,
    "paa": -6.9,
-   "vor": -5.45,
-   "war": -0.0644123684192752
+   "vor": -4.63,
+   "war": -0.05472096619839342
   },
   {
    "season": "2026",
@@ -1140,17 +1140,33 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "9228",
    "name": "Bryce Young",
-   "score": 958,
-   "gs": 22,
-   "pts": 309.18,
-   "ppg": 14.05,
-   "war": 0.2
+   "score": 976,
+   "gs": 23,
+   "pts": 329.38,
+   "ppg": 14.32,
+   "war": 0.38
   },
   {
    "player": "96",
@@ -1159,16 +1175,25 @@
    "gs": 24,
    "pts": 322.32,
    "ppg": 13.43,
-   "war": 0.36
+   "war": 0.38
   },
   {
    "player": "1234",
    "name": "Russell Wilson",
-   "score": 885,
+   "score": 887,
    "gs": 23,
    "pts": 365.04,
    "ppg": 15.87,
    "war": 0.73
+  },
+  {
+   "player": "9229",
+   "name": "Anthony Richardson Sr.",
+   "score": 881,
+   "gs": 16,
+   "pts": 240.38,
+   "ppg": 15.02,
+   "war": 0.4
   },
   {
    "player": "5849",
@@ -1177,16 +1202,7 @@
    "gs": 27,
    "pts": 407.58,
    "ppg": 15.1,
-   "war": 0.86
-  },
-  {
-   "player": "9229",
-   "name": "Anthony Richardson Sr.",
-   "score": 834,
-   "gs": 15,
-   "pts": 240.38,
-   "ppg": 16.03,
-   "war": 0.54
+   "war": 0.92
   }
  ],
  "status": {
@@ -1201,8 +1217,8 @@
    "stat": "Points",
    "value": 314.82,
    "digits": 2,
-   "rank": 105,
-   "of": 427
+   "rank": 108,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1210,26 +1226,26 @@
    "stat": "Games Started",
    "value": 22,
    "digits": 0,
-   "rank": 139,
-   "of": 427
+   "rank": 141,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.46,
+   "value": 0.48,
    "digits": 2,
-   "rank": 117,
-   "of": 427
+   "rank": 113,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 38.6,
+   "value": 40.2,
    "digits": 1,
-   "rank": 119,
-   "of": 427
+   "rank": 117,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1237,8 +1253,8 @@
    "stat": "PAA",
    "value": -54.9,
    "digits": 1,
-   "rank": 375,
-   "of": 427
+   "rank": 376,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1247,7 +1263,7 @@
    "value": 30.74,
    "digits": 2,
    "rank": 104,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1264,8 +1280,8 @@
    "stat": "Bench Points",
    "value": 201.04,
    "digits": 2,
-   "rank": 52,
-   "of": 517
+   "rank": 53,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1273,8 +1289,8 @@
    "stat": "Points",
    "value": 314.82,
    "digits": 2,
-   "rank": 27,
-   "of": 68
+   "rank": 28,
+   "of": 69
   },
   {
    "group": "Career",
@@ -1282,17 +1298,17 @@
    "stat": "Games Started",
    "value": 22,
    "digits": 0,
-   "rank": 27,
-   "of": 68
+   "rank": 28,
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.46,
+   "value": 0.48,
    "digits": 2,
-   "rank": 27,
-   "of": 68
+   "rank": 26,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -1340,7 +1356,7 @@
    "stat": "Points",
    "value": 55.06,
    "digits": 2,
-   "rank": 35,
+   "rank": 36,
    "of": 84,
    "franchise": 4
   },
@@ -1350,7 +1366,7 @@
    "stat": "Games Started",
    "value": 5,
    "digits": 0,
-   "rank": 37,
+   "rank": 38,
    "of": 84,
    "franchise": 4
   },
@@ -1398,7 +1414,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 0.46,
+   "value": 0.48,
    "digits": 2,
    "rank": 11,
    "of": 71,
@@ -1420,7 +1436,7 @@
    "stat": "Points",
    "value": 30.12,
    "digits": 2,
-   "rank": 44,
+   "rank": 45,
    "of": 79,
    "franchise": 1
   },
@@ -1430,7 +1446,7 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 44,
+   "rank": 45,
    "of": 79,
    "franchise": 1
   },
@@ -1440,7 +1456,7 @@
    "stat": "WAR",
    "value": 0.07,
    "digits": 2,
-   "rank": 38,
+   "rank": 39,
    "of": 79,
    "franchise": 1
   },
@@ -1520,8 +1536,8 @@
    "stat": "Points",
    "value": 17.46,
    "digits": 2,
-   "rank": 185,
-   "of": 253,
+   "rank": 188,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1531,7 +1547,7 @@
    "value": 17.46,
    "digits": 2,
    "rank": 35,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1540,8 +1556,8 @@
    "stat": "Points, 2025",
    "value": 175.62,
    "digits": 2,
-   "rank": 189,
-   "of": 1030,
+   "rank": 195,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1550,8 +1566,8 @@
    "stat": "Points, 2024",
    "value": 66.68,
    "digits": 2,
-   "rank": 502,
-   "of": 1030,
+   "rank": 506,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1560,8 +1576,8 @@
    "stat": "Points, 2023",
    "value": 55.06,
    "digits": 2,
-   "rank": 557,
-   "of": 1030,
+   "rank": 562,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1570,16 +1586,16 @@
    "stat": "Points, 2026",
    "value": 17.46,
    "digits": 2,
-   "rank": 787,
-   "of": 1030,
+   "rank": 790,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 10.1,
-  "rank": 129,
-  "of": 427,
-  "war": 4.6,
+  "score": 10.3,
+  "rank": 128,
+  "of": 428,
+  "war": 4.8,
   "starts": 5.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1842,62 +1858,67 @@
    [
     "2026",
     1,
-    10.45
+    10.55
    ],
    [
     "2026",
     2,
-    10.45
+    10.55
    ],
    [
     "2026",
     3,
-    10.45
+    10.55
    ],
    [
     "2026",
     4,
-    10.1
+    10.3
    ],
    [
     "2026",
     5,
-    10.1
+    10.3
    ],
    [
     "2026",
     6,
-    10.1
+    10.3
    ],
    [
     "2026",
     7,
-    10.1
+    10.3
    ],
    [
     "2026",
     8,
-    10.1
+    10.3
    ],
    [
     "2026",
     9,
-    10.1
+    10.3
    ],
    [
     "2026",
     10,
-    10.1
+    10.3
    ],
    [
     "2026",
     11,
-    10.1
+    10.3
    ],
    [
     "2026",
     12,
-    10.1
+    10.3
+   ],
+   [
+    "2026",
+    13,
+    10.3
    ]
   ],
   "benchmark": 100

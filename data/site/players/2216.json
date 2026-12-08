@@ -91,29 +91,29 @@
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "SF",
-   "g": 12,
-   "gs": 7,
-   "pts": 100.9,
+   "g": 13,
+   "gs": 8,
+   "pts": 110.3,
    "bench_pts": 16.9,
-   "ppg": 14.41,
+   "ppg": 13.79,
    "best": 26.3,
    "wins": 2,
-   "paa": 3.73,
-   "vor": 27.54,
-   "war": 0.33
+   "paa": -0.52,
+   "vor": 26.46,
+   "war": 0.31
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 42,
-  "pts": 669.5,
+  "g": 64,
+  "gs": 43,
+  "pts": 678.9,
   "bench_pts": 16.9,
-  "ppg": 15.94,
+  "ppg": 15.79,
   "best": 36.9,
   "wins": 24,
-  "paa": 84.01,
-  "vor": 182.84,
-  "war": 2.16
+  "paa": 79.76,
+  "vor": 181.76,
+  "war": 2.15
  },
  "nfl": [
   {
@@ -1329,53 +1329,72 @@
    "paa": -7.37,
    "vor": -4.58,
    "war": -0.05413002703858356
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-6-11",
+   "kind": "regular",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 9.4,
+   "proj": 17.09,
+   "won": false,
+   "paa": -4.25,
+   "vor": -1.08,
+   "war": -0.012764285851893067
   }
  ],
  "similar": [
   {
-   "player": "5859",
-   "name": "A.J. Brown",
-   "score": 948,
-   "gs": 40,
-   "pts": 653.7,
-   "ppg": 16.34,
-   "war": 2.25
-  },
-  {
    "player": "8137",
    "name": "George Pickens",
-   "score": 947,
-   "gs": 44,
-   "pts": 684.8,
-   "ppg": 15.56,
-   "war": 2.28
+   "score": 948,
+   "gs": 45,
+   "pts": 690.1,
+   "ppg": 15.34,
+   "war": 2.22
   },
   {
    "player": "2133",
    "name": "Davante Adams",
-   "score": 908,
+   "score": 932,
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
    "war": 2.13
   },
   {
-   "player": "8144",
-   "name": "Chris Olave",
-   "score": 897,
-   "gs": 43,
-   "pts": 639.4,
-   "ppg": 14.87,
-   "war": 1.83
+   "player": "5859",
+   "name": "A.J. Brown",
+   "score": 925,
+   "gs": 40,
+   "pts": 653.7,
+   "ppg": 16.34,
+   "war": 2.25
   },
   {
    "player": "7569",
    "name": "Nico Collins",
-   "score": 870,
-   "gs": 45,
-   "pts": 735.3,
-   "ppg": 16.34,
-   "war": 2.7
+   "score": 884,
+   "gs": 46,
+   "pts": 739.8,
+   "ppg": 16.08,
+   "war": 2.62
+  },
+  {
+   "player": "8144",
+   "name": "Chris Olave",
+   "score": 882,
+   "gs": 44,
+   "pts": 642.8,
+   "ppg": 14.61,
+   "war": 1.74
   }
  ],
  "status": {
@@ -1388,46 +1407,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 669.5,
+   "value": 678.9,
    "digits": 2,
-   "rank": 41,
-   "of": 427
+   "rank": 40,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 42,
+   "value": 43,
    "digits": 0,
-   "rank": 50,
-   "of": 427
+   "rank": 49,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.16,
+   "value": 2.15,
    "digits": 2,
-   "rank": 44,
-   "of": 427
+   "rank": 47,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 182.8,
+   "value": 181.8,
    "digits": 1,
-   "rank": 44,
-   "of": 427
+   "rank": 48,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 84.0,
+   "value": 79.8,
    "digits": 1,
-   "rank": 35,
-   "of": 427
+   "rank": 39,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1435,16 +1454,16 @@
    "stat": "Best Game",
    "value": 36.9,
    "digits": 2,
-   "rank": 52,
-   "of": 427
+   "rank": 53,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.94,
+   "value": 15.79,
    "digits": 2,
-   "rank": 50,
+   "rank": 53,
    "of": 259
   },
   {
@@ -1453,14 +1472,14 @@
    "stat": "Bench Points",
    "value": 16.9,
    "digits": 2,
-   "rank": 410,
-   "of": 517
+   "rank": 415,
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 669.5,
+   "value": 678.9,
    "digits": 2,
    "rank": 11,
    "of": 130
@@ -1469,16 +1488,16 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 42,
+   "value": 43,
    "digits": 0,
-   "rank": 14,
+   "rank": 13,
    "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 2.16,
+   "value": 2.15,
    "digits": 2,
    "rank": 12,
    "of": 130
@@ -1499,7 +1518,7 @@
    "stat": "Games Started",
    "value": 23,
    "digits": 0,
-   "rank": 9,
+   "rank": 10,
    "of": 45,
    "franchise": 11
   },
@@ -1529,7 +1548,7 @@
    "stat": "Points",
    "value": 127.0,
    "digits": 2,
-   "rank": 17,
+   "rank": 18,
    "of": 79,
    "franchise": 1
   },
@@ -1567,7 +1586,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "Points",
-   "value": 100.9,
+   "value": 110.3,
    "digits": 2,
    "rank": 24,
    "of": 40,
@@ -1577,9 +1596,9 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "Games Started",
-   "value": 7,
+   "value": 8,
    "digits": 0,
-   "rank": 26,
+   "rank": 25,
    "of": 40,
    "franchise": 6
   },
@@ -1587,7 +1606,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "WAR",
-   "value": 0.33,
+   "value": 0.31,
    "digits": 2,
    "rank": 18,
    "of": 40,
@@ -1597,7 +1616,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "Points, WRs",
-   "value": 100.9,
+   "value": 110.3,
    "digits": 2,
    "rank": 9,
    "of": 12,
@@ -1707,20 +1726,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 100.9,
+   "value": 110.3,
    "digits": 2,
-   "rank": 69,
-   "of": 253,
+   "rank": 70,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 100.9,
+   "value": 110.3,
    "digits": 2,
    "rank": 23,
-   "of": 67,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -1729,8 +1748,8 @@
    "stat": "Points, 2023",
    "value": 277.3,
    "digits": 2,
-   "rank": 43,
-   "of": 1030,
+   "rank": 46,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1739,18 +1758,18 @@
    "stat": "Points, 2024",
    "value": 222.5,
    "digits": 2,
-   "rank": 101,
-   "of": 1030,
+   "rank": 106,
+   "of": 1034,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 100.9,
+   "value": 110.3,
    "digits": 2,
-   "rank": 369,
-   "of": 1030,
+   "rank": 352,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1759,17 +1778,17 @@
    "stat": "Points, 2025",
    "value": 68.8,
    "digits": 2,
-   "rank": 495,
-   "of": 1030,
+   "rank": 499,
+   "of": 1034,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 39.1,
+  "score": 39.25,
   "rank": 34,
-  "of": 427,
-  "war": 21.6,
-  "starts": 10.5,
+  "of": 428,
+  "war": 21.5,
+  "starts": 10.75,
   "black_ink": 0.0,
   "awards": 7.0,
   "history": [
@@ -2087,6 +2106,11 @@
     "2026",
     12,
     39.1
+   ],
+   [
+    "2026",
+    13,
+    39.25
    ]
   ],
   "benchmark": 100

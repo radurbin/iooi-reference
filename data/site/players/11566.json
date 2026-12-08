@@ -79,29 +79,29 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "WAS",
-   "g": 12,
-   "gs": 9,
-   "pts": 165.42,
+   "g": 13,
+   "gs": 10,
+   "pts": 165.92,
    "bench_pts": 0.0,
-   "ppg": 18.38,
+   "ppg": 16.59,
    "best": 33.16,
-   "wins": 6,
-   "paa": 11.86,
-   "vor": 41.49,
-   "war": 0.49
+   "wins": 7,
+   "paa": -1.45,
+   "vor": 36.42,
+   "war": 0.43
   }
  ],
  "totals": {
-  "g": 46,
-  "gs": 35,
-  "pts": 601.02,
+  "g": 47,
+  "gs": 36,
+  "pts": 601.52,
   "bench_pts": 0.0,
-  "ppg": 17.17,
+  "ppg": 16.71,
   "best": 34.42,
-  "wins": 17,
-  "paa": 10.24,
-  "vor": 167.81,
-  "war": 1.98
+  "wins": 18,
+  "paa": -3.07,
+  "vor": 162.74,
+  "war": 1.92
  },
  "nfl": [
   {
@@ -797,8 +797,8 @@
    "proj": 17.35,
    "won": false,
    "paa": -0.33,
-   "vor": 4.39,
-   "war": 0.05188445823130607
+   "vor": 5.21,
+   "war": 0.061575860452187846
   },
   {
    "season": "2026",
@@ -816,8 +816,8 @@
    "proj": 20.67,
    "won": false,
    "paa": -2.3,
-   "vor": 1.67,
-   "war": 0.019737367937649464
+   "vor": 2.49,
+   "war": 0.029428770158531237
   },
   {
    "season": "2026",
@@ -867,8 +867,8 @@
    "proj": 17.24,
    "won": true,
    "paa": 13.37,
-   "vor": 19.39,
-   "war": 0.22916620617426534
+   "vor": 20.21,
+   "war": 0.2388576083951471
   },
   {
    "season": "2026",
@@ -886,8 +886,8 @@
    "proj": 18.11,
    "won": true,
    "paa": 5.45,
-   "vor": 7.63,
-   "war": 0.09017731578698528
+   "vor": 8.45,
+   "war": 0.09986871800786704
   },
   {
    "season": "2026",
@@ -921,8 +921,8 @@
    "proj": 18.72,
    "won": true,
    "paa": -1.6,
-   "vor": 1.41,
-   "war": 0.01666448430663817
+   "vor": 2.23,
+   "war": 0.026355886527519943
   },
   {
    "season": "2026",
@@ -940,8 +940,8 @@
    "proj": 18.62,
    "won": true,
    "paa": -1.43,
-   "vor": 1.19,
-   "war": 0.014064352003474766
+   "vor": 2.01,
+   "war": 0.023755754224356537
   },
   {
    "season": "2026",
@@ -959,8 +959,8 @@
    "proj": 18.98,
    "won": false,
    "paa": 4.21,
-   "vor": 8.09,
-   "war": 0.09561395605723602
+   "vor": 8.91,
+   "war": 0.1053053582781178
   },
   {
    "season": "2026",
@@ -978,8 +978,8 @@
    "proj": 22.21,
    "won": true,
    "paa": 1.03,
-   "vor": 3.89,
-   "war": 0.04597506663320743
+   "vor": 4.71,
+   "war": 0.055666468854089206
   },
   {
    "season": "2026",
@@ -997,55 +997,74 @@
    "proj": 21.72,
    "won": true,
    "paa": -6.54,
-   "vor": -6.17,
-   "war": -0.07292189232053724
+   "vor": -5.35,
+   "war": -0.06323049009965546
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-2-3",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": "QB",
+   "started": true,
+   "pts": 0.5,
+   "proj": 19.52,
+   "won": true,
+   "paa": -13.31,
+   "vor": -12.45,
+   "war": -0.14714385079265618
   }
  ],
  "similar": [
   {
    "player": "11560",
    "name": "Caleb Williams",
-   "score": 920,
-   "gs": 39,
-   "pts": 651.36,
-   "ppg": 16.7,
-   "war": 2.04
+   "score": 907,
+   "gs": 40,
+   "pts": 672.82,
+   "ppg": 16.82,
+   "war": 2.22
+  },
+  {
+   "player": "1166",
+   "name": "Kirk Cousins",
+   "score": 844,
+   "gs": 35,
+   "pts": 542.26,
+   "ppg": 15.49,
+   "war": 1.03
   },
   {
    "player": "9758",
    "name": "C.J. Stroud",
-   "score": 839,
-   "gs": 43,
-   "pts": 722.62,
-   "ppg": 16.81,
-   "war": 1.78
-  },
-  {
-   "player": "7523",
-   "name": "Trevor Lawrence",
-   "score": 822,
-   "gs": 41,
-   "pts": 744.4,
-   "ppg": 18.16,
-   "war": 2.55
+   "score": 840,
+   "gs": 44,
+   "pts": 736.14,
+   "ppg": 16.73,
+   "war": 1.9
   },
   {
    "player": "11563",
    "name": "Bo Nix",
-   "score": 793,
-   "gs": 27,
-   "pts": 444.08,
-   "ppg": 16.45,
-   "war": 1.28
+   "score": 829,
+   "gs": 28,
+   "pts": 466.7,
+   "ppg": 16.67,
+   "war": 1.5
   },
   {
-   "player": "11564",
-   "name": "Drake Maye",
-   "score": 790,
-   "gs": 26,
-   "pts": 500.62,
-   "ppg": 19.25,
-   "war": 2.13
+   "player": "7523",
+   "name": "Trevor Lawrence",
+   "score": 799,
+   "gs": 42,
+   "pts": 756.96,
+   "ppg": 18.02,
+   "war": 2.66
   }
  ],
  "status": {
@@ -1058,46 +1077,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 601.02,
+   "value": 601.52,
    "digits": 2,
    "rank": 49,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 35,
+   "value": 36,
    "digits": 0,
-   "rank": 73,
-   "of": 427
+   "rank": 71,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.98,
+   "value": 1.92,
    "digits": 2,
    "rank": 51,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 167.8,
+   "value": 162.7,
    "digits": 1,
    "rank": 51,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 10.2,
+   "value": -3.1,
    "digits": 1,
-   "rank": 93,
-   "of": 427
+   "rank": 149,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1106,49 +1125,49 @@
    "value": 34.42,
    "digits": 2,
    "rank": 70,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 17.17,
+   "value": 16.71,
    "digits": 2,
-   "rank": 29,
+   "rank": 37,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 601.02,
+   "value": 601.52,
    "digits": 2,
    "rank": 16,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 35,
+   "value": 36,
    "digits": 0,
    "rank": 16,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 1.98,
+   "value": 1.92,
    "digits": 2,
    "rank": 15,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 531.36,
+   "value": 531.86,
    "digits": 2,
    "rank": 1,
    "of": 77,
@@ -1158,9 +1177,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 32,
+   "value": 33,
    "digits": 0,
-   "rank": 3,
+   "rank": 2,
    "of": 77,
    "franchise": 2
   },
@@ -1168,9 +1187,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 1.6,
+   "value": 1.54,
    "digits": 2,
-   "rank": 3,
+   "rank": 4,
    "of": 77,
    "franchise": 2
   },
@@ -1178,7 +1197,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, QBs",
-   "value": 531.36,
+   "value": 531.86,
    "digits": 2,
    "rank": 1,
    "of": 11,
@@ -1200,7 +1219,7 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 41,
+   "rank": 42,
    "of": 68,
    "franchise": 9
   },
@@ -1268,20 +1287,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 165.42,
+   "value": 165.92,
    "digits": 2,
-   "rank": 38,
-   "of": 253,
+   "rank": 47,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 165.42,
+   "value": 165.92,
    "digits": 2,
-   "rank": 12,
-   "of": 41,
+   "rank": 14,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1291,17 +1310,17 @@
    "value": 319.82,
    "digits": 2,
    "rank": 18,
-   "of": 1030,
+   "of": 1034,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 165.42,
+   "value": 165.92,
    "digits": 2,
-   "rank": 208,
-   "of": 1030,
+   "rank": 215,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1310,17 +1329,17 @@
    "stat": "Points, 2025",
    "value": 115.78,
    "digits": 2,
-   "rank": 333,
-   "of": 1030,
+   "rank": 337,
+   "of": 1034,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 34.55,
-  "rank": 45,
-  "of": 427,
-  "war": 19.8,
-  "starts": 8.75,
+  "score": 34.2,
+  "rank": 48,
+  "of": 428,
+  "war": 19.2,
+  "starts": 9.0,
   "black_ink": 0.0,
   "awards": 6.0,
   "history": [
@@ -1497,62 +1516,67 @@
    [
     "2026",
     1,
-    28.15
+    28.25
    ],
    [
     "2026",
     2,
-    28.6
+    28.8
    ],
    [
     "2026",
     3,
-    28.6
+    28.8
    ],
    [
     "2026",
     4,
-    28.6
+    28.8
    ],
    [
     "2026",
     5,
-    31.15
+    31.45
    ],
    [
     "2026",
     6,
-    32.3
+    32.7
    ],
    [
     "2026",
     7,
-    32.3
+    32.7
    ],
    [
     "2026",
     8,
-    32.75
+    33.25
    ],
    [
     "2026",
     9,
-    33.1
+    33.7
    ],
    [
     "2026",
     10,
-    34.35
+    35.05
    ],
    [
     "2026",
     11,
-    35.1
+    35.8
    ],
    [
     "2026",
     12,
-    34.55
+    35.45
+   ],
+   [
+    "2026",
+    13,
+    34.2
    ]
   ],
   "benchmark": 100
@@ -1563,7 +1587,7 @@
    "list": "Career Points",
    "scope": 2,
    "rank": 1,
-   "value": "531.36",
+   "value": "531.86",
    "href": "franchise.html?id=2#all-time-leaders",
    "player": "11566",
    "franchise": 2
@@ -1666,7 +1690,7 @@
     "season": "2026",
     "nfl": "WAS",
     "missed": 2,
-    "lost": 5.64,
+    "lost": 7.28,
     "injuries": [
      "Elbow"
     ],
@@ -1811,7 +1835,7 @@
      }
     ],
     "rostered": 2,
-    "lost": 5.64
+    "lost": 7.28
    }
   ],
   "now": {

@@ -80,29 +80,29 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "DET",
-   "g": 12,
-   "gs": 11,
-   "pts": 221.4,
+   "g": 13,
+   "gs": 12,
+   "pts": 233.5,
    "bench_pts": 0.0,
-   "ppg": 20.13,
+   "ppg": 19.46,
    "best": 35.2,
-   "wins": 8,
-   "paa": 69.35,
-   "vor": 106.12,
-   "war": 1.25
+   "wins": 9,
+   "paa": 67.8,
+   "vor": 107.74,
+   "war": 1.27
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 56,
-  "pts": 1071.73,
+  "g": 64,
+  "gs": 57,
+  "pts": 1083.83,
   "bench_pts": 0.0,
-  "ppg": 19.14,
+  "ppg": 19.01,
   "best": 41.4,
-  "wins": 39,
-  "paa": 308.46,
-  "vor": 438.45,
-  "war": 5.18
+  "wins": 40,
+  "paa": 306.91,
+  "vor": 440.07,
+  "war": 5.2
  },
  "nfl": [
   {
@@ -1330,31 +1330,50 @@
    "paa": 8.33,
    "vor": 11.12,
    "war": 0.13142486914171378
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-5-12",
+   "kind": "regular",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": "WR",
+   "started": true,
+   "pts": 12.1,
+   "proj": 21.37,
+   "won": true,
+   "paa": -1.55,
+   "vor": 1.62,
+   "war": 0.019146428777839602
   }
  ],
  "similar": [
   {
    "player": "6786",
    "name": "CeeDee Lamb",
-   "score": 927,
-   "gs": 53,
-   "pts": 1035.7,
-   "ppg": 19.54,
-   "war": 5.13
+   "score": 926,
+   "gs": 54,
+   "pts": 1056.6,
+   "ppg": 19.57,
+   "war": 5.26
   },
   {
    "player": "7564",
    "name": "Ja'Marr Chase",
-   "score": 876,
-   "gs": 51,
-   "pts": 1009.22,
-   "ppg": 19.79,
-   "war": 5.03
+   "score": 875,
+   "gs": 52,
+   "pts": 1039.92,
+   "ppg": 20.0,
+   "war": 5.27
   },
   {
    "player": "9493",
    "name": "Puka Nacua",
-   "score": 672,
+   "score": 652,
    "gs": 43,
    "pts": 893.6,
    "ppg": 20.78,
@@ -1363,20 +1382,20 @@
   {
    "player": "9488",
    "name": "Jaxon Smith-Njigba",
-   "score": 539,
-   "gs": 38,
-   "pts": 804.96,
-   "ppg": 21.18,
-   "war": 4.59
+   "score": 544,
+   "gs": 39,
+   "pts": 810.16,
+   "ppg": 20.77,
+   "war": 4.53
   },
   {
    "player": "6794",
    "name": "Justin Jefferson",
-   "score": 432,
-   "gs": 50,
-   "pts": 793.13,
-   "ppg": 15.86,
-   "war": 2.73
+   "score": 516,
+   "gs": 51,
+   "pts": 835.53,
+   "ppg": 16.38,
+   "war": 3.11
   }
  ],
  "status": {
@@ -1389,46 +1408,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 1071.73,
+   "value": 1083.83,
    "digits": 2,
    "rank": 5,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 56,
+   "value": 57,
    "digits": 0,
    "rank": 4,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 5.18,
+   "value": 5.2,
    "digits": 2,
-   "rank": 5,
-   "of": 427
+   "rank": 7,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 438.4,
+   "value": 440.1,
    "digits": 1,
-   "rank": 5,
-   "of": 427
+   "rank": 7,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 308.5,
+   "value": 306.9,
    "digits": 1,
-   "rank": 4,
-   "of": 427
+   "rank": 6,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1436,14 +1455,14 @@
    "stat": "Best Game",
    "value": 41.4,
    "digits": 2,
-   "rank": 26,
-   "of": 427
+   "rank": 27,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 19.14,
+   "value": 19.01,
    "digits": 2,
    "rank": 14,
    "of": 259
@@ -1452,7 +1471,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 1071.73,
+   "value": 1083.83,
    "digits": 2,
    "rank": 1,
    "of": 130
@@ -1461,7 +1480,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 56,
+   "value": 57,
    "digits": 0,
    "rank": 1,
    "of": 130
@@ -1470,46 +1489,46 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 5.18,
+   "value": 5.2,
    "digits": 2,
-   "rank": 1,
+   "rank": 3,
    "of": 130
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Points",
-   "value": 1071.73,
+   "value": 1083.83,
    "digits": 2,
    "rank": 2,
-   "of": 62,
+   "of": 63,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Games Started",
-   "value": 56,
+   "value": 57,
    "digits": 0,
    "rank": 1,
-   "of": 62,
+   "of": 63,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 5.18,
+   "value": 5.2,
    "digits": 2,
    "rank": 2,
-   "of": 62,
+   "of": 63,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Points, WRs",
-   "value": 1071.73,
+   "value": 1083.83,
    "digits": 2,
    "rank": 1,
    "of": 11,
@@ -1579,20 +1598,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 221.4,
+   "value": 233.5,
    "digits": 2,
    "rank": 16,
-   "of": 253,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 221.4,
+   "value": 233.5,
    "digits": 2,
-   "rank": 3,
-   "of": 67,
+   "rank": 4,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -1602,7 +1621,7 @@
    "value": 305.85,
    "digits": 2,
    "rank": 24,
-   "of": 1030,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1611,8 +1630,8 @@
    "stat": "Points, 2023",
    "value": 279.3,
    "digits": 2,
-   "rank": 40,
-   "of": 1030,
+   "rank": 43,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1621,27 +1640,27 @@
    "stat": "Points, 2024",
    "value": 265.18,
    "digits": 2,
-   "rank": 54,
-   "of": 1030,
+   "rank": 56,
+   "of": 1034,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 221.4,
+   "value": 233.5,
    "digits": 2,
-   "rank": 105,
-   "of": 1030,
+   "rank": 88,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 78.8,
+  "score": 79.25,
   "rank": 6,
-  "of": 427,
-  "war": 51.8,
-  "starts": 14.0,
+  "of": 428,
+  "war": 52.0,
+  "starts": 14.25,
   "black_ink": 0.0,
   "awards": 13.0,
   "history": [
@@ -1959,6 +1978,11 @@
     "2026",
     12,
     78.8
+   ],
+   [
+    "2026",
+    13,
+    79.25
    ]
   ],
   "benchmark": 100
@@ -1969,7 +1993,7 @@
    "list": "Career Starts",
    "scope": 5,
    "rank": 1,
-   "value": "56",
+   "value": "57",
    "href": "franchise.html?id=5#all-time-leaders",
    "player": "7547",
    "franchise": 5

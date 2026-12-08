@@ -120,7 +120,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "SF",
-   "g": 1,
+   "g": 2,
    "gs": 1,
    "pts": 17.4,
    "bench_pts": 0.0,
@@ -128,12 +128,12 @@
    "best": 17.4,
    "wins": 0,
    "paa": 3.26,
-   "vor": 3.63,
-   "war": 0.04
+   "vor": 4.45,
+   "war": 0.05
   }
  ],
  "totals": {
-  "g": 38,
+  "g": 39,
   "gs": 12,
   "pts": 74.54,
   "bench_pts": 133.06,
@@ -141,8 +141,8 @@
   "best": 23.06,
   "wins": 1,
   "paa": -105.58,
-  "vor": -85.67,
-  "war": -1.01
+  "vor": -84.85,
+  "war": -1.0
  },
  "nfl": [
   {
@@ -932,15 +932,31 @@
    "proj": 11.3,
    "won": false,
    "paa": 3.26,
-   "vor": 3.63,
-   "war": 0.042902183002196136
+   "vor": 4.45,
+   "war": 0.052593585223077916
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "9999",
    "name": "Will Levis",
-   "score": 718,
+   "score": 719,
    "gs": 11,
    "pts": 114.72,
    "ppg": 10.43,
@@ -958,7 +974,7 @@
   {
    "player": "4179",
    "name": "Joshua Dobbs",
-   "score": 605,
+   "score": 606,
    "gs": 9,
    "pts": 109.08,
    "ppg": 12.12,
@@ -971,16 +987,16 @@
    "gs": 13,
    "pts": 164.56,
    "ppg": 12.66,
-   "war": -0.18
+   "war": -0.16
   },
   {
    "player": "4017",
    "name": "Deshaun Watson",
-   "score": 550,
+   "score": 549,
    "gs": 14,
    "pts": 180.28,
    "ppg": 12.88,
-   "war": -0.19
+   "war": -0.14
   }
  ],
  "status": {
@@ -1006,7 +1022,7 @@
    "value": 74.54,
    "digits": 2,
    "rank": 243,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1014,26 +1030,26 @@
    "stat": "Games Started",
    "value": 12,
    "digits": 0,
-   "rank": 206,
-   "of": 427
+   "rank": 208,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -1.01,
+   "value": -1.0,
    "digits": 2,
-   "rank": 425,
-   "of": 427
+   "rank": 426,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -85.7,
+   "value": -84.8,
    "digits": 1,
-   "rank": 425,
-   "of": 427
+   "rank": 426,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1041,8 +1057,8 @@
    "stat": "PAA",
    "value": -105.6,
    "digits": 1,
-   "rank": 420,
-   "of": 427
+   "rank": 422,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1050,8 +1066,8 @@
    "stat": "Best Game",
    "value": 23.06,
    "digits": 2,
-   "rank": 195,
-   "of": 427
+   "rank": 198,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1068,8 +1084,8 @@
    "stat": "Bench Points",
    "value": 133.06,
    "digits": 2,
-   "rank": 126,
-   "of": 517
+   "rank": 127,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1078,7 +1094,7 @@
    "value": 74.54,
    "digits": 2,
    "rank": 44,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -1087,16 +1103,16 @@
    "value": 12,
    "digits": 0,
    "rank": 34,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -1.01,
+   "value": -1.0,
    "digits": 2,
-   "rank": 67,
-   "of": 68
+   "rank": 68,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -1124,7 +1140,7 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 63,
+   "rank": 61,
    "of": 84,
    "franchise": 4
   },
@@ -1184,7 +1200,7 @@
    "stat": "Points",
    "value": 17.4,
    "digits": 2,
-   "rank": 47,
+   "rank": 48,
    "of": 71,
    "franchise": 8
   },
@@ -1202,9 +1218,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 0.04,
+   "value": 0.05,
    "digits": 2,
-   "rank": 31,
+   "rank": 32,
    "of": 71,
    "franchise": 8
   },
@@ -1284,8 +1300,8 @@
    "stat": "Points",
    "value": 17.4,
    "digits": 2,
-   "rank": 186,
-   "of": 253,
+   "rank": 189,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1295,7 +1311,7 @@
    "value": 17.4,
    "digits": 2,
    "rank": 36,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1304,8 +1320,8 @@
    "stat": "Points, 2025",
    "value": 33.94,
    "digits": 2,
-   "rank": 675,
-   "of": 1030,
+   "rank": 680,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1314,8 +1330,8 @@
    "stat": "Points, 2023",
    "value": 17.96,
    "digits": 2,
-   "rank": 783,
-   "of": 1030,
+   "rank": 786,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1324,8 +1340,8 @@
    "stat": "Points, 2026",
    "value": 17.4,
    "digits": 2,
-   "rank": 788,
-   "of": 1030,
+   "rank": 791,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1334,15 +1350,15 @@
    "stat": "Points, 2024",
    "value": 5.24,
    "digits": 2,
-   "rank": 942,
-   "of": 1030,
+   "rank": 948,
+   "of": 1034,
    "season": "2024"
   }
  ],
  "hof": {
   "score": 3.0,
-  "rank": 234,
-  "of": 427,
+  "rank": 235,
+  "of": 428,
   "war": 0.0,
   "starts": 3.0,
   "black_ink": 0.0,
@@ -1662,6 +1678,11 @@
     "2026",
     12,
     3.0
+   ],
+   [
+    "2026",
+    13,
+    3.0
    ]
   ],
   "benchmark": 100
@@ -1709,14 +1730,14 @@
     "kinds": [
      "Questionable"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 13,
       "kind": "Questionable",
       "injury": "Ankle",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -1752,8 +1773,13 @@
     "kinds": [
      "Questionable"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 8,
+      "team": "BBL KIZZY"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

@@ -217,8 +217,8 @@
    "stat": "Points",
    "value": 11.1,
    "digits": 2,
-   "rank": 356,
-   "of": 427
+   "rank": 357,
+   "of": 428
   },
   {
    "group": "Career",
@@ -226,8 +226,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 366,
-   "of": 427
+   "rank": 367,
+   "of": 428
   },
   {
    "group": "Career",
@@ -236,7 +236,7 @@
    "value": 0.02,
    "digits": 2,
    "rank": 212,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -245,7 +245,7 @@
    "value": 1.9,
    "digits": 1,
    "rank": 213,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -253,8 +253,8 @@
    "stat": "PAA",
    "value": -4.5,
    "digits": 1,
-   "rank": 161,
-   "of": 427
+   "rank": 163,
+   "of": 428
   },
   {
    "group": "Career",
@@ -262,8 +262,8 @@
    "stat": "Best Game",
    "value": 11.1,
    "digits": 2,
-   "rank": 329,
-   "of": 427
+   "rank": 330,
+   "of": 428
   },
   {
    "group": "Career",
@@ -271,8 +271,8 @@
    "stat": "Bench Points",
    "value": 8.9,
    "digits": 2,
-   "rank": 454,
-   "of": 517
+   "rank": 457,
+   "of": 518
   },
   {
    "group": "Career",
@@ -298,7 +298,7 @@
    "stat": "WAR",
    "value": 0.02,
    "digits": 2,
-   "rank": 57,
+   "rank": 58,
    "of": 100
   },
   {
@@ -327,7 +327,7 @@
    "stat": "WAR",
    "value": 0.02,
    "digits": 2,
-   "rank": 18,
+   "rank": 19,
    "of": 45,
    "franchise": 11
   },
@@ -367,16 +367,16 @@
    "stat": "Points, 2024",
    "value": 11.1,
    "digits": 2,
-   "rank": 865,
-   "of": 1030,
+   "rank": 870,
+   "of": 1034,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.45,
-  "rank": 372,
-  "of": 427,
+  "rank": 373,
+  "of": 428,
   "war": 0.2,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -581,6 +581,11 @@
     "2026",
     12,
     0.45
+   ],
+   [
+    "2026",
+    13,
+    0.45
    ]
   ],
   "benchmark": 100
@@ -660,7 +665,7 @@
    {
     "season": "2026",
     "nfl": "DAL",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Knee - ACL + MCL",
@@ -669,7 +674,8 @@
     "weeks": [
      10,
      11,
-     12
+     12,
+     13
     ],
     "kinds": [
      "IR"
@@ -692,6 +698,13 @@
      },
      {
       "week": 12,
+      "kind": "IR",
+      "injury": "Knee - ACL + MCL",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 13,
       "kind": "IR",
       "injury": "Knee - ACL + MCL",
       "franchise": null,
@@ -758,13 +771,14 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 12,
+    "to": 13,
     "weeks": [
      10,
      11,
-     12
+     12,
+     13
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "DAL",
     "injury": "Knee - ACL + MCL",
     "kinds": [

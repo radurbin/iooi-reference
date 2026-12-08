@@ -90,29 +90,29 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "TB",
-   "g": 7,
-   "gs": 6,
-   "pts": 141.4,
+   "g": 8,
+   "gs": 7,
+   "pts": 165.2,
    "bench_pts": 0.0,
-   "ppg": 23.57,
+   "ppg": 23.6,
    "best": 31.2,
-   "wins": 6,
-   "paa": 46.19,
-   "vor": 77.14,
-   "war": 0.91
+   "wins": 7,
+   "paa": 57.17,
+   "vor": 90.23,
+   "war": 1.07
   }
  ],
  "totals": {
-  "g": 46,
-  "gs": 25,
-  "pts": 449.7,
+  "g": 47,
+  "gs": 26,
+  "pts": 473.5,
   "bench_pts": 112.2,
-  "ppg": 17.99,
+  "ppg": 18.21,
   "best": 33.6,
-  "wins": 17,
-  "paa": 74.32,
-  "vor": 208.03,
-  "war": 2.46
+  "wins": 18,
+  "paa": 85.3,
+  "vor": 221.12,
+  "war": 2.61
  },
  "nfl": [
   {
@@ -134,7 +134,7 @@
    "team": "TB",
    "g": 12,
    "pts": 251.6,
-   "rank": 5
+   "rank": 6
   }
  ],
  "history": [
@@ -1012,31 +1012,50 @@
    "paa": 11.37,
    "vor": 20.49,
    "war": 0.24216686769008233
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-2-3",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": "RB",
+   "started": true,
+   "pts": 23.8,
+   "proj": 23.21,
+   "won": true,
+   "paa": 10.98,
+   "vor": 13.09,
+   "war": 0.15470787203822245
   }
  ],
  "similar": [
   {
-   "player": "4018",
-   "name": "Joe Mixon",
-   "score": 887,
-   "gs": 28,
-   "pts": 460.3,
-   "ppg": 16.44,
-   "war": 2.15
-  },
-  {
    "player": "4035",
    "name": "Alvin Kamara",
-   "score": 881,
+   "score": 909,
    "gs": 30,
    "pts": 532.8,
    "ppg": 17.76,
    "war": 2.88
   },
   {
+   "player": "4018",
+   "name": "Joe Mixon",
+   "score": 872,
+   "gs": 28,
+   "pts": 460.3,
+   "ppg": 16.44,
+   "war": 2.15
+  },
+  {
    "player": "12527",
    "name": "Ashton Jeanty",
-   "score": 850,
+   "score": 821,
    "gs": 24,
    "pts": 386.0,
    "ppg": 16.08,
@@ -1045,7 +1064,7 @@
   {
    "player": "4137",
    "name": "James Conner",
-   "score": 772,
+   "score": 744,
    "gs": 24,
    "pts": 360.2,
    "ppg": 15.01,
@@ -1054,11 +1073,11 @@
   {
    "player": "7594",
    "name": "Chuba Hubbard",
-   "score": 719,
-   "gs": 36,
-   "pts": 653.6,
-   "ppg": 18.16,
-   "war": 3.56
+   "score": 733,
+   "gs": 37,
+   "pts": 667.9,
+   "ppg": 18.05,
+   "war": 3.6
   }
  ],
  "status": {
@@ -1071,46 +1090,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 449.7,
+   "value": 473.5,
    "digits": 2,
-   "rank": 72,
-   "of": 427
+   "rank": 68,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 25,
+   "value": 26,
    "digits": 0,
-   "rank": 114,
-   "of": 427
+   "rank": 112,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.46,
+   "value": 2.61,
    "digits": 2,
-   "rank": 35,
-   "of": 427
+   "rank": 34,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 208.0,
+   "value": 221.1,
    "digits": 1,
-   "rank": 35,
-   "of": 427
+   "rank": 34,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 74.3,
+   "value": 85.3,
    "digits": 1,
-   "rank": 40,
-   "of": 427
+   "rank": 33,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1119,15 +1138,15 @@
    "value": 33.6,
    "digits": 2,
    "rank": 74,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 17.99,
+   "value": 18.21,
    "digits": 2,
-   "rank": 23,
+   "rank": 19,
    "of": 259
   },
   {
@@ -1136,23 +1155,23 @@
    "stat": "Bench Points",
    "value": 112.2,
    "digits": 2,
-   "rank": 158,
-   "of": 517
+   "rank": 160,
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 449.7,
+   "value": 473.5,
    "digits": 2,
-   "rank": 22,
+   "rank": 21,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 25,
+   "value": 26,
    "digits": 0,
    "rank": 26,
    "of": 100
@@ -1161,7 +1180,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 2.46,
+   "value": 2.61,
    "digits": 2,
    "rank": 16,
    "of": 100
@@ -1170,9 +1189,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 141.4,
+   "value": 165.2,
    "digits": 2,
-   "rank": 21,
+   "rank": 18,
    "of": 77,
    "franchise": 2
   },
@@ -1180,9 +1199,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 6,
+   "value": 7,
    "digits": 0,
-   "rank": 27,
+   "rank": 26,
    "of": 77,
    "franchise": 2
   },
@@ -1190,9 +1209,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 1.07,
    "digits": 2,
-   "rank": 8,
+   "rank": 7,
    "of": 77,
    "franchise": 2
   },
@@ -1200,9 +1219,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, RBs",
-   "value": 141.4,
+   "value": 165.2,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 15,
    "franchise": 2
   },
@@ -1290,19 +1309,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 227.8,
+   "value": 251.6,
    "digits": 2,
-   "rank": 14,
-   "of": 253,
+   "rank": 12,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 227.8,
+   "value": 251.6,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 61,
    "season": "2026"
   },
@@ -1310,10 +1329,10 @@
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 227.8,
+   "value": 251.6,
    "digits": 2,
-   "rank": 91,
-   "of": 1030,
+   "rank": 69,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1322,8 +1341,8 @@
    "stat": "Points, 2025",
    "value": 119.4,
    "digits": 2,
-   "rank": 323,
-   "of": 1030,
+   "rank": 325,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1332,17 +1351,17 @@
    "stat": "Points, 2024",
    "value": 102.5,
    "digits": 2,
-   "rank": 365,
-   "of": 1030,
+   "rank": 371,
+   "of": 1034,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 32.85,
-  "rank": 48,
-  "of": 427,
-  "war": 24.6,
-  "starts": 6.25,
+  "score": 34.6,
+  "rank": 47,
+  "of": 428,
+  "war": 26.1,
+  "starts": 6.5,
   "black_ink": 0.0,
   "awards": 2.0,
   "history": [
@@ -1575,6 +1594,11 @@
     "2026",
     12,
     32.85
+   ],
+   [
+    "2026",
+    13,
+    34.6
    ]
   ],
   "benchmark": 100

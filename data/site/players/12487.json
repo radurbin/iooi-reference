@@ -40,7 +40,7 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "LAR",
-   "g": 12,
+   "g": 13,
    "gs": 1,
    "pts": 1.9,
    "bench_pts": 17.4,
@@ -53,7 +53,7 @@
   }
  ],
  "totals": {
-  "g": 29,
+  "g": 30,
   "gs": 1,
   "pts": 1.9,
   "bench_pts": 69.5,
@@ -561,6 +561,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-2-3",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -575,8 +591,8 @@
    "stat": "Points",
    "value": 1.9,
    "digits": 2,
-   "rank": 409,
-   "of": 427
+   "rank": 410,
+   "of": 428
   },
   {
    "group": "Career",
@@ -584,8 +600,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 366,
-   "of": 427
+   "rank": 367,
+   "of": 428
   },
   {
    "group": "Career",
@@ -594,7 +610,7 @@
    "value": -0.1,
    "digits": 2,
    "rank": 279,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -602,8 +618,8 @@
    "stat": "VOR",
    "value": -8.5,
    "digits": 1,
-   "rank": 285,
-   "of": 427
+   "rank": 286,
+   "of": 428
   },
   {
    "group": "Career",
@@ -611,8 +627,8 @@
    "stat": "PAA",
    "value": -10.8,
    "digits": 1,
-   "rank": 217,
-   "of": 427
+   "rank": 218,
+   "of": 428
   },
   {
    "group": "Career",
@@ -620,8 +636,8 @@
    "stat": "Best Game",
    "value": 1.9,
    "digits": 2,
-   "rank": 407,
-   "of": 427
+   "rank": 408,
+   "of": 428
   },
   {
    "group": "Career",
@@ -629,8 +645,8 @@
    "stat": "Bench Points",
    "value": 69.5,
    "digits": 2,
-   "rank": 244,
-   "of": 517
+   "rank": 249,
+   "of": 518
   },
   {
    "group": "Career",
@@ -647,7 +663,7 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 45,
+   "rank": 46,
    "of": 52
   },
   {
@@ -665,7 +681,7 @@
    "stat": "Points",
    "value": 1.9,
    "digits": 2,
-   "rank": 72,
+   "rank": 73,
    "of": 77,
    "franchise": 2
   },
@@ -675,7 +691,7 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 56,
+   "rank": 57,
    "of": 77,
    "franchise": 2
   },
@@ -705,8 +721,8 @@
    "stat": "Points",
    "value": 1.9,
    "digits": 2,
-   "rank": 239,
-   "of": 253,
+   "rank": 243,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -716,7 +732,7 @@
    "value": 1.9,
    "digits": 2,
    "rank": 29,
-   "of": 30,
+   "of": 31,
    "season": "2026"
   },
   {
@@ -725,16 +741,16 @@
    "stat": "Points, 2026",
    "value": 1.9,
    "digits": 2,
-   "rank": 994,
-   "of": 1030,
+   "rank": 998,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 375,
-  "of": 427,
+  "rank": 376,
+  "of": 428,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -884,6 +900,11 @@
     "2026",
     12,
     0.25
+   ],
+   [
+    "2026",
+    13,
+    0.25
    ]
   ],
   "benchmark": 100
@@ -914,7 +935,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 8,
+    "rostered": 9,
     "games": [
      {
       "week": 4,
@@ -976,8 +997,8 @@
       "week": 13,
       "kind": "IR",
       "injury": "Ankle",
-      "franchise": null,
-      "team": null
+      "franchise": 2,
+      "team": "Storm FC"
      }
     ]
    }
@@ -1010,7 +1031,7 @@
       "team": "Storm FC"
      }
     ],
-    "rostered": 8,
+    "rostered": 9,
     "lost": 0.0
    }
   ],

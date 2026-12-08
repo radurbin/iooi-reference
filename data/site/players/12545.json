@@ -40,7 +40,7 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "NO",
-   "g": 12,
+   "g": 13,
    "gs": 5,
    "pts": 69.58,
    "bench_pts": 119.74,
@@ -48,12 +48,12 @@
    "best": 23.9,
    "wins": 2,
    "paa": -13.52,
-   "vor": 0.73,
-   "war": 0.01
+   "vor": 4.83,
+   "war": 0.06
   }
  ],
  "totals": {
-  "g": 29,
+  "g": 30,
   "gs": 5,
   "pts": 69.58,
   "bench_pts": 257.44,
@@ -61,8 +61,8 @@
   "best": 23.9,
   "wins": 2,
   "paa": -13.52,
-  "vor": 0.73,
-  "war": 0.01
+  "vor": 4.83,
+  "war": 0.06
  },
  "nfl": [
   {
@@ -415,8 +415,8 @@
    "proj": 18.39,
    "won": true,
    "paa": 6.58,
-   "vor": 10.13,
-   "war": 0.11972427377747849
+   "vor": 10.95,
+   "war": 0.12941567599836024
   },
   {
    "season": "2026",
@@ -434,8 +434,8 @@
    "proj": 17.25,
    "won": false,
    "paa": 0.92,
-   "vor": 2.37,
-   "war": 0.028010516174987562
+   "vor": 3.19,
+   "war": 0.03770191839586933
   },
   {
    "season": "2026",
@@ -453,8 +453,8 @@
    "proj": 15.07,
    "won": false,
    "paa": -18.45,
-   "vor": -12.43,
-   "war": -0.14690747512873223
+   "vor": -11.61,
+   "war": -0.13721607290785046
   },
   {
    "season": "2026",
@@ -552,8 +552,8 @@
    "proj": 15.63,
    "won": true,
    "paa": -2.05,
-   "vor": 0.81,
-   "war": 0.009573214388919801
+   "vor": 1.63,
+   "war": 0.019264616609801572
   },
   {
    "season": "2026",
@@ -571,8 +571,24 @@
    "proj": 16.12,
    "won": false,
    "paa": -0.52,
-   "vor": -0.15,
-   "war": -0.0017728174794295925
+   "vor": 0.67,
+   "war": 0.00791858474145218
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-6-11",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -588,7 +604,7 @@
    "value": 69.58,
    "digits": 2,
    "rank": 250,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -596,26 +612,26 @@
    "stat": "Games Started",
    "value": 5,
    "digits": 0,
-   "rank": 277,
-   "of": 427
+   "rank": 280,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.01,
+   "value": 0.06,
    "digits": 2,
-   "rank": 215,
-   "of": 427
+   "rank": 193,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 0.7,
+   "value": 4.8,
    "digits": 1,
-   "rank": 218,
-   "of": 427
+   "rank": 198,
+   "of": 428
   },
   {
    "group": "Career",
@@ -623,8 +639,8 @@
    "stat": "PAA",
    "value": -13.5,
    "digits": 1,
-   "rank": 249,
-   "of": 427
+   "rank": 251,
+   "of": 428
   },
   {
    "group": "Career",
@@ -632,8 +648,8 @@
    "stat": "Best Game",
    "value": 23.9,
    "digits": 2,
-   "rank": 186,
-   "of": 427
+   "rank": 189,
+   "of": 428
   },
   {
    "group": "Career",
@@ -642,7 +658,7 @@
    "value": 257.44,
    "digits": 2,
    "rank": 29,
-   "of": 517
+   "of": 518
   },
   {
    "group": "Career",
@@ -651,7 +667,7 @@
    "value": 69.58,
    "digits": 2,
    "rank": 45,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -659,17 +675,17 @@
    "stat": "Games Started",
    "value": 5,
    "digits": 0,
-   "rank": 44,
-   "of": 68
+   "rank": 45,
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.01,
+   "value": 0.06,
    "digits": 2,
-   "rank": 44,
-   "of": 68
+   "rank": 39,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -695,9 +711,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 0.01,
+   "value": 0.06,
    "digits": 2,
-   "rank": 19,
+   "rank": 16,
    "of": 45,
    "franchise": 11
   },
@@ -717,8 +733,8 @@
    "stat": "Points",
    "value": 69.58,
    "digits": 2,
-   "rank": 107,
-   "of": 253,
+   "rank": 112,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -728,7 +744,7 @@
    "value": 69.58,
    "digits": 2,
    "rank": 25,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -737,17 +753,17 @@
    "stat": "Points, 2026",
    "value": 69.58,
    "digits": 2,
-   "rank": 490,
-   "of": 1030,
+   "rank": 495,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
-  "score": 1.35,
-  "rank": 295,
-  "of": 427,
-  "war": 0.1,
+  "score": 1.85,
+  "rank": 275,
+  "of": 428,
+  "war": 0.6,
   "starts": 1.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -850,52 +866,57 @@
    [
     "2026",
     3,
-    1.45
+    1.55
    ],
    [
     "2026",
     4,
-    2.0
+    2.2
    ],
    [
     "2026",
     5,
-    0.75
+    1.05
    ],
    [
     "2026",
     6,
-    0.75
+    1.05
    ],
    [
     "2026",
     7,
-    0.75
+    1.05
    ],
    [
     "2026",
     8,
-    0.75
+    1.05
    ],
    [
     "2026",
     9,
-    0.75
+    1.05
    ],
    [
     "2026",
     10,
-    0.75
+    1.05
    ],
    [
     "2026",
     11,
-    1.1
+    1.5
    ],
    [
     "2026",
     12,
-    1.35
+    1.85
+   ],
+   [
+    "2026",
+    13,
+    1.85
    ]
   ],
   "benchmark": 100
@@ -908,7 +929,7 @@
     "season": "2026",
     "nfl": "NO",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 4.26,
     "injuries": [
      "Shoulder"
     ],
@@ -918,14 +939,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 13,
       "kind": "Out",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 11,
+      "team": "BubbaNASTIES"
      }
     ]
    }
@@ -944,9 +965,14 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 11,
+      "team": "BubbaNASTIES"
+     }
+    ],
+    "rostered": 1,
+    "lost": 4.26
    }
   ],
   "now": {

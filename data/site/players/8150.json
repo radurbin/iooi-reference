@@ -67,29 +67,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "LAR",
-   "g": 12,
-   "gs": 11,
-   "pts": 197.4,
+   "g": 13,
+   "gs": 12,
+   "pts": 200.3,
    "bench_pts": 0.0,
-   "ppg": 17.95,
+   "ppg": 16.69,
    "best": 39.8,
-   "wins": 9,
-   "paa": 15.08,
-   "vor": 79.59,
-   "war": 0.94
+   "wins": 10,
+   "paa": 5.16,
+   "vor": 71.78,
+   "war": 0.85
   }
  ],
  "totals": {
-  "g": 62,
-  "gs": 49,
-  "pts": 860.0,
+  "g": 63,
+  "gs": 50,
+  "pts": 862.9,
   "bench_pts": 53.0,
-  "ppg": 17.55,
+  "ppg": 17.26,
   "best": 39.8,
-  "wins": 32,
-  "paa": 144.47,
-  "vor": 388.86,
-  "war": 4.6
+  "wins": 33,
+  "paa": 134.55,
+  "vor": 381.05,
+  "war": 4.5
  },
  "nfl": [
   {
@@ -1305,22 +1305,41 @@
    "paa": -2.13,
    "vor": 6.99,
    "war": 0.08261329454141901
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": "RB",
+   "started": true,
+   "pts": 2.9,
+   "proj": 13.46,
+   "won": true,
+   "paa": -9.92,
+   "vor": -7.81,
+   "war": -0.09230469676230078
   }
  ],
  "similar": [
   {
    "player": "8138",
    "name": "James Cook III",
-   "score": 960,
-   "gs": 51,
-   "pts": 887.6,
-   "ppg": 17.4,
-   "war": 4.62
+   "score": 948,
+   "gs": 52,
+   "pts": 903.4,
+   "ppg": 17.37,
+   "war": 4.68
   },
   {
    "player": "4866",
    "name": "Saquon Barkley",
-   "score": 903,
+   "score": 930,
    "gs": 52,
    "pts": 854.6,
    "ppg": 16.43,
@@ -1329,29 +1348,29 @@
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 848,
+   "score": 871,
    "gs": 51,
    "pts": 814.5,
    "ppg": 15.97,
    "war": 3.76
   },
   {
+   "player": "8151",
+   "name": "Kenneth Walker III",
+   "score": 802,
+   "gs": 46,
+   "pts": 735.45,
+   "ppg": 15.99,
+   "war": 3.42
+  },
+  {
    "player": "3198",
    "name": "Derrick Henry",
-   "score": 771,
+   "score": 786,
    "gs": 60,
    "pts": 1011.84,
    "ppg": 16.86,
    "war": 5.08
-  },
-  {
-   "player": "8151",
-   "name": "Kenneth Walker III",
-   "score": 763,
-   "gs": 45,
-   "pts": 714.45,
-   "ppg": 15.88,
-   "war": 3.3
   }
  ],
  "status": {
@@ -1364,46 +1383,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 860.0,
+   "value": 862.9,
    "digits": 2,
    "rank": 19,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 49,
+   "value": 50,
    "digits": 0,
-   "rank": 24,
-   "of": 427
+   "rank": 23,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 4.6,
+   "value": 4.5,
    "digits": 2,
-   "rank": 11,
-   "of": 427
+   "rank": 12,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 388.9,
+   "value": 381.1,
    "digits": 1,
-   "rank": 11,
-   "of": 427
+   "rank": 12,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 144.5,
+   "value": 134.6,
    "digits": 1,
-   "rank": 19,
-   "of": 427
+   "rank": 21,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1411,16 +1430,16 @@
    "stat": "Best Game",
    "value": 39.8,
    "digits": 2,
-   "rank": 34,
-   "of": 427
+   "rank": 35,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 17.55,
+   "value": 17.26,
    "digits": 2,
-   "rank": 25,
+   "rank": 27,
    "of": 259
   },
   {
@@ -1429,14 +1448,14 @@
    "stat": "Bench Points",
    "value": 53.0,
    "digits": 2,
-   "rank": 289,
-   "of": 517
+   "rank": 290,
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 860.0,
+   "value": 862.9,
    "digits": 2,
    "rank": 6,
    "of": 100
@@ -1445,7 +1464,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 49,
+   "value": 50,
    "digits": 0,
    "rank": 8,
    "of": 100
@@ -1454,7 +1473,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 4.6,
+   "value": 4.5,
    "digits": 2,
    "rank": 6,
    "of": 100
@@ -1463,7 +1482,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 424.6,
+   "value": 427.5,
    "digits": 2,
    "rank": 6,
    "of": 79,
@@ -1473,7 +1492,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 25,
+   "value": 26,
    "digits": 0,
    "rank": 6,
    "of": 79,
@@ -1483,7 +1502,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 2.2,
+   "value": 2.11,
    "digits": 2,
    "rank": 5,
    "of": 79,
@@ -1493,7 +1512,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, RBs",
-   "value": 424.6,
+   "value": 427.5,
    "digits": 2,
    "rank": 3,
    "of": 17,
@@ -1603,19 +1622,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 197.4,
+   "value": 200.3,
    "digits": 2,
    "rank": 28,
-   "of": 253,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 197.4,
+   "value": 200.3,
    "digits": 2,
-   "rank": 13,
+   "rank": 12,
    "of": 61,
    "season": "2026"
   },
@@ -1625,8 +1644,8 @@
    "stat": "Points, 2024",
    "value": 255.9,
    "digits": 2,
-   "rank": 60,
-   "of": 1030,
+   "rank": 64,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1635,18 +1654,18 @@
    "stat": "Points, 2025",
    "value": 227.2,
    "digits": 2,
-   "rank": 92,
-   "of": 1030,
+   "rank": 95,
+   "of": 1034,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 197.4,
+   "value": 200.3,
    "digits": 2,
-   "rank": 149,
-   "of": 1030,
+   "rank": 145,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1655,17 +1674,17 @@
    "stat": "Points, 2023",
    "value": 179.5,
    "digits": 2,
-   "rank": 182,
-   "of": 1030,
+   "rank": 187,
+   "of": 1034,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 61.25,
+  "score": 60.5,
   "rank": 15,
-  "of": 427,
-  "war": 46.0,
-  "starts": 12.25,
+  "of": 428,
+  "war": 45.0,
+  "starts": 12.5,
   "black_ink": 0.0,
   "awards": 3.0,
   "history": [
@@ -1978,6 +1997,11 @@
     "2026",
     12,
     61.25
+   ],
+   [
+    "2026",
+    13,
+    60.5
    ]
   ],
   "benchmark": 100

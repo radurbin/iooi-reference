@@ -72,29 +72,29 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "NE",
-   "g": 12,
-   "gs": 5,
-   "pts": 84.7,
+   "g": 13,
+   "gs": 6,
+   "pts": 102.0,
    "bench_pts": 85.1,
-   "ppg": 16.94,
+   "ppg": 17.0,
    "best": 43.8,
    "wins": 4,
-   "paa": 4.63,
-   "vor": 31.15,
-   "war": 0.37
+   "paa": 9.11,
+   "vor": 37.74,
+   "war": 0.45
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 28,
-  "pts": 386.1,
+  "g": 64,
+  "gs": 29,
+  "pts": 403.4,
   "bench_pts": 221.5,
-  "ppg": 13.79,
+  "ppg": 13.91,
   "best": 43.8,
   "wins": 14,
-  "paa": -15.48,
-  "vor": 105.89,
-  "war": 1.25
+  "paa": -11.0,
+  "vor": 112.48,
+  "war": 1.33
  },
  "nfl": [
   {
@@ -1232,49 +1232,68 @@
    "paa": 23.97,
    "vor": 33.09,
    "war": 0.39108353596216816
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-2-3",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": "RB",
+   "started": true,
+   "pts": 17.3,
+   "proj": 15.72,
+   "won": false,
+   "paa": 4.48,
+   "vor": 6.59,
+   "war": 0.0778857812629401
   }
  ],
  "similar": [
   {
    "player": "8136",
    "name": "Rachaad White",
-   "score": 922,
-   "gs": 32,
+   "score": 912,
+   "gs": 33,
    "pts": 429.4,
-   "ppg": 13.42,
-   "war": 1.34
+   "ppg": 13.01,
+   "war": 1.22
   },
   {
    "player": "8228",
    "name": "Jaylen Warren",
    "score": 903,
-   "gs": 23,
-   "pts": 325.5,
-   "ppg": 14.15,
-   "war": 1.21
-  },
-  {
-   "player": "4137",
-   "name": "James Conner",
-   "score": 892,
    "gs": 24,
-   "pts": 360.2,
-   "ppg": 15.01,
-   "war": 1.55
+   "pts": 339.0,
+   "ppg": 14.12,
+   "war": 1.25
   },
   {
    "player": "4199",
    "name": "Aaron Jones Sr.",
-   "score": 889,
+   "score": 888,
    "gs": 32,
    "pts": 396.55,
    "ppg": 12.39,
    "war": 1.02
   },
   {
+   "player": "4137",
+   "name": "James Conner",
+   "score": 886,
+   "gs": 24,
+   "pts": 360.2,
+   "ppg": 15.01,
+   "war": 1.55
+  },
+  {
    "player": "12527",
    "name": "Ashton Jeanty",
-   "score": 828,
+   "score": 831,
    "gs": 24,
    "pts": 386.0,
    "ppg": 16.08,
@@ -1291,46 +1310,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 386.1,
+   "value": 403.4,
    "digits": 2,
-   "rank": 83,
-   "of": 427
+   "rank": 81,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 28,
+   "value": 29,
    "digits": 0,
-   "rank": 100,
-   "of": 427
+   "rank": 99,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.25,
+   "value": 1.33,
    "digits": 2,
-   "rank": 71,
-   "of": 427
+   "rank": 66,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 105.9,
+   "value": 112.5,
    "digits": 1,
-   "rank": 71,
-   "of": 427
+   "rank": 66,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -15.5,
+   "value": -11.0,
    "digits": 1,
-   "rank": 261,
-   "of": 427
+   "rank": 221,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1339,15 +1358,15 @@
    "value": 43.8,
    "digits": 2,
    "rank": 18,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.79,
+   "value": 13.91,
    "digits": 2,
-   "rank": 90,
+   "rank": 88,
    "of": 259
   },
   {
@@ -1357,42 +1376,42 @@
    "value": 221.5,
    "digits": 2,
    "rank": 42,
-   "of": 517
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 386.1,
+   "value": 403.4,
    "digits": 2,
-   "rank": 25,
-   "of": 100
-  },
-  {
-   "group": "Career",
-   "scope": "All RBs",
-   "stat": "Games Started",
-   "value": 28,
-   "digits": 0,
    "rank": 24,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
+   "stat": "Games Started",
+   "value": 29,
+   "digits": 0,
+   "rank": 23,
+   "of": 100
+  },
+  {
+   "group": "Career",
+   "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.25,
+   "value": 1.33,
    "digits": 2,
-   "rank": 27,
+   "rank": 25,
    "of": 100
   },
   {
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Points",
-   "value": 242.8,
+   "value": 260.1,
    "digits": 2,
-   "rank": 11,
+   "rank": 10,
    "of": 68,
    "franchise": 3
   },
@@ -1400,9 +1419,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
-   "rank": 11,
+   "rank": 10,
    "of": 68,
    "franchise": 3
   },
@@ -1410,9 +1429,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 0.94,
+   "value": 1.02,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 68,
    "franchise": 3
   },
@@ -1420,9 +1439,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Points, RBs",
-   "value": 242.8,
+   "value": 260.1,
    "digits": 2,
-   "rank": 4,
+   "rank": 3,
    "of": 15,
    "franchise": 3
   },
@@ -1432,7 +1451,7 @@
    "stat": "Points",
    "value": 143.3,
    "digits": 2,
-   "rank": 20,
+   "rank": 21,
    "of": 77,
    "franchise": 2
   },
@@ -1442,7 +1461,7 @@
    "stat": "Games Started",
    "value": 11,
    "digits": 0,
-   "rank": 17,
+   "rank": 18,
    "of": 77,
    "franchise": 2
   },
@@ -1452,7 +1471,7 @@
    "stat": "WAR",
    "value": 0.32,
    "digits": 2,
-   "rank": 18,
+   "rank": 19,
    "of": 77,
    "franchise": 2
   },
@@ -1462,7 +1481,7 @@
    "stat": "Points, RBs",
    "value": 143.3,
    "digits": 2,
-   "rank": 6,
+   "rank": 7,
    "of": 15,
    "franchise": 2
   },
@@ -1510,19 +1529,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 84.7,
+   "value": 102.0,
    "digits": 2,
-   "rank": 87,
-   "of": 253,
+   "rank": 75,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 84.7,
+   "value": 102.0,
    "digits": 2,
-   "rank": 26,
+   "rank": 25,
    "of": 61,
    "season": "2026"
   },
@@ -1532,8 +1551,8 @@
    "stat": "Points, 2024",
    "value": 158.1,
    "digits": 2,
-   "rank": 229,
-   "of": 1030,
+   "rank": 234,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1542,27 +1561,27 @@
    "stat": "Points, 2023",
    "value": 143.3,
    "digits": 2,
-   "rank": 256,
-   "of": 1030,
+   "rank": 258,
+   "of": 1034,
    "season": "2023"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 84.7,
+   "value": 102.0,
    "digits": 2,
-   "rank": 422,
-   "of": 1030,
+   "rank": 372,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 19.5,
-  "rank": 80,
-  "of": 427,
-  "war": 12.5,
-  "starts": 7.0,
+  "score": 20.55,
+  "rank": 76,
+  "of": 428,
+  "war": 13.3,
+  "starts": 7.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1880,6 +1899,11 @@
     "2026",
     12,
     19.5
+   ],
+   [
+    "2026",
+    13,
+    20.55
    ]
   ],
   "benchmark": 100

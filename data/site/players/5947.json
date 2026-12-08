@@ -74,29 +74,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "JAX",
-   "g": 12,
-   "gs": 0,
-   "pts": 0.0,
+   "g": 13,
+   "gs": 1,
+   "pts": 17.3,
    "bench_pts": 108.95,
-   "ppg": null,
-   "best": null,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
+   "ppg": 17.3,
+   "best": 17.3,
+   "wins": 1,
+   "paa": 3.65,
+   "vor": 6.82,
+   "war": 0.08
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 13,
-  "pts": 164.3,
+  "g": 64,
+  "gs": 14,
+  "pts": 181.6,
   "bench_pts": 499.48,
-  "ppg": 12.64,
+  "ppg": 12.97,
   "best": 20.5,
-  "wins": 7,
-  "paa": -15.5,
-  "vor": 12.25,
-  "war": 0.14
+  "wins": 8,
+  "paa": -11.85,
+  "vor": 19.07,
+  "war": 0.23
  },
  "nfl": [
   {
@@ -1212,13 +1212,32 @@
    "pts": 12.0,
    "proj": 12.36,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": "WR",
+   "started": true,
+   "pts": 17.3,
+   "proj": 10.69,
+   "won": true,
+   "paa": 3.65,
+   "vor": 6.82,
+   "war": 0.08060410139806548
   }
  ],
  "similar": [
   {
    "player": "9487",
    "name": "Parker Washington",
-   "score": 965,
+   "score": 964,
    "gs": 13,
    "pts": 165.4,
    "ppg": 12.72,
@@ -1227,38 +1246,38 @@
   {
    "player": "8126",
    "name": "Wan'Dale Robinson",
-   "score": 939,
+   "score": 948,
    "gs": 12,
    "pts": 158.8,
    "ppg": 13.23,
    "war": 0.36
   },
   {
-   "player": "8142",
-   "name": "Alec Pierce",
-   "score": 930,
-   "gs": 10,
-   "pts": 124.6,
-   "ppg": 12.46,
-   "war": 0.22
-  },
-  {
-   "player": "13279",
-   "name": "Carnell Tate",
-   "score": 905,
-   "gs": 9,
-   "pts": 110.5,
-   "ppg": 12.28,
-   "war": 0.19
-  },
-  {
    "player": "7049",
    "name": "Jauan Jennings",
-   "score": 895,
+   "score": 916,
    "gs": 12,
    "pts": 167.3,
    "ppg": 13.94,
    "war": 0.37
+  },
+  {
+   "player": "10222",
+   "name": "Jayden Reed",
+   "score": 905,
+   "gs": 18,
+   "pts": 222.6,
+   "ppg": 12.37,
+   "war": 0.16
+  },
+  {
+   "player": "8142",
+   "name": "Alec Pierce",
+   "score": 901,
+   "gs": 10,
+   "pts": 124.6,
+   "ppg": 12.46,
+   "war": 0.22
   }
  ],
  "status": {
@@ -1271,46 +1290,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 164.3,
+   "value": 181.6,
    "digits": 2,
-   "rank": 180,
-   "of": 427
+   "rank": 172,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 199,
-   "of": 427
+   "rank": 189,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.14,
+   "value": 0.23,
    "digits": 2,
-   "rank": 174,
-   "of": 427
+   "rank": 157,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 12.2,
+   "value": 19.1,
    "digits": 1,
-   "rank": 174,
-   "of": 427
+   "rank": 158,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -15.5,
+   "value": -11.8,
    "digits": 1,
-   "rank": 262,
-   "of": 427
+   "rank": 236,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1318,16 +1337,16 @@
    "stat": "Best Game",
    "value": 20.5,
    "digits": 2,
-   "rank": 226,
-   "of": 427
+   "rank": 227,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 12.64,
+   "value": 12.97,
    "digits": 2,
-   "rank": 113,
+   "rank": 111,
    "of": 259
   },
   {
@@ -1337,40 +1356,40 @@
    "value": 499.48,
    "digits": 2,
    "rank": 1,
-   "of": 517
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 164.3,
+   "value": 181.6,
    "digits": 2,
-   "rank": 55,
+   "rank": 51,
    "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 55,
+   "rank": 52,
    "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.14,
+   "value": 0.23,
    "digits": 2,
-   "rank": 46,
+   "rank": 43,
    "of": 130
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 164.3,
+   "value": 181.6,
    "digits": 2,
    "rank": 16,
    "of": 79,
@@ -1380,9 +1399,9 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 15,
+   "rank": 14,
    "of": 79,
    "franchise": 1
   },
@@ -1390,9 +1409,9 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 0.14,
+   "value": 0.22,
    "digits": 2,
-   "rank": 32,
+   "rank": 23,
    "of": 79,
    "franchise": 1
   },
@@ -1400,7 +1419,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, WRs",
-   "value": 164.3,
+   "value": 181.6,
    "digits": 2,
    "rank": 6,
    "of": 18,
@@ -1468,12 +1487,32 @@
   },
   {
    "group": "Season",
+   "scope": "2026 League",
+   "stat": "Points",
+   "value": 17.3,
+   "digits": 2,
+   "rank": 192,
+   "of": 257,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "2026 WRs",
+   "stat": "Points",
+   "value": 17.3,
+   "digits": 2,
+   "rank": 50,
+   "of": 68,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2024",
    "value": 76.4,
    "digits": 2,
-   "rank": 458,
-   "of": 1030,
+   "rank": 463,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1482,8 +1521,8 @@
    "stat": "Points, 2023",
    "value": 59.3,
    "digits": 2,
-   "rank": 533,
-   "of": 1030,
+   "rank": 537,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1492,17 +1531,27 @@
    "stat": "Points, 2025",
    "value": 28.6,
    "digits": 2,
-   "rank": 701,
-   "of": 1030,
+   "rank": 708,
+   "of": 1034,
    "season": "2025"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 17.3,
+   "digits": 2,
+   "rank": 795,
+   "of": 1034,
+   "season": "2026"
   }
  ],
  "hof": {
-  "score": 8.65,
-  "rank": 147,
-  "of": 427,
-  "war": 1.4,
-  "starts": 3.25,
+  "score": 9.8,
+  "rank": 135,
+  "of": 428,
+  "war": 2.3,
+  "starts": 3.5,
   "black_ink": 0.0,
   "awards": 4.0,
   "history": [
@@ -1820,6 +1869,11 @@
     "2026",
     12,
     8.65
+   ],
+   [
+    "2026",
+    13,
+    9.8
    ]
   ],
   "benchmark": 100

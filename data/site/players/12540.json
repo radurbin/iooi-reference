@@ -33,7 +33,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "TEN",
-   "g": 12,
+   "g": 13,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 52.0,
@@ -46,7 +46,7 @@
   }
  ],
  "totals": {
-  "g": 29,
+  "g": 30,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 167.4,
@@ -546,6 +546,22 @@
    "pts": 9.0,
    "proj": 8.41,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -560,8 +576,8 @@
    "stat": "Bench Points",
    "value": 167.4,
    "digits": 2,
-   "rank": 77,
-   "of": 517
+   "rank": 79,
+   "of": 518
   }
  ],
  "similar": [],
@@ -584,14 +600,14 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 13,
       "kind": "IR",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -610,8 +626,13 @@
     "kinds": [
      "IR"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 8,
+      "team": "BBL KIZZY"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

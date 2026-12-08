@@ -72,29 +72,29 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "IND",
-   "g": 12,
-   "gs": 1,
+   "g": 13,
+   "gs": 2,
    "pts": 18.72,
    "bench_pts": 1.22,
-   "ppg": 18.72,
+   "ppg": 9.36,
    "best": 18.72,
    "wins": 1,
-   "paa": 4.58,
-   "vor": 4.95,
-   "war": 0.06
+   "paa": -9.23,
+   "vor": -7.18,
+   "war": -0.08
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 15,
+  "g": 64,
+  "gs": 16,
   "pts": 240.38,
   "bench_pts": 3.38,
-  "ppg": 16.03,
+  "ppg": 15.02,
   "best": 29.6,
   "wins": 6,
-  "paa": -6.06,
-  "vor": 45.73,
-  "war": 0.54
+  "paa": -19.87,
+  "vor": 33.6,
+  "war": 0.4
  },
  "nfl": [
   {
@@ -1226,37 +1226,65 @@
    "proj": 13.71,
    "won": true,
    "paa": 4.58,
-   "vor": 4.95,
-   "war": 0.058502976821176556
+   "vor": 5.77,
+   "war": 0.06819437904205831
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-4-10",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": "SUPER_FLEX",
+   "started": true,
+   "pts": 0.0,
+   "proj": null,
+   "won": false,
+   "paa": -13.81,
+   "vor": -12.95,
+   "war": -0.15305324239075482
   }
  ],
  "similar": [
   {
-   "player": "3257",
-   "name": "Jacoby Brissett",
-   "score": 943,
-   "gs": 15,
-   "pts": 251.56,
-   "ppg": 16.77,
-   "war": 0.75
-  },
-  {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 864,
+   "score": 918,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
    "war": 0.0
   },
   {
-   "player": "8162",
-   "name": "Sam Howell",
-   "score": 858,
-   "gs": 9,
-   "pts": 154.44,
-   "ppg": 17.16,
-   "war": 0.26
+   "player": "5870",
+   "name": "Daniel Jones",
+   "score": 881,
+   "gs": 22,
+   "pts": 314.82,
+   "ppg": 14.31,
+   "war": 0.48
+  },
+  {
+   "player": "3257",
+   "name": "Jacoby Brissett",
+   "score": 872,
+   "gs": 15,
+   "pts": 251.56,
+   "ppg": 16.77,
+   "war": 0.82
+  },
+  {
+   "player": "9228",
+   "name": "Bryce Young",
+   "score": 865,
+   "gs": 23,
+   "pts": 329.38,
+   "ppg": 14.32,
+   "war": 0.38
   },
   {
    "player": "1234",
@@ -1266,15 +1294,6 @@
    "pts": 365.04,
    "ppg": 15.87,
    "war": 0.73
-  },
-  {
-   "player": "11559",
-   "name": "Michael Penix Jr.",
-   "score": 839,
-   "gs": 10,
-   "pts": 142.98,
-   "ppg": 14.3,
-   "war": 0.22
   }
  ],
  "status": {
@@ -1289,44 +1308,44 @@
    "stat": "Points",
    "value": 240.38,
    "digits": 2,
-   "rank": 135,
-   "of": 427
+   "rank": 136,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 15,
+   "value": 16,
    "digits": 0,
-   "rank": 182,
-   "of": 427
+   "rank": 178,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.54,
+   "value": 0.4,
    "digits": 2,
-   "rank": 109,
-   "of": 427
+   "rank": 125,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 45.7,
+   "value": 33.6,
    "digits": 1,
-   "rank": 109,
-   "of": 427
+   "rank": 125,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -6.1,
+   "value": -19.9,
    "digits": 1,
-   "rank": 172,
-   "of": 427
+   "rank": 286,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1334,16 +1353,16 @@
    "stat": "Best Game",
    "value": 29.6,
    "digits": 2,
-   "rank": 114,
-   "of": 427
+   "rank": 116,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 16.03,
+   "value": 15.02,
    "digits": 2,
-   "rank": 48,
+   "rank": 64,
    "of": 259
   },
   {
@@ -1352,8 +1371,8 @@
    "stat": "Bench Points",
    "value": 3.38,
    "digits": 2,
-   "rank": 494,
-   "of": 517
+   "rank": 495,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1362,25 +1381,25 @@
    "value": 240.38,
    "digits": 2,
    "rank": 30,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 15,
+   "value": 16,
    "digits": 0,
    "rank": 29,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.54,
+   "value": 0.4,
    "digits": 2,
-   "rank": 26,
-   "of": 68
+   "rank": 27,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -1396,9 +1415,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Games Started",
-   "value": 1,
+   "value": 2,
    "digits": 0,
-   "rank": 62,
+   "rank": 55,
    "of": 84,
    "franchise": 4
   },
@@ -1406,9 +1425,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": 0.06,
+   "value": -0.08,
    "digits": 2,
-   "rank": 27,
+   "rank": 51,
    "of": 84,
    "franchise": 4
   },
@@ -1508,8 +1527,8 @@
    "stat": "Points",
    "value": 18.72,
    "digits": 2,
-   "rank": 182,
-   "of": 253,
+   "rank": 186,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1519,7 +1538,7 @@
    "value": 18.72,
    "digits": 2,
    "rank": 34,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1528,8 +1547,8 @@
    "stat": "Points, 2024",
    "value": 148.98,
    "digits": 2,
-   "rank": 250,
-   "of": 1030,
+   "rank": 254,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1538,8 +1557,8 @@
    "stat": "Points, 2023",
    "value": 72.68,
    "digits": 2,
-   "rank": 476,
-   "of": 1030,
+   "rank": 481,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1548,17 +1567,17 @@
    "stat": "Points, 2026",
    "value": 18.72,
    "digits": 2,
-   "rank": 781,
-   "of": 1030,
+   "rank": 785,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 9.15,
-  "rank": 141,
-  "of": 427,
-  "war": 5.4,
-  "starts": 3.75,
+  "score": 8.0,
+  "rank": 156,
+  "of": 428,
+  "war": 4.0,
+  "starts": 4.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1875,7 +1894,12 @@
    [
     "2026",
     12,
-    9.15
+    9.25
+   ],
+   [
+    "2026",
+    13,
+    8.0
    ]
   ],
   "benchmark": 100

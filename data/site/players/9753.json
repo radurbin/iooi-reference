@@ -72,29 +72,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "SEA",
-   "g": 12,
-   "gs": 1,
-   "pts": 6.5,
+   "g": 13,
+   "gs": 2,
+   "pts": 35.3,
    "bench_pts": 34.1,
-   "ppg": 6.5,
-   "best": 6.5,
+   "ppg": 17.65,
+   "best": 28.8,
    "wins": 1,
-   "paa": -10.2,
-   "vor": -4.21,
-   "war": -0.05
+   "paa": 5.78,
+   "vor": 13.88,
+   "war": 0.16
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 8,
-  "pts": 101.95,
+  "g": 64,
+  "gs": 9,
+  "pts": 130.75,
   "bench_pts": 355.2,
-  "ppg": 12.74,
-  "best": 25.7,
+  "ppg": 14.53,
+  "best": 28.8,
   "wins": 4,
-  "paa": -9.25,
-  "vor": 24.73,
-  "war": 0.29
+  "paa": 6.73,
+  "vor": 42.82,
+  "war": 0.51
  },
  "nfl": [
   {
@@ -121,9 +121,9 @@
   {
    "season": "2026",
    "team": "SEA",
-   "g": 4,
-   "pts": 40.6,
-   "rank": 67
+   "g": 5,
+   "pts": 69.4,
+   "rank": 48
   }
  ],
  "history": [
@@ -1184,53 +1184,72 @@
    "pts": 11.5,
    "proj": 11.53,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": "RB",
+   "started": true,
+   "pts": 28.8,
+   "proj": 18.03,
+   "won": false,
+   "paa": 15.98,
+   "vor": 18.09,
+   "war": 0.21380178801920885
   }
  ],
  "similar": [
   {
    "player": "11586",
    "name": "Blake Corum",
-   "score": 942,
-   "gs": 11,
-   "pts": 137.5,
-   "ppg": 12.5,
-   "war": 0.26
+   "score": 874,
+   "gs": 12,
+   "pts": 152.4,
+   "ppg": 12.7,
+   "war": 0.31
   },
   {
    "player": "8143",
    "name": "Jerome Ford",
-   "score": 923,
+   "score": 863,
    "gs": 12,
    "pts": 149.7,
    "ppg": 12.47,
    "war": 0.32
   },
   {
-   "player": "12529",
-   "name": "TreVeyon Henderson",
-   "score": 890,
-   "gs": 12,
-   "pts": 136.4,
-   "ppg": 11.37,
-   "war": 0.37
+   "player": "12481",
+   "name": "Cam Skattebo",
+   "score": 850,
+   "gs": 16,
+   "pts": 235.9,
+   "ppg": 14.74,
+   "war": 0.91
   },
   {
-   "player": "12534",
-   "name": "Kyle Monangai",
-   "score": 874,
-   "gs": 14,
-   "pts": 164.0,
-   "ppg": 11.71,
-   "war": 0.37
+   "player": "8205",
+   "name": "Isiah Pacheco",
+   "score": 842,
+   "gs": 15,
+   "pts": 189.5,
+   "ppg": 12.63,
+   "war": 0.5
   },
   {
-   "player": "12490",
-   "name": "Bhayshul Tuten",
-   "score": 872,
-   "gs": 14,
-   "pts": 187.1,
-   "ppg": 13.36,
-   "war": 0.51
+   "player": "2749",
+   "name": "Raheem Mostert",
+   "score": 836,
+   "gs": 15,
+   "pts": 238.3,
+   "ppg": 15.89,
+   "war": 0.97
   }
  ],
  "status": {
@@ -1243,63 +1262,63 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 101.95,
+   "value": 130.75,
    "digits": 2,
-   "rank": 229,
-   "of": 427
+   "rank": 209,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
-   "rank": 245,
-   "of": 427
+   "rank": 241,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.29,
+   "value": 0.51,
    "digits": 2,
-   "rank": 145,
-   "of": 427
+   "rank": 108,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 24.7,
+   "value": 42.8,
    "digits": 1,
-   "rank": 145,
-   "of": 427
+   "rank": 110,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -9.2,
+   "value": 6.7,
    "digits": 1,
-   "rank": 202,
-   "of": 427
+   "rank": 102,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Best Game",
-   "value": 25.7,
+   "value": 28.8,
    "digits": 2,
-   "rank": 159,
-   "of": 427
+   "rank": 124,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 12.74,
+   "value": 14.53,
    "digits": 2,
-   "rank": 110,
+   "rank": 71,
    "of": 259
   },
   {
@@ -1309,22 +1328,22 @@
    "value": 355.2,
    "digits": 2,
    "rank": 8,
-   "of": 517
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 101.95,
+   "value": 130.75,
    "digits": 2,
-   "rank": 55,
+   "rank": 50,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
    "rank": 57,
    "of": 100
@@ -1333,18 +1352,18 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.29,
+   "value": 0.51,
    "digits": 2,
-   "rank": 46,
+   "rank": 36,
    "of": 100
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points",
-   "value": 15.85,
+   "value": 44.65,
    "digits": 2,
-   "rank": 49,
+   "rank": 30,
    "of": 71,
    "franchise": 8
   },
@@ -1352,9 +1371,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 2,
+   "value": 3,
    "digits": 0,
-   "rank": 42,
+   "rank": 37,
    "of": 71,
    "franchise": 8
   },
@@ -1362,9 +1381,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": -0.04,
+   "value": 0.17,
    "digits": 2,
-   "rank": 40,
+   "rank": 21,
    "of": 71,
    "franchise": 8
   },
@@ -1372,9 +1391,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points, RBs",
-   "value": 15.85,
+   "value": 44.65,
    "digits": 2,
-   "rank": 8,
+   "rank": 6,
    "of": 13,
    "franchise": 8
   },
@@ -1394,7 +1413,7 @@
    "stat": "Games Started",
    "value": 6,
    "digits": 0,
-   "rank": 27,
+   "rank": 29,
    "of": 77,
    "franchise": 2
   },
@@ -1482,19 +1501,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 6.5,
+   "value": 35.3,
    "digits": 2,
-   "rank": 221,
-   "of": 253,
+   "rank": 158,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 6.5,
+   "value": 35.3,
    "digits": 2,
-   "rank": 53,
+   "rank": 43,
    "of": 61,
    "season": "2026"
   },
@@ -1504,9 +1523,19 @@
    "stat": "Points, 2024",
    "value": 59.4,
    "digits": 2,
-   "rank": 532,
-   "of": 1030,
+   "rank": 536,
+   "of": 1034,
    "season": "2024"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 35.3,
+   "digits": 2,
+   "rank": 673,
+   "of": 1034,
+   "season": "2026"
   },
   {
    "group": "Season",
@@ -1514,8 +1543,8 @@
    "stat": "Points, 2023",
    "value": 26.7,
    "digits": 2,
-   "rank": 708,
-   "of": 1030,
+   "rank": 716,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1524,27 +1553,17 @@
    "stat": "Points, 2025",
    "value": 9.35,
    "digits": 2,
-   "rank": 887,
-   "of": 1030,
+   "rank": 894,
+   "of": 1034,
    "season": "2025"
-  },
-  {
-   "group": "Season",
-   "scope": "All single seasons",
-   "stat": "Points, 2026",
-   "value": 6.5,
-   "digits": 2,
-   "rank": 926,
-   "of": 1030,
-   "season": "2026"
   }
  ],
  "hof": {
-  "score": 4.9,
-  "rank": 207,
-  "of": 427,
-  "war": 2.9,
-  "starts": 2.0,
+  "score": 7.35,
+  "rank": 164,
+  "of": 428,
+  "war": 5.1,
+  "starts": 2.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1862,6 +1881,11 @@
     "2026",
     12,
     4.9
+   ],
+   [
+    "2026",
+    13,
+    7.35
    ]
   ],
   "benchmark": 100
@@ -1924,7 +1948,7 @@
     "season": "2026",
     "nfl": "SEA",
     "missed": 7,
-    "lost": 0.0,
+    "lost": 22.19,
     "injuries": [
      "Knee"
     ],
@@ -2067,7 +2091,7 @@
      }
     ],
     "rostered": 7,
-    "lost": 0.0
+    "lost": 22.19
    }
   ],
   "now": null

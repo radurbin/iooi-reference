@@ -72,29 +72,29 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "KC",
-   "g": 12,
-   "gs": 8,
-   "pts": 79.3,
+   "g": 13,
+   "gs": 9,
+   "pts": 87.2,
    "bench_pts": 61.6,
-   "ppg": 9.91,
+   "ppg": 9.69,
    "best": 17.4,
-   "wins": 4,
-   "paa": -7.18,
-   "vor": -3.82,
-   "war": -0.05
+   "wins": 5,
+   "paa": -8.87,
+   "vor": -6.31,
+   "war": -0.07
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 55,
-  "pts": 674.25,
+  "g": 64,
+  "gs": 56,
+  "pts": 682.15,
   "bench_pts": 74.2,
-  "ppg": 12.26,
+  "ppg": 12.18,
   "best": 35.9,
-  "wins": 27,
-  "paa": 85.99,
-  "vor": 130.15,
-  "war": 1.54
+  "wins": 28,
+  "paa": 84.3,
+  "vor": 127.66,
+  "war": 1.51
  },
  "nfl": [
   {
@@ -1313,31 +1313,50 @@
    "pts": 11.1,
    "proj": 9.55,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-6-11",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 7.9,
+   "proj": 11.76,
+   "won": true,
+   "paa": -1.69,
+   "vor": -2.49,
+   "war": -0.029428770158531237
   }
  ],
  "similar": [
   {
    "player": "10859",
    "name": "Sam LaPorta",
-   "score": 743,
-   "gs": 46,
-   "pts": 547.7,
-   "ppg": 11.91,
-   "war": 1.01
+   "score": 739,
+   "gs": 47,
+   "pts": 553.0,
+   "ppg": 11.77,
+   "war": 0.95
   },
   {
    "player": "4217",
    "name": "George Kittle",
-   "score": 600,
-   "gs": 47,
-   "pts": 707.8,
-   "ppg": 15.06,
-   "war": 2.79
+   "score": 584,
+   "gs": 48,
+   "pts": 722.6,
+   "ppg": 15.05,
+   "war": 2.85
   },
   {
    "player": "11604",
    "name": "Brock Bowers",
-   "score": 473,
+   "score": 458,
    "gs": 34,
    "pts": 528.7,
    "ppg": 15.55,
@@ -1346,7 +1365,7 @@
   {
    "player": "5012",
    "name": "Mark Andrews",
-   "score": 410,
+   "score": 414,
    "gs": 47,
    "pts": 437.9,
    "ppg": 9.32,
@@ -1355,7 +1374,7 @@
   {
    "player": "8110",
    "name": "Jake Ferguson",
-   "score": 349,
+   "score": 344,
    "gs": 34,
    "pts": 350.0,
    "ppg": 10.29,
@@ -1372,46 +1391,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 674.25,
+   "value": 682.15,
    "digits": 2,
    "rank": 39,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 55,
+   "value": 56,
    "digits": 0,
    "rank": 5,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.54,
+   "value": 1.51,
    "digits": 2,
-   "rank": 61,
-   "of": 427
+   "rank": 63,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 130.2,
+   "value": 127.7,
    "digits": 1,
-   "rank": 61,
-   "of": 427
+   "rank": 63,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 86.0,
+   "value": 84.3,
    "digits": 1,
    "rank": 34,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1420,15 +1439,15 @@
    "value": 35.9,
    "digits": 2,
    "rank": 60,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 12.26,
+   "value": 12.18,
    "digits": 2,
-   "rank": 124,
+   "rank": 126,
    "of": 259
   },
   {
@@ -1437,14 +1456,14 @@
    "stat": "Bench Points",
    "value": 74.2,
    "digits": 2,
-   "rank": 237,
-   "of": 517
+   "rank": 241,
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 674.25,
+   "value": 682.15,
    "digits": 2,
    "rank": 3,
    "of": 52
@@ -1453,7 +1472,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 55,
+   "value": 56,
    "digits": 0,
    "rank": 1,
    "of": 52
@@ -1462,7 +1481,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 1.54,
+   "value": 1.51,
    "digits": 2,
    "rank": 4,
    "of": 52
@@ -1471,7 +1490,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points",
-   "value": 674.25,
+   "value": 682.15,
    "digits": 2,
    "rank": 5,
    "of": 45,
@@ -1481,7 +1500,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Games Started",
-   "value": 55,
+   "value": 56,
    "digits": 0,
    "rank": 2,
    "of": 45,
@@ -1491,7 +1510,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 1.53,
+   "value": 1.51,
    "digits": 2,
    "rank": 7,
    "of": 45,
@@ -1501,7 +1520,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points, TEs",
-   "value": 674.25,
+   "value": 682.15,
    "digits": 2,
    "rank": 1,
    "of": 5,
@@ -1571,20 +1590,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 79.3,
+   "value": 87.2,
    "digits": 2,
-   "rank": 97,
-   "of": 253,
+   "rank": 91,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 79.3,
+   "value": 87.2,
    "digits": 2,
    "rank": 9,
-   "of": 30,
+   "of": 31,
    "season": "2026"
   },
   {
@@ -1593,8 +1612,8 @@
    "stat": "Points, 2023",
    "value": 206.8,
    "digits": 2,
-   "rank": 131,
-   "of": 1030,
+   "rank": 135,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1603,8 +1622,8 @@
    "stat": "Points, 2024",
    "value": 195.4,
    "digits": 2,
-   "rank": 153,
-   "of": 1030,
+   "rank": 154,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1613,27 +1632,27 @@
    "stat": "Points, 2025",
    "value": 192.75,
    "digits": 2,
-   "rank": 159,
-   "of": 1030,
+   "rank": 162,
+   "of": 1034,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 79.3,
+   "value": 87.2,
    "digits": 2,
-   "rank": 442,
-   "of": 1030,
+   "rank": 418,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 29.15,
-  "rank": 55,
-  "of": 427,
-  "war": 15.4,
-  "starts": 13.75,
+  "score": 29.1,
+  "rank": 56,
+  "of": 428,
+  "war": 15.1,
+  "starts": 14.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1951,6 +1970,11 @@
     "2026",
     12,
     29.15
+   ],
+   [
+    "2026",
+    13,
+    29.1
    ]
   ],
   "benchmark": 100

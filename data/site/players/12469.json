@@ -40,10 +40,10 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "CLE",
-   "g": 12,
+   "g": 13,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 47.4,
+   "bench_pts": 57.9,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -53,10 +53,10 @@
   }
  ],
  "totals": {
-  "g": 29,
+  "g": 30,
   "gs": 8,
   "pts": 45.15,
-  "bench_pts": 85.7,
+  "bench_pts": 96.2,
   "ppg": 5.64,
   "best": 17.3,
   "wins": 1,
@@ -77,7 +77,7 @@
    "team": "CLE",
    "g": 7,
    "pts": 57.9,
-   "rank": 56
+   "rank": 57
   }
  ],
  "history": [
@@ -594,6 +594,22 @@
    "pts": 6.4,
    "proj": 9.77,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-5-12",
+   "kind": "regular",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 10.5,
+   "proj": 8.51,
+   "won": true
   }
  ],
  "similar": [
@@ -609,7 +625,7 @@
   {
    "player": "8154",
    "name": "Brian Robinson Jr.",
-   "score": 884,
+   "score": 885,
    "gs": 14,
    "pts": 90.1,
    "ppg": 6.44,
@@ -627,20 +643,20 @@
   {
    "player": "6151",
    "name": "Miles Sanders",
-   "score": 834,
+   "score": 836,
    "gs": 16,
    "pts": 82.5,
    "ppg": 5.16,
    "war": -1.03
   },
   {
-   "player": "12495",
-   "name": "Ollie Gordon II",
-   "score": 830,
-   "gs": 17,
-   "pts": 113.6,
-   "ppg": 6.68,
-   "war": -0.51
+   "player": "11435",
+   "name": "Emanuel Wilson",
+   "score": 825,
+   "gs": 8,
+   "pts": 67.7,
+   "ppg": 8.46,
+   "war": -0.1
   }
  ],
  "status": {
@@ -655,8 +671,8 @@
    "stat": "Points",
    "value": 45.15,
    "digits": 2,
-   "rank": 281,
-   "of": 427
+   "rank": 282,
+   "of": 428
   },
   {
    "group": "Career",
@@ -664,8 +680,8 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 245,
-   "of": 427
+   "rank": 248,
+   "of": 428
   },
   {
    "group": "Career",
@@ -674,7 +690,7 @@
    "value": -0.28,
    "digits": 2,
    "rank": 373,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -683,7 +699,7 @@
    "value": -23.6,
    "digits": 1,
    "rank": 374,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -691,8 +707,8 @@
    "stat": "PAA",
    "value": -69.6,
    "digits": 1,
-   "rank": 399,
-   "of": 427
+   "rank": 400,
+   "of": 428
   },
   {
    "group": "Career",
@@ -701,7 +717,7 @@
    "value": 17.3,
    "digits": 2,
    "rank": 267,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -716,10 +732,10 @@
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 85.7,
+   "value": 96.2,
    "digits": 2,
-   "rank": 217,
-   "of": 517
+   "rank": 186,
+   "of": 518
   },
   {
    "group": "Career",
@@ -736,7 +752,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 57,
+   "rank": 58,
    "of": 100
   },
   {
@@ -754,8 +770,8 @@
    "stat": "Points",
    "value": 45.15,
    "digits": 2,
-   "rank": 28,
-   "of": 51,
+   "rank": 29,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -764,8 +780,8 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 21,
-   "of": 51,
+   "rank": 22,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -775,7 +791,7 @@
    "value": -0.28,
    "digits": 2,
    "rank": 40,
-   "of": 51,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -814,15 +830,15 @@
    "stat": "Points, 2025",
    "value": 45.15,
    "digits": 2,
-   "rank": 611,
-   "of": 1030,
+   "rank": 616,
+   "of": 1034,
    "season": "2025"
   }
  ],
  "hof": {
   "score": 2.0,
-  "rank": 260,
-  "of": 427,
+  "rank": 262,
+  "of": 428,
   "war": 0.0,
   "starts": 2.0,
   "black_ink": 0.0,
@@ -971,6 +987,11 @@
    [
     "2026",
     12,
+    2.0
+   ],
+   [
+    "2026",
+    13,
     2.0
    ]
   ],

@@ -47,7 +47,7 @@
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "nfl": "NYG",
-   "g": 12,
+   "g": 13,
    "gs": 2,
    "pts": 28.5,
    "bench_pts": 0.0,
@@ -55,12 +55,12 @@
    "best": 27.7,
    "wins": 0,
    "paa": -7.73,
-   "vor": 0.96,
-   "war": 0.01
+   "vor": 2.6,
+   "war": 0.03
   }
  ],
  "totals": {
-  "g": 29,
+  "g": 30,
   "gs": 11,
   "pts": 207.7,
   "bench_pts": 19.84,
@@ -68,8 +68,8 @@
   "best": 28.42,
   "wins": 8,
   "paa": 14.95,
-  "vor": 76.84,
-  "war": 0.91
+  "vor": 78.48,
+  "war": 0.93
  },
  "nfl": [
   {
@@ -414,8 +414,8 @@
    "proj": 18.96,
    "won": false,
    "paa": 9.21,
-   "vor": 13.93,
-   "war": 0.16463564992302815
+   "vor": 14.75,
+   "war": 0.17432705214390992
   },
   {
    "season": "2026",
@@ -433,8 +433,8 @@
    "proj": 18.18,
    "won": false,
    "paa": -16.94,
-   "vor": -12.97,
-   "war": -0.15328961805467878
+   "vor": -12.15,
+   "war": -0.143598215833797
   },
   {
    "season": "2026",
@@ -595,9 +595,34 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-7-9",
+   "kind": "regular",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
+  {
+   "player": "3257",
+   "name": "Jacoby Brissett",
+   "score": 847,
+   "gs": 15,
+   "pts": 251.56,
+   "ppg": 16.77,
+   "war": 0.82
+  },
   {
    "player": "8162",
    "name": "Sam Howell",
@@ -608,40 +633,31 @@
    "war": 0.26
   },
   {
-   "player": "3257",
-   "name": "Jacoby Brissett",
-   "score": 846,
-   "gs": 15,
-   "pts": 251.56,
-   "ppg": 16.77,
-   "war": 0.75
-  },
-  {
    "player": "9229",
    "name": "Anthony Richardson Sr.",
-   "score": 798,
-   "gs": 15,
+   "score": 730,
+   "gs": 16,
    "pts": 240.38,
-   "ppg": 16.03,
-   "war": 0.54
-  },
-  {
-   "player": "4943",
-   "name": "Sam Darnold",
-   "score": 731,
-   "gs": 23,
-   "pts": 400.74,
-   "ppg": 17.42,
-   "war": 1.46
+   "ppg": 15.02,
+   "war": 0.4
   },
   {
    "player": "7591",
    "name": "Justin Fields",
-   "score": 712,
+   "score": 716,
    "gs": 24,
    "pts": 401.96,
    "ppg": 16.75,
    "war": 1.04
+  },
+  {
+   "player": "4943",
+   "name": "Sam Darnold",
+   "score": 713,
+   "gs": 24,
+   "pts": 407.12,
+   "ppg": 16.96,
+   "war": 1.4
   }
  ],
  "status": {
@@ -656,8 +672,8 @@
    "stat": "Points",
    "value": 207.7,
    "digits": 2,
-   "rank": 155,
-   "of": 427
+   "rank": 156,
+   "of": 428
   },
   {
    "group": "Career",
@@ -665,26 +681,26 @@
    "stat": "Games Started",
    "value": 11,
    "digits": 0,
-   "rank": 219,
-   "of": 427
+   "rank": 220,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.93,
    "digits": 2,
    "rank": 83,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 76.8,
+   "value": 78.5,
    "digits": 1,
    "rank": 84,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -692,8 +708,8 @@
    "stat": "PAA",
    "value": 14.9,
    "digits": 1,
-   "rank": 78,
-   "of": 427
+   "rank": 80,
+   "of": 428
   },
   {
    "group": "Career",
@@ -701,8 +717,8 @@
    "stat": "Best Game",
    "value": 28.42,
    "digits": 2,
-   "rank": 124,
-   "of": 427
+   "rank": 127,
+   "of": 428
   },
   {
    "group": "Career",
@@ -719,8 +735,8 @@
    "stat": "Bench Points",
    "value": 19.84,
    "digits": 2,
-   "rank": 404,
-   "of": 517
+   "rank": 408,
+   "of": 518
   },
   {
    "group": "Career",
@@ -729,7 +745,7 @@
    "value": 207.7,
    "digits": 2,
    "rank": 31,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -738,16 +754,16 @@
    "value": 11,
    "digits": 0,
    "rank": 35,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.93,
    "digits": 2,
-   "rank": 21,
-   "of": 68
+   "rank": 22,
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -756,7 +772,7 @@
    "value": 207.7,
    "digits": 2,
    "rank": 15,
-   "of": 57,
+   "of": 58,
    "franchise": 7
   },
   {
@@ -766,17 +782,17 @@
    "value": 11,
    "digits": 0,
    "rank": 20,
-   "of": 57,
+   "of": 58,
    "franchise": 7
   },
   {
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.93,
    "digits": 2,
    "rank": 7,
-   "of": 57,
+   "of": 58,
    "franchise": 7
   },
   {
@@ -815,8 +831,8 @@
    "stat": "Points",
    "value": 28.5,
    "digits": 2,
-   "rank": 161,
-   "of": 253,
+   "rank": 168,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -825,8 +841,8 @@
    "stat": "Points",
    "value": 28.5,
    "digits": 2,
-   "rank": 32,
-   "of": 41,
+   "rank": 33,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -835,8 +851,8 @@
    "stat": "Points, 2025",
    "value": 179.2,
    "digits": 2,
-   "rank": 183,
-   "of": 1030,
+   "rank": 188,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -845,16 +861,16 @@
    "stat": "Points, 2026",
    "value": 28.5,
    "digits": 2,
-   "rank": 702,
-   "of": 1030,
+   "rank": 709,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 21.85,
-  "rank": 72,
-  "of": 427,
-  "war": 9.1,
+  "score": 22.05,
+  "rank": 71,
+  "of": 428,
+  "war": 9.3,
   "starts": 2.75,
   "black_ink": 0.0,
   "awards": 10.0,
@@ -947,62 +963,67 @@
    [
     "2026",
     1,
-    23.1
+    23.2
    ],
    [
     "2026",
     2,
-    21.85
+    22.05
    ],
    [
     "2026",
     3,
-    21.85
+    22.05
    ],
    [
     "2026",
     4,
-    21.85
+    22.05
    ],
    [
     "2026",
     5,
-    21.85
+    22.05
    ],
    [
     "2026",
     6,
-    21.85
+    22.05
    ],
    [
     "2026",
     7,
-    21.85
+    22.05
    ],
    [
     "2026",
     8,
-    21.85
+    22.05
    ],
    [
     "2026",
     9,
-    21.85
+    22.05
    ],
    [
     "2026",
     10,
-    21.85
+    22.05
    ],
    [
     "2026",
     11,
-    21.85
+    22.05
    ],
    [
     "2026",
     12,
-    21.85
+    22.05
+   ],
+   [
+    "2026",
+    13,
+    22.05
    ]
   ],
   "benchmark": 100
@@ -1048,7 +1069,7 @@
     "season": "2026",
     "nfl": "NYG",
     "missed": 10,
-    "lost": 25.92,
+    "lost": 37.0,
     "injuries": [
      "Knee",
      "Knee - Meniscus"
@@ -1068,7 +1089,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 9,
+    "rostered": 10,
     "games": [
      {
       "week": 3,
@@ -1137,8 +1158,8 @@
       "week": 13,
       "kind": "IR",
       "injury": "Knee - Meniscus",
-      "franchise": null,
-      "team": null
+      "franchise": 7,
+      "team": "the dart side 🛸💍"
      }
     ]
    }
@@ -1195,8 +1216,8 @@
       "team": "the dart side 🛸💍"
      }
     ],
-    "rostered": 9,
-    "lost": 25.92
+    "rostered": 10,
+    "lost": 37.0
    }
   ],
   "now": {

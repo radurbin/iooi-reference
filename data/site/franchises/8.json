@@ -121,14 +121,14 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "w": 5,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "pf": 1617.19,
-   "pa": 1731.27,
-   "max_pf": 1885.25,
-   "all_play_w": 64,
-   "all_play_l": 68,
-   "expected_w": 5.82,
+   "pf": 1732.61,
+   "pa": 1886.85,
+   "max_pf": 2011.97,
+   "all_play_w": 71,
+   "all_play_l": 72,
+   "expected_w": 6.45,
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
@@ -137,20 +137,20 @@
    "transactions": 43,
    "trades": 7,
    "seed": 8,
-   "efficiency": 0.8578,
-   "luck": -0.82,
-   "ppg": 134.77,
-   "pct": 0.417,
+   "efficiency": 0.8612,
+   "luck": -1.45,
+   "ppg": 133.28,
+   "pct": 0.385,
    "result": null
   }
  ],
  "totals": {
   "w": 37,
-  "l": 17,
+  "l": 18,
   "t": 0,
-  "pct": 0.685,
-  "pf": 7501.37,
-  "pa": 6901.67,
+  "pct": 0.673,
+  "pf": 7616.79,
+  "pa": 7057.25,
   "transactions": 160,
   "trades": 21,
   "toilet_w": 0,
@@ -170,27 +170,40 @@
     "player": "4217",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 63,
-    "gs": 47,
-    "pts": 707.8,
+    "g": 64,
+    "gs": 48,
+    "pts": 722.6,
     "best": 27.7,
     "wins": 31,
-    "paa": 196.12,
-    "vor": 236.32,
-    "war": 2.79
+    "paa": 201.33,
+    "vor": 240.73,
+    "war": 2.85
    },
    {
     "player": "5850",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 63,
-    "gs": 45,
-    "pts": 685.5,
+    "g": 64,
+    "gs": 46,
+    "pts": 698.0,
     "best": 32.0,
     "wins": 32,
-    "paa": 59.89,
-    "vor": 257.72,
-    "war": 3.05
+    "paa": 59.57,
+    "vor": 259.51,
+    "war": 3.07
+   },
+   {
+    "player": "4034",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 30,
+    "gs": 27,
+    "pts": 678.05,
+    "best": 47.6,
+    "wins": 16,
+    "paa": 274.9,
+    "vor": 420.68,
+    "war": 4.97
    },
    {
     "player": "4881",
@@ -206,23 +219,10 @@
     "war": 3.1
    },
    {
-    "player": "4034",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 29,
-    "gs": 26,
-    "pts": 651.75,
-    "best": 47.6,
-    "wins": 16,
-    "paa": 261.42,
-    "vor": 405.09,
-    "war": 4.79
-   },
-   {
     "player": "6801",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 63,
+    "g": 64,
     "gs": 36,
     "pts": 595.5,
     "best": 40.1,
@@ -248,20 +248,20 @@
     "player": "11564",
     "pos": "QB",
     "years": "2024-2026",
-    "g": 46,
+    "g": 47,
     "gs": 26,
     "pts": 500.62,
     "best": 40.16,
     "wins": 19,
     "paa": 54.13,
-    "vor": 180.09,
-    "war": 2.13
+    "vor": 187.47,
+    "war": 2.22
    },
    {
     "player": "8155",
     "pos": "RB",
     "years": "2023-2024, 2026",
-    "g": 41,
+    "g": 42,
     "gs": 31,
     "pts": 474.65,
     "best": 43.1,
@@ -287,20 +287,20 @@
     "player": "10229",
     "pos": "WR",
     "years": "2023-2024, 2026",
-    "g": 46,
-    "gs": 16,
-    "pts": 213.5,
+    "g": 47,
+    "gs": 17,
+    "pts": 222.7,
     "best": 29.1,
     "wins": 9,
-    "paa": -1.54,
-    "vor": 35.33,
-    "war": 0.42
+    "paa": -5.99,
+    "vor": 34.05,
+    "war": 0.4
    },
    {
     "player": "12518",
     "pos": "TE",
     "years": "2025-2026",
-    "g": 29,
+    "g": 30,
     "gs": 18,
     "pts": 207.2,
     "best": 21.5,
@@ -339,14 +339,14 @@
     "player": "5870",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 29,
+    "g": 30,
     "gs": 13,
     "pts": 193.08,
     "best": 23.18,
     "wins": 9,
     "paa": -25.81,
-    "vor": 39.26,
-    "war": 0.46
+    "vor": 40.9,
+    "war": 0.48
    },
    {
     "player": "DEN",
@@ -375,6 +375,19 @@
     "war": 0.29
    },
    {
+    "player": "7569",
+    "pos": "WR",
+    "years": "2026",
+    "g": 13,
+    "gs": 10,
+    "pts": 151.7,
+    "best": 30.8,
+    "wins": 3,
+    "paa": 15.64,
+    "vor": 46.9,
+    "war": 0.55
+   },
+   {
     "player": "2747",
     "pos": "K",
     "years": "2025-2026",
@@ -386,19 +399,6 @@
     "paa": 12.27,
     "vor": 16.45,
     "war": 0.19
-   },
-   {
-    "player": "7569",
-    "pos": "WR",
-    "years": "2026",
-    "g": 12,
-    "gs": 9,
-    "pts": 147.2,
-    "best": 30.8,
-    "wins": 3,
-    "paa": 24.79,
-    "vor": 52.88,
-    "war": 0.62
    },
    {
     "player": "1426",
@@ -443,14 +443,14 @@
     "player": "8161",
     "pos": "QB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 6,
     "pts": 76.8,
     "best": 26.82,
     "wins": 3,
     "paa": -27.95,
-    "vor": -5.82,
-    "war": -0.07
+    "vor": -0.9,
+    "war": -0.01
    },
    {
     "player": "BUF",
@@ -469,7 +469,7 @@
     "player": "5892",
     "pos": "RB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 5,
     "pts": 67.1,
     "best": 30.9,
@@ -511,14 +511,14 @@
      "player": "11564",
      "pos": "QB",
      "years": "2024-2026",
-     "g": 46,
+     "g": 47,
      "gs": 26,
      "pts": 500.62,
      "best": 40.16,
      "wins": 19,
      "paa": 54.13,
-     "vor": 180.09,
-     "war": 2.13
+     "vor": 187.47,
+     "war": 2.22
     },
     {
      "player": "421",
@@ -539,27 +539,27 @@
      "player": "5850",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 63,
-     "gs": 45,
-     "pts": 685.5,
+     "g": 64,
+     "gs": 46,
+     "pts": 698.0,
      "best": 32.0,
      "wins": 32,
-     "paa": 59.89,
-     "vor": 257.72,
-     "war": 3.05
+     "paa": 59.57,
+     "vor": 259.51,
+     "war": 3.07
     },
     {
      "player": "4034",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 29,
-     "gs": 26,
-     "pts": 651.75,
+     "g": 30,
+     "gs": 27,
+     "pts": 678.05,
      "best": 47.6,
      "wins": 16,
-     "paa": 261.42,
-     "vor": 405.09,
-     "war": 4.79
+     "paa": 274.9,
+     "vor": 420.68,
+     "war": 4.97
     },
     {
      "player": "4035",
@@ -580,7 +580,7 @@
      "player": "6801",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 63,
+     "g": 64,
      "gs": 36,
      "pts": 595.5,
      "best": 40.1,
@@ -606,14 +606,14 @@
      "player": "10229",
      "pos": "WR",
      "years": "2023-2024, 2026",
-     "g": 46,
-     "gs": 16,
-     "pts": 213.5,
+     "g": 47,
+     "gs": 17,
+     "pts": 222.7,
      "best": 29.1,
      "wins": 9,
-     "paa": -1.54,
-     "vor": 35.33,
-     "war": 0.42
+     "paa": -5.99,
+     "vor": 34.05,
+     "war": 0.4
     }
    ],
    "TE": [
@@ -621,20 +621,20 @@
      "player": "4217",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 63,
-     "gs": 47,
-     "pts": 707.8,
+     "g": 64,
+     "gs": 48,
+     "pts": 722.6,
      "best": 27.7,
      "wins": 31,
-     "paa": 196.12,
-     "vor": 236.32,
-     "war": 2.79
+     "paa": 201.33,
+     "vor": 240.73,
+     "war": 2.85
     },
     {
      "player": "12518",
      "pos": "TE",
      "years": "2025-2026",
-     "g": 29,
+     "g": 30,
      "gs": 18,
      "pts": 207.2,
      "best": 21.5,
@@ -779,8 +779,8 @@
    "signings": 18,
    "adds": 30,
    "releases": 35,
-   "gs": 17,
-   "pts": 126.36
+   "gs": 18,
+   "pts": 140.58
   }
  ],
  "best_games": [
@@ -1256,7 +1256,7 @@
    "list": "Career Points",
    "scope": 8,
    "rank": 1,
-   "value": "707.80",
+   "value": "722.60",
    "href": "franchise.html?id=8#all-time-leaders",
    "player": "4217",
    "franchise": 8
@@ -1265,7 +1265,7 @@
    "list": "Career Starts",
    "scope": 8,
    "rank": 1,
-   "value": "47",
+   "value": "48",
    "href": "franchise.html?id=8#all-time-leaders",
    "player": "4217",
    "franchise": 8
@@ -1274,7 +1274,7 @@
    "list": "Career WAR",
    "scope": 8,
    "rank": 1,
-   "value": "4.78",
+   "value": "4.97",
    "href": "franchise.html?id=8#all-time-leaders",
    "player": "4034",
    "franchise": 8
@@ -1383,21 +1383,21 @@
    {
     "season": "2026",
     "team": "BBL KIZZY",
-    "games": 41,
-    "players": 14,
-    "lost": 42.39,
-    "rank": 5,
+    "games": 47,
+    "players": 16,
+    "lost": 81.83,
+    "rank": 4,
     "games_rank": 2,
     "of": 12,
     "worst": {
-     "player": "8155",
-     "name": "Breece Hall",
+     "player": "9753",
+     "name": "Zach Charbonnet",
      "pos": "RB",
-     "missed": 3,
-     "lost": 11.52
+     "missed": 7,
+     "lost": 22.19
     },
     "w": 5,
-    "l": 7
+    "l": 8
    }
   ],
   "players": [
@@ -1444,8 +1444,8 @@
     "player": "6801",
     "name": "Tee Higgins",
     "pos": "WR",
-    "missed": 12,
-    "lost": 52.5,
+    "missed": 13,
+    "lost": 60.39,
     "injuries": [
      "Hamstring",
      "Quadricep",
@@ -1465,6 +1465,22 @@
     ]
    },
    {
+    "player": "12484",
+    "name": "Jayden Higgins",
+    "pos": "WR",
+    "missed": 12,
+    "lost": 0.0,
+    "injuries": [
+     "Knee - ACL"
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "seasons": [
+     "2026"
+    ]
+   },
+   {
     "player": "96",
     "name": "Aaron Rodgers",
     "pos": "QB",
@@ -1479,22 +1495,6 @@
     ],
     "seasons": [
      "2023"
-    ]
-   },
-   {
-    "player": "12484",
-    "name": "Jayden Higgins",
-    "pos": "WR",
-    "missed": 11,
-    "lost": 0.0,
-    "injuries": [
-     "Knee - ACL"
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "seasons": [
-     "2026"
     ]
    },
    {
@@ -1522,7 +1522,7 @@
     "name": "Zach Charbonnet",
     "pos": "RB",
     "missed": 8,
-    "lost": 2.31,
+    "lost": 24.5,
     "injuries": [
      "Knee",
      "Foot"
@@ -1632,6 +1632,22 @@
     ]
    },
    {
+    "player": "8161",
+    "name": "Malik Willis",
+    "pos": "QB",
+    "missed": 4,
+    "lost": 2.64,
+    "injuries": [
+     "Groin"
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "seasons": [
+     "2026"
+    ]
+   },
+   {
     "player": "5892",
     "name": "David Montgomery",
     "pos": "RB",
@@ -1664,31 +1680,15 @@
     "seasons": [
      "2023"
     ]
-   },
-   {
-    "player": "4137",
-    "name": "James Conner",
-    "pos": "RB",
-    "missed": 3,
-    "lost": 19.56,
-    "injuries": [
-     "Foot"
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "seasons": [
-     "2025"
-    ]
    }
   ],
   "total": {
    "franchise": 8,
    "name": "BBL KIZZY",
-   "games": 159,
-   "lost": 290.42,
+   "games": 165,
+   "lost": 329.86,
    "seasons": 4,
-   "per_season": 72.61,
+   "per_season": 82.47,
    "worst": "2024"
   }
  }

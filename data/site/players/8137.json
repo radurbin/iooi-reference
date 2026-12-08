@@ -74,29 +74,29 @@
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "DAL",
-   "g": 12,
-   "gs": 11,
-   "pts": 184.9,
+   "g": 13,
+   "gs": 12,
+   "pts": 190.2,
    "bench_pts": 0.0,
-   "ppg": 16.81,
+   "ppg": 15.85,
    "best": 43.5,
    "wins": 6,
-   "paa": 34.09,
-   "vor": 69.62,
-   "war": 0.82
+   "paa": 25.74,
+   "vor": 64.44,
+   "war": 0.76
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 44,
-  "pts": 684.8,
+  "g": 64,
+  "gs": 45,
+  "pts": 690.1,
   "bench_pts": 125.1,
-  "ppg": 15.56,
+  "ppg": 15.34,
   "best": 43.5,
   "wins": 24,
-  "paa": 92.6,
-  "vor": 192.97,
-  "war": 2.28
+  "paa": 84.25,
+  "vor": 187.79,
+  "war": 2.22
  },
  "nfl": [
   {
@@ -123,9 +123,9 @@
   {
    "season": "2026",
    "team": "DAL",
-   "g": 11,
-   "pts": 184.9,
-   "rank": 10
+   "g": 12,
+   "pts": 190.2,
+   "rank": 8
   }
  ],
  "history": [
@@ -1285,13 +1285,32 @@
    "paa": -1.57,
    "vor": 1.22,
    "war": 0.014418915499360686
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-6-11",
+   "kind": "regular",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": "WR",
+   "started": true,
+   "pts": 5.3,
+   "proj": 13.44,
+   "won": false,
+   "paa": -8.35,
+   "vor": -5.18,
+   "war": -0.06122129695630193
   }
  ],
  "similar": [
   {
    "player": "2133",
    "name": "Davante Adams",
-   "score": 948,
+   "score": 970,
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
@@ -1300,38 +1319,38 @@
   {
    "player": "2216",
    "name": "Mike Evans",
-   "score": 947,
-   "gs": 42,
-   "pts": 669.5,
-   "ppg": 15.94,
-   "war": 2.16
-  },
-  {
-   "player": "5859",
-   "name": "A.J. Brown",
-   "score": 901,
-   "gs": 40,
-   "pts": 653.7,
-   "ppg": 16.34,
-   "war": 2.25
-  },
-  {
-   "player": "8144",
-   "name": "Chris Olave",
-   "score": 895,
+   "score": 948,
    "gs": 43,
-   "pts": 639.4,
-   "ppg": 14.87,
-   "war": 1.83
+   "pts": 678.9,
+   "ppg": 15.79,
+   "war": 2.15
   },
   {
    "player": "7569",
    "name": "Nico Collins",
-   "score": 894,
-   "gs": 45,
-   "pts": 735.3,
-   "ppg": 16.34,
-   "war": 2.7
+   "score": 899,
+   "gs": 46,
+   "pts": 739.8,
+   "ppg": 16.08,
+   "war": 2.62
+  },
+  {
+   "player": "8144",
+   "name": "Chris Olave",
+   "score": 891,
+   "gs": 44,
+   "pts": 642.8,
+   "ppg": 14.61,
+   "war": 1.74
+  },
+  {
+   "player": "7525",
+   "name": "DeVonta Smith",
+   "score": 890,
+   "gs": 46,
+   "pts": 668.4,
+   "ppg": 14.53,
+   "war": 1.7
   }
  ],
  "status": {
@@ -1344,46 +1363,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 684.8,
+   "value": 690.1,
    "digits": 2,
    "rank": 38,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 44,
+   "value": 45,
    "digits": 0,
-   "rank": 42,
-   "of": 427
+   "rank": 41,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.28,
+   "value": 2.22,
    "digits": 2,
-   "rank": 38,
-   "of": 427
+   "rank": 41,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 193.0,
+   "value": 187.8,
    "digits": 1,
-   "rank": 38,
-   "of": 427
+   "rank": 42,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 92.6,
+   "value": 84.2,
    "digits": 1,
-   "rank": 31,
-   "of": 427
+   "rank": 35,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1392,15 +1411,15 @@
    "value": 43.5,
    "digits": 2,
    "rank": 19,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.56,
+   "value": 15.34,
    "digits": 2,
-   "rank": 57,
+   "rank": 60,
    "of": 259
   },
   {
@@ -1409,14 +1428,14 @@
    "stat": "Bench Points",
    "value": 125.1,
    "digits": 2,
-   "rank": 137,
-   "of": 517
+   "rank": 138,
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 684.8,
+   "value": 690.1,
    "digits": 2,
    "rank": 10,
    "of": 130
@@ -1425,7 +1444,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 44,
+   "value": 45,
    "digits": 0,
    "rank": 9,
    "of": 130
@@ -1434,16 +1453,16 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 2.28,
+   "value": 2.22,
    "digits": 2,
-   "rank": 8,
+   "rank": 10,
    "of": 130
   },
   {
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "Points",
-   "value": 684.8,
+   "value": 690.1,
    "digits": 2,
    "rank": 3,
    "of": 40,
@@ -1453,7 +1472,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "Games Started",
-   "value": 44,
+   "value": 45,
    "digits": 0,
    "rank": 2,
    "of": 40,
@@ -1463,7 +1482,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "WAR",
-   "value": 2.28,
+   "value": 2.22,
    "digits": 2,
    "rank": 4,
    "of": 40,
@@ -1473,7 +1492,7 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "Points, WRs",
-   "value": 684.8,
+   "value": 690.1,
    "digits": 2,
    "rank": 1,
    "of": 12,
@@ -1543,20 +1562,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 184.9,
+   "value": 190.2,
    "digits": 2,
-   "rank": 31,
-   "of": 253,
+   "rank": 32,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 184.9,
+   "value": 190.2,
    "digits": 2,
    "rank": 7,
-   "of": 67,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -1565,18 +1584,18 @@
    "stat": "Points, 2025",
    "value": 253.7,
    "digits": 2,
-   "rank": 61,
-   "of": 1030,
+   "rank": 66,
+   "of": 1034,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 184.9,
+   "value": 190.2,
    "digits": 2,
-   "rank": 177,
-   "of": 1030,
+   "rank": 165,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1585,8 +1604,8 @@
    "stat": "Points, 2024",
    "value": 137.0,
    "digits": 2,
-   "rank": 273,
-   "of": 1030,
+   "rank": 278,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1595,17 +1614,17 @@
    "stat": "Points, 2023",
    "value": 109.2,
    "digits": 2,
-   "rank": 350,
-   "of": 1030,
+   "rank": 355,
+   "of": 1034,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 36.8,
-  "rank": 37,
-  "of": 427,
-  "war": 22.8,
-  "starts": 11.0,
+  "score": 36.45,
+  "rank": 41,
+  "of": 428,
+  "war": 22.2,
+  "starts": 11.25,
   "black_ink": 0.0,
   "awards": 3.0,
   "history": [
@@ -1923,6 +1942,11 @@
     "2026",
     12,
     36.8
+   ],
+   [
+    "2026",
+    13,
+    36.45
    ]
   ],
   "benchmark": 100
@@ -1977,7 +2001,7 @@
     "season": "2026",
     "nfl": "DAL",
     "missed": 1,
-    "lost": 6.33,
+    "lost": 5.37,
     "injuries": [
      "Hamstring"
     ],
@@ -2045,7 +2069,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 6.33
+    "lost": 5.37
    }
   ],
   "now": null

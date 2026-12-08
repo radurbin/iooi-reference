@@ -90,7 +90,7 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "LAR",
-   "g": 12,
+   "g": 13,
    "gs": 5,
    "pts": 62.5,
    "bench_pts": 41.0,
@@ -103,7 +103,7 @@
   }
  ],
  "totals": {
-  "g": 63,
+  "g": 64,
   "gs": 46,
   "pts": 708.7,
   "bench_pts": 89.5,
@@ -1313,53 +1313,69 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "8137",
    "name": "George Pickens",
-   "score": 948,
-   "gs": 44,
-   "pts": 684.8,
-   "ppg": 15.56,
-   "war": 2.28
+   "score": 970,
+   "gs": 45,
+   "pts": 690.1,
+   "ppg": 15.34,
+   "war": 2.22
   },
   {
    "player": "2216",
    "name": "Mike Evans",
-   "score": 908,
-   "gs": 42,
-   "pts": 669.5,
-   "ppg": 15.94,
-   "war": 2.16
-  },
-  {
-   "player": "8144",
-   "name": "Chris Olave",
-   "score": 891,
+   "score": 932,
    "gs": 43,
-   "pts": 639.4,
-   "ppg": 14.87,
-   "war": 1.83
+   "pts": 678.9,
+   "ppg": 15.79,
+   "war": 2.15
   },
   {
    "player": "7569",
    "name": "Nico Collins",
-   "score": 876,
-   "gs": 45,
-   "pts": 735.3,
-   "ppg": 16.34,
-   "war": 2.7
+   "score": 898,
+   "gs": 46,
+   "pts": 739.8,
+   "ppg": 16.08,
+   "war": 2.62
   },
   {
    "player": "7525",
    "name": "DeVonta Smith",
-   "score": 873,
-   "gs": 45,
-   "pts": 650.9,
-   "ppg": 14.46,
-   "war": 1.62
+   "score": 895,
+   "gs": 46,
+   "pts": 668.4,
+   "ppg": 14.53,
+   "war": 1.7
+  },
+  {
+   "player": "8144",
+   "name": "Chris Olave",
+   "score": 885,
+   "gs": 44,
+   "pts": 642.8,
+   "ppg": 14.61,
+   "war": 1.74
   }
  ],
  "status": {
@@ -1374,8 +1390,8 @@
    "stat": "Points",
    "value": 708.7,
    "digits": 2,
-   "rank": 34,
-   "of": 427
+   "rank": 36,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1383,8 +1399,8 @@
    "stat": "Games Started",
    "value": 46,
    "digits": 0,
-   "rank": 33,
-   "of": 427
+   "rank": 36,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1392,8 +1408,8 @@
    "stat": "WAR",
    "value": 2.13,
    "digits": 2,
-   "rank": 46,
-   "of": 427
+   "rank": 49,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1401,8 +1417,8 @@
    "stat": "VOR",
    "value": 180.5,
    "digits": 1,
-   "rank": 46,
-   "of": 427
+   "rank": 49,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1411,7 +1427,7 @@
    "value": 83.3,
    "digits": 1,
    "rank": 36,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1420,7 +1436,7 @@
    "value": 42.8,
    "digits": 2,
    "rank": 23,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1428,7 +1444,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 15.41,
    "digits": 2,
-   "rank": 59,
+   "rank": 58,
    "of": 259
   },
   {
@@ -1437,8 +1453,8 @@
    "stat": "Bench Points",
    "value": 89.5,
    "digits": 2,
-   "rank": 205,
-   "of": 517
+   "rank": 207,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1446,7 +1462,7 @@
    "stat": "Points",
    "value": 708.7,
    "digits": 2,
-   "rank": 8,
+   "rank": 9,
    "of": 130
   },
   {
@@ -1513,7 +1529,7 @@
    "stat": "Points",
    "value": 104.1,
    "digits": 2,
-   "rank": 20,
+   "rank": 21,
    "of": 68,
    "franchise": 9
   },
@@ -1543,7 +1559,7 @@
    "stat": "Points, WRs",
    "value": 104.1,
    "digits": 2,
-   "rank": 6,
+   "rank": 7,
    "of": 16,
    "franchise": 9
   },
@@ -1613,8 +1629,8 @@
    "stat": "Points",
    "value": 62.5,
    "digits": 2,
-   "rank": 115,
-   "of": 253,
+   "rank": 117,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1624,7 +1640,7 @@
    "value": 62.5,
    "digits": 2,
    "rank": 31,
-   "of": 67,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -1633,8 +1649,8 @@
    "stat": "Points, 2023",
    "value": 249.8,
    "digits": 2,
-   "rank": 65,
-   "of": 1030,
+   "rank": 70,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1643,8 +1659,8 @@
    "stat": "Points, 2025",
    "value": 201.8,
    "digits": 2,
-   "rank": 140,
-   "of": 1030,
+   "rank": 142,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1653,8 +1669,8 @@
    "stat": "Points, 2024",
    "value": 194.6,
    "digits": 2,
-   "rank": 156,
-   "of": 1030,
+   "rank": 157,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1663,15 +1679,15 @@
    "stat": "Points, 2026",
    "value": 62.5,
    "digits": 2,
-   "rank": 521,
-   "of": 1030,
+   "rank": 523,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 36.8,
-  "rank": 37,
-  "of": 427,
+  "rank": 39,
+  "of": 428,
   "war": 21.3,
   "starts": 11.5,
   "black_ink": 0.0,
@@ -1991,6 +2007,11 @@
     "2026",
     12,
     36.8
+   ],
+   [
+    "2026",
+    13,
+    36.8
    ]
   ],
   "benchmark": 100
@@ -2078,7 +2099,7 @@
     "season": "2026",
     "nfl": "LAR",
     "missed": 6,
-    "lost": 33.85,
+    "lost": 40.62,
     "injuries": [
      "Hamstring"
     ],
@@ -2093,7 +2114,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 5,
+    "rostered": 6,
     "games": [
      {
       "week": 7,
@@ -2134,8 +2155,8 @@
       "week": 13,
       "kind": "IR",
       "injury": "Hamstring",
-      "franchise": null,
-      "team": null
+      "franchise": 1,
+      "team": "Mojo Dojo Casa Team 💍"
      }
     ]
    }
@@ -2212,8 +2233,8 @@
       "team": "Mojo Dojo Casa Team 💍"
      }
     ],
-    "rostered": 5,
-    "lost": 33.85
+    "rostered": 6,
+    "lost": 40.62
    }
   ],
   "now": {

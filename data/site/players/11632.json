@@ -60,29 +60,29 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "NYG",
-   "g": 12,
-   "gs": 11,
-   "pts": 170.4,
+   "g": 13,
+   "gs": 12,
+   "pts": 176.6,
    "bench_pts": 0.0,
-   "ppg": 15.49,
+   "ppg": 14.72,
    "best": 30.0,
    "wins": 4,
-   "paa": 19.09,
-   "vor": 55.12,
-   "war": 0.65
+   "paa": 11.64,
+   "vor": 50.84,
+   "war": 0.6
   }
  ],
  "totals": {
-  "g": 46,
-  "gs": 28,
-  "pts": 462.5,
+  "g": 47,
+  "gs": 29,
+  "pts": 468.7,
   "bench_pts": 0.0,
-  "ppg": 16.52,
+  "ppg": 16.16,
   "best": 39.2,
   "wins": 14,
-  "paa": 80.35,
-  "vor": 152.72,
-  "war": 1.8
+  "paa": 72.9,
+  "vor": 148.44,
+  "war": 1.75
  },
  "nfl": [
   {
@@ -958,31 +958,50 @@
    "paa": -1.57,
    "vor": 1.22,
    "war": 0.014418915499360686
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-7-9",
+   "kind": "regular",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": "WR",
+   "started": true,
+   "pts": 6.2,
+   "proj": 15.32,
+   "won": false,
+   "paa": -7.45,
+   "vor": -4.28,
+   "war": -0.05058439207972438
   }
  ],
  "similar": [
   {
-   "player": "3321",
-   "name": "Tyreek Hill",
-   "score": 832,
-   "gs": 31,
-   "pts": 557.9,
-   "ppg": 18.0,
-   "war": 2.2
-  },
-  {
    "player": "1479",
    "name": "Keenan Allen",
-   "score": 831,
+   "score": 860,
    "gs": 35,
    "pts": 547.16,
    "ppg": 15.63,
    "war": 1.67
   },
   {
+   "player": "3321",
+   "name": "Tyreek Hill",
+   "score": 819,
+   "gs": 31,
+   "pts": 557.9,
+   "ppg": 18.0,
+   "war": 2.2
+  },
+  {
    "player": "6801",
    "name": "Tee Higgins",
-   "score": 787,
+   "score": 800,
    "gs": 36,
    "pts": 595.5,
    "ppg": 16.54,
@@ -991,20 +1010,20 @@
   {
    "player": "2449",
    "name": "Stefon Diggs",
-   "score": 780,
-   "gs": 36,
-   "pts": 532.92,
-   "ppg": 14.8,
-   "war": 1.36
+   "score": 787,
+   "gs": 37,
+   "pts": 538.92,
+   "ppg": 14.57,
+   "war": 1.31
   },
   {
-   "player": "10229",
-   "name": "Rashee Rice",
-   "score": 728,
-   "gs": 24,
-   "pts": 339.5,
-   "ppg": 14.15,
-   "war": 0.9
+   "player": "5045",
+   "name": "Courtland Sutton",
+   "score": 743,
+   "gs": 28,
+   "pts": 383.4,
+   "ppg": 13.69,
+   "war": 0.8
   }
  ],
  "status": {
@@ -1017,46 +1036,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 462.5,
+   "value": 468.7,
    "digits": 2,
-   "rank": 68,
-   "of": 427
+   "rank": 69,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 28,
+   "value": 29,
    "digits": 0,
-   "rank": 100,
-   "of": 427
+   "rank": 99,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.8,
+   "value": 1.75,
    "digits": 2,
    "rank": 55,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 152.7,
+   "value": 148.4,
    "digits": 1,
    "rank": 55,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 80.3,
+   "value": 72.9,
    "digits": 1,
-   "rank": 38,
-   "of": 427
+   "rank": 41,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1064,23 +1083,23 @@
    "stat": "Best Game",
    "value": 39.2,
    "digits": 2,
-   "rank": 37,
-   "of": 427
+   "rank": 38,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 16.52,
+   "value": 16.16,
    "digits": 2,
-   "rank": 39,
+   "rank": 45,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 462.5,
+   "value": 468.7,
    "digits": 2,
    "rank": 23,
    "of": 130
@@ -1089,7 +1108,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 28,
+   "value": 29,
    "digits": 0,
    "rank": 30,
    "of": 130
@@ -1098,16 +1117,16 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 1.8,
+   "value": 1.75,
    "digits": 2,
-   "rank": 15,
+   "rank": 14,
    "of": 130
   },
   {
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Points",
-   "value": 462.5,
+   "value": 468.7,
    "digits": 2,
    "rank": 5,
    "of": 68,
@@ -1117,7 +1136,7 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Games Started",
-   "value": 28,
+   "value": 29,
    "digits": 0,
    "rank": 4,
    "of": 68,
@@ -1127,7 +1146,7 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": 1.8,
+   "value": 1.75,
    "digits": 2,
    "rank": 4,
    "of": 68,
@@ -1137,7 +1156,7 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Points, WRs",
-   "value": 462.5,
+   "value": 468.7,
    "digits": 2,
    "rank": 2,
    "of": 16,
@@ -1187,20 +1206,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 170.4,
+   "value": 176.6,
    "digits": 2,
-   "rank": 37,
-   "of": 253,
+   "rank": 40,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 170.4,
+   "value": 176.6,
    "digits": 2,
-   "rank": 10,
-   "of": 67,
+   "rank": 13,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -1209,18 +1228,18 @@
    "stat": "Points, 2024",
    "value": 232.0,
    "digits": 2,
-   "rank": 84,
-   "of": 1030,
+   "rank": 90,
+   "of": 1034,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 170.4,
+   "value": 176.6,
    "digits": 2,
-   "rank": 197,
-   "of": 1030,
+   "rank": 193,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -1229,17 +1248,17 @@
    "stat": "Points, 2025",
    "value": 60.1,
    "digits": 2,
-   "rank": 527,
-   "of": 1030,
+   "rank": 530,
+   "of": 1034,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 28.0,
-  "rank": 58,
-  "of": 427,
-  "war": 18.0,
-  "starts": 7.0,
+  "score": 27.75,
+  "rank": 62,
+  "of": 428,
+  "war": 17.5,
+  "starts": 7.25,
   "black_ink": 0.0,
   "awards": 3.0,
   "history": [
@@ -1472,6 +1491,11 @@
     "2026",
     12,
     28.0
+   ],
+   [
+    "2026",
+    13,
+    27.75
    ]
   ],
   "benchmark": 100

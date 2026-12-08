@@ -81,7 +81,7 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "HOU",
-   "g": 2,
+   "g": 3,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 12.0,
@@ -94,7 +94,7 @@
   }
  ],
  "totals": {
-  "g": 47,
+  "g": 48,
   "gs": 1,
   "pts": 1.6,
   "bench_pts": 209.1,
@@ -947,6 +947,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-4-10",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -961,8 +977,8 @@
    "stat": "Points",
    "value": 1.6,
    "digits": 2,
-   "rank": 413,
-   "of": 427
+   "rank": 414,
+   "of": 428
   },
   {
    "group": "Career",
@@ -970,8 +986,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 366,
-   "of": 427
+   "rank": 367,
+   "of": 428
   },
   {
    "group": "Career",
@@ -979,8 +995,8 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 302,
-   "of": 427
+   "rank": 301,
+   "of": 428
   },
   {
    "group": "Career",
@@ -989,7 +1005,7 @@
    "value": -10.1,
    "digits": 1,
    "rank": 303,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -997,8 +1013,8 @@
    "stat": "PAA",
    "value": -11.5,
    "digits": 1,
-   "rank": 230,
-   "of": 427
+   "rank": 232,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1006,8 +1022,8 @@
    "stat": "Best Game",
    "value": 1.6,
    "digits": 2,
-   "rank": 411,
-   "of": 427
+   "rank": 412,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1015,8 +1031,8 @@
    "stat": "Bench Points",
    "value": 209.1,
    "digits": 2,
-   "rank": 47,
-   "of": 517
+   "rank": 50,
+   "of": 518
   },
   {
    "group": "Career",
@@ -1111,16 +1127,16 @@
    "stat": "Points, 2024",
    "value": 1.6,
    "digits": 2,
-   "rank": 999,
-   "of": 1030,
+   "rank": 1003,
+   "of": 1034,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 375,
-  "of": 427,
+  "rank": 376,
+  "of": 428,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -1440,6 +1456,11 @@
     "2026",
     12,
     0.25
+   ],
+   [
+    "2026",
+    13,
+    0.25
    ]
   ],
   "benchmark": 100
@@ -1575,7 +1596,7 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 1,
+    "rostered": 2,
     "games": [
      {
       "week": 12,
@@ -1588,8 +1609,8 @@
       "week": 13,
       "kind": "Out",
       "injury": "Hip",
-      "franchise": null,
-      "team": null
+      "franchise": 4,
+      "team": "Im Stroud Of You"
      }
     ]
    }
@@ -1752,7 +1773,7 @@
       "team": "Im Stroud Of You"
      }
     ],
-    "rostered": 1,
+    "rostered": 2,
     "lost": 0.0
    }
   ],

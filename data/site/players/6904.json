@@ -77,7 +77,7 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "PHI",
-   "g": 12,
+   "g": 13,
    "gs": 5,
    "pts": 82.32,
    "bench_pts": 0.0,
@@ -85,12 +85,12 @@
    "best": 25.42,
    "wins": 4,
    "paa": -6.24,
-   "vor": 13.47,
-   "war": 0.16
+   "vor": 17.57,
+   "war": 0.21
   }
  ],
  "totals": {
-  "g": 63,
+  "g": 64,
   "gs": 50,
   "pts": 1004.6,
   "bench_pts": 0.0,
@@ -98,8 +98,8 @@
   "best": 35.14,
   "wins": 36,
   "paa": 169.01,
-  "vor": 360.47,
-  "war": 4.26
+  "vor": 364.57,
+  "war": 4.31
  },
  "nfl": [
   {
@@ -1163,8 +1163,8 @@
    "proj": 21.15,
    "won": false,
    "paa": 6.93,
-   "vor": 11.65,
-   "war": 0.13768882423569836
+   "vor": 12.47,
+   "war": 0.14738022645658014
   },
   {
    "season": "2026",
@@ -1182,8 +1182,8 @@
    "proj": 21.11,
    "won": true,
    "paa": -1.08,
-   "vor": 2.89,
-   "war": 0.03415628343701015
+   "vor": 3.71,
+   "war": 0.04384768565789192
   },
   {
    "season": "2026",
@@ -1201,8 +1201,8 @@
    "proj": 18.21,
    "won": true,
    "paa": -4.3,
-   "vor": -0.75,
-   "war": -0.008864087397147963
+   "vor": 0.07,
+   "war": 0.0008273148237338099
   },
   {
    "season": "2026",
@@ -1220,8 +1220,8 @@
    "proj": 16.51,
    "won": true,
    "paa": -1.2,
-   "vor": 0.25,
-   "war": 0.002954695799049321
+   "vor": 1.07,
+   "war": 0.012646098019931095
   },
   {
    "season": "2026",
@@ -1239,8 +1239,8 @@
    "proj": 14.76,
    "won": true,
    "paa": -6.59,
-   "vor": -0.57,
-   "war": -0.006736706421832451
+   "vor": 0.25,
+   "war": 0.002954695799049321
   },
   {
    "season": "2026",
@@ -1353,53 +1353,69 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-5-12",
+   "kind": "regular",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
-   "player": "4881",
-   "name": "Lamar Jackson",
-   "score": 920,
-   "gs": 47,
-   "pts": 944.6,
-   "ppg": 20.1,
-   "war": 3.95
+   "player": "8183",
+   "name": "Brock Purdy",
+   "score": 948,
+   "gs": 49,
+   "pts": 976.94,
+   "ppg": 19.94,
+   "war": 4.0
   },
   {
    "player": "3294",
    "name": "Dak Prescott",
-   "score": 914,
-   "gs": 47,
-   "pts": 945.06,
-   "ppg": 20.11,
-   "war": 3.88
-  },
-  {
-   "player": "8183",
-   "name": "Brock Purdy",
-   "score": 901,
+   "score": 926,
    "gs": 48,
-   "pts": 947.12,
-   "ppg": 19.73,
-   "war": 3.71
+   "pts": 953.28,
+   "ppg": 19.86,
+   "war": 3.94
   },
   {
-   "player": "4046",
-   "name": "Patrick Mahomes",
-   "score": 858,
-   "gs": 54,
-   "pts": 1011.3,
-   "ppg": 18.73,
-   "war": 3.63
+   "player": "4881",
+   "name": "Lamar Jackson",
+   "score": 922,
+   "gs": 47,
+   "pts": 944.6,
+   "ppg": 20.1,
+   "war": 4.0
   },
   {
    "player": "3163",
    "name": "Jared Goff",
-   "score": 848,
-   "gs": 51,
-   "pts": 949.6,
-   "ppg": 18.62,
-   "war": 3.5
+   "score": 857,
+   "gs": 52,
+   "pts": 965.52,
+   "ppg": 18.57,
+   "war": 3.64
+  },
+  {
+   "player": "4046",
+   "name": "Patrick Mahomes",
+   "score": 854,
+   "gs": 55,
+   "pts": 1025.0,
+   "ppg": 18.64,
+   "war": 3.75
   }
  ],
  "status": {
@@ -1415,7 +1431,7 @@
    "value": 1004.6,
    "digits": 2,
    "rank": 10,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1423,26 +1439,26 @@
    "stat": "Games Started",
    "value": 50,
    "digits": 0,
-   "rank": 21,
-   "of": 427
+   "rank": 23,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 4.26,
+   "value": 4.31,
    "digits": 2,
    "rank": 13,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 360.5,
+   "value": 364.6,
    "digits": 1,
    "rank": 13,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1451,7 +1467,7 @@
    "value": 169.0,
    "digits": 1,
    "rank": 12,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1460,7 +1476,7 @@
    "value": 35.14,
    "digits": 2,
    "rank": 66,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1468,7 +1484,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 20.09,
    "digits": 2,
-   "rank": 9,
+   "rank": 7,
    "of": 259
   },
   {
@@ -1478,7 +1494,7 @@
    "value": 1004.6,
    "digits": 2,
    "rank": 3,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -1487,16 +1503,16 @@
    "value": 50,
    "digits": 0,
    "rank": 7,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 4.26,
+   "value": 4.31,
    "digits": 2,
    "rank": 2,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -1505,7 +1521,7 @@
    "value": 1004.6,
    "digits": 2,
    "rank": 3,
-   "of": 62,
+   "of": 63,
    "franchise": 5
   },
   {
@@ -1514,18 +1530,18 @@
    "stat": "Games Started",
    "value": 50,
    "digits": 0,
-   "rank": 3,
-   "of": 62,
+   "rank": 4,
+   "of": 63,
    "franchise": 5
   },
   {
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 4.26,
+   "value": 4.31,
    "digits": 2,
    "rank": 3,
-   "of": 62,
+   "of": 63,
    "franchise": 5
   },
   {
@@ -1535,7 +1551,7 @@
    "value": 1004.6,
    "digits": 2,
    "rank": 1,
-   "of": 10,
+   "of": 11,
    "franchise": 5
   },
   {
@@ -1604,8 +1620,8 @@
    "stat": "Points",
    "value": 82.32,
    "digits": 2,
-   "rank": 91,
-   "of": 253,
+   "rank": 97,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1615,7 +1631,7 @@
    "value": 82.32,
    "digits": 2,
    "rank": 20,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1625,7 +1641,7 @@
    "value": 334.3,
    "digits": 2,
    "rank": 13,
-   "of": 1030,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1635,7 +1651,7 @@
    "value": 300.96,
    "digits": 2,
    "rank": 28,
-   "of": 1030,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1644,8 +1660,8 @@
    "stat": "Points, 2024",
    "value": 287.02,
    "digits": 2,
-   "rank": 35,
-   "of": 1030,
+   "rank": 37,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1654,16 +1670,16 @@
    "stat": "Points, 2026",
    "value": 82.32,
    "digits": 2,
-   "rank": 429,
-   "of": 1030,
+   "rank": 435,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 65.1,
+  "score": 65.6,
   "rank": 12,
-  "of": 427,
-  "war": 42.6,
+  "of": 428,
+  "war": 43.1,
   "starts": 12.5,
   "black_ink": 0.0,
   "awards": 10.0,
@@ -1926,62 +1942,67 @@
    [
     "2026",
     1,
-    63.9
+    64.0
    ],
    [
     "2026",
     2,
-    64.45
+    64.65
    ],
    [
     "2026",
     3,
-    64.6
+    64.9
    ],
    [
     "2026",
     4,
-    64.95
+    65.35
    ],
    [
     "2026",
     5,
-    65.1
+    65.6
    ],
    [
     "2026",
     6,
-    65.1
+    65.6
    ],
    [
     "2026",
     7,
-    65.1
+    65.6
    ],
    [
     "2026",
     8,
-    65.1
+    65.6
    ],
    [
     "2026",
     9,
-    65.1
+    65.6
    ],
    [
     "2026",
     10,
-    65.1
+    65.6
    ],
    [
     "2026",
     11,
-    65.1
+    65.6
    ],
    [
     "2026",
     12,
-    65.1
+    65.6
+   ],
+   [
+    "2026",
+    13,
+    65.6
    ]
   ],
   "benchmark": 100
@@ -2019,7 +2040,7 @@
     "season": "2026",
     "nfl": "PHI",
     "missed": 7,
-    "lost": 16.14,
+    "lost": 24.57,
     "injuries": [
      "Calf"
     ],
@@ -2035,7 +2056,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 6,
+    "rostered": 7,
     "games": [
      {
       "week": 6,
@@ -2083,8 +2104,8 @@
       "week": 13,
       "kind": "IR",
       "injury": "Calf",
-      "franchise": null,
-      "team": null
+      "franchise": 5,
+      "team": "St. Brown VS Board💍"
      }
     ]
    }
@@ -2137,8 +2158,8 @@
       "team": "St. Brown VS Board💍"
      }
     ],
-    "rostered": 6,
-    "lost": 16.14
+    "rostered": 7,
+    "lost": 24.57
    }
   ],
   "now": {

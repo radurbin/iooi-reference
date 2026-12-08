@@ -88,29 +88,29 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "MIN",
-   "g": 7,
-   "gs": 6,
-   "pts": 22.3,
+   "g": 8,
+   "gs": 7,
+   "pts": 28.4,
    "bench_pts": 0.0,
-   "ppg": 3.72,
+   "ppg": 4.06,
    "best": 13.1,
-   "wins": 0,
-   "paa": -57.72,
-   "vor": -40.58,
-   "war": -0.48
+   "wins": 1,
+   "paa": -65.27,
+   "vor": -44.96,
+   "war": -0.53
   }
  ],
  "totals": {
-  "g": 63,
-  "gs": 29,
-  "pts": 334.8,
+  "g": 64,
+  "gs": 30,
+  "pts": 340.9,
   "bench_pts": 245.0,
-  "ppg": 11.54,
+  "ppg": 11.36,
   "best": 39.3,
-  "wins": 16,
-  "paa": -57.52,
-  "vor": 4.22,
-  "war": 0.05
+  "wins": 17,
+  "paa": -65.07,
+  "vor": -0.16,
+  "war": -0.0
  },
  "nfl": [
   {
@@ -1251,13 +1251,32 @@
    "paa": -13.27,
    "vor": -10.48,
    "war": -0.12386084789614754
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-4-10",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": "WR",
+   "started": true,
+   "pts": 6.1,
+   "proj": 8.36,
+   "won": true,
+   "paa": -7.55,
+   "vor": -4.38,
+   "war": -0.0517662703993441
   }
  ],
  "similar": [
   {
    "player": "5927",
    "name": "Terry McLaurin",
-   "score": 930,
+   "score": 944,
    "gs": 32,
    "pts": 375.2,
    "ppg": 11.72,
@@ -1266,20 +1285,11 @@
   {
    "player": "4981",
    "name": "Calvin Ridley",
-   "score": 909,
+   "score": 929,
    "gs": 33,
    "pts": 381.8,
    "ppg": 11.57,
    "war": -0.1
-  },
-  {
-   "player": "8167",
-   "name": "Christian Watson",
-   "score": 908,
-   "gs": 25,
-   "pts": 297.9,
-   "ppg": 11.92,
-   "war": 0.22
   },
   {
    "player": "8134",
@@ -1291,9 +1301,18 @@
    "war": -0.16
   },
   {
+   "player": "8167",
+   "name": "Christian Watson",
+   "score": 885,
+   "gs": 26,
+   "pts": 318.2,
+   "ppg": 12.24,
+   "war": 0.33
+  },
+  {
    "player": "8121",
    "name": "Romeo Doubs",
-   "score": 895,
+   "score": 885,
    "gs": 25,
    "pts": 274.8,
    "ppg": 10.99,
@@ -1310,46 +1329,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 334.8,
+   "value": 340.9,
    "digits": 2,
    "rank": 97,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 29,
+   "value": 30,
    "digits": 0,
-   "rank": 98,
-   "of": 427
+   "rank": 96,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.05,
+   "value": -0.0,
    "digits": 2,
-   "rank": 197,
-   "of": 427
+   "rank": 219,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 4.2,
+   "value": -0.2,
    "digits": 1,
-   "rank": 199,
-   "of": 427
+   "rank": 221,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -57.5,
+   "value": -65.1,
    "digits": 1,
-   "rank": 379,
-   "of": 427
+   "rank": 390,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1357,16 +1376,16 @@
    "stat": "Best Game",
    "value": 39.3,
    "digits": 2,
-   "rank": 36,
-   "of": 427
+   "rank": 37,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 11.54,
+   "value": 11.36,
    "digits": 2,
-   "rank": 136,
+   "rank": 140,
    "of": 259
   },
   {
@@ -1375,23 +1394,23 @@
    "stat": "Bench Points",
    "value": 245.0,
    "digits": 2,
-   "rank": 30,
-   "of": 517
+   "rank": 31,
+   "of": 518
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 334.8,
+   "value": 340.9,
    "digits": 2,
-   "rank": 32,
+   "rank": 33,
    "of": 130
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 29,
+   "value": 30,
    "digits": 0,
    "rank": 29,
    "of": 130
@@ -1400,9 +1419,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.05,
+   "value": -0.0,
    "digits": 2,
-   "rank": 51,
+   "rank": 54,
    "of": 130
   },
   {
@@ -1449,39 +1468,39 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Points",
-   "value": 22.3,
+   "value": 28.4,
    "digits": 2,
-   "rank": 42,
-   "of": 74,
+   "rank": 40,
+   "of": 75,
    "franchise": 10
   },
   {
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Games Started",
-   "value": 6,
+   "value": 7,
    "digits": 0,
    "rank": 28,
-   "of": 74,
+   "of": 75,
    "franchise": 10
   },
   {
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "WAR",
-   "value": -0.48,
+   "value": -0.53,
    "digits": 2,
-   "rank": 71,
-   "of": 74,
+   "rank": 73,
+   "of": 75,
    "franchise": 10
   },
   {
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Points, WRs",
-   "value": 22.3,
+   "value": 28.4,
    "digits": 2,
-   "rank": 11,
+   "rank": 10,
    "of": 18,
    "franchise": 10
   },
@@ -1549,20 +1568,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 22.3,
+   "value": 28.4,
    "digits": 2,
-   "rank": 175,
-   "of": 253,
+   "rank": 169,
+   "of": 257,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 22.3,
+   "value": 28.4,
    "digits": 2,
    "rank": 43,
-   "of": 67,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -1571,8 +1590,8 @@
    "stat": "Points, 2024",
    "value": 134.7,
    "digits": 2,
-   "rank": 279,
-   "of": 1030,
+   "rank": 285,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1581,8 +1600,8 @@
    "stat": "Points, 2023",
    "value": 102.9,
    "digits": 2,
-   "rank": 363,
-   "of": 1030,
+   "rank": 369,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1591,27 +1610,27 @@
    "stat": "Points, 2025",
    "value": 74.9,
    "digits": 2,
-   "rank": 467,
-   "of": 1030,
+   "rank": 471,
+   "of": 1034,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 22.3,
+   "value": 28.4,
    "digits": 2,
-   "rank": 753,
-   "of": 1030,
+   "rank": 710,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 7.75,
-  "rank": 157,
-  "of": 427,
-  "war": 0.5,
-  "starts": 7.25,
+  "score": 7.5,
+  "rank": 163,
+  "of": 428,
+  "war": 0.0,
+  "starts": 7.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1929,6 +1948,11 @@
     "2026",
     12,
     7.75
+   ],
+   [
+    "2026",
+    13,
+    7.5
    ]
   ],
   "benchmark": 100
@@ -2094,6 +2118,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Thumb",
+   "since": null,
+   "streak": 3
+  }
  }
 }

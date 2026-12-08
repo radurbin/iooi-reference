@@ -65,7 +65,7 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "JAX",
-   "g": 12,
+   "g": 13,
    "gs": 2,
    "pts": 23.2,
    "bench_pts": 72.7,
@@ -78,7 +78,7 @@
   }
  ],
  "totals": {
-  "g": 32,
+  "g": 33,
   "gs": 7,
   "pts": 55.0,
   "bench_pts": 145.45,
@@ -688,6 +688,22 @@
    "pts": 10.8,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-4-10",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -702,8 +718,8 @@
    "stat": "Points",
    "value": 55.0,
    "digits": 2,
-   "rank": 266,
-   "of": 427
+   "rank": 267,
+   "of": 428
   },
   {
    "group": "Career",
@@ -712,7 +728,7 @@
    "value": 7,
    "digits": 0,
    "rank": 260,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -720,8 +736,8 @@
    "stat": "WAR",
    "value": -0.17,
    "digits": 2,
-   "rank": 341,
-   "of": 427
+   "rank": 343,
+   "of": 428
   },
   {
    "group": "Career",
@@ -729,8 +745,8 @@
    "stat": "VOR",
    "value": -14.0,
    "digits": 1,
-   "rank": 341,
-   "of": 427
+   "rank": 343,
+   "of": 428
   },
   {
    "group": "Career",
@@ -738,8 +754,8 @@
    "stat": "PAA",
    "value": -18.7,
    "digits": 1,
-   "rank": 283,
-   "of": 427
+   "rank": 282,
+   "of": 428
   },
   {
    "group": "Career",
@@ -747,8 +763,8 @@
    "stat": "Best Game",
    "value": 13.8,
    "digits": 2,
-   "rank": 300,
-   "of": 427
+   "rank": 301,
+   "of": 428
   },
   {
    "group": "Career",
@@ -756,8 +772,8 @@
    "stat": "Bench Points",
    "value": 145.45,
    "digits": 2,
-   "rank": 106,
-   "of": 517
+   "rank": 108,
+   "of": 518
   },
   {
    "group": "Career",
@@ -783,7 +799,7 @@
    "stat": "WAR",
    "value": -0.17,
    "digits": 2,
-   "rank": 36,
+   "rank": 35,
    "of": 52
   },
   {
@@ -812,7 +828,7 @@
    "stat": "WAR",
    "value": -0.01,
    "digits": 2,
-   "rank": 34,
+   "rank": 35,
    "of": 71,
    "franchise": 8
   },
@@ -833,7 +849,7 @@
    "value": 45.8,
    "digits": 2,
    "rank": 34,
-   "of": 74,
+   "of": 75,
    "franchise": 10
   },
   {
@@ -842,8 +858,8 @@
    "stat": "Games Started",
    "value": 6,
    "digits": 0,
-   "rank": 28,
-   "of": 74,
+   "rank": 29,
+   "of": 75,
    "franchise": 10
   },
   {
@@ -852,8 +868,8 @@
    "stat": "WAR",
    "value": -0.15,
    "digits": 2,
-   "rank": 65,
-   "of": 74,
+   "rank": 66,
+   "of": 75,
    "franchise": 10
   },
   {
@@ -912,8 +928,8 @@
    "stat": "Points",
    "value": 23.2,
    "digits": 2,
-   "rank": 172,
-   "of": 253,
+   "rank": 176,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -923,7 +939,7 @@
    "value": 23.2,
    "digits": 2,
    "rank": 20,
-   "of": 30,
+   "of": 31,
    "season": "2026"
   },
   {
@@ -932,8 +948,8 @@
    "stat": "Points, 2026",
    "value": 23.2,
    "digits": 2,
-   "rank": 739,
-   "of": 1030,
+   "rank": 743,
+   "of": 1034,
    "season": "2026"
   },
   {
@@ -942,8 +958,8 @@
    "stat": "Points, 2025",
    "value": 20.4,
    "digits": 2,
-   "rank": 772,
-   "of": 1030,
+   "rank": 774,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -952,16 +968,16 @@
    "stat": "Points, 2024",
    "value": 11.4,
    "digits": 2,
-   "rank": 864,
-   "of": 1030,
+   "rank": 869,
+   "of": 1034,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.75,
-  "rank": 276,
-  "of": 427,
+  "rank": 278,
+  "of": 428,
   "war": 0.0,
   "starts": 1.75,
   "black_ink": 0.0,
@@ -1186,6 +1202,11 @@
     "2026",
     12,
     1.75
+   ],
+   [
+    "2026",
+    13,
+    1.75
    ]
   ],
   "benchmark": 100
@@ -1307,14 +1328,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 13,
       "kind": "Out",
       "injury": "Concussion",
-      "franchise": null,
-      "team": null
+      "franchise": 10,
+      "team": "Maddison Beer’s Boys"
      }
     ]
    }
@@ -1383,8 +1404,13 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 10,
+      "team": "Maddison Beer’s Boys"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

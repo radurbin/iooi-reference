@@ -76,7 +76,7 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "BAL",
-   "g": 12,
+   "g": 13,
    "gs": 5,
    "pts": 80.98,
    "bench_pts": 0.0,
@@ -84,12 +84,12 @@
    "best": 25.66,
    "wins": 4,
    "paa": -4.57,
-   "vor": 12.13,
-   "war": 0.14
+   "vor": 16.23,
+   "war": 0.19
   }
  ],
  "totals": {
-  "g": 63,
+  "g": 64,
   "gs": 47,
   "pts": 944.6,
   "bench_pts": 0.0,
@@ -97,8 +97,8 @@
   "best": 34.44,
   "wins": 30,
   "paa": 166.55,
-  "vor": 334.19,
-  "war": 3.95
+  "vor": 338.29,
+  "war": 4.0
  },
  "nfl": [
   {
@@ -1126,8 +1126,8 @@
    "proj": 19.94,
    "won": false,
    "paa": 7.17,
-   "vor": 11.89,
-   "war": 0.1405253322027857
+   "vor": 12.71,
+   "war": 0.15021673442366748
   },
   {
    "season": "2026",
@@ -1145,8 +1145,8 @@
    "proj": 20.88,
    "won": true,
    "paa": -2.54,
-   "vor": 1.43,
-   "war": 0.016900859970562114
+   "vor": 2.25,
+   "war": 0.026592262191443887
   },
   {
    "season": "2026",
@@ -1164,8 +1164,8 @@
    "proj": 24.86,
    "won": true,
    "paa": 3.72,
-   "vor": 7.27,
-   "war": 0.08592255383635425
+   "vor": 8.09,
+   "war": 0.09561395605723602
   },
   {
    "season": "2026",
@@ -1183,8 +1183,8 @@
    "proj": 22.32,
    "won": true,
    "paa": 3.86,
-   "vor": 5.31,
-   "war": 0.06275773877180757
+   "vor": 6.13,
+   "war": 0.07244914099268934
   },
   {
    "season": "2026",
@@ -1250,8 +1250,8 @@
    "proj": 20.62,
    "won": true,
    "paa": -16.78,
-   "vor": -13.77,
-   "war": -0.1627446446116366
+   "vor": -12.95,
+   "war": -0.15305324239075482
   },
   {
    "season": "2026",
@@ -1316,53 +1316,69 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-2-3",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "3294",
    "name": "Dak Prescott",
-   "score": 990,
-   "gs": 47,
-   "pts": 945.06,
-   "ppg": 20.11,
-   "war": 3.88
+   "score": 976,
+   "gs": 48,
+   "pts": 953.28,
+   "ppg": 19.86,
+   "war": 3.94
   },
   {
    "player": "8183",
    "name": "Brock Purdy",
-   "score": 955,
-   "gs": 48,
-   "pts": 947.12,
-   "ppg": 19.73,
-   "war": 3.71
+   "score": 959,
+   "gs": 49,
+   "pts": 976.94,
+   "ppg": 19.94,
+   "war": 4.0
   },
   {
    "player": "6904",
    "name": "Jalen Hurts",
-   "score": 920,
+   "score": 922,
    "gs": 50,
    "pts": 1004.6,
    "ppg": 20.09,
-   "war": 4.26
+   "war": 4.31
   },
   {
    "player": "3163",
    "name": "Jared Goff",
-   "score": 869,
-   "gs": 51,
-   "pts": 949.6,
-   "ppg": 18.62,
-   "war": 3.5
+   "score": 864,
+   "gs": 52,
+   "pts": 965.52,
+   "ppg": 18.57,
+   "war": 3.64
   },
   {
-   "player": "4046",
-   "name": "Patrick Mahomes",
-   "score": 843,
-   "gs": 54,
-   "pts": 1011.3,
-   "ppg": 18.73,
-   "war": 3.63
+   "player": "6770",
+   "name": "Joe Burrow",
+   "score": 842,
+   "gs": 41,
+   "pts": 815.84,
+   "ppg": 19.9,
+   "war": 3.42
   }
  ],
  "status": {
@@ -1378,7 +1394,7 @@
    "value": 944.6,
    "digits": 2,
    "rank": 14,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1386,26 +1402,26 @@
    "stat": "Games Started",
    "value": 47,
    "digits": 0,
-   "rank": 28,
-   "of": 427
+   "rank": 31,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 3.95,
+   "value": 4.0,
    "digits": 2,
    "rank": 15,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 334.2,
+   "value": 338.3,
    "digits": 1,
-   "rank": 15,
-   "of": 427
+   "rank": 16,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1413,8 +1429,8 @@
    "stat": "PAA",
    "value": 166.6,
    "digits": 1,
-   "rank": 14,
-   "of": 427
+   "rank": 13,
+   "of": 428
   },
   {
    "group": "Career",
@@ -1423,7 +1439,7 @@
    "value": 34.44,
    "digits": 2,
    "rank": 69,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -1431,7 +1447,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 20.1,
    "digits": 2,
-   "rank": 8,
+   "rank": 6,
    "of": 259
   },
   {
@@ -1441,7 +1457,7 @@
    "value": 944.6,
    "digits": 2,
    "rank": 7,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Career",
@@ -1449,17 +1465,17 @@
    "stat": "Games Started",
    "value": 47,
    "digits": 0,
-   "rank": 10,
-   "of": 68
+   "rank": 11,
+   "of": 69
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 3.95,
+   "value": 4.0,
    "digits": 2,
    "rank": 3,
-   "of": 68
+   "of": 69
   },
   {
    "group": "Franchise",
@@ -1477,7 +1493,7 @@
    "stat": "Games Started",
    "value": 17,
    "digits": 0,
-   "rank": 11,
+   "rank": 12,
    "of": 68,
    "franchise": 3
   },
@@ -1485,9 +1501,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 0.85,
+   "value": 0.9,
    "digits": 2,
-   "rank": 8,
+   "rank": 9,
    "of": 68,
    "franchise": 3
   },
@@ -1507,7 +1523,7 @@
    "stat": "Points",
    "value": 666.18,
    "digits": 2,
-   "rank": 3,
+   "rank": 4,
    "of": 71,
    "franchise": 8
   },
@@ -1607,8 +1623,8 @@
    "stat": "Points",
    "value": 80.98,
    "digits": 2,
-   "rank": 94,
-   "of": 253,
+   "rank": 100,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -1618,7 +1634,7 @@
    "value": 80.98,
    "digits": 2,
    "rank": 21,
-   "of": 41,
+   "of": 43,
    "season": "2026"
   },
   {
@@ -1627,8 +1643,8 @@
    "stat": "Points, 2024",
    "value": 371.3,
    "digits": 2,
-   "rank": 4,
-   "of": 1030,
+   "rank": 5,
+   "of": 1034,
    "season": "2024"
   },
   {
@@ -1637,8 +1653,8 @@
    "stat": "Points, 2023",
    "value": 294.88,
    "digits": 2,
-   "rank": 31,
-   "of": 1030,
+   "rank": 32,
+   "of": 1034,
    "season": "2023"
   },
   {
@@ -1647,8 +1663,8 @@
    "stat": "Points, 2025",
    "value": 197.44,
    "digits": 2,
-   "rank": 148,
-   "of": 1030,
+   "rank": 150,
+   "of": 1034,
    "season": "2025"
   },
   {
@@ -1657,16 +1673,16 @@
    "stat": "Points, 2026",
    "value": 80.98,
    "digits": 2,
-   "rank": 436,
-   "of": 1030,
+   "rank": 442,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 59.25,
+  "score": 59.75,
   "rank": 17,
-  "of": 427,
-  "war": 39.5,
+  "of": 428,
+  "war": 40.0,
   "starts": 11.75,
   "black_ink": 2.0,
   "awards": 6.0,
@@ -1929,62 +1945,67 @@
    [
     "2026",
     1,
-    58.25
+    58.35
    ],
    [
     "2026",
     2,
-    58.6
+    58.8
    ],
    [
     "2026",
     3,
-    59.75
+    60.05
    ],
    [
     "2026",
     4,
-    60.6
+    61.0
    ],
    [
     "2026",
     5,
-    60.6
+    61.0
    ],
    [
     "2026",
     6,
-    60.6
+    61.0
    ],
    [
     "2026",
     7,
-    60.6
+    61.0
    ],
    [
     "2026",
     8,
-    59.25
+    59.75
    ],
    [
     "2026",
     9,
-    59.25
+    59.75
    ],
    [
     "2026",
     10,
-    59.25
+    59.75
    ],
    [
     "2026",
     11,
-    59.25
+    59.75
    ],
    [
     "2026",
     12,
-    59.25
+    59.75
+   ],
+   [
+    "2026",
+    13,
+    59.75
    ]
   ],
   "benchmark": 100
@@ -2056,7 +2077,7 @@
     "season": "2026",
     "nfl": "BAL",
     "missed": 6,
-    "lost": 14.58,
+    "lost": 19.5,
     "injuries": [
      "Ankle",
      "Thumb"
@@ -2189,7 +2210,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 7.29
+    "lost": 9.75
    },
    {
     "season": "2026",
@@ -2213,7 +2234,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 7.29
+    "lost": 9.75
    }
   ],
   "now": {

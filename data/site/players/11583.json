@@ -106,10 +106,10 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "CAR",
-   "g": 5,
+   "g": 6,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 0.0,
+   "bench_pts": 3.0,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -119,10 +119,10 @@
   }
  ],
  "totals": {
-  "g": 37,
+  "g": 38,
   "gs": 1,
   "pts": 7.6,
-  "bench_pts": 10.1,
+  "bench_pts": 13.1,
   "ppg": 7.6,
   "best": 7.6,
   "wins": 1,
@@ -836,6 +836,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-1-8",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 3.0,
+   "proj": 5.54,
+   "won": true
   }
  ],
  "status": {
@@ -850,8 +866,8 @@
    "stat": "Points",
    "value": 7.6,
    "digits": 2,
-   "rank": 372,
-   "of": 427
+   "rank": 374,
+   "of": 428
   },
   {
    "group": "Career",
@@ -859,8 +875,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 366,
-   "of": 427
+   "rank": 367,
+   "of": 428
   },
   {
    "group": "Career",
@@ -868,8 +884,8 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 238,
-   "of": 427
+   "rank": 239,
+   "of": 428
   },
   {
    "group": "Career",
@@ -877,8 +893,8 @@
    "stat": "VOR",
    "value": -3.1,
    "digits": 1,
-   "rank": 239,
-   "of": 427
+   "rank": 240,
+   "of": 428
   },
   {
    "group": "Career",
@@ -886,8 +902,8 @@
    "stat": "PAA",
    "value": -12.3,
    "digits": 1,
-   "rank": 237,
-   "of": 427
+   "rank": 239,
+   "of": 428
   },
   {
    "group": "Career",
@@ -895,17 +911,17 @@
    "stat": "Best Game",
    "value": 7.6,
    "digits": 2,
-   "rank": 362,
-   "of": 427
+   "rank": 364,
+   "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 10.1,
+   "value": 13.1,
    "digits": 2,
-   "rank": 443,
-   "of": 517
+   "rank": 431,
+   "of": 518
   },
   {
    "group": "Career",
@@ -931,7 +947,7 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 67,
+   "rank": 66,
    "of": 100
   },
   {
@@ -940,8 +956,8 @@
    "stat": "Points",
    "value": 7.6,
    "digits": 2,
-   "rank": 61,
-   "of": 74,
+   "rank": 62,
+   "of": 75,
    "franchise": 10
   },
   {
@@ -951,7 +967,7 @@
    "value": 1,
    "digits": 0,
    "rank": 52,
-   "of": 74,
+   "of": 75,
    "franchise": 10
   },
   {
@@ -960,8 +976,8 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 41,
-   "of": 74,
+   "rank": 42,
+   "of": 75,
    "franchise": 10
   },
   {
@@ -980,8 +996,8 @@
    "stat": "Points",
    "value": 7.6,
    "digits": 2,
-   "rank": 217,
-   "of": 253,
+   "rank": 224,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -990,7 +1006,7 @@
    "stat": "Points",
    "value": 7.6,
    "digits": 2,
-   "rank": 52,
+   "rank": 54,
    "of": 61,
    "season": "2026"
   },
@@ -1000,16 +1016,16 @@
    "stat": "Points, 2026",
    "value": 7.6,
    "digits": 2,
-   "rank": 909,
-   "of": 1030,
+   "rank": 916,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 375,
-  "of": 427,
+  "rank": 376,
+  "of": 428,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -1243,6 +1259,11 @@
    [
     "2026",
     12,
+    0.25
+   ],
+   [
+    "2026",
+    13,
     0.25
    ]
   ],

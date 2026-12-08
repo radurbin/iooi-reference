@@ -141,13 +141,13 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "w": 4,
-   "l": 8,
+   "l": 9,
    "t": 0,
-   "pf": 1334.49,
-   "pa": 1516.94,
-   "max_pf": 1584.88,
+   "pf": 1397.51,
+   "pa": 1597.6,
+   "max_pf": 1671.56,
    "all_play_w": 30,
-   "all_play_l": 102,
+   "all_play_l": 113,
    "expected_w": 2.73,
    "playoff_w": 0,
    "playoff_l": 0,
@@ -156,21 +156,21 @@
    "finish": null,
    "transactions": 30,
    "trades": 3,
-   "seed": 10,
-   "efficiency": 0.842,
+   "seed": 11,
+   "efficiency": 0.8361,
    "luck": 1.27,
-   "ppg": 111.21,
-   "pct": 0.333,
+   "ppg": 107.5,
+   "pct": 0.308,
    "result": null
   }
  ],
  "totals": {
   "w": 19,
-  "l": 35,
+  "l": 36,
   "t": 0,
-  "pct": 0.352,
-  "pf": 6086.07,
-  "pa": 6914.38,
+  "pct": 0.345,
+  "pf": 6149.09,
+  "pa": 6995.04,
   "transactions": 162,
   "trades": 16,
   "toilet_w": 4,
@@ -188,27 +188,27 @@
     "player": "6797",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 63,
+    "g": 64,
     "gs": 53,
     "pts": 867.44,
     "best": 30.2,
     "wins": 18,
     "paa": -25.1,
-    "vor": 179.22,
-    "war": 2.12
+    "vor": 187.42,
+    "war": 2.22
    },
    {
     "player": "5872",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 63,
-    "gs": 38,
+    "g": 64,
+    "gs": 39,
     "pts": 528.55,
     "best": 35.8,
     "wins": 14,
-    "paa": 24.39,
-    "vor": 92.36,
-    "war": 1.09
+    "paa": 10.74,
+    "vor": 81.88,
+    "war": 0.97
    },
    {
     "player": "5892",
@@ -227,14 +227,14 @@
     "player": "9758",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 16,
-    "gs": 14,
-    "pts": 270.74,
+    "g": 17,
+    "gs": 15,
+    "pts": 284.26,
     "best": 35.56,
     "wins": 5,
-    "paa": 33.15,
-    "vor": 84.83,
-    "war": 1.0
+    "paa": 32.86,
+    "vor": 94.42,
+    "war": 1.12
    },
    {
     "player": "5967",
@@ -302,6 +302,19 @@
     "war": 0.05
    },
    {
+    "player": "12501",
+    "pos": "WR",
+    "years": "2026",
+    "g": 13,
+    "gs": 10,
+    "pts": 182.1,
+    "best": 32.4,
+    "wins": 3,
+    "paa": 44.05,
+    "vor": 77.3,
+    "war": 0.91
+   },
+   {
     "player": "7525",
     "pos": "WR",
     "years": "2024",
@@ -313,6 +326,19 @@
     "paa": 12.52,
     "vor": 38.5,
     "war": 0.46
+   },
+   {
+    "player": "12534",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 30,
+    "gs": 15,
+    "pts": 173.0,
+    "best": 31.0,
+    "wins": 5,
+    "paa": -43.8,
+    "vor": 29.31,
+    "war": 0.35
    },
    {
     "player": "7049",
@@ -331,7 +357,7 @@
     "player": "10213",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 28,
+    "g": 29,
     "gs": 16,
     "pts": 166.1,
     "best": 40.9,
@@ -339,19 +365,6 @@
     "paa": -48.5,
     "vor": -2.78,
     "war": -0.03
-   },
-   {
-    "player": "12534",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 29,
-    "gs": 14,
-    "pts": 164.0,
-    "best": 31.0,
-    "wins": 5,
-    "paa": -39.98,
-    "vor": 31.02,
-    "war": 0.37
    },
    {
     "player": "6826",
@@ -370,7 +383,7 @@
     "player": "9487",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 14,
+    "g": 15,
     "gs": 11,
     "pts": 157.8,
     "best": 30.4,
@@ -380,23 +393,10 @@
     "war": 0.5
    },
    {
-    "player": "12501",
-    "pos": "WR",
-    "years": "2026",
-    "g": 12,
-    "gs": 9,
-    "pts": 156.5,
-    "best": 32.4,
-    "wins": 3,
-    "paa": 32.1,
-    "vor": 62.18,
-    "war": 0.73
-   },
-   {
     "player": "7567",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 28,
+    "g": 29,
     "gs": 13,
     "pts": 142.7,
     "best": 31.4,
@@ -448,7 +448,7 @@
     "player": "8142",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 29,
+    "g": 30,
     "gs": 10,
     "pts": 124.6,
     "best": 24.6,
@@ -516,27 +516,27 @@
      "player": "6797",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 63,
+     "g": 64,
      "gs": 53,
      "pts": 867.44,
      "best": 30.2,
      "wins": 18,
      "paa": -25.1,
-     "vor": 179.22,
-     "war": 2.12
+     "vor": 187.42,
+     "war": 2.22
     },
     {
      "player": "9758",
      "pos": "QB",
      "years": "2025-2026",
-     "g": 16,
-     "gs": 14,
-     "pts": 270.74,
+     "g": 17,
+     "gs": 15,
+     "pts": 284.26,
      "best": 35.56,
      "wins": 5,
-     "paa": 33.15,
-     "vor": 84.83,
-     "war": 1.0
+     "paa": 32.86,
+     "vor": 94.42,
+     "war": 1.12
     },
     {
      "player": "421",
@@ -598,14 +598,14 @@
      "player": "5872",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 63,
-     "gs": 38,
+     "g": 64,
+     "gs": 39,
      "pts": 528.55,
      "best": 35.8,
      "wins": 14,
-     "paa": 24.39,
-     "vor": 92.36,
-     "war": 1.09
+     "paa": 10.74,
+     "vor": 81.88,
+     "war": 0.97
     },
     {
      "player": "2449",
@@ -621,17 +621,17 @@
      "war": 0.05
     },
     {
-     "player": "7525",
+     "player": "12501",
      "pos": "WR",
-     "years": "2024",
-     "g": 17,
-     "gs": 12,
-     "pts": 178.9,
-     "best": 30.0,
-     "wins": 5,
-     "paa": 12.52,
-     "vor": 38.5,
-     "war": 0.46
+     "years": "2026",
+     "g": 13,
+     "gs": 10,
+     "pts": 182.1,
+     "best": 32.4,
+     "wins": 3,
+     "paa": 44.05,
+     "vor": 77.3,
+     "war": 0.91
     }
    ],
    "TE": [
@@ -665,14 +665,14 @@
      "player": "5001",
      "pos": "TE",
      "years": "2026",
-     "g": 12,
-     "gs": 7,
-     "pts": 69.3,
+     "g": 13,
+     "gs": 8,
+     "pts": 70.8,
      "best": 26.0,
      "wins": 4,
-     "paa": -9.88,
-     "vor": -3.43,
-     "war": -0.04
+     "paa": -17.97,
+     "vor": -12.32,
+     "war": -0.15
     }
    ],
    "K": [
@@ -797,8 +797,8 @@
    "signings": 12,
    "adds": 16,
    "releases": 26,
-   "gs": 19,
-   "pts": 163.7
+   "gs": 20,
+   "pts": 165.2
   }
  ],
  "best_games": [
@@ -1305,7 +1305,7 @@
    "list": "Career WAR",
    "scope": 4,
    "rank": 1,
-   "value": "2.11",
+   "value": "2.20",
    "href": "franchise.html?id=4#all-time-leaders",
    "player": "6797",
    "franchise": 4
@@ -1374,21 +1374,21 @@
    {
     "season": "2026",
     "team": "Im Stroud Of You",
-    "games": 36,
-    "players": 9,
-    "lost": 32.36,
+    "games": 41,
+    "players": 11,
+    "lost": 41.28,
     "rank": 6,
-    "games_rank": 7,
+    "games_rank": 6,
     "of": 12,
     "worst": {
-     "player": "12534",
-     "name": "Kyle Monangai",
-     "pos": "RB",
-     "missed": 5,
-     "lost": 13.3
+     "player": "5872",
+     "name": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "missed": 4,
+     "lost": 14.48
     },
     "w": 4,
-    "l": 8
+    "l": 9
    }
   ],
   "players": [
@@ -1478,6 +1478,28 @@
     ]
    },
    {
+    "player": "5872",
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "missed": 8,
+    "lost": 25.88,
+    "injuries": [
+     "Shoulder",
+     "Hamstring",
+     "Calf",
+     "Heel"
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "seasons": [
+     "2023",
+     "2024",
+     "2025",
+     "2026"
+    ]
+   },
+   {
     "player": "6845",
     "name": "Zack Moss",
     "pos": "RB",
@@ -1492,28 +1514,6 @@
     ],
     "seasons": [
      "2024"
-    ]
-   },
-   {
-    "player": "5872",
-    "name": "Deebo Samuel Sr.",
-    "pos": "WR",
-    "missed": 7,
-    "lost": 22.26,
-    "injuries": [
-     "Hamstring",
-     "Shoulder",
-     "Calf",
-     "Heel"
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "seasons": [
-     "2023",
-     "2024",
-     "2025",
-     "2026"
     ]
    },
    {
@@ -1668,10 +1668,10 @@
   "total": {
    "franchise": 4,
    "name": "Im Stroud Of You",
-   "games": 143,
-   "lost": 224.85,
+   "games": 148,
+   "lost": 233.77,
    "seasons": 4,
-   "per_season": 56.21,
+   "per_season": 58.44,
    "worst": "2024"
   }
  }

@@ -24,7 +24,7 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "WAS",
-   "g": 12,
+   "g": 13,
    "gs": 4,
    "pts": 39.3,
    "bench_pts": 61.7,
@@ -37,7 +37,7 @@
   }
  ],
  "totals": {
-  "g": 12,
+  "g": 13,
   "gs": 4,
   "pts": 39.3,
   "bench_pts": 61.7,
@@ -275,6 +275,22 @@
    "paa": -6.07,
    "vor": -3.28,
    "war": -0.038765608883527085
+  },
+  {
+   "season": "2026",
+   "week": 13,
+   "date": "2026-12-03",
+   "game": "2026-13-5-12",
+   "kind": "regular",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -290,7 +306,7 @@
    "value": 39.3,
    "digits": 2,
    "rank": 289,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -298,8 +314,8 @@
    "stat": "Games Started",
    "value": 4,
    "digits": 0,
-   "rank": 290,
-   "of": 427
+   "rank": 293,
+   "of": 428
   },
   {
    "group": "Career",
@@ -308,7 +324,7 @@
    "value": -0.03,
    "digits": 2,
    "rank": 235,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -317,7 +333,7 @@
    "value": -2.6,
    "digits": 1,
    "rank": 236,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -326,7 +342,7 @@
    "value": -16.1,
    "digits": 1,
    "rank": 271,
-   "of": 427
+   "of": 428
   },
   {
    "group": "Career",
@@ -334,8 +350,8 @@
    "stat": "Best Game",
    "value": 21.2,
    "digits": 2,
-   "rank": 215,
-   "of": 427
+   "rank": 217,
+   "of": 428
   },
   {
    "group": "Career",
@@ -343,8 +359,8 @@
    "stat": "Bench Points",
    "value": 61.7,
    "digits": 2,
-   "rank": 267,
-   "of": 517
+   "rank": 271,
+   "of": 518
   },
   {
    "group": "Career",
@@ -380,7 +396,7 @@
    "value": 39.3,
    "digits": 2,
    "rank": 31,
-   "of": 51,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -390,7 +406,7 @@
    "value": 4,
    "digits": 0,
    "rank": 31,
-   "of": 51,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -399,8 +415,8 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 24,
-   "of": 51,
+   "rank": 23,
+   "of": 52,
    "franchise": 12
   },
   {
@@ -419,8 +435,8 @@
    "stat": "Points",
    "value": 39.3,
    "digits": 2,
-   "rank": 145,
-   "of": 253,
+   "rank": 148,
+   "of": 257,
    "season": "2026"
   },
   {
@@ -429,8 +445,8 @@
    "stat": "Points",
    "value": 39.3,
    "digits": 2,
-   "rank": 38,
-   "of": 67,
+   "rank": 39,
+   "of": 68,
    "season": "2026"
   },
   {
@@ -439,16 +455,16 @@
    "stat": "Points, 2026",
    "value": 39.3,
    "digits": 2,
-   "rank": 644,
-   "of": 1030,
+   "rank": 647,
+   "of": 1034,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.0,
-  "rank": 307,
-  "of": 427,
+  "rank": 308,
+  "of": 428,
   "war": 0.0,
   "starts": 1.0,
   "black_ink": 0.0,
@@ -513,6 +529,11 @@
     "2026",
     12,
     1.0
+   ],
+   [
+    "2026",
+    13,
+    1.0
    ]
   ],
   "benchmark": 100
@@ -535,14 +556,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 13,
       "kind": "Out",
       "injury": "Knee",
-      "franchise": null,
-      "team": null
+      "franchise": 12,
+      "team": "Team Win One Game"
      }
     ]
    }
@@ -561,8 +582,13 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 12,
+      "team": "Team Win One Game"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],
