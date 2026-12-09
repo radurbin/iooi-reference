@@ -571,6 +571,8 @@ def pick_ledger(trades, league, raw_traded):
     current = int(league["current_season"])
     drafted = {d["season"] for d in league["drafts"]}
     upcoming = [str(y) for y in range(current, current + FUTURE_SEASONS + 1) if str(y) not in drafted]
+    # A pick a trade moved further out than Sleeper lets teams trade (added by hand in trade_adjustments.json) still gets a ledger row and its own page.
+    upcoming += sorted(y for y in {x[0] for x in chains} if y not in upcoming and y not in drafted and int(y) > current)
     future = []
     for season in upcoming:
         for rnd in range(1, DRAFT_ROUNDS + 1):
@@ -580,6 +582,8 @@ def pick_ledger(trades, league, raw_traded):
     # Sleeper's own list of traded picks is the check on the chains built from trades.
     held = {(p["season"], p["round"], p["roster_id"]): p["owner_id"] for p in raw_traded}
     for pick in future:
+        if int(pick["season"]) > current + FUTURE_SEASONS:
+            continue   # further out than Sleeper lets teams trade: the pick does not exist there yet, so there is nothing to check against
         sleeper = held.get((pick["season"], pick["round"], pick["original"]), pick["original"])
         if sleeper != pick["holder"]:
             print(f"pick ledger: {pick['season']} round {pick['round']} (franchise {pick['original']}) held by {pick['holder']} in trades, {sleeper} on Sleeper")
