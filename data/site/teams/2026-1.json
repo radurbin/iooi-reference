@@ -27,7 +27,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 37,
+  "transactions": 38,
   "trades": 4,
   "seed": 1,
   "efficiency": 0.8646,
@@ -955,6 +955,22 @@
    "paa": -4.08,
    "vor": -7.5,
    "war": -0.09
+  },
+  {
+   "player": "167",
+   "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1807,6 +1823,24 @@
    "pts": 0.0,
    "wins": 0,
    "best": null
+  },
+  {
+   "date": "2026-12-09",
+   "season": "2026",
+   "type": "signing",
+   "player": "167",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "managers": [
+    "riley",
+    "emily"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -2229,6 +2263,21 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-09",
+   "season": "2026",
+   "player": "3321",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "managers": [
+    "riley",
+    "emily"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2245,6 +2294,7 @@
   "12536": "Jaylin Noel",
   "13296": "Caleb Douglas",
   "13420": "Bryce Lance",
+  "167": "Tom Brady",
   "1945": "Chris Boswell",
   "2133": "Davante Adams",
   "2449": "Stefon Diggs",
@@ -2434,8 +2484,8 @@
    "opp_record": "4-9",
    "opp_seed": 9,
    "chance": 0.789,
-   "proj": 142.47,
-   "opp_proj": 88.09
+   "proj": 142.15,
+   "opp_proj": 87.06
   }
  ],
  "injuries": {
