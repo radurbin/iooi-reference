@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 38,
+  "transactions": 40,
   "trades": 8,
   "seed": 4,
   "efficiency": 0.8709,
@@ -894,6 +894,22 @@
    "paa": -8.25,
    "vor": -7.5,
    "war": -0.09
+  },
+  {
+   "player": "13670",
+   "pos": "WR",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   },
   {
    "player": "4046",
@@ -1841,6 +1857,40 @@
    "pts": 0.0,
    "wins": 0,
    "best": null
+  },
+  {
+   "date": "2026-12-08",
+   "season": "2026",
+   "type": "claim",
+   "player": "13670",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-09",
+   "season": "2026",
+   "type": "signing",
+   "player": "KC",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -2237,6 +2287,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-08",
+   "season": "2026",
+   "player": "11610",
+   "franchise": 2,
+   "team": "Storm FC",
+   "managers": [
+    "alex"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2261,6 +2325,7 @@
   "13317": "Ted Hurst III",
   "13425": "Jalon Daniels",
   "13545": "Trey Smack",
+  "13670": "Harrison Wallace III",
   "1945": "Chris Boswell",
   "2307": "Marcus Mariota",
   "2747": "Jason Myers",
@@ -2437,8 +2502,8 @@
    "opp_record": "7-6",
    "opp_seed": 5,
    "chance": 0.542,
-   "proj": 153.5,
-   "opp_proj": 112.91
+   "proj": 153.29,
+   "opp_proj": 108.93
   }
  ],
  "injuries": {

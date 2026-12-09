@@ -26,8 +26,8 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 9,
-  "trades": 0,
+  "transactions": 10,
+  "trades": 1,
   "seed": 7,
   "efficiency": 0.8206,
   "luck": 0.36,
@@ -551,21 +551,6 @@
    "war": 0.0
   },
   {
-   "player": "13269",
-   "pos": "QB",
-   "nfl": "LV",
-   "g": 13,
-   "gs": 0,
-   "pts": 0.0,
-   "ppg": null,
-   "best": null,
-   "bench_pts": 52.88,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
-  },
-  {
    "player": "13274",
    "pos": "WR",
    "nfl": "PIT",
@@ -626,6 +611,21 @@
    "war": 0.0
   },
   {
+   "player": "13269",
+   "pos": "QB",
+   "nfl": "LV",
+   "g": 12,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 52.88,
+   "wins": 0,
+   "paa": 0.0,
+   "vor": 0.0,
+   "war": 0.0
+  },
+  {
    "player": "13405",
    "pos": "RB",
    "nfl": "WAS/MIA",
@@ -669,6 +669,22 @@
    "paa": 0.0,
    "vor": 0.0,
    "war": 0.0
+  },
+  {
+   "player": "12533",
+   "pos": "RB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -920,7 +936,19 @@
   }
  ],
  "draft_kind": "rookie",
- "trades": [],
+ "trades": [
+  {
+   "id": "1435484747756240896",
+   "date": "2026-12-06",
+   "with": [
+    {
+     "franchise": 5,
+     "team": "St. Brown VS Board💍"
+    }
+   ],
+   "got": 3
+  }
+ ],
  "similar": [
   {
    "season": "2025",
@@ -1145,6 +1173,7 @@
   "12483": "Jack Bech",
   "12491": "Corey Kiner",
   "12519": "Luther Burden III",
+  "12533": "Jacory Croskey-Merritt",
   "12545": "Tyler Shough",
   "13269": "Fernando Mendoza",
   "13274": "Germie Bernard",
@@ -1337,8 +1366,8 @@
    "opp_record": "4-9",
    "opp_seed": 10,
    "chance": 0.636,
-   "proj": 135.14,
-   "opp_proj": 92.93
+   "proj": 131.68,
+   "opp_proj": 92.56
   }
  ],
  "injuries": {

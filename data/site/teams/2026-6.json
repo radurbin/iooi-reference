@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 12,
+  "transactions": 13,
   "trades": 3,
   "seed": 5,
   "efficiency": 0.8876,
@@ -699,6 +699,22 @@
    "paa": -9.59,
    "vor": -10.39,
    "war": -0.12
+  },
+  {
+   "player": "3214",
+   "pos": "TE",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1142,12 +1158,29 @@
    "managers": [
     "makenzy"
    ],
-   "until": null,
+   "until": "2026-12-06",
    "g": 1,
    "gs": 1,
    "pts": 0.0,
    "wins": 0,
    "best": 0.0
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "type": "claim",
+   "player": "3214",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "managers": [
+    "makenzy"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -1276,6 +1309,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-06",
+   "season": "2026",
+   "player": "1339",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "managers": [
+    "makenzy"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -1291,6 +1338,7 @@
   "1339": "Zach Ertz",
   "13401": "Michael Trigg",
   "2216": "Mike Evans",
+  "3214": "Hunter Henry",
   "4039": "Cooper Kupp",
   "4199": "Aaron Jones Sr.",
   "4943": "Sam Darnold",
@@ -1605,8 +1653,8 @@
    "opp_record": "9-4",
    "opp_seed": 4,
    "chance": 0.458,
-   "proj": 112.91,
-   "opp_proj": 153.5
+   "proj": 108.93,
+   "opp_proj": 153.29
   }
  ],
  "injuries": {
@@ -1733,7 +1781,6 @@
     "missed": 5,
     "lost": 0.0,
     "injuries": [
-     "Shoulder",
      "Knee"
     ],
     "weeks": [
