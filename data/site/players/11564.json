@@ -1505,14 +1505,15 @@
    {
     "season": "2026",
     "nfl": "NE",
-    "missed": 2,
+    "missed": 3,
     "lost": 11.8,
     "injuries": [
      "Fibula"
     ],
     "weeks": [
      12,
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
@@ -1532,6 +1533,13 @@
       "injury": "Fibula",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Fibula",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1540,12 +1548,13 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 13,
+    "to": 14,
     "weeks": [
      12,
-     13
+     13,
+     14
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "NE",
     "injury": "Fibula",
     "kinds": [
@@ -1565,7 +1574,7 @@
    "status": "Out",
    "injury": "Ankle",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }
