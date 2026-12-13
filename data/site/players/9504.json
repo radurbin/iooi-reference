@@ -132,7 +132,7 @@
    "team": "HOU",
    "g": 10,
    "pts": 74.9,
-   "rank": 68
+   "rank": 69
   }
  ],
  "history": [
@@ -995,7 +995,7 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 301,
+   "rank": 306,
    "of": 428
   },
   {
@@ -1004,7 +1004,7 @@
    "stat": "VOR",
    "value": -10.1,
    "digits": 1,
-   "rank": 303,
+   "rank": 309,
    "of": 428
   },
   {
@@ -1584,14 +1584,15 @@
    {
     "season": "2026",
     "nfl": "HOU",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Hip"
     ],
     "weeks": [
      12,
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
@@ -1611,6 +1612,13 @@
       "injury": "Hip",
       "franchise": 4,
       "team": "Im Stroud Of You"
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Hip",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1756,12 +1764,13 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 13,
+    "to": 14,
     "weeks": [
      12,
-     13
+     13,
+     14
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "HOU",
     "injury": "Hip",
     "kinds": [
@@ -1781,7 +1790,7 @@
    "status": "Out",
    "injury": "Hip",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

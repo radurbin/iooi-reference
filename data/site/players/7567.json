@@ -73,8 +73,8 @@
    "best": 16.5,
    "wins": 2,
    "paa": -38.59,
-   "vor": -12.15,
-   "war": -0.14
+   "vor": -10.5,
+   "war": -0.12
   }
  ],
  "totals": {
@@ -86,8 +86,8 @@
   "best": 31.4,
   "wins": 4,
   "paa": -53.67,
-  "vor": 15.65,
-  "war": 0.18
+  "vor": 17.3,
+  "war": 0.2
  },
  "nfl": [
   {
@@ -116,7 +116,7 @@
    "team": "TB",
    "g": 11,
    "pts": 88.0,
-   "rank": 39
+   "rank": 42
   }
  ],
  "history": [
@@ -618,8 +618,8 @@
    "proj": 9.52,
    "won": true,
    "paa": -9.8,
-   "vor": -7.11,
-   "war": -0.0840315485249627
+   "vor": -6.78,
+   "war": -0.08013135007021759
   },
   {
    "season": "2026",
@@ -637,8 +637,8 @@
    "proj": 7.75,
    "won": true,
    "paa": -7.37,
-   "vor": -0.51,
-   "war": -0.006027579430060615
+   "vor": -0.18,
+   "war": -0.002127380975315511
   },
   {
    "season": "2026",
@@ -656,8 +656,8 @@
    "proj": 7.71,
    "won": false,
    "paa": -0.2,
-   "vor": 5.79,
-   "war": 0.06843075470598227
+   "vor": 6.12,
+   "war": 0.07233095316072738
   },
   {
    "season": "2026",
@@ -675,8 +675,8 @@
    "proj": 7.72,
    "won": false,
    "paa": -2.43,
-   "vor": 0.39,
-   "war": 0.004609325446516941
+   "vor": 0.72,
+   "war": 0.008509523901262044
   },
   {
    "season": "2026",
@@ -694,8 +694,8 @@
    "proj": null,
    "won": false,
    "paa": -18.79,
-   "vor": -10.71,
-   "war": -0.12657916803127292
+   "vor": -10.38,
+   "war": -0.12267896957652781
   },
   {
    "season": "2026",
@@ -754,7 +754,7 @@
    "gs": 13,
    "pts": 142.35,
    "ppg": 10.95,
-   "war": 0.18
+   "war": 0.2
   },
   {
    "player": "8408",
@@ -763,12 +763,12 @@
    "gs": 14,
    "pts": 155.9,
    "ppg": 11.14,
-   "war": 0.23
+   "war": 0.25
   },
   {
    "player": "6845",
    "name": "Zack Moss",
-   "score": 960,
+   "score": 959,
    "gs": 14,
    "pts": 140.5,
    "ppg": 10.04,
@@ -777,7 +777,7 @@
   {
    "player": "5987",
    "name": "Alexander Mattison",
-   "score": 958,
+   "score": 956,
    "gs": 12,
    "pts": 126.6,
    "ppg": 10.55,
@@ -786,7 +786,7 @@
   {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 947,
+   "score": 946,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
@@ -821,7 +821,7 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.18,
+   "value": 0.2,
    "digits": 2,
    "rank": 165,
    "of": 428
@@ -830,7 +830,7 @@
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 15.7,
+   "value": 17.3,
    "digits": 1,
    "rank": 165,
    "of": 428
@@ -893,7 +893,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.18,
+   "value": 0.2,
    "digits": 2,
    "rank": 50,
    "of": 100
@@ -922,9 +922,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": 0.25,
+   "value": 0.27,
    "digits": 2,
-   "rank": 17,
+   "rank": 16,
    "of": 84,
    "franchise": 4
   },
@@ -1070,10 +1070,10 @@
   }
  ],
  "hof": {
-  "score": 5.3,
-  "rank": 201,
+  "score": 5.5,
+  "rank": 199,
   "of": 428,
-  "war": 1.8,
+  "war": 2.0,
   "starts": 3.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1356,42 +1356,42 @@
    [
     "2026",
     6,
-    4.9
+    5.0
    ],
    [
     "2026",
     7,
-    5.15
+    5.25
    ],
    [
     "2026",
     8,
-    6.1
+    6.2
    ],
    [
     "2026",
     9,
-    6.35
+    6.55
    ],
    [
     "2026",
     10,
-    5.3
+    5.5
    ],
    [
     "2026",
     11,
-    5.3
+    5.5
    ],
    [
     "2026",
     12,
-    5.3
+    5.5
    ],
    [
     "2026",
     13,
-    5.3
+    5.5
    ]
   ],
   "benchmark": 100
@@ -1428,13 +1428,14 @@
    {
     "season": "2026",
     "nfl": "TB",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Shoulder"
     ],
     "weeks": [
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR"
@@ -1447,6 +1448,13 @@
       "injury": "Shoulder",
       "franchise": 4,
       "team": "Im Stroud Of You"
+     },
+     {
+      "week": 14,
+      "kind": "IR",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1477,11 +1485,12 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "TB",
     "injury": "Shoulder",
     "kinds": [
@@ -1501,7 +1510,7 @@
    "status": "IR",
    "injury": "Shoulder",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

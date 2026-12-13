@@ -64,8 +64,8 @@
    "best": 22.18,
    "wins": 3,
    "paa": -6.09,
-   "vor": 11.91,
-   "war": 0.14
+   "vor": 17.51,
+   "war": 0.21
   }
  ],
  "totals": {
@@ -77,8 +77,8 @@
   "best": 22.18,
   "wins": 9,
   "paa": -54.88,
-  "vor": -11.91,
-  "war": -0.14
+  "vor": -6.31,
+  "war": -0.07
  },
  "nfl": [
   {
@@ -100,7 +100,7 @@
    "team": "CLE",
    "g": 10,
    "pts": 163.02,
-   "rank": 20
+   "rank": 21
   }
  ],
  "history": [
@@ -662,8 +662,8 @@
    "proj": 14.46,
    "won": true,
    "paa": -1.6,
-   "vor": 0.67,
-   "war": 0.00791858474145218
+   "vor": 1.79,
+   "war": 0.02115562192119314
   },
   {
    "season": "2026",
@@ -681,8 +681,8 @@
    "proj": 14.2,
    "won": false,
    "paa": -6.99,
-   "vor": -0.15,
-   "war": -0.0017728174794295925
+   "vor": 0.97,
+   "war": 0.011464219700311364
   },
   {
    "season": "2026",
@@ -700,8 +700,8 @@
    "proj": 14.29,
    "won": false,
    "paa": -5.69,
-   "vor": -2.69,
-   "war": -0.03179252679777069
+   "vor": -1.57,
+   "war": -0.018555489618029736
   },
   {
    "season": "2026",
@@ -767,8 +767,8 @@
    "proj": 15.48,
    "won": true,
    "paa": 4.53,
-   "vor": 9.23,
-   "war": 0.10908736890090093
+   "vor": 10.35,
+   "war": 0.12232440608064188
   },
   {
    "season": "2026",
@@ -802,8 +802,8 @@
    "proj": 15.62,
    "won": true,
    "paa": 3.66,
-   "vor": 4.85,
-   "war": 0.05732109850155682
+   "vor": 5.97,
+   "war": 0.07055813568129778
   },
   {
    "season": "2026",
@@ -826,11 +826,11 @@
   {
    "player": "6011",
    "name": "Gardner Minshew II",
-   "score": 976,
+   "score": 975,
    "gs": 13,
    "pts": 164.56,
    "ppg": 12.66,
-   "war": -0.16
+   "war": -0.13
   },
   {
    "player": "11559",
@@ -839,12 +839,12 @@
    "gs": 11,
    "pts": 142.98,
    "ppg": 13.0,
-   "war": 0.11
+   "war": 0.18
   },
   {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 901,
+   "score": 903,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
@@ -853,7 +853,7 @@
   {
    "player": "4179",
    "name": "Joshua Dobbs",
-   "score": 892,
+   "score": 890,
    "gs": 9,
    "pts": 109.08,
    "ppg": 12.12,
@@ -862,11 +862,11 @@
   {
    "player": "9229",
    "name": "Anthony Richardson Sr.",
-   "score": 834,
+   "score": 838,
    "gs": 16,
    "pts": 240.38,
    "ppg": 15.02,
-   "war": 0.4
+   "war": 0.42
   }
  ],
  "status": {
@@ -897,18 +897,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.07,
    "digits": 2,
-   "rank": 321,
+   "rank": 261,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -11.9,
+   "value": -6.3,
    "digits": 1,
-   "rank": 326,
+   "rank": 269,
    "of": 428
   },
   {
@@ -969,9 +969,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.07,
    "digits": 2,
-   "rank": 59,
+   "rank": 51,
    "of": 69
   },
   {
@@ -998,9 +998,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.14,
+   "value": 0.21,
    "digits": 2,
-   "rank": 14,
+   "rank": 10,
    "of": 52,
    "franchise": 12
   },
@@ -1817,15 +1817,16 @@
    {
     "season": "2026",
     "nfl": "CLE",
-    "missed": 2,
-    "lost": 6.7,
+    "missed": 3,
+    "lost": 8.94,
     "injuries": [
-     "Concussion",
-     "Knee - ACL"
+     "Knee - ACL",
+     "Concussion"
     ],
     "weeks": [
      9,
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR",
@@ -1846,6 +1847,13 @@
       "injury": "Knee - ACL",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 14,
+      "kind": "IR",
+      "injury": "Knee - ACL",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2007,16 +2015,17 @@
      }
     ],
     "rostered": 1,
-    "lost": 3.35
+    "lost": 4.47
    },
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "CLE",
     "injury": "Knee - ACL",
     "kinds": [
@@ -2029,14 +2038,14 @@
      }
     ],
     "rostered": 1,
-    "lost": 3.35
+    "lost": 4.47
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Knee - ACL",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

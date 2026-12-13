@@ -47,7 +47,7 @@
    "team": "IND",
    "g": 11,
    "pts": 55.5,
-   "rank": 59
+   "rank": 61
   }
  ],
  "history": [
@@ -297,16 +297,18 @@
    {
     "season": "2026",
     "nfl": "IND",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Hamstring"
     ],
     "weeks": [
-     12
+     12,
+     14
     ],
     "kinds": [
-     "Out"
+     "Out",
+     "Questionable"
     ],
     "rostered": 1,
     "games": [
@@ -316,6 +318,13 @@
       "injury": "Hamstring",
       "franchise": 5,
       "team": "St. Brown VS Board💍"
+     },
+     {
+      "week": 14,
+      "kind": "Questionable",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -324,15 +333,17 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 12,
+    "to": 14,
     "weeks": [
-     12
+     12,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "IND",
     "injury": "Hamstring",
     "kinds": [
-     "Out"
+     "Out",
+     "Questionable"
     ],
     "teams": [
      {
@@ -348,7 +359,7 @@
    "status": "Out",
    "injury": "Hamstring",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

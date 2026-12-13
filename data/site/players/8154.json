@@ -139,7 +139,7 @@
    "team": "ATL",
    "g": 6,
    "pts": 58.4,
-   "rank": 56
+   "rank": 58
   }
  ],
  "history": [
@@ -1265,11 +1265,11 @@
   {
    "player": "12495",
    "name": "Ollie Gordon II",
-   "score": 928,
+   "score": 929,
    "gs": 18,
    "pts": 119.9,
    "ppg": 6.66,
-   "war": -0.56
+   "war": -0.54
   },
   {
    "player": "6151",
@@ -1296,7 +1296,7 @@
    "gs": 8,
    "pts": 58.5,
    "ppg": 7.31,
-   "war": -0.22
+   "war": -0.21
   },
   {
    "player": "6130",
@@ -1305,7 +1305,7 @@
    "gs": 17,
    "pts": 143.9,
    "ppg": 8.46,
-   "war": -0.3
+   "war": -0.28
   }
  ],
  "status": {
@@ -1338,7 +1338,7 @@
    "stat": "WAR",
    "value": -0.42,
    "digits": 2,
-   "rank": 399,
+   "rank": 400,
    "of": 428
   },
   {
@@ -1347,7 +1347,7 @@
    "stat": "VOR",
    "value": -35.1,
    "digits": 1,
-   "rank": 399,
+   "rank": 400,
    "of": 428
   },
   {
@@ -1999,7 +1999,7 @@
    {
     "season": "2026",
     "nfl": "ATL",
-    "missed": 6,
+    "missed": 7,
     "lost": 0.0,
     "injuries": [
      "Hamstring"
@@ -2010,7 +2010,8 @@
      9,
      10,
      12,
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR",
@@ -2059,6 +2060,13 @@
       "injury": "Hamstring",
       "franchise": 9,
       "team": "Clandestine Ball Busters"
+     },
+     {
+      "week": 14,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2136,16 +2144,17 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 13,
+    "to": 14,
     "weeks": [
      7,
      8,
      9,
      10,
      12,
-     13
+     13,
+     14
     ],
-    "missed": 6,
+    "missed": 7,
     "nfl": "ATL",
     "injury": "Hamstring",
     "kinds": [
@@ -2166,7 +2175,7 @@
    "status": "IR",
    "injury": "Hamstring",
    "since": null,
-   "streak": 6
+   "streak": 7
   }
  }
 }

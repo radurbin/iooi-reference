@@ -79,7 +79,7 @@
    "team": "KC",
    "g": 11,
    "pts": 23.3,
-   "rank": 127
+   "rank": 131
   }
  ],
  "history": [
@@ -642,13 +642,14 @@
    {
     "season": "2026",
     "nfl": "KC",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Ankle"
     ],
     "weeks": [
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR"
@@ -661,6 +662,13 @@
       "injury": "Ankle",
       "franchise": 7,
       "team": "the dart side 🛸💍"
+     },
+     {
+      "week": 14,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -694,11 +702,12 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "KC",
     "injury": "Ankle",
     "kinds": [
@@ -718,7 +727,7 @@
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

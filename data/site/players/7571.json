@@ -155,7 +155,7 @@
    "team": "BAL",
    "g": 12,
    "pts": 78.8,
-   "rank": 63
+   "rank": 65
   }
  ],
  "history": [
@@ -1037,6 +1037,31 @@
       "team": "Kolkata Kommies"
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "BAL",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Illness"
+    ],
+    "weeks": [
+     14
+    ],
+    "kinds": [
+     "Doubtful"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 14,
+      "kind": "Doubtful",
+      "injury": "Illness",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -1106,13 +1131,30 @@
     ],
     "rostered": 1,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 14,
+    "to": 14,
+    "weeks": [
+     14
+    ],
+    "missed": 1,
+    "nfl": "BAL",
+    "injury": "Illness",
+    "kinds": [
+     "Doubtful"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
-   "status": "Doubtful",
+   "status": "Out",
    "injury": "Illness",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

@@ -96,8 +96,8 @@
    "best": 23.7,
    "wins": 5,
    "paa": -10.61,
-   "vor": -10.62,
-   "war": -0.13
+   "vor": 1.22,
+   "war": 0.01
   }
  ],
  "totals": {
@@ -109,8 +109,8 @@
   "best": 27.0,
   "wins": 18,
   "paa": -66.99,
-  "vor": -44.42,
-  "war": -0.52
+  "vor": -32.58,
+  "war": -0.39
  },
  "nfl": [
   {
@@ -139,7 +139,7 @@
    "team": "PHI",
    "g": 9,
    "pts": 82.3,
-   "rank": 24
+   "rank": 26
   }
  ],
  "history": [
@@ -1091,8 +1091,8 @@
    "proj": 9.96,
    "won": true,
    "paa": 15.03,
-   "vor": 13.31,
-   "war": 0.15730800434138584
+   "vor": 14.79,
+   "war": 0.1747998034717578
   },
   {
    "season": "2026",
@@ -1110,8 +1110,8 @@
    "proj": 10.17,
    "won": false,
    "paa": -11.19,
-   "vor": -8.99,
-   "war": -0.10625086093381358
+   "vor": -7.51,
+   "war": -0.08875906180344159
   },
   {
    "season": "2026",
@@ -1177,8 +1177,8 @@
    "proj": 10.51,
    "won": false,
    "paa": 1.24,
-   "vor": 1.71,
-   "war": 0.020210119265497355
+   "vor": 3.19,
+   "war": 0.03770191839586933
   },
   {
    "season": "2026",
@@ -1196,8 +1196,8 @@
    "proj": 11.52,
    "won": true,
    "paa": 0.09,
-   "vor": 0.91,
-   "war": 0.010755092708539528
+   "vor": 2.39,
+   "war": 0.02824689183891151
   },
   {
    "season": "2026",
@@ -1215,8 +1215,8 @@
    "proj": 10.27,
    "won": true,
    "paa": -5.55,
-   "vor": -3.09,
-   "war": -0.03652004007624961
+   "vor": -1.61,
+   "war": -0.019028240945877628
   },
   {
    "season": "2026",
@@ -1234,8 +1234,8 @@
    "proj": 9.74,
    "won": true,
    "paa": -1.59,
-   "vor": -0.39,
-   "war": -0.004609325446516941
+   "vor": 1.09,
+   "war": 0.01288247368385504
   },
   {
    "season": "2026",
@@ -1269,8 +1269,8 @@
    "proj": 9.89,
    "won": true,
    "paa": -2.63,
-   "vor": -5.59,
-   "war": -0.06606699806674281
+   "vor": -4.11,
+   "war": -0.04857519893637084
   },
   {
    "season": "2026",
@@ -1288,8 +1288,8 @@
    "proj": 10.8,
    "won": false,
    "paa": -6.01,
-   "vor": -8.49,
-   "war": -0.10034146933571494
+   "vor": -7.01,
+   "war": -0.08284967020534295
   },
   {
    "season": "2026",
@@ -1312,29 +1312,38 @@
   {
    "player": "7553",
    "name": "Kyle Pitts Sr.",
-   "score": 872,
+   "score": 871,
    "gs": 41,
    "pts": 352.3,
    "ppg": 8.59,
-   "war": -0.72
+   "war": -0.61
   },
   {
    "player": "10236",
    "name": "Dalton Kincaid",
-   "score": 851,
+   "score": 854,
    "gs": 41,
    "pts": 337.0,
    "ppg": 8.22,
-   "war": -0.9
+   "war": -0.76
   },
   {
    "player": "8110",
    "name": "Jake Ferguson",
-   "score": 785,
+   "score": 799,
    "gs": 34,
    "pts": 350.0,
    "ppg": 10.29,
-   "war": 0.21
+   "war": 0.28
+  },
+  {
+   "player": "5012",
+   "name": "Mark Andrews",
+   "score": 731,
+   "gs": 47,
+   "pts": 437.9,
+   "ppg": 9.32,
+   "war": -0.24
   },
   {
    "player": "7600",
@@ -1343,16 +1352,7 @@
    "gs": 22,
    "pts": 202.3,
    "ppg": 9.2,
-   "war": -0.28
-  },
-  {
-   "player": "5012",
-   "name": "Mark Andrews",
-   "score": 728,
-   "gs": 47,
-   "pts": 437.9,
-   "ppg": 9.32,
-   "war": -0.29
+   "war": -0.14
   }
  ],
  "status": {
@@ -1393,18 +1393,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.52,
+   "value": -0.39,
    "digits": 2,
-   "rank": 405,
+   "rank": 399,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -44.4,
+   "value": -32.6,
    "digits": 1,
-   "rank": 406,
+   "rank": 399,
    "of": 428
   },
   {
@@ -1465,9 +1465,9 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.52,
+   "value": -0.39,
    "digits": 2,
-   "rank": 47,
+   "rank": 46,
    "of": 52
   },
   {
@@ -1534,9 +1534,9 @@
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "WAR",
-   "value": -0.13,
+   "value": 0.01,
    "digits": 2,
-   "rank": 35,
+   "rank": 27,
    "of": 40,
    "franchise": 6
   },
@@ -1576,7 +1576,7 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 63,
+   "rank": 64,
    "of": 75,
    "franchise": 10
   },
@@ -2192,8 +2192,8 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 3,
-    "lost": 0.0,
+    "missed": 4,
+    "lost": 0.69,
     "injuries": [
      "Knee",
      "Shoulder"
@@ -2201,7 +2201,8 @@
     "weeks": [
      3,
      4,
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
@@ -2228,6 +2229,13 @@
       "injury": "Shoulder",
       "franchise": 6,
       "team": "got that DAWG"
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2354,16 +2362,17 @@
      }
     ],
     "rostered": 2,
-    "lost": 0.0
+    "lost": 0.46
    },
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "PHI",
     "injury": "Shoulder",
     "kinds": [
@@ -2376,14 +2385,14 @@
      }
     ],
     "rostered": 1,
-    "lost": 0.0
+    "lost": 0.23
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Shoulder",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

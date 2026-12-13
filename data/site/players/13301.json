@@ -54,7 +54,7 @@
    "team": "WAS",
    "g": 11,
    "pts": 101.0,
-   "rank": 48
+   "rank": 52
   }
  ],
  "history": [
@@ -323,7 +323,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 235,
+   "rank": 238,
    "of": 428
   },
   {
@@ -332,7 +332,7 @@
    "stat": "VOR",
    "value": -2.6,
    "digits": 1,
-   "rank": 236,
+   "rank": 239,
    "of": 428
   },
   {
@@ -415,7 +415,7 @@
    "stat": "WAR",
    "value": -0.03,
    "digits": 2,
-   "rank": 23,
+   "rank": 24,
    "of": 52,
    "franchise": 12
   },
@@ -545,13 +545,14 @@
    {
     "season": "2026",
     "nfl": "WAS",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
@@ -564,6 +565,13 @@
       "injury": "Knee",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -572,11 +580,12 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "WAS",
     "injury": "Knee",
     "kinds": [
@@ -596,7 +605,7 @@
    "status": "Out",
    "injury": "Knee - Meniscus",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

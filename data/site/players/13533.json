@@ -148,13 +148,15 @@
    {
     "season": "2026",
     "nfl": "NO",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
-     "Hamstring"
+     "Hamstring",
+     "Knee"
     ],
     "weeks": [
-     3
+     3,
+     14
     ],
     "kinds": [
      "Out"
@@ -167,6 +169,13 @@
       "injury": "Hamstring",
       "franchise": 10,
       "team": "Maddison Beer’s Boys"
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -192,6 +201,23 @@
      }
     ],
     "rostered": 1,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 14,
+    "to": 14,
+    "weeks": [
+     14
+    ],
+    "missed": 1,
+    "nfl": "NO",
+    "injury": "Knee",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
     "lost": 0.0
    }
   ],

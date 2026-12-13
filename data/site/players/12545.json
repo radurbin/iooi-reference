@@ -48,8 +48,8 @@
    "best": 23.9,
    "wins": 2,
    "paa": -13.52,
-   "vor": 4.83,
-   "war": 0.06
+   "vor": 10.43,
+   "war": 0.12
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 23.9,
   "wins": 2,
   "paa": -13.52,
-  "vor": 4.83,
-  "war": 0.06
+  "vor": 10.43,
+  "war": 0.12
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "NO",
    "g": 11,
    "pts": 189.32,
-   "rank": 13
+   "rank": 14
   }
  ],
  "history": [
@@ -415,8 +415,8 @@
    "proj": 18.39,
    "won": true,
    "paa": 6.58,
-   "vor": 10.95,
-   "war": 0.12941567599836024
+   "vor": 12.07,
+   "war": 0.14265271317810121
   },
   {
    "season": "2026",
@@ -434,8 +434,8 @@
    "proj": 17.25,
    "won": false,
    "paa": 0.92,
-   "vor": 3.19,
-   "war": 0.03770191839586933
+   "vor": 4.31,
+   "war": 0.05093895557561029
   },
   {
    "season": "2026",
@@ -453,8 +453,8 @@
    "proj": 15.07,
    "won": false,
    "paa": -18.45,
-   "vor": -11.61,
-   "war": -0.13721607290785046
+   "vor": -10.49,
+   "war": -0.1239790357281095
   },
   {
    "season": "2026",
@@ -552,8 +552,8 @@
    "proj": 15.63,
    "won": true,
    "paa": -2.05,
-   "vor": 1.63,
-   "war": 0.019264616609801572
+   "vor": 2.75,
+   "war": 0.03250165378954253
   },
   {
    "season": "2026",
@@ -571,8 +571,8 @@
    "proj": 16.12,
    "won": false,
    "paa": -0.52,
-   "vor": 0.67,
-   "war": 0.00791858474145218
+   "vor": 1.79,
+   "war": 0.02115562192119314
   },
   {
    "season": "2026",
@@ -619,18 +619,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.06,
+   "value": 0.12,
    "digits": 2,
-   "rank": 193,
+   "rank": 184,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 4.8,
+   "value": 10.4,
    "digits": 1,
-   "rank": 198,
+   "rank": 184,
    "of": 428
   },
   {
@@ -682,7 +682,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.06,
+   "value": 0.12,
    "digits": 2,
    "rank": 39,
    "of": 69
@@ -711,9 +711,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 0.06,
+   "value": 0.12,
    "digits": 2,
-   "rank": 16,
+   "rank": 15,
    "of": 45,
    "franchise": 11
   },
@@ -760,10 +760,10 @@
  ],
  "similar": [],
  "hof": {
-  "score": 1.85,
-  "rank": 275,
+  "score": 2.45,
+  "rank": 254,
   "of": 428,
-  "war": 0.6,
+  "war": 1.2,
   "starts": 1.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -866,57 +866,57 @@
    [
     "2026",
     3,
-    1.55
+    1.65
    ],
    [
     "2026",
     4,
-    2.2
+    2.4
    ],
    [
     "2026",
     5,
-    1.05
+    1.45
    ],
    [
     "2026",
     6,
-    1.05
+    1.45
    ],
    [
     "2026",
     7,
-    1.05
+    1.45
    ],
    [
     "2026",
     8,
-    1.05
+    1.45
    ],
    [
     "2026",
     9,
-    1.05
+    1.45
    ],
    [
     "2026",
     10,
-    1.05
+    1.45
    ],
    [
     "2026",
     11,
-    1.5
+    2.0
    ],
    [
     "2026",
     12,
-    1.85
+    2.45
    ],
    [
     "2026",
     13,
-    1.85
+    2.45
    ]
   ],
   "benchmark": 100
@@ -928,13 +928,14 @@
    {
     "season": "2026",
     "nfl": "NO",
-    "missed": 1,
-    "lost": 4.26,
+    "missed": 2,
+    "lost": 5.38,
     "injuries": [
      "Shoulder"
     ],
     "weeks": [
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
@@ -947,6 +948,13 @@
       "injury": "Shoulder",
       "franchise": 11,
       "team": "BubbaNASTIES"
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -955,11 +963,12 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "NO",
     "injury": "Shoulder",
     "kinds": [
@@ -972,14 +981,14 @@
      }
     ],
     "rostered": 1,
-    "lost": 4.26
+    "lost": 5.38
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Shoulder - AC Joint",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }
