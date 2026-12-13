@@ -41,8 +41,8 @@
    "best": 21.4,
    "wins": 0,
    "paa": 3.66,
-   "vor": 9.57,
-   "war": 0.11
+   "vor": 7.68,
+   "war": 0.09
   },
   {
    "season": "2026",
@@ -57,8 +57,8 @@
    "best": 16.2,
    "wins": 1,
    "paa": -4.74,
-   "vor": 5.64,
-   "war": 0.07
+   "vor": 1.86,
+   "war": 0.02
   }
  ],
  "totals": {
@@ -70,8 +70,8 @@
   "best": 21.4,
   "wins": 1,
   "paa": -1.08,
-  "vor": 15.21,
-  "war": 0.18
+  "vor": 9.54,
+  "war": 0.11
  },
  "nfl": [
   {
@@ -216,8 +216,8 @@
    "proj": 13.0,
    "won": false,
    "paa": 3.66,
-   "vor": 9.57,
-   "war": 0.113105755187608
+   "vor": 7.68,
+   "war": 0.09076825494679513
   },
   {
    "season": "2026",
@@ -251,8 +251,8 @@
    "proj": 16.96,
    "won": false,
    "paa": -3.29,
-   "vor": 1.27,
-   "war": 0.015009854659170551
+   "vor": -0.62,
+   "war": -0.007327645581642316
   },
   {
    "season": "2026",
@@ -270,8 +270,8 @@
    "proj": 15.92,
    "won": true,
    "paa": -1.45,
-   "vor": 4.37,
-   "war": 0.05164808256738213
+   "vor": 2.48,
+   "war": 0.029310582326569263
   }
  ],
  "status": {
@@ -301,18 +301,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.18,
+   "value": 0.11,
    "digits": 2,
-   "rank": 170,
+   "rank": 172,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 15.2,
+   "value": 9.5,
    "digits": 1,
-   "rank": 171,
+   "rank": 172,
    "of": 428
   },
   {
@@ -364,9 +364,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.18,
+   "value": 0.11,
    "digits": 2,
-   "rank": 35,
+   "rank": 36,
    "of": 69
   },
   {
@@ -393,7 +393,7 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.11,
+   "value": 0.09,
    "digits": 2,
    "rank": 18,
    "of": 52,
@@ -433,9 +433,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.07,
+   "value": 0.02,
    "digits": 2,
-   "rank": 29,
+   "rank": 30,
    "of": 63,
    "franchise": 5
   },
@@ -482,10 +482,10 @@
  ],
  "similar": [],
  "hof": {
-  "score": 2.55,
-  "rank": 247,
+  "score": 1.85,
+  "rank": 274,
   "of": 428,
-  "war": 1.8,
+  "war": 1.1,
   "starts": 0.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -598,62 +598,62 @@
    [
     "2026",
     2,
-    1.35
+    1.15
    ],
    [
     "2026",
     3,
-    1.35
+    1.15
    ],
    [
     "2026",
     4,
-    1.35
+    1.15
    ],
    [
     "2026",
     5,
-    1.35
+    1.15
    ],
    [
     "2026",
     6,
-    1.35
+    1.15
    ],
    [
     "2026",
     7,
-    1.35
+    1.15
    ],
    [
     "2026",
     8,
-    1.35
+    1.15
    ],
    [
     "2026",
     9,
-    1.8
+    1.3
    ],
    [
     "2026",
     10,
-    2.55
+    1.85
    ],
    [
     "2026",
     11,
-    2.55
+    1.85
    ],
    [
     "2026",
     12,
-    2.55
+    1.85
    ],
    [
     "2026",
     13,
-    2.55
+    1.85
    ]
   ],
   "benchmark": 100
@@ -715,7 +715,7 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Elbow"
@@ -723,7 +723,8 @@
     "weeks": [
      7,
      8,
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR",
@@ -747,6 +748,13 @@
      },
      {
       "week": 13,
+      "kind": "IR",
+      "injury": "Elbow",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 14,
       "kind": "IR",
       "injury": "Elbow",
       "franchise": null,
@@ -816,11 +824,12 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "SEA",
     "injury": "Elbow",
     "kinds": [

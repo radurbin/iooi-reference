@@ -64,8 +64,8 @@
    "best": 7.7,
    "wins": 0,
    "paa": -5.7,
-   "vor": -2.68,
-   "war": -0.03
+   "vor": -5.07,
+   "war": -0.06
   }
  ],
  "totals": {
@@ -77,8 +77,8 @@
   "best": 19.7,
   "wins": 3,
   "paa": -26.95,
-  "vor": 10.43,
-  "war": 0.12
+  "vor": 8.04,
+  "war": 0.1
  },
  "nfl": [
   {
@@ -711,8 +711,8 @@
    "proj": 7.76,
    "won": false,
    "paa": -5.7,
-   "vor": -2.68,
-   "war": -0.03167433896580872
+   "vor": -5.07,
+   "war": -0.059921230804720234
   },
   {
    "season": "2026",
@@ -790,18 +790,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.12,
+   "value": 0.1,
    "digits": 2,
-   "rank": 184,
+   "rank": 174,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 10.4,
+   "value": 8.0,
    "digits": 1,
-   "rank": 184,
+   "rank": 178,
    "of": 428
   },
   {
@@ -853,9 +853,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.12,
+   "value": 0.1,
    "digits": 2,
-   "rank": 53,
+   "rank": 48,
    "of": 100
   },
   {
@@ -882,9 +882,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": -0.03,
+   "value": -0.06,
    "digits": 2,
-   "rank": 40,
+   "rank": 51,
    "of": 71,
    "franchise": 8
   },
@@ -1001,10 +1001,10 @@
  ],
  "similar": [],
  "hof": {
-  "score": 2.95,
-  "rank": 239,
+  "score": 2.75,
+  "rank": 240,
   "of": 428,
-  "war": 1.2,
+  "war": 1.0,
   "starts": 1.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1207,42 +1207,42 @@
    [
     "2026",
     6,
-    2.95
+    2.75
    ],
    [
     "2026",
     7,
-    2.95
+    2.75
    ],
    [
     "2026",
     8,
-    2.95
+    2.75
    ],
    [
     "2026",
     9,
-    2.95
+    2.75
    ],
    [
     "2026",
     10,
-    2.95
+    2.75
    ],
    [
     "2026",
     11,
-    2.95
+    2.75
    ],
    [
     "2026",
     12,
-    2.95
+    2.75
    ],
    [
     "2026",
     13,
-    2.95
+    2.75
    ]
   ],
   "benchmark": 100
@@ -1279,13 +1279,14 @@
    {
     "season": "2026",
     "nfl": "LAC",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
@@ -1294,6 +1295,13 @@
     "games": [
      {
       "week": 13,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 14,
       "kind": "Out",
       "injury": "Knee",
       "franchise": null,
@@ -1328,11 +1336,12 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 13,
+    "to": 14,
     "weeks": [
-     13
+     13,
+     14
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "LAC",
     "injury": "Knee",
     "kinds": [

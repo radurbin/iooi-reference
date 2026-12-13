@@ -48,8 +48,8 @@
    "best": 1.9,
    "wins": 1,
    "paa": -10.76,
-   "vor": -7.01,
-   "war": -0.08
+   "vor": -8.13,
+   "war": -0.1
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 1.9,
   "wins": 1,
   "paa": -10.76,
-  "vor": -7.01,
-  "war": -0.08
+  "vor": -8.13,
+  "war": -0.1
  },
  "nfl": [
   {
@@ -415,8 +415,8 @@
    "proj": 7.65,
    "won": true,
    "paa": -10.76,
-   "vor": -7.01,
-   "war": -0.08284967020534295
+   "vor": -8.13,
+   "war": -0.09608670738508393
   },
   {
    "season": "2026",
@@ -607,18 +607,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.08,
+   "value": -0.1,
    "digits": 2,
-   "rank": 271,
+   "rank": 274,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -7.0,
+   "value": -8.1,
    "digits": 1,
-   "rank": 274,
+   "rank": 275,
    "of": 428
   },
   {
@@ -670,9 +670,9 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.08,
+   "value": -0.1,
    "digits": 2,
-   "rank": 28,
+   "rank": 29,
    "of": 52
   },
   {
@@ -699,9 +699,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": -0.08,
+   "value": -0.1,
    "digits": 2,
-   "rank": 60,
+   "rank": 64,
    "of": 77,
    "franchise": 2
   },
@@ -749,7 +749,7 @@
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 376,
+  "rank": 375,
   "of": 428,
   "war": 0.0,
   "starts": 0.25,
@@ -916,7 +916,7 @@
    {
     "season": "2026",
     "nfl": "LAR",
-    "missed": 9,
+    "missed": 10,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -930,7 +930,8 @@
      9,
      10,
      12,
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR"
@@ -999,6 +1000,13 @@
       "injury": "Ankle",
       "franchise": 2,
       "team": "Storm FC"
+     },
+     {
+      "week": 14,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1007,7 +1015,7 @@
    {
     "season": "2026",
     "from": 4,
-    "to": 13,
+    "to": 14,
     "weeks": [
      4,
      5,
@@ -1017,9 +1025,10 @@
      9,
      10,
      12,
-     13
+     13,
+     14
     ],
-    "missed": 9,
+    "missed": 10,
     "nfl": "LAR",
     "injury": "Ankle",
     "kinds": [
@@ -1039,7 +1048,7 @@
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 9
+   "streak": 10
   }
  }
 }
