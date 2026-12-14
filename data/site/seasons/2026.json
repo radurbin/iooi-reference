@@ -2487,7 +2487,7 @@
     {
      "player": "9488",
      "name": "Jaxon Smith-Njigba",
-     "value": 2.02,
+     "value": 2.05,
      "teams": [
       {
        "franchise": 3,
@@ -2498,7 +2498,7 @@
     {
      "player": "6786",
      "name": "CeeDee Lamb",
-     "value": 1.86,
+     "value": 1.88,
      "teams": [
       {
        "franchise": 12,
@@ -3156,13 +3156,13 @@
     "finish": null,
     "games": 43,
     "players": 13,
-    "lost": 128.59,
+    "lost": 135.71,
     "worst": {
      "player": "9493",
      "name": "Puka Nacua",
      "pos": "WR",
      "missed": 3,
-     "lost": 44.43
+     "lost": 45.03
     },
     "rank": 1,
     "games_rank": 5,
@@ -3180,13 +3180,13 @@
     "finish": null,
     "games": 51,
     "players": 14,
-    "lost": 85.95,
+    "lost": 89.71,
     "worst": {
-     "player": "8151",
-     "name": "Kenneth Walker III",
-     "pos": "RB",
-     "missed": 3,
-     "lost": 35.4
+     "player": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "missed": 5,
+     "lost": 35.95
     },
     "rank": 2,
     "games_rank": 1,
@@ -3204,7 +3204,7 @@
     "finish": null,
     "games": 46,
     "players": 13,
-    "lost": 72.55,
+    "lost": 72.56,
     "worst": {
      "player": "9226",
      "name": "De'Von Achane",
@@ -3228,13 +3228,13 @@
     "finish": null,
     "games": 47,
     "players": 16,
-    "lost": 54.62,
+    "lost": 60.28,
     "worst": {
      "player": "6801",
      "name": "Tee Higgins",
      "pos": "WR",
      "missed": 2,
-     "lost": 13.74
+     "lost": 14.14
     },
     "rank": 4,
     "games_rank": 2,
@@ -3253,13 +3253,13 @@
     "finish": null,
     "games": 40,
     "players": 13,
-    "lost": 47.86,
+    "lost": 51.68,
     "worst": {
      "player": "2133",
      "name": "Davante Adams",
      "pos": "WR",
      "missed": 6,
-     "lost": 40.38
+     "lost": 41.58
     },
     "rank": 5,
     "games_rank": 7,
@@ -3277,13 +3277,13 @@
     "finish": null,
     "games": 41,
     "players": 11,
-    "lost": 32.85,
+    "lost": 36.77,
     "worst": {
      "player": "5872",
      "name": "Deebo Samuel Sr.",
      "pos": "WR",
      "missed": 4,
-     "lost": 13.68
+     "lost": 15.2
     },
     "rank": 6,
     "games_rank": 6,
@@ -3301,7 +3301,7 @@
     "finish": null,
     "games": 31,
     "players": 13,
-    "lost": 25.4,
+    "lost": 25.52,
     "worst": {
      "player": "11560",
      "name": "Caleb Williams",
@@ -3311,54 +3311,6 @@
     },
     "rank": 7,
     "games_rank": 10,
-    "of": 12
-   },
-   {
-    "season": "2026",
-    "franchise": 11,
-    "team": "BubbaNASTIES",
-    "managers": [
-     "brandon"
-    ],
-    "w": 7,
-    "l": 6,
-    "finish": null,
-    "games": 14,
-    "players": 6,
-    "lost": 19.19,
-    "worst": {
-     "player": "8183",
-     "name": "Brock Purdy",
-     "pos": "QB",
-     "missed": 1,
-     "lost": 9.54
-    },
-    "rank": 8,
-    "games_rank": 12,
-    "of": 12
-   },
-   {
-    "season": "2026",
-    "franchise": 12,
-    "team": "Team Win One Game",
-    "managers": [
-     "charlie"
-    ],
-    "w": 4,
-    "l": 9,
-    "finish": null,
-    "games": 40,
-    "players": 15,
-    "lost": 19.15,
-    "worst": {
-     "player": "13279",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "missed": 2,
-     "lost": 9.88
-    },
-    "rank": 9,
-    "games_rank": 7,
     "of": 12
    },
    {
@@ -3373,16 +3325,64 @@
     "finish": null,
     "games": 44,
     "players": 11,
-    "lost": 19.13,
+    "lost": 24.03,
     "worst": {
      "player": "2216",
      "name": "Mike Evans",
      "pos": "WR",
      "missed": 3,
-     "lost": 7.44
+     "lost": 8.04
+    },
+    "rank": 8,
+    "games_rank": 4,
+    "of": 12
+   },
+   {
+    "season": "2026",
+    "franchise": 12,
+    "team": "Team Win One Game",
+    "managers": [
+     "charlie"
+    ],
+    "w": 4,
+    "l": 9,
+    "finish": null,
+    "games": 40,
+    "players": 15,
+    "lost": 19.75,
+    "worst": {
+     "player": "13279",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "missed": 2,
+     "lost": 10.28
+    },
+    "rank": 9,
+    "games_rank": 7,
+    "of": 12
+   },
+   {
+    "season": "2026",
+    "franchise": 11,
+    "team": "BubbaNASTIES",
+    "managers": [
+     "brandon"
+    ],
+    "w": 7,
+    "l": 6,
+    "finish": null,
+    "games": 14,
+    "players": 6,
+    "lost": 19.41,
+    "worst": {
+     "player": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "missed": 1,
+     "lost": 9.56
     },
     "rank": 10,
-    "games_rank": 4,
+    "games_rank": 12,
     "of": 12
    },
    {
@@ -3422,13 +3422,13 @@
     "finish": null,
     "games": 24,
     "players": 8,
-    "lost": 7.77,
+    "lost": 9.6,
     "worst": {
      "player": "10232",
      "name": "Michael Wilson",
      "pos": "WR",
      "missed": 2,
-     "lost": 6.18
+     "lost": 6.58
     },
     "rank": 12,
     "games_rank": 11,
@@ -3613,7 +3613,7 @@
     "pos": "WR",
     "season": "2026",
     "missed": 10,
-    "lost": 2.5,
+    "lost": 4.5,
     "injuries": [
      "Heel"
     ],

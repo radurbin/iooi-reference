@@ -77,7 +77,7 @@
    "team": "LV",
    "g": 9,
    "pts": 53.7,
-   "rank": 89
+   "rank": 90
   }
  ],
  "history": [
@@ -629,7 +629,7 @@
     "missed": 4,
     "lost": 0.0,
     "injuries": [
-     "Forearm"
+     "Concussion"
     ],
     "weeks": [
      4,
@@ -645,28 +645,28 @@
      {
       "week": 4,
       "kind": "IR",
-      "injury": "Forearm",
+      "injury": "Concussion",
       "franchise": 11,
       "team": "BubbaNASTIES"
      },
      {
       "week": 5,
       "kind": "IR",
-      "injury": "Forearm",
+      "injury": "Concussion",
       "franchise": 11,
       "team": "BubbaNASTIES"
      },
      {
       "week": 6,
       "kind": "IR",
-      "injury": "Forearm",
+      "injury": "Concussion",
       "franchise": 11,
       "team": "BubbaNASTIES"
      },
      {
       "week": 7,
       "kind": "IR",
-      "injury": "Forearm",
+      "injury": "Concussion",
       "franchise": 11,
       "team": "BubbaNASTIES"
      }
@@ -708,7 +708,7 @@
     ],
     "missed": 4,
     "nfl": "LV",
-    "injury": "Forearm",
+    "injury": "Concussion",
     "kinds": [
      "IR"
     ],
@@ -722,6 +722,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Concussion",
+   "since": null,
+   "streak": 0
+  }
  }
 }

@@ -409,7 +409,7 @@
    "stat": "WAR",
    "value": -0.27,
    "digits": 2,
-   "rank": 371,
+   "rank": 374,
    "of": 428
   },
   {
@@ -418,7 +418,7 @@
    "stat": "VOR",
    "value": -23.1,
    "digits": 1,
-   "rank": 372,
+   "rank": 376,
    "of": 428
   },
   {
@@ -472,7 +472,7 @@
    "stat": "WAR",
    "value": -0.27,
    "digits": 2,
-   "rank": 110,
+   "rank": 111,
    "of": 130
   },
   {
@@ -549,7 +549,7 @@
  "similar": [],
  "hof": {
   "score": 0.75,
-  "rank": 325,
+  "rank": 326,
   "of": 428,
   "war": 0.0,
   "starts": 0.75,
@@ -1016,19 +1016,22 @@
    {
     "season": "2026",
     "nfl": "GB",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
-     "Ankle"
+     "Ankle",
+     "Rib"
     ],
     "weeks": [
      6,
      7,
      8,
-     9
+     9,
+     14
     ],
     "kinds": [
-     "IR"
+     "IR",
+     "Out"
     ],
     "rostered": 0,
     "games": [
@@ -1057,6 +1060,13 @@
       "week": 9,
       "kind": "IR",
       "injury": "Ankle",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 14,
+      "kind": "Out",
+      "injury": "Rib",
       "franchise": null,
       "team": null
      }
@@ -1128,6 +1138,23 @@
     "injury": "Ankle",
     "kinds": [
      "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 14,
+    "to": 14,
+    "weeks": [
+     14
+    ],
+    "missed": 1,
+    "nfl": "GB",
+    "injury": "Rib",
+    "kinds": [
+     "Out"
     ],
     "teams": [],
     "rostered": 0,

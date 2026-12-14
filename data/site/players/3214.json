@@ -91,8 +91,8 @@
    "best": 5.6,
    "wins": 0,
    "paa": -3.07,
-   "vor": -4.43,
-   "war": -0.05
+   "vor": -3.0,
+   "war": -0.04
   },
   {
    "season": "2026",
@@ -107,8 +107,8 @@
    "best": 8.8,
    "wins": 1,
    "paa": -3.2,
-   "vor": -2.76,
-   "war": -0.03
+   "vor": 0.1,
+   "war": 0.0
   }
  ],
  "totals": {
@@ -120,8 +120,8 @@
   "best": 14.5,
   "wins": 9,
   "paa": -29.49,
-  "vor": -10.89,
-  "war": -0.13
+  "vor": -6.6,
+  "war": -0.08
  },
  "nfl": [
   {
@@ -150,7 +150,7 @@
    "team": "NE",
    "g": 13,
    "pts": 116.2,
-   "rank": 9
+   "rank": 10
   }
  ],
  "history": [
@@ -1069,8 +1069,8 @@
    "proj": 9.4,
    "won": false,
    "paa": -3.07,
-   "vor": -4.43,
-   "war": -0.05235720955915396
+   "vor": -3.0,
+   "war": -0.035456349588591854
   },
   {
    "season": "2026",
@@ -1088,8 +1088,8 @@
    "proj": 10.23,
    "won": false,
    "paa": -4.09,
-   "vor": -1.53,
-   "war": -0.018082738290181845
+   "vor": -0.1,
+   "war": -0.0011818783196197284
   },
   {
    "season": "2026",
@@ -1251,8 +1251,8 @@
    "proj": 10.2,
    "won": true,
    "paa": 0.89,
-   "vor": -1.23,
-   "war": -0.014537103331322658
+   "vor": 0.2,
+   "war": 0.002363756639239457
   }
  ],
  "similar": [
@@ -1263,25 +1263,16 @@
    "gs": 10,
    "pts": 73.3,
    "ppg": 7.33,
-   "war": -0.25
+   "war": -0.2
   },
   {
    "player": "1339",
    "name": "Zach Ertz",
-   "score": 871,
+   "score": 869,
    "gs": 9,
    "pts": 66.3,
    "ppg": 7.37,
-   "war": -0.23
-  },
-  {
-   "player": "12517",
-   "name": "Colston Loveland",
-   "score": 852,
-   "gs": 14,
-   "pts": 142.8,
-   "ppg": 10.2,
-   "war": 0.07
+   "war": -0.21
   },
   {
    "player": "12493",
@@ -1290,16 +1281,25 @@
    "gs": 8,
    "pts": 57.15,
    "ppg": 7.14,
-   "war": -0.19
+   "war": -0.17
+  },
+  {
+   "player": "12517",
+   "name": "Colston Loveland",
+   "score": 843,
+   "gs": 14,
+   "pts": 142.8,
+   "ppg": 10.2,
+   "war": 0.24
   },
   {
    "player": "7600",
    "name": "Pat Freiermuth",
-   "score": 781,
+   "score": 783,
    "gs": 22,
    "pts": 202.3,
    "ppg": 9.2,
-   "war": -0.25
+   "war": -0.11
   }
  ],
  "status": {
@@ -1330,18 +1330,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.08,
    "digits": 2,
-   "rank": 309,
+   "rank": 266,
    "of": 428
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -10.9,
+   "value": -6.6,
    "digits": 1,
-   "rank": 313,
+   "rank": 266,
    "of": 428
   },
   {
@@ -1402,9 +1402,9 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.08,
    "digits": 2,
-   "rank": 32,
+   "rank": 28,
    "of": 52
   },
   {
@@ -1431,9 +1431,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.05,
+   "value": -0.04,
    "digits": 2,
-   "rank": 44,
+   "rank": 42,
    "of": 84,
    "franchise": 4
   },
@@ -1473,7 +1473,7 @@
    "stat": "WAR",
    "value": 0.01,
    "digits": 2,
-   "rank": 26,
+   "rank": 27,
    "of": 40,
    "franchise": 6
   },
@@ -1511,9 +1511,9 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": -0.08,
+   "value": -0.05,
    "digits": 2,
-   "rank": 42,
+   "rank": 39,
    "of": 58,
    "franchise": 7
   },
@@ -1650,7 +1650,7 @@
  ],
  "hof": {
   "score": 7.0,
-  "rank": 164,
+  "rank": 166,
   "of": 428,
   "war": 0.0,
   "starts": 3.0,

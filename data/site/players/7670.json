@@ -134,7 +134,7 @@
    "team": "BUF",
    "g": 6,
    "pts": 29.2,
-   "rank": 123
+   "rank": 124
   }
  ],
  "history": [
@@ -777,7 +777,7 @@
    {
     "season": "2026",
     "nfl": "BUF",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Hamstring",
@@ -788,7 +788,8 @@
      10,
      11,
      12,
-     13
+     13,
+     14
     ],
     "kinds": [
      "IR",
@@ -826,6 +827,13 @@
      },
      {
       "week": 13,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 14,
       "kind": "IR",
       "injury": "Hamstring",
       "franchise": null,
@@ -964,14 +972,15 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 13,
+    "to": 14,
     "weeks": [
      10,
      11,
      12,
-     13
+     13,
+     14
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "BUF",
     "injury": "Hamstring",
     "kinds": [
