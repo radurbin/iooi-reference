@@ -133,14 +133,14 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0,
-   "pf": 1406.32,
-   "pa": 1777.19,
-   "max_pf": 1613.52,
-   "all_play_w": 40,
-   "all_play_l": 103,
-   "expected_w": 3.64,
+   "pf": 1493.76,
+   "pa": 1911.61,
+   "max_pf": 1719.26,
+   "all_play_w": 41,
+   "all_play_l": 113,
+   "expected_w": 3.73,
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
@@ -148,21 +148,21 @@
    "finish": null,
    "transactions": 43,
    "trades": 4,
-   "seed": 10,
-   "efficiency": 0.8716,
-   "luck": 0.36,
-   "ppg": 108.18,
-   "pct": 0.308,
+   "seed": 11,
+   "efficiency": 0.8688,
+   "luck": 0.27,
+   "ppg": 106.7,
+   "pct": 0.286,
    "result": null
   }
  ],
  "totals": {
   "w": 16,
-  "l": 39,
+  "l": 40,
   "t": 0,
-  "pct": 0.291,
-  "pf": 5977.37,
-  "pa": 7115.52,
+  "pct": 0.286,
+  "pf": 6064.81,
+  "pa": 7249.94,
   "transactions": 69,
   "trades": 14,
   "toilet_w": 2,
@@ -179,6 +179,19 @@
  "leaders": {
   "overall": [
    {
+    "player": "4892",
+    "pos": "QB",
+    "years": "2023-2026",
+    "g": 65,
+    "gs": 51,
+    "pts": 815.88,
+    "best": 28.24,
+    "wins": 14,
+    "paa": -33.61,
+    "vor": 148.96,
+    "war": 1.76
+   },
+   {
     "player": "7564",
     "pos": "WR",
     "years": "2023-2025",
@@ -192,23 +205,10 @@
     "war": 3.92
    },
    {
-    "player": "4892",
-    "pos": "QB",
-    "years": "2023-2026",
-    "g": 64,
-    "gs": 50,
-    "pts": 787.64,
-    "best": 28.02,
-    "wins": 14,
-    "paa": -44.35,
-    "vor": 134.44,
-    "war": 1.59
-   },
-   {
     "player": "5012",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 64,
+    "g": 65,
     "gs": 47,
     "pts": 437.9,
     "best": 27.1,
@@ -221,7 +221,7 @@
     "player": "5849",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 64,
+    "g": 65,
     "gs": 27,
     "pts": 407.58,
     "best": 28.74,
@@ -260,14 +260,14 @@
     "player": "11539",
     "pos": "K",
     "years": "2024-2026",
-    "g": 42,
-    "gs": 33,
-    "pts": 298.9,
+    "g": 43,
+    "gs": 34,
+    "pts": 308.7,
     "best": 19.0,
     "wins": 10,
-    "paa": 4.37,
-    "vor": 13.63,
-    "war": 0.16
+    "paa": 6.51,
+    "vor": 21.11,
+    "war": 0.25
    },
    {
     "player": "SF",
@@ -286,14 +286,14 @@
     "player": "11631",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 47,
+    "g": 48,
     "gs": 26,
     "pts": 266.7,
     "best": 32.5,
     "wins": 8,
     "paa": -81.27,
-    "vor": -16.86,
-    "war": -0.2
+    "vor": -22.74,
+    "war": -0.27
    },
    {
     "player": "6813",
@@ -312,27 +312,27 @@
     "player": "12481",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 30,
-    "gs": 16,
-    "pts": 235.9,
+    "g": 31,
+    "gs": 17,
+    "pts": 243.2,
     "best": 31.0,
     "wins": 5,
-    "paa": -18.15,
-    "vor": 56.66,
-    "war": 0.67
+    "paa": -24.68,
+    "vor": 51.19,
+    "war": 0.61
    },
    {
     "player": "10222",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 64,
+    "g": 65,
     "gs": 18,
     "pts": 222.6,
     "best": 33.1,
     "wins": 6,
     "paa": -26.33,
-    "vor": 13.63,
-    "war": 0.16
+    "vor": 11.67,
+    "war": 0.14
    },
    {
     "player": "4227",
@@ -351,14 +351,14 @@
     "player": "13279",
     "pos": "WR",
     "years": "2026",
-    "g": 13,
-    "gs": 10,
-    "pts": 141.2,
+    "g": 14,
+    "gs": 11,
+    "pts": 164.4,
     "best": 30.7,
     "wins": 3,
-    "paa": 5.24,
-    "vor": 38.0,
-    "war": 0.45
+    "paa": 12.31,
+    "vor": 29.32,
+    "war": 0.35
    },
    {
     "player": "4663",
@@ -377,40 +377,40 @@
     "player": "13337",
     "pos": "RB",
     "years": "2026",
-    "g": 13,
-    "gs": 6,
-    "pts": 104.8,
+    "g": 14,
+    "gs": 7,
+    "pts": 105.3,
     "best": 37.3,
     "wins": 4,
-    "paa": 8.15,
-    "vor": 28.18,
-    "war": 0.33
+    "paa": -5.18,
+    "vor": 15.91,
+    "war": 0.19
    },
    {
     "player": "2449",
     "pos": "WR",
     "years": "2026",
-    "g": 10,
-    "gs": 8,
-    "pts": 94.2,
+    "g": 11,
+    "gs": 9,
+    "pts": 103.0,
     "best": 20.3,
     "wins": 4,
-    "paa": -12.93,
-    "vor": 11.64,
-    "war": 0.14
+    "paa": -20.26,
+    "vor": -7.52,
+    "war": -0.09
    },
    {
     "player": "10859",
     "pos": "TE",
     "years": "2026",
-    "g": 10,
-    "gs": 9,
-    "pts": 90.3,
+    "g": 11,
+    "gs": 10,
+    "pts": 96.1,
     "best": 22.4,
     "wins": 4,
-    "paa": -1.75,
-    "vor": 12.9,
-    "war": 0.15
+    "paa": -6.47,
+    "vor": 10.1,
+    "war": 0.12
    },
    {
     "player": "8154",
@@ -442,7 +442,7 @@
     "player": "4017",
     "pos": "QB",
     "years": "2026",
-    "g": 10,
+    "g": 11,
     "gs": 5,
     "pts": 76.66,
     "best": 22.18,
@@ -474,34 +474,34 @@
     "best": 35.3,
     "wins": 0,
     "paa": 28.41,
-    "vor": 40.04,
-    "war": 0.47
+    "vor": 34.16,
+    "war": 0.4
    },
    {
     "player": "8136",
     "pos": "RB",
     "years": "2026",
-    "g": 10,
-    "gs": 7,
-    "pts": 51.6,
+    "g": 11,
+    "gs": 8,
+    "pts": 55.6,
     "best": 16.4,
     "wins": 2,
-    "paa": -53.27,
-    "vor": -37.79,
-    "war": -0.45
+    "paa": -63.1,
+    "vor": -46.56,
+    "war": -0.55
    },
    {
-    "player": "5038",
-    "pos": "WR",
-    "years": "2023-2024",
-    "g": 22,
-    "gs": 10,
-    "pts": 51.2,
-    "best": 15.0,
-    "wins": 3,
-    "paa": -86.28,
-    "vor": -72.3,
-    "war": -0.85
+    "player": "7553",
+    "pos": "TE",
+    "years": "2026",
+    "g": 14,
+    "gs": 7,
+    "pts": 54.5,
+    "best": 23.0,
+    "wins": 0,
+    "paa": -21.86,
+    "vor": -5.7,
+    "war": -0.07
    }
   ],
   "by_pos": {
@@ -510,20 +510,20 @@
      "player": "4892",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 64,
-     "gs": 50,
-     "pts": 787.64,
-     "best": 28.02,
+     "g": 65,
+     "gs": 51,
+     "pts": 815.88,
+     "best": 28.24,
      "wins": 14,
-     "paa": -44.35,
-     "vor": 134.44,
-     "war": 1.59
+     "paa": -33.61,
+     "vor": 148.96,
+     "war": 1.76
     },
     {
      "player": "5849",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 64,
+     "g": 65,
      "gs": 27,
      "pts": 407.58,
      "best": 28.74,
@@ -564,14 +564,14 @@
      "player": "12481",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 30,
-     "gs": 16,
-     "pts": 235.9,
+     "g": 31,
+     "gs": 17,
+     "pts": 243.2,
      "best": 31.0,
      "wins": 5,
-     "paa": -18.15,
-     "vor": 56.66,
-     "war": 0.67
+     "paa": -24.68,
+     "vor": 51.19,
+     "war": 0.61
     },
     {
      "player": "4663",
@@ -618,14 +618,14 @@
      "player": "11631",
      "pos": "WR",
      "years": "2024-2026",
-     "g": 47,
+     "g": 48,
      "gs": 26,
      "pts": 266.7,
      "best": 32.5,
      "wins": 8,
      "paa": -81.27,
-     "vor": -16.86,
-     "war": -0.2
+     "vor": -22.74,
+     "war": -0.27
     }
    ],
    "TE": [
@@ -633,7 +633,7 @@
      "player": "5012",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 64,
+     "g": 65,
      "gs": 47,
      "pts": 437.9,
      "best": 27.1,
@@ -646,27 +646,27 @@
      "player": "10859",
      "pos": "TE",
      "years": "2026",
-     "g": 10,
-     "gs": 9,
-     "pts": 90.3,
+     "g": 11,
+     "gs": 10,
+     "pts": 96.1,
      "best": 22.4,
      "wins": 4,
-     "paa": -1.75,
-     "vor": 12.9,
-     "war": 0.15
+     "paa": -6.47,
+     "vor": 10.1,
+     "war": 0.12
     },
     {
      "player": "7553",
      "pos": "TE",
      "years": "2026",
-     "g": 13,
-     "gs": 6,
-     "pts": 47.7,
+     "g": 14,
+     "gs": 7,
+     "pts": 54.5,
      "best": 23.0,
      "wins": 0,
-     "paa": -18.14,
-     "vor": -3.9,
-     "war": -0.05
+     "paa": -21.86,
+     "vor": -5.7,
+     "war": -0.07
     }
    ],
    "K": [
@@ -674,14 +674,14 @@
      "player": "11539",
      "pos": "K",
      "years": "2024-2026",
-     "g": 42,
-     "gs": 33,
-     "pts": 298.9,
+     "g": 43,
+     "gs": 34,
+     "pts": 308.7,
      "best": 19.0,
      "wins": 10,
-     "paa": 4.37,
-     "vor": 13.63,
-     "war": 0.16
+     "paa": 6.51,
+     "vor": 21.11,
+     "war": 0.25
     },
     {
      "player": "4227",
@@ -700,14 +700,14 @@
      "player": "2020",
      "pos": "K",
      "years": "2026",
-     "g": 8,
+     "g": 9,
      "gs": 3,
      "pts": 35.4,
      "best": 15.2,
      "wins": 0,
      "paa": 10.68,
-     "vor": 5.01,
-     "war": 0.06
+     "vor": 7.14,
+     "war": 0.08
     }
    ],
    "DEF": [
@@ -761,8 +761,8 @@
    "signings": 0,
    "adds": 1,
    "releases": 0,
-   "gs": 50,
-   "pts": 787.64
+   "gs": 51,
+   "pts": 815.88
   },
   {
    "season": "2024",
@@ -771,8 +771,8 @@
    "signings": 2,
    "adds": 2,
    "releases": 7,
-   "gs": 34,
-   "pts": 310.9
+   "gs": 35,
+   "pts": 320.7
   },
   {
    "season": "2025",
@@ -791,8 +791,8 @@
    "signings": 16,
    "adds": 23,
    "releases": 30,
-   "gs": 32,
-   "pts": 272.8
+   "gs": 33,
+   "pts": 265.8
   }
  ],
  "best_games": [
@@ -1028,6 +1028,17 @@
    "team": "Happy Feet"
   },
   {
+   "player": "4892",
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "pts": 28.24,
+   "game": "2026-14-11-12",
+   "season": "2026",
+   "week": 14,
+   "franchise": 12,
+   "team": "Team Win One Game"
+  },
+  {
    "player": "11631",
    "name": "Brian Thomas Jr.",
    "pos": "WR",
@@ -1057,17 +1068,6 @@
    "game": "2024-05-2-12",
    "season": "2024",
    "week": 5,
-   "franchise": 12,
-   "team": "Happy Feet"
-  },
-  {
-   "player": "6768",
-   "name": "Tua Tagovailoa",
-   "pos": "QB",
-   "pts": 27.14,
-   "game": "2023-01-7-12",
-   "season": "2023",
-   "week": 1,
    "franchise": 12,
    "team": "Happy Feet"
   }
@@ -1280,16 +1280,16 @@
    "list": "Career Points",
    "scope": 12,
    "rank": 1,
-   "value": "799.82",
+   "value": "815.88",
    "href": "franchise.html?id=12#all-time-leaders",
-   "player": "7564",
+   "player": "4892",
    "franchise": 12
   },
   {
    "list": "Career Starts",
    "scope": 12,
    "rank": 1,
-   "value": "50",
+   "value": "51",
    "href": "franchise.html?id=12#all-time-leaders",
    "player": "4892",
    "franchise": 12
@@ -1452,21 +1452,21 @@
    {
     "season": "2026",
     "team": "Team Win One Game",
-    "games": 40,
+    "games": 43,
     "players": 15,
-    "lost": 19.75,
-    "rank": 9,
-    "games_rank": 7,
+    "lost": 16.45,
+    "rank": 10,
+    "games_rank": 8,
     "of": 12,
     "worst": {
-     "player": "13279",
-     "name": "Carnell Tate",
-     "pos": "WR",
-     "missed": 2,
-     "lost": 10.28
+     "player": "4017",
+     "name": "Deshaun Watson",
+     "pos": "QB",
+     "missed": 3,
+     "lost": 7.74
     },
     "w": 4,
-    "l": 9
+    "l": 10
    }
   ],
   "players": [
@@ -1498,11 +1498,11 @@
     "player": "10222",
     "name": "Jayden Reed",
     "pos": "WR",
-    "missed": 21,
+    "missed": 22,
     "lost": 1.12,
     "injuries": [
-     "Foot",
      "Neck",
+     "Foot",
      "Toe"
     ],
     "kinds": [
@@ -1764,10 +1764,10 @@
   "total": {
    "franchise": 12,
    "name": "Team Win One Game",
-   "games": 214,
-   "lost": 391.47,
+   "games": 217,
+   "lost": 388.17,
    "seasons": 4,
-   "per_season": 97.87,
+   "per_season": 97.04,
    "worst": "2025"
   }
  }

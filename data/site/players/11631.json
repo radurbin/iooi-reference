@@ -60,29 +60,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "JAX",
-   "g": 13,
+   "g": 14,
    "gs": 3,
    "pts": 17.4,
-   "bench_pts": 34.2,
+   "bench_pts": 36.2,
    "ppg": 5.8,
    "best": 9.7,
    "wins": 2,
    "paa": -24.09,
-   "vor": -13.56,
-   "war": -0.16
+   "vor": -19.44,
+   "war": -0.23
   }
  ],
  "totals": {
-  "g": 47,
+  "g": 48,
   "gs": 26,
   "pts": 266.7,
-  "bench_pts": 143.0,
+  "bench_pts": 145.0,
   "ppg": 10.26,
   "best": 32.5,
   "wins": 8,
   "paa": -81.27,
-  "vor": -16.86,
-  "war": -0.2
+  "vor": -22.74,
+  "war": -0.27
  },
  "nfl": [
   {
@@ -102,9 +102,9 @@
   {
    "season": "2026",
    "team": "JAX",
-   "g": 12,
-   "pts": 51.6,
-   "rank": 96
+   "g": 13,
+   "pts": 53.6,
+   "rank": 91
   }
  ],
  "history": [
@@ -777,8 +777,8 @@
    "proj": 9.08,
    "won": false,
    "paa": -11.82,
-   "vor": -8.52,
-   "war": -0.10069603283160085
+   "vor": -10.48,
+   "war": -0.12386084789614754
   },
   {
    "season": "2026",
@@ -796,8 +796,8 @@
    "proj": 7.74,
    "won": true,
    "paa": -4.95,
-   "vor": -0.62,
-   "war": -0.007327645581642316
+   "vor": -2.58,
+   "war": -0.030492460646188994
   },
   {
    "season": "2026",
@@ -895,8 +895,8 @@
    "proj": 4.49,
    "won": true,
    "paa": -7.32,
-   "vor": -4.42,
-   "war": -0.05223902172719199
+   "vor": -6.38,
+   "war": -0.07540383679173866
   },
   {
    "season": "2026",
@@ -945,9 +945,34 @@
    "pts": 0.0,
    "proj": 5.79,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-11-12",
+   "kind": "regular",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 2.0,
+   "proj": 4.7,
+   "won": false
   }
  ],
  "similar": [
+  {
+   "player": "11620",
+   "name": "Rome Odunze",
+   "score": 975,
+   "gs": 26,
+   "pts": 262.0,
+   "ppg": 10.08,
+   "war": -0.39
+  },
   {
    "player": "8134",
    "name": "Khalil Shakir",
@@ -955,21 +980,12 @@
    "gs": 27,
    "pts": 284.5,
    "ppg": 10.54,
-   "war": -0.15
-  },
-  {
-   "player": "11620",
-   "name": "Rome Odunze",
-   "score": 966,
-   "gs": 25,
-   "pts": 250.2,
-   "ppg": 10.01,
-   "war": -0.29
+   "war": -0.22
   },
   {
    "player": "1426",
    "name": "DeAndre Hopkins",
-   "score": 954,
+   "score": 960,
    "gs": 25,
    "pts": 267.1,
    "ppg": 10.68,
@@ -978,16 +994,16 @@
   {
    "player": "8121",
    "name": "Romeo Doubs",
-   "score": 937,
+   "score": 940,
    "gs": 25,
    "pts": 274.8,
    "ppg": 10.99,
-   "war": -0.05
+   "war": -0.16
   },
   {
    "player": "4950",
    "name": "Christian Kirk",
-   "score": 872,
+   "score": 875,
    "gs": 20,
    "pts": 215.66,
    "ppg": 10.78,
@@ -1006,8 +1022,8 @@
    "stat": "Points",
    "value": 266.7,
    "digits": 2,
-   "rank": 126,
-   "of": 428
+   "rank": 129,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1015,26 +1031,26 @@
    "stat": "Games Started",
    "value": 26,
    "digits": 0,
-   "rank": 112,
-   "of": 428
+   "rank": 117,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.2,
+   "value": -0.27,
    "digits": 2,
-   "rank": 350,
-   "of": 428
+   "rank": 371,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -16.9,
+   "value": -22.7,
    "digits": 1,
-   "rank": 353,
-   "of": 428
+   "rank": 374,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1042,8 +1058,8 @@
    "stat": "PAA",
    "value": -81.3,
    "digits": 1,
-   "rank": 407,
-   "of": 428
+   "rank": 409,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1052,7 +1068,7 @@
    "value": 32.5,
    "digits": 2,
    "rank": 82,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1060,14 +1076,14 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 10.26,
    "digits": 2,
-   "rank": 165,
+   "rank": 163,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 143.0,
+   "value": 145.0,
    "digits": 2,
    "rank": 114,
    "of": 518
@@ -1078,8 +1094,8 @@
    "stat": "Points",
    "value": 266.7,
    "digits": 2,
-   "rank": 40,
-   "of": 130
+   "rank": 41,
+   "of": 131
   },
   {
    "group": "Career",
@@ -1087,17 +1103,17 @@
    "stat": "Games Started",
    "value": 26,
    "digits": 0,
-   "rank": 33,
-   "of": 130
+   "rank": 35,
+   "of": 131
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.2,
+   "value": -0.27,
    "digits": 2,
-   "rank": 105,
-   "of": 130
+   "rank": 108,
+   "of": 131
   },
   {
    "group": "Franchise",
@@ -1123,9 +1139,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.2,
+   "value": -0.27,
    "digits": 2,
-   "rank": 38,
+   "rank": 40,
    "of": 52,
    "franchise": 12
   },
@@ -1185,8 +1201,8 @@
    "stat": "Points",
    "value": 17.4,
    "digits": 2,
-   "rank": 189,
-   "of": 257,
+   "rank": 193,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1195,8 +1211,8 @@
    "stat": "Points",
    "value": 17.4,
    "digits": 2,
-   "rank": 48,
-   "of": 68,
+   "rank": 50,
+   "of": 69,
    "season": "2026"
   },
   {
@@ -1205,8 +1221,8 @@
    "stat": "Points, 2024",
    "value": 134.0,
    "digits": 2,
-   "rank": 286,
-   "of": 1034,
+   "rank": 288,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1215,8 +1231,8 @@
    "stat": "Points, 2025",
    "value": 115.3,
    "digits": 2,
-   "rank": 338,
-   "of": 1034,
+   "rank": 343,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1225,15 +1241,15 @@
    "stat": "Points, 2026",
    "value": 17.4,
    "digits": 2,
-   "rank": 791,
-   "of": 1034,
+   "rank": 795,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 8.5,
-  "rank": 149,
-  "of": 428,
+  "rank": 150,
+  "of": 430,
   "war": 0.0,
   "starts": 6.5,
   "black_ink": 0.0,
@@ -1472,6 +1488,11 @@
    [
     "2026",
     13,
+    8.5
+   ],
+   [
+    "2026",
+    14,
     8.5
    ]
   ],

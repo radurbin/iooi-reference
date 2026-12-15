@@ -90,29 +90,29 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "LAR",
-   "g": 13,
-   "gs": 9,
-   "pts": 120.16,
+   "g": 14,
+   "gs": 10,
+   "pts": 125.3,
    "bench_pts": 58.4,
-   "ppg": 13.35,
+   "ppg": 12.53,
    "best": 27.38,
-   "wins": 5,
-   "paa": -29.08,
-   "vor": -3.32,
-   "war": -0.04
+   "wins": 6,
+   "paa": -41.44,
+   "vor": -11.9,
+   "war": -0.14
   }
  ],
  "totals": {
-  "g": 64,
-  "gs": 53,
-  "pts": 853.52,
+  "g": 65,
+  "gs": 54,
+  "pts": 858.66,
   "bench_pts": 95.36,
-  "ppg": 16.1,
+  "ppg": 15.9,
   "best": 30.88,
-  "wins": 24,
-  "paa": -26.43,
-  "vor": 171.28,
-  "war": 2.02
+  "wins": 25,
+  "paa": -38.79,
+  "vor": 162.7,
+  "war": 1.92
  },
  "nfl": [
   {
@@ -1356,13 +1356,32 @@
    "paa": -3.27,
    "vor": -3.18,
    "war": -0.03758373056390736
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-11-12",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": "SUPER_FLEX",
+   "started": true,
+   "pts": 5.14,
+   "proj": 13.35,
+   "won": true,
+   "paa": -12.36,
+   "vor": -8.58,
+   "war": -0.1014051598233727
   }
  ],
  "similar": [
   {
    "player": "6797",
    "name": "Justin Herbert",
-   "score": 976,
+   "score": 956,
    "gs": 53,
    "pts": 867.44,
    "ppg": 16.37,
@@ -1371,38 +1390,38 @@
   {
    "player": "4892",
    "name": "Baker Mayfield",
-   "score": 905,
-   "gs": 50,
-   "pts": 787.64,
-   "ppg": 15.75,
-   "war": 1.59
+   "score": 940,
+   "gs": 51,
+   "pts": 815.88,
+   "ppg": 16.0,
+   "war": 1.76
   },
   {
    "player": "6804",
    "name": "Jordan Love",
-   "score": 898,
-   "gs": 52,
-   "pts": 891.06,
-   "ppg": 17.14,
-   "war": 2.51
+   "score": 848,
+   "gs": 53,
+   "pts": 920.54,
+   "ppg": 17.37,
+   "war": 2.69
   },
   {
    "player": "9758",
    "name": "C.J. Stroud",
-   "score": 827,
-   "gs": 44,
-   "pts": 736.14,
-   "ppg": 16.73,
-   "war": 1.79
+   "score": 832,
+   "gs": 45,
+   "pts": 751.1,
+   "ppg": 16.69,
+   "war": 1.8
   },
   {
    "player": "7523",
    "name": "Trevor Lawrence",
    "score": 764,
-   "gs": 42,
-   "pts": 756.96,
-   "ppg": 18.02,
-   "war": 2.55
+   "gs": 43,
+   "pts": 768.36,
+   "ppg": 17.87,
+   "war": 2.52
   }
  ],
  "status": {
@@ -1415,46 +1434,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 853.52,
+   "value": 858.66,
    "digits": 2,
    "rank": 21,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 53,
+   "value": 54,
    "digits": 0,
-   "rank": 10,
-   "of": 428
+   "rank": 8,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.02,
+   "value": 1.92,
    "digits": 2,
-   "rank": 49,
-   "of": 428
+   "rank": 48,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 171.3,
+   "value": 162.7,
    "digits": 1,
-   "rank": 49,
-   "of": 428
+   "rank": 48,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -26.4,
+   "value": -38.8,
    "digits": 1,
-   "rank": 308,
-   "of": 428
+   "rank": 353,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1462,16 +1481,16 @@
    "stat": "Best Game",
    "value": 30.88,
    "digits": 2,
-   "rank": 102,
-   "of": 428
+   "rank": 103,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 16.1,
+   "value": 15.9,
    "digits": 2,
-   "rank": 46,
+   "rank": 51,
    "of": 259
   },
   {
@@ -1480,41 +1499,41 @@
    "stat": "Bench Points",
    "value": 95.36,
    "digits": 2,
-   "rank": 189,
+   "rank": 193,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 853.52,
+   "value": 858.66,
    "digits": 2,
    "rank": 10,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 53,
+   "value": 54,
    "digits": 0,
    "rank": 3,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 2.02,
+   "value": 1.92,
    "digits": 2,
    "rank": 14,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points",
-   "value": 431.78,
+   "value": 436.92,
    "digits": 2,
    "rank": 7,
    "of": 45,
@@ -1524,7 +1543,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Games Started",
-   "value": 24,
+   "value": 25,
    "digits": 0,
    "rank": 9,
    "of": 45,
@@ -1534,7 +1553,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 1.61,
+   "value": 1.51,
    "digits": 2,
    "rank": 7,
    "of": 45,
@@ -1544,7 +1563,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points, QBs",
-   "value": 431.78,
+   "value": 436.92,
    "digits": 2,
    "rank": 2,
    "of": 8,
@@ -1576,7 +1595,7 @@
    "stat": "WAR",
    "value": 0.23,
    "digits": 2,
-   "rank": 16,
+   "rank": 17,
    "of": 84,
    "franchise": 4
   },
@@ -1616,7 +1635,7 @@
    "stat": "WAR",
    "value": 0.19,
    "digits": 2,
-   "rank": 19,
+   "rank": 21,
    "of": 71,
    "franchise": 8
   },
@@ -1694,20 +1713,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 120.16,
+   "value": 125.3,
    "digits": 2,
-   "rank": 63,
-   "of": 257,
+   "rank": 66,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 120.16,
+   "value": 125.3,
    "digits": 2,
-   "rank": 17,
-   "of": 43,
+   "rank": 18,
+   "of": 45,
    "season": "2026"
   },
   {
@@ -1716,8 +1735,8 @@
    "stat": "Points, 2025",
    "value": 311.62,
    "digits": 2,
-   "rank": 20,
-   "of": 1034,
+   "rank": 22,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1726,8 +1745,8 @@
    "stat": "Points, 2024",
    "value": 214.58,
    "digits": 2,
-   "rank": 119,
-   "of": 1034,
+   "rank": 124,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1736,27 +1755,27 @@
    "stat": "Points, 2023",
    "value": 207.16,
    "digits": 2,
-   "rank": 134,
-   "of": 1034,
+   "rank": 139,
+   "of": 1039,
    "season": "2023"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 120.16,
+   "value": 125.3,
    "digits": 2,
-   "rank": 323,
-   "of": 1034,
+   "rank": 311,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 36.45,
+  "score": 35.7,
   "rank": 40,
-  "of": 428,
-  "war": 20.2,
-  "starts": 13.25,
+  "of": 430,
+  "war": 19.2,
+  "starts": 13.5,
   "black_ink": 0.0,
   "awards": 3.0,
   "history": [
@@ -2079,6 +2098,11 @@
     "2026",
     13,
     36.45
+   ],
+   [
+    "2026",
+    14,
+    35.7
    ]
   ],
   "benchmark": 100

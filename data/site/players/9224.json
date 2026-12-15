@@ -88,10 +88,10 @@
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "CIN",
-   "g": 13,
+   "g": 14,
    "gs": 12,
    "pts": 169.1,
-   "bench_pts": 0.0,
+   "bench_pts": 22.7,
    "ppg": 14.09,
    "best": 29.3,
    "wins": 7,
@@ -101,10 +101,10 @@
   }
  ],
  "totals": {
-  "g": 57,
+  "g": 58,
   "gs": 38,
   "pts": 552.2,
-  "bench_pts": 106.5,
+  "bench_pts": 129.2,
   "ppg": 14.53,
   "best": 32.9,
   "wins": 22,
@@ -139,7 +139,7 @@
    "team": "CIN",
    "g": 13,
    "pts": 191.8,
-   "rank": 16
+   "rank": 17
   }
  ],
  "history": [
@@ -1206,17 +1206,33 @@
    "paa": -2.12,
    "vor": -2.07,
    "war": -0.024464881216128376
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-2-6",
+   "kind": "regular",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": null,
+   "started": false,
+   "pts": 22.7,
+   "proj": 10.99,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "7543",
    "name": "Travis Etienne Jr.",
-   "score": 955,
-   "gs": 40,
-   "pts": 570.6,
-   "ppg": 14.27,
-   "war": 2.08
+   "score": 937,
+   "gs": 41,
+   "pts": 586.5,
+   "ppg": 14.3,
+   "war": 2.11
   },
   {
    "player": "5892",
@@ -1230,29 +1246,29 @@
   {
    "player": "5967",
    "name": "Tony Pollard",
-   "score": 848,
-   "gs": 45,
-   "pts": 593.6,
-   "ppg": 13.19,
-   "war": 1.49
+   "score": 844,
+   "gs": 46,
+   "pts": 620.2,
+   "ppg": 13.48,
+   "war": 1.65
   },
   {
    "player": "7588",
    "name": "Javonte Williams",
-   "score": 827,
+   "score": 829,
    "gs": 47,
    "pts": 665.8,
    "ppg": 14.17,
    "war": 2.04
   },
   {
-   "player": "8136",
-   "name": "Rachaad White",
-   "score": 807,
-   "gs": 33,
-   "pts": 429.4,
-   "ppg": 13.01,
-   "war": 1.05
+   "player": "7611",
+   "name": "Rhamondre Stevenson",
+   "score": 798,
+   "gs": 30,
+   "pts": 412.2,
+   "ppg": 13.74,
+   "war": 1.14
   }
  ],
  "status": {
@@ -1267,8 +1283,8 @@
    "stat": "Points",
    "value": 552.2,
    "digits": 2,
-   "rank": 57,
-   "of": 428
+   "rank": 58,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1277,7 +1293,7 @@
    "value": 38,
    "digits": 0,
    "rank": 65,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1285,8 +1301,8 @@
    "stat": "WAR",
    "value": 1.9,
    "digits": 2,
-   "rank": 50,
-   "of": 428
+   "rank": 49,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1294,8 +1310,8 @@
    "stat": "VOR",
    "value": 160.9,
    "digits": 1,
-   "rank": 50,
-   "of": 428
+   "rank": 49,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1303,8 +1319,8 @@
    "stat": "PAA",
    "value": -5.3,
    "digits": 1,
-   "rank": 169,
-   "of": 428
+   "rank": 168,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1313,7 +1329,7 @@
    "value": 32.9,
    "digits": 2,
    "rank": 79,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1321,16 +1337,16 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 14.53,
    "digits": 2,
-   "rank": 69,
+   "rank": 70,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 106.5,
+   "value": 129.2,
    "digits": 2,
-   "rank": 169,
+   "rank": 139,
    "of": 518
   },
   {
@@ -1366,8 +1382,8 @@
    "stat": "Points",
    "value": 4.1,
    "digits": 2,
-   "rank": 67,
-   "of": 68,
+   "rank": 69,
+   "of": 71,
    "franchise": 3
   },
   {
@@ -1376,8 +1392,8 @@
    "stat": "Games Started",
    "value": 4,
    "digits": 0,
-   "rank": 38,
-   "of": 68,
+   "rank": 39,
+   "of": 71,
    "franchise": 3
   },
   {
@@ -1386,8 +1402,8 @@
    "stat": "WAR",
    "value": -0.45,
    "digits": 2,
-   "rank": 64,
-   "of": 68,
+   "rank": 67,
+   "of": 71,
    "franchise": 3
   },
   {
@@ -1406,7 +1422,7 @@
    "stat": "Points",
    "value": 377.4,
    "digits": 2,
-   "rank": 6,
+   "rank": 7,
    "of": 40,
    "franchise": 6
   },
@@ -1416,7 +1432,7 @@
    "stat": "Games Started",
    "value": 25,
    "digits": 0,
-   "rank": 7,
+   "rank": 8,
    "of": 40,
    "franchise": 6
   },
@@ -1446,7 +1462,7 @@
    "stat": "Points",
    "value": 170.7,
    "digits": 2,
-   "rank": 17,
+   "rank": 18,
    "of": 77,
    "franchise": 2
   },
@@ -1456,7 +1472,7 @@
    "stat": "Games Started",
    "value": 9,
    "digits": 0,
-   "rank": 21,
+   "rank": 22,
    "of": 77,
    "franchise": 2
   },
@@ -1476,7 +1492,7 @@
    "stat": "Points, RBs",
    "value": 170.7,
    "digits": 2,
-   "rank": 5,
+   "rank": 6,
    "of": 15,
    "franchise": 2
   },
@@ -1546,8 +1562,8 @@
    "stat": "Points",
    "value": 169.1,
    "digits": 2,
-   "rank": 46,
-   "of": 257,
+   "rank": 48,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1557,7 +1573,7 @@
    "value": 169.1,
    "digits": 2,
    "rank": 17,
-   "of": 61,
+   "of": 62,
    "season": "2026"
   },
   {
@@ -1566,8 +1582,8 @@
    "stat": "Points, 2025",
    "value": 208.3,
    "digits": 2,
-   "rank": 130,
-   "of": 1034,
+   "rank": 135,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1576,8 +1592,8 @@
    "stat": "Points, 2026",
    "value": 169.1,
    "digits": 2,
-   "rank": 208,
-   "of": 1034,
+   "rank": 210,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1586,8 +1602,8 @@
    "stat": "Points, 2024",
    "value": 166.3,
    "digits": 2,
-   "rank": 213,
-   "of": 1034,
+   "rank": 216,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1596,15 +1612,15 @@
    "stat": "Points, 2023",
    "value": 8.5,
    "digits": 2,
-   "rank": 905,
-   "of": 1034,
+   "rank": 908,
+   "of": 1039,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 28.5,
-  "rank": 59,
-  "of": 428,
+  "rank": 57,
+  "of": 430,
   "war": 19.0,
   "starts": 9.5,
   "black_ink": 0.0,
@@ -1928,6 +1944,11 @@
    [
     "2026",
     13,
+    28.5
+   ],
+   [
+    "2026",
+    14,
     28.5
    ]
   ],

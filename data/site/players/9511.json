@@ -81,10 +81,10 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "LAC",
-   "g": 1,
+   "g": 2,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 2.1,
+   "bench_pts": 2.2,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -94,10 +94,10 @@
   }
  ],
  "totals": {
-  "g": 45,
+  "g": 46,
   "gs": 8,
   "pts": 58.5,
-  "bench_pts": 80.4,
+  "bench_pts": 80.5,
   "ppg": 7.31,
   "best": 11.1,
   "wins": 4,
@@ -939,26 +939,42 @@
    "pts": 2.1,
    "proj": 6.63,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-2-6",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": null,
+   "started": false,
+   "pts": 0.1,
+   "proj": 8.73,
+   "won": false
   }
  ],
  "similar": [
   {
+   "player": "12469",
+   "name": "Dylan Sampson",
+   "score": 971,
+   "gs": 9,
+   "pts": 62.25,
+   "ppg": 6.92,
+   "war": -0.23
+  },
+  {
    "player": "11435",
    "name": "Emanuel Wilson",
-   "score": 929,
+   "score": 928,
    "gs": 8,
    "pts": 67.7,
    "ppg": 8.46,
    "war": -0.17
-  },
-  {
-   "player": "12469",
-   "name": "Dylan Sampson",
-   "score": 897,
-   "gs": 8,
-   "pts": 45.15,
-   "ppg": 5.64,
-   "war": -0.28
   },
   {
    "player": "8154",
@@ -972,7 +988,7 @@
   {
    "player": "6130",
    "name": "Devin Singletary",
-   "score": 824,
+   "score": 826,
    "gs": 17,
    "pts": 143.9,
    "ppg": 8.46,
@@ -981,7 +997,7 @@
   {
    "player": "12495",
    "name": "Ollie Gordon II",
-   "score": 817,
+   "score": 819,
    "gs": 18,
    "pts": 119.9,
    "ppg": 6.66,
@@ -1000,8 +1016,8 @@
    "stat": "Points",
    "value": 58.5,
    "digits": 2,
-   "rank": 263,
-   "of": 428
+   "rank": 264,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1009,8 +1025,8 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 248,
-   "of": 428
+   "rank": 249,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1019,7 +1035,7 @@
    "value": -0.24,
    "digits": 2,
    "rank": 364,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1028,7 +1044,7 @@
    "value": -20.4,
    "digits": 1,
    "rank": 365,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1036,8 +1052,8 @@
    "stat": "PAA",
    "value": -48.0,
    "digits": 1,
-   "rank": 368,
-   "of": 428
+   "rank": 369,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1046,7 +1062,7 @@
    "value": 11.1,
    "digits": 2,
    "rank": 330,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1054,16 +1070,16 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 7.31,
    "digits": 2,
-   "rank": 225,
+   "rank": 226,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 80.4,
+   "value": 80.5,
    "digits": 2,
-   "rank": 226,
+   "rank": 229,
    "of": 518
   },
   {
@@ -1072,7 +1088,7 @@
    "stat": "Points",
    "value": 58.5,
    "digits": 2,
-   "rank": 64,
+   "rank": 65,
    "of": 100
   },
   {
@@ -1081,7 +1097,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 58,
+   "rank": 59,
    "of": 100
   },
   {
@@ -1090,7 +1106,7 @@
    "stat": "WAR",
    "value": -0.24,
    "digits": 2,
-   "rank": 87,
+   "rank": 88,
    "of": 100
   },
   {
@@ -1149,7 +1165,7 @@
    "stat": "Games Started",
    "value": 7,
    "digits": 0,
-   "rank": 26,
+   "rank": 28,
    "of": 77,
    "franchise": 2
   },
@@ -1219,8 +1235,8 @@
    "stat": "Points",
    "value": 6.5,
    "digits": 2,
-   "rank": 228,
-   "of": 257,
+   "rank": 231,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1229,8 +1245,8 @@
    "stat": "Points",
    "value": 6.5,
    "digits": 2,
-   "rank": 55,
-   "of": 61,
+   "rank": 56,
+   "of": 62,
    "season": "2026"
   },
   {
@@ -1239,8 +1255,8 @@
    "stat": "Points, 2025",
    "value": 28.9,
    "digits": 2,
-   "rank": 706,
-   "of": 1034,
+   "rank": 712,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1249,8 +1265,8 @@
    "stat": "Points, 2023",
    "value": 23.1,
    "digits": 2,
-   "rank": 744,
-   "of": 1034,
+   "rank": 748,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1259,15 +1275,15 @@
    "stat": "Points, 2026",
    "value": 6.5,
    "digits": 2,
-   "rank": 933,
-   "of": 1034,
+   "rank": 936,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 2.0,
-  "rank": 261,
-  "of": 428,
+  "rank": 262,
+  "of": 430,
   "war": 0.0,
   "starts": 2.0,
   "black_ink": 0.0,
@@ -1546,6 +1562,11 @@
    [
     "2026",
     13,
+    2.0
+   ],
+   [
+    "2026",
+    14,
     2.0
    ]
   ],

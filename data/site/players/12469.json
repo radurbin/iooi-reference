@@ -40,29 +40,29 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "CLE",
-   "g": 13,
-   "gs": 0,
-   "pts": 0.0,
+   "g": 14,
+   "gs": 1,
+   "pts": 17.1,
    "bench_pts": 57.9,
-   "ppg": null,
-   "best": null,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
+   "ppg": 17.1,
+   "best": 17.1,
+   "wins": 1,
+   "paa": 3.27,
+   "vor": 4.33,
+   "war": 0.05
   }
  ],
  "totals": {
-  "g": 30,
-  "gs": 8,
-  "pts": 45.15,
+  "g": 31,
+  "gs": 9,
+  "pts": 62.25,
   "bench_pts": 96.2,
-  "ppg": 5.64,
+  "ppg": 6.92,
   "best": 17.3,
-  "wins": 1,
-  "paa": -69.63,
-  "vor": -23.57,
-  "war": -0.28
+  "wins": 2,
+  "paa": -66.36,
+  "vor": -19.24,
+  "war": -0.23
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "CLE",
    "g": 8,
    "pts": 75.0,
-   "rank": 48
+   "rank": 50
   }
  ],
  "history": [
@@ -610,13 +610,32 @@
    "pts": 10.5,
    "proj": 8.51,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-4-5",
+   "kind": "regular",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": "RB",
+   "started": true,
+   "pts": 17.1,
+   "proj": 13.25,
+   "won": true,
+   "paa": 3.27,
+   "vor": 4.33,
+   "war": 0.05117533123953424
   }
  ],
  "similar": [
   {
    "player": "9511",
    "name": "Keaton Mitchell",
-   "score": 897,
+   "score": 971,
    "gs": 8,
    "pts": 58.5,
    "ppg": 7.31,
@@ -625,38 +644,38 @@
   {
    "player": "8154",
    "name": "Brian Robinson Jr.",
-   "score": 885,
+   "score": 909,
    "gs": 14,
    "pts": 90.1,
    "ppg": 6.44,
    "war": -0.42
   },
   {
-   "player": "5284",
-   "name": "Jeff Wilson",
-   "score": 848,
-   "gs": 10,
-   "pts": 35.2,
-   "ppg": 3.52,
-   "war": -0.83
-  },
-  {
-   "player": "6151",
-   "name": "Miles Sanders",
-   "score": 834,
-   "gs": 16,
-   "pts": 82.5,
-   "ppg": 5.16,
-   "war": -1.03
-  },
-  {
    "player": "11435",
    "name": "Emanuel Wilson",
-   "score": 826,
+   "score": 903,
    "gs": 8,
    "pts": 67.7,
    "ppg": 8.46,
    "war": -0.17
+  },
+  {
+   "player": "12495",
+   "name": "Ollie Gordon II",
+   "score": 837,
+   "gs": 18,
+   "pts": 119.9,
+   "ppg": 6.66,
+   "war": -0.71
+  },
+  {
+   "player": "6130",
+   "name": "Devin Singletary",
+   "score": 827,
+   "gs": 17,
+   "pts": 143.9,
+   "ppg": 8.46,
+   "war": -0.4
   }
  ],
  "status": {
@@ -669,46 +688,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 45.15,
+   "value": 62.25,
    "digits": 2,
-   "rank": 282,
-   "of": 428
+   "rank": 258,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
-   "rank": 248,
-   "of": 428
+   "rank": 243,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.28,
+   "value": -0.23,
    "digits": 2,
-   "rank": 377,
-   "of": 428
+   "rank": 361,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -23.6,
+   "value": -19.2,
    "digits": 1,
-   "rank": 379,
-   "of": 428
+   "rank": 363,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -69.6,
+   "value": -66.4,
    "digits": 1,
-   "rank": 400,
-   "of": 428
+   "rank": 393,
+   "of": 430
   },
   {
    "group": "Career",
@@ -717,15 +736,15 @@
    "value": 17.3,
    "digits": 2,
    "rank": 267,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 5.64,
+   "value": 6.92,
    "digits": 2,
-   "rank": 247,
+   "rank": 231,
    "of": 259
   },
   {
@@ -734,23 +753,23 @@
    "stat": "Bench Points",
    "value": 96.2,
    "digits": 2,
-   "rank": 186,
+   "rank": 189,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 45.15,
+   "value": 62.25,
    "digits": 2,
-   "rank": 67,
+   "rank": 63,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 8,
+   "value": 9,
    "digits": 0,
    "rank": 58,
    "of": 100
@@ -759,9 +778,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.28,
+   "value": -0.23,
    "digits": 2,
-   "rank": 91,
+   "rank": 87,
    "of": 100
   },
   {
@@ -780,7 +799,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 22,
+   "rank": 23,
    "of": 52,
    "franchise": 12
   },
@@ -805,6 +824,46 @@
    "franchise": 12
   },
   {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Points",
+   "value": 17.1,
+   "digits": 2,
+   "rank": 41,
+   "of": 66,
+   "franchise": 5
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Games Started",
+   "value": 1,
+   "digits": 0,
+   "rank": 44,
+   "of": 66,
+   "franchise": 5
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "WAR",
+   "value": 0.05,
+   "digits": 2,
+   "rank": 28,
+   "of": 66,
+   "franchise": 5
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Points, RBs",
+   "value": 17.1,
+   "digits": 2,
+   "rank": 12,
+   "of": 15,
+   "franchise": 5
+  },
+  {
    "group": "Season",
    "scope": "2025 League",
    "stat": "Points",
@@ -826,21 +885,51 @@
   },
   {
    "group": "Season",
+   "scope": "2026 League",
+   "stat": "Points",
+   "value": 17.1,
+   "digits": 2,
+   "rank": 196,
+   "of": 262,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "2026 RBs",
+   "stat": "Points",
+   "value": 17.1,
+   "digits": 2,
+   "rank": 49,
+   "of": 62,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2025",
    "value": 45.15,
    "digits": 2,
-   "rank": 616,
-   "of": 1034,
+   "rank": 619,
+   "of": 1039,
    "season": "2025"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 17.1,
+   "digits": 2,
+   "rank": 800,
+   "of": 1039,
+   "season": "2026"
   }
  ],
  "hof": {
-  "score": 2.0,
-  "rank": 261,
-  "of": 428,
+  "score": 2.25,
+  "rank": 255,
+  "of": 430,
   "war": 0.0,
-  "starts": 2.0,
+  "starts": 2.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -993,6 +1082,11 @@
     "2026",
     13,
     2.0
+   ],
+   [
+    "2026",
+    14,
+    2.25
    ]
   ],
   "benchmark": 100

@@ -72,29 +72,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "GB",
-   "g": 13,
-   "gs": 4,
-   "pts": 59.9,
+   "g": 14,
+   "gs": 5,
+   "pts": 79.9,
    "bench_pts": 0.0,
-   "ppg": 14.98,
+   "ppg": 15.98,
    "best": 25.3,
-   "wins": 2,
-   "paa": -0.72,
-   "vor": 8.82,
-   "war": 0.1
+   "wins": 3,
+   "paa": 5.45,
+   "vor": 16.05,
+   "war": 0.19
   }
  ],
  "totals": {
-  "g": 64,
-  "gs": 46,
-  "pts": 698.0,
+  "g": 65,
+  "gs": 47,
+  "pts": 718.0,
   "bench_pts": 16.8,
-  "ppg": 15.17,
+  "ppg": 15.28,
   "best": 32.0,
-  "wins": 32,
-  "paa": 59.57,
-  "vor": 251.27,
-  "war": 2.97
+  "wins": 33,
+  "paa": 65.74,
+  "vor": 258.5,
+  "war": 3.06
  },
  "nfl": [
   {
@@ -123,7 +123,7 @@
    "team": "GB",
    "g": 5,
    "pts": 79.9,
-   "rank": 47
+   "rank": 48
   }
  ],
  "history": [
@@ -1314,31 +1314,59 @@
    "paa": -0.32,
    "vor": -0.27,
    "war": -0.0031910714629732667
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-8-10",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 20.0,
+   "proj": 14.6,
+   "won": true,
+   "paa": 6.17,
+   "vor": 7.23,
+   "war": 0.08544980250850637
   }
  ],
  "similar": [
   {
    "player": "8151",
    "name": "Kenneth Walker III",
-   "score": 934,
-   "gs": 46,
-   "pts": 735.45,
-   "ppg": 15.99,
+   "score": 951,
+   "gs": 47,
+   "pts": 747.85,
+   "ppg": 15.91,
    "war": 3.2
   },
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 925,
-   "gs": 49,
-   "pts": 709.01,
-   "ppg": 14.47,
-   "war": 2.68
+   "score": 909,
+   "gs": 50,
+   "pts": 718.71,
+   "ppg": 14.37,
+   "war": 2.64
+  },
+  {
+   "player": "6790",
+   "name": "D'Andre Swift",
+   "score": 847,
+   "gs": 54,
+   "pts": 766.2,
+   "ppg": 14.19,
+   "war": 2.5
   },
   {
    "player": "7588",
    "name": "Javonte Williams",
-   "score": 861,
+   "score": 845,
    "gs": 47,
    "pts": 665.8,
    "ppg": 14.17,
@@ -1347,20 +1375,11 @@
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 852,
-   "gs": 51,
-   "pts": 814.5,
-   "ppg": 15.97,
-   "war": 3.47
-  },
-  {
-   "player": "6790",
-   "name": "D'Andre Swift",
-   "score": 836,
-   "gs": 54,
-   "pts": 766.2,
-   "ppg": 14.19,
-   "war": 2.5
+   "score": 843,
+   "gs": 52,
+   "pts": 841.1,
+   "ppg": 16.18,
+   "war": 3.64
   }
  ],
  "status": {
@@ -1373,46 +1392,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 698.0,
+   "value": 718.0,
    "digits": 2,
-   "rank": 37,
-   "of": 428
+   "rank": 36,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
-   "rank": 36,
-   "of": 428
+   "rank": 32,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.97,
+   "value": 3.06,
    "digits": 2,
-   "rank": 28,
-   "of": 428
+   "rank": 27,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 251.3,
+   "value": 258.5,
    "digits": 1,
-   "rank": 28,
-   "of": 428
+   "rank": 27,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 59.6,
+   "value": 65.7,
    "digits": 1,
-   "rank": 46,
-   "of": 428
+   "rank": 44,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1421,15 +1440,15 @@
    "value": 32.0,
    "digits": 2,
    "rank": 88,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.17,
+   "value": 15.28,
    "digits": 2,
-   "rank": 61,
+   "rank": 62,
    "of": 259
   },
   {
@@ -1438,14 +1457,14 @@
    "stat": "Bench Points",
    "value": 16.8,
    "digits": 2,
-   "rank": 416,
+   "rank": 417,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 698.0,
+   "value": 718.0,
    "digits": 2,
    "rank": 12,
    "of": 100
@@ -1454,16 +1473,16 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
-   "rank": 12,
+   "rank": 11,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 2.97,
+   "value": 3.06,
    "digits": 2,
    "rank": 12,
    "of": 100
@@ -1472,7 +1491,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points",
-   "value": 698.0,
+   "value": 718.0,
    "digits": 2,
    "rank": 2,
    "of": 71,
@@ -1482,7 +1501,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
    "rank": 2,
    "of": 71,
@@ -1492,7 +1511,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 2.97,
+   "value": 3.06,
    "digits": 2,
    "rank": 4,
    "of": 71,
@@ -1502,7 +1521,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points, RBs",
-   "value": 698.0,
+   "value": 718.0,
    "digits": 2,
    "rank": 1,
    "of": 13,
@@ -1572,20 +1591,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 59.9,
+   "value": 79.9,
    "digits": 2,
-   "rank": 122,
-   "of": 257,
+   "rank": 106,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 59.9,
+   "value": 79.9,
    "digits": 2,
-   "rank": 34,
-   "of": 61,
+   "rank": 31,
+   "of": 62,
    "season": "2026"
   },
   {
@@ -1594,8 +1613,8 @@
    "stat": "Points, 2024",
    "value": 259.9,
    "digits": 2,
-   "rank": 60,
-   "of": 1034,
+   "rank": 64,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1604,8 +1623,8 @@
    "stat": "Points, 2025",
    "value": 213.9,
    "digits": 2,
-   "rank": 120,
-   "of": 1034,
+   "rank": 126,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1614,27 +1633,27 @@
    "stat": "Points, 2023",
    "value": 164.3,
    "digits": 2,
-   "rank": 219,
-   "of": 1034,
+   "rank": 222,
+   "of": 1039,
    "season": "2023"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 59.9,
+   "value": 79.9,
    "digits": 2,
-   "rank": 534,
-   "of": 1034,
+   "rank": 451,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 41.2,
+  "score": 42.35,
   "rank": 31,
-  "of": 428,
-  "war": 29.7,
-  "starts": 11.5,
+  "of": 430,
+  "war": 30.6,
+  "starts": 11.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1957,6 +1976,11 @@
     "2026",
     13,
     41.2
+   ],
+   [
+    "2026",
+    14,
+    42.35
    ]
   ],
   "benchmark": 100

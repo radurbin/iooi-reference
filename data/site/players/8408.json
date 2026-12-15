@@ -81,28 +81,28 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "MIN",
-   "g": 13,
-   "gs": 6,
-   "pts": 61.1,
+   "g": 14,
+   "gs": 7,
+   "pts": 73.3,
    "bench_pts": 11.1,
-   "ppg": 10.18,
+   "ppg": 10.47,
    "best": 14.7,
    "wins": 1,
-   "paa": -37.98,
-   "vor": -15.52,
-   "war": -0.18
+   "paa": -39.61,
+   "vor": -16.09,
+   "war": -0.19
   }
  ],
  "totals": {
-  "g": 48,
-  "gs": 14,
-  "pts": 155.9,
+  "g": 49,
+  "gs": 15,
+  "pts": 168.1,
   "bench_pts": 140.85,
-  "ppg": 11.14,
+  "ppg": 11.21,
   "best": 24.0,
   "wins": 4,
-  "paa": -62.13,
-  "vor": 6.96,
+  "paa": -63.76,
+  "vor": 6.39,
   "war": 0.08
  },
  "nfl": [
@@ -1002,13 +1002,32 @@
    "paa": 0.08,
    "vor": 0.13,
    "war": 0.0015364418155056469
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-4-5",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 12.2,
+   "proj": 10.99,
+   "won": false,
+   "paa": -1.63,
+   "vor": -0.57,
+   "war": -0.006736706421832451
   }
  ],
  "similar": [
   {
    "player": "8132",
    "name": "Tyler Allgeier",
-   "score": 977,
+   "score": 959,
    "gs": 13,
    "pts": 142.35,
    "ppg": 10.95,
@@ -1017,7 +1036,7 @@
   {
    "player": "7567",
    "name": "Kenny Gainwell",
-   "score": 967,
+   "score": 957,
    "gs": 14,
    "pts": 148.5,
    "ppg": 10.61,
@@ -1026,16 +1045,16 @@
   {
    "player": "12534",
    "name": "Kyle Monangai",
-   "score": 965,
-   "gs": 15,
-   "pts": 173.0,
-   "ppg": 11.53,
-   "war": 0.18
+   "score": 944,
+   "gs": 16,
+   "pts": 191.3,
+   "ppg": 11.96,
+   "war": 0.24
   },
   {
    "player": "12529",
    "name": "TreVeyon Henderson",
-   "score": 949,
+   "score": 936,
    "gs": 12,
    "pts": 136.4,
    "ppg": 11.37,
@@ -1044,7 +1063,7 @@
   {
    "player": "5987",
    "name": "Alexander Mattison",
-   "score": 946,
+   "score": 929,
    "gs": 12,
    "pts": 126.6,
    "ppg": 10.55,
@@ -1061,19 +1080,19 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 155.9,
+   "value": 168.1,
    "digits": 2,
-   "rank": 187,
-   "of": 428
+   "rank": 181,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 14,
+   "value": 15,
    "digits": 0,
-   "rank": 189,
-   "of": 428
+   "rank": 185,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1081,26 +1100,26 @@
    "stat": "WAR",
    "value": 0.08,
    "digits": 2,
-   "rank": 182,
-   "of": 428
+   "rank": 184,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 7.0,
+   "value": 6.4,
    "digits": 1,
-   "rank": 182,
-   "of": 428
+   "rank": 186,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -62.1,
+   "value": -63.8,
    "digits": 1,
-   "rank": 389,
-   "of": 428
+   "rank": 391,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1109,15 +1128,15 @@
    "value": 24.0,
    "digits": 2,
    "rank": 181,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 11.14,
+   "value": 11.21,
    "digits": 2,
-   "rank": 145,
+   "rank": 143,
    "of": 259
   },
   {
@@ -1126,14 +1145,14 @@
    "stat": "Bench Points",
    "value": 140.85,
    "digits": 2,
-   "rank": 116,
+   "rank": 120,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 155.9,
+   "value": 168.1,
    "digits": 2,
    "rank": 42,
    "of": 100
@@ -1142,9 +1161,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 14,
+   "value": 15,
    "digits": 0,
-   "rank": 45,
+   "rank": 43,
    "of": 100
   },
   {
@@ -1160,9 +1179,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Points",
-   "value": 61.1,
+   "value": 73.3,
    "digits": 2,
-   "rank": 33,
+   "rank": 30,
    "of": 84,
    "franchise": 4
   },
@@ -1170,9 +1189,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Games Started",
-   "value": 6,
+   "value": 7,
    "digits": 0,
-   "rank": 34,
+   "rank": 33,
    "of": 84,
    "franchise": 4
   },
@@ -1180,9 +1199,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.18,
+   "value": -0.19,
    "digits": 2,
-   "rank": 65,
+   "rank": 66,
    "of": 84,
    "franchise": 4
   },
@@ -1190,7 +1209,7 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "Points, RBs",
-   "value": 61.1,
+   "value": 73.3,
    "digits": 2,
    "rank": 10,
    "of": 16,
@@ -1222,7 +1241,7 @@
    "stat": "WAR",
    "value": 0.07,
    "digits": 2,
-   "rank": 28,
+   "rank": 27,
    "of": 71,
    "franchise": 8
   },
@@ -1252,7 +1271,7 @@
    "stat": "Games Started",
    "value": 6,
    "digits": 0,
-   "rank": 29,
+   "rank": 30,
    "of": 75,
    "franchise": 10
   },
@@ -1320,20 +1339,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 61.1,
+   "value": 73.3,
    "digits": 2,
-   "rank": 119,
-   "of": 257,
+   "rank": 114,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 61.1,
+   "value": 73.3,
    "digits": 2,
    "rank": 32,
-   "of": 61,
+   "of": 62,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 73.3,
+   "digits": 2,
+   "rank": 482,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1342,19 +1371,9 @@
    "stat": "Points, 2024",
    "value": 72.0,
    "digits": 2,
-   "rank": 486,
-   "of": 1034,
+   "rank": 491,
+   "of": 1039,
    "season": "2024"
-  },
-  {
-   "group": "Season",
-   "scope": "All single seasons",
-   "stat": "Points, 2026",
-   "value": 61.1,
-   "digits": 2,
-   "rank": 527,
-   "of": 1034,
-   "season": "2026"
   },
   {
    "group": "Season",
@@ -1362,17 +1381,17 @@
    "stat": "Points, 2025",
    "value": 22.8,
    "digits": 2,
-   "rank": 752,
-   "of": 1034,
+   "rank": 755,
+   "of": 1039,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 4.3,
-  "rank": 212,
-  "of": 428,
+  "score": 4.55,
+  "rank": 208,
+  "of": 430,
   "war": 0.8,
-  "starts": 3.5,
+  "starts": 3.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1665,6 +1684,11 @@
     "2026",
     13,
     4.3
+   ],
+   [
+    "2026",
+    14,
+    4.55
    ]
   ],
   "benchmark": 100

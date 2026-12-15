@@ -13,14 +13,14 @@
   "franchise": 4,
   "team": "Im Stroud Of You",
   "w": 4,
-  "l": 9,
+  "l": 10,
   "t": 0,
-  "pf": 1397.51,
-  "pa": 1597.6,
-  "max_pf": 1671.56,
-  "all_play_w": 30,
-  "all_play_l": 113,
-  "expected_w": 2.73,
+  "pf": 1522.02,
+  "pa": 1770.2,
+  "max_pf": 1829.84,
+  "all_play_w": 36,
+  "all_play_l": 118,
+  "expected_w": 3.27,
   "playoff_w": 0,
   "playoff_l": 0,
   "toilet_w": 0,
@@ -28,20 +28,20 @@
   "finish": null,
   "transactions": 31,
   "trades": 3,
-  "seed": 11,
-  "efficiency": 0.8361,
-  "luck": 1.27,
-  "ppg": 107.5,
-  "pct": 0.308,
+  "seed": 10,
+  "efficiency": 0.8318,
+  "luck": 0.73,
+  "ppg": 108.72,
+  "pct": 0.286,
   "result": null
  },
  "status": "in_season",
  "ranks": {
-  "pf": 11,
-  "pa": 1,
+  "pf": 10,
+  "pa": 2,
   "max_pf": 10,
   "efficiency": 10,
-  "luck": 3
+  "luck": 4
  },
  "schedule": [
   {
@@ -277,6 +277,24 @@
     "player": "12501",
     "pts": 25.6
    }
+  },
+  {
+   "id": "2026-14-4-5",
+   "week": 14,
+   "date": "2026-12-10",
+   "kind": "regular",
+   "label": "Regular Season",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "pts": 124.51,
+   "opp_pts": 172.6,
+   "won": false,
+   "record": "4-10",
+   "max": 158.28,
+   "top": {
+    "player": "9229",
+    "pts": 27.4
+   }
   }
  ],
  "roster": [
@@ -284,37 +302,37 @@
    "player": "9758",
    "pos": "QB",
    "nfl": "HOU",
-   "g": 13,
-   "gs": 12,
-   "pts": 246.4,
-   "ppg": 20.53,
+   "g": 14,
+   "gs": 13,
+   "pts": 261.36,
+   "ppg": 20.1,
    "best": 35.56,
    "bench_pts": 0.0,
    "wins": 4,
-   "paa": 44.98,
-   "vor": 81.76,
-   "war": 0.97
+   "paa": 42.44,
+   "vor": 83.0,
+   "war": 0.98
   },
   {
    "player": "12501",
    "pos": "WR",
    "nfl": "GB",
-   "g": 13,
-   "gs": 10,
-   "pts": 182.1,
-   "ppg": 18.21,
+   "g": 14,
+   "gs": 11,
+   "pts": 207.5,
+   "ppg": 18.86,
    "best": 32.4,
    "bench_pts": 25.9,
    "wins": 3,
-   "paa": 44.05,
-   "vor": 78.9,
-   "war": 0.93
+   "paa": 53.32,
+   "vor": 72.42,
+   "war": 0.86
   },
   {
    "player": "9487",
    "pos": "WR",
    "nfl": "JAX",
-   "g": 13,
+   "g": 14,
    "gs": 11,
    "pts": 157.8,
    "ppg": 14.35,
@@ -322,19 +340,19 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": 6.94,
-   "vor": 44.28,
-   "war": 0.52
+   "vor": 22.72,
+   "war": 0.27
   },
   {
    "player": "6797",
    "pos": "QB",
    "nfl": "LAC",
-   "g": 13,
+   "g": 14,
    "gs": 10,
    "pts": 126.49,
    "ppg": 12.65,
    "best": 23.24,
-   "bench_pts": 5.26,
+   "bench_pts": 38.74,
    "wins": 2,
    "paa": -45.47,
    "vor": -10.71,
@@ -359,46 +377,46 @@
    "player": "12534",
    "pos": "RB",
    "nfl": "CHI",
-   "g": 13,
-   "gs": 7,
-   "pts": 72.2,
-   "ppg": 10.31,
+   "g": 14,
+   "gs": 8,
+   "pts": 90.5,
+   "ppg": 11.31,
    "best": 31.0,
    "bench_pts": 21.4,
    "wins": 2,
-   "paa": -37.2,
-   "vor": -17.19,
-   "war": -0.2
+   "paa": -32.73,
+   "vor": -11.66,
+   "war": -0.14
   },
   {
    "player": "5001",
    "pos": "TE",
    "nfl": "HOU",
-   "g": 13,
-   "gs": 8,
-   "pts": 70.8,
-   "ppg": 8.85,
+   "g": 14,
+   "gs": 9,
+   "pts": 76.9,
+   "ppg": 8.54,
    "best": 26.0,
    "bench_pts": 26.9,
    "wins": 4,
-   "paa": -17.97,
-   "vor": 2.0,
-   "war": 0.02
+   "paa": -22.39,
+   "vor": -0.5,
+   "war": -0.01
   },
   {
    "player": "8408",
    "pos": "RB",
    "nfl": "MIN",
-   "g": 13,
-   "gs": 6,
-   "pts": 61.1,
-   "ppg": 10.18,
+   "g": 14,
+   "gs": 7,
+   "pts": 73.3,
+   "ppg": 10.47,
    "best": 14.7,
    "bench_pts": 11.1,
    "wins": 1,
-   "paa": -37.98,
-   "vor": -15.52,
-   "war": -0.18
+   "paa": -39.61,
+   "vor": -16.09,
+   "war": -0.19
   },
   {
    "player": "7839",
@@ -412,29 +430,59 @@
    "bench_pts": 5.0,
    "wins": 1,
    "paa": 10.63,
-   "vor": 6.45,
-   "war": 0.08
+   "vor": 10.0,
+   "war": 0.12
+  },
+  {
+   "player": "5872",
+   "pos": "WR",
+   "nfl": "SF",
+   "g": 14,
+   "gs": 5,
+   "pts": 55.2,
+   "ppg": 11.04,
+   "best": 17.4,
+   "bench_pts": 71.9,
+   "wins": 1,
+   "paa": -14.63,
+   "vor": -6.2,
+   "war": -0.07
   },
   {
    "player": "10213",
    "pos": "WR",
    "nfl": "LV",
-   "g": 13,
+   "g": 14,
    "gs": 6,
    "pts": 50.3,
    "ppg": 8.38,
    "best": 21.3,
-   "bench_pts": 73.0,
+   "bench_pts": 92.7,
    "wins": 2,
    "paa": -32.73,
-   "vor": -11.62,
-   "war": -0.14
+   "vor": -23.38,
+   "war": -0.28
+  },
+  {
+   "player": "9229",
+   "pos": "QB",
+   "nfl": "IND",
+   "g": 14,
+   "gs": 3,
+   "pts": 46.12,
+   "ppg": 15.37,
+   "best": 27.4,
+   "bench_pts": 1.22,
+   "wins": 1,
+   "paa": 0.67,
+   "vor": 4.96,
+   "war": 0.06
   },
   {
    "player": "7567",
    "pos": "RB",
    "nfl": "TB",
-   "g": 13,
+   "g": 14,
    "gs": 5,
    "pts": 41.4,
    "ppg": 8.28,
@@ -444,21 +492,6 @@
    "paa": -38.59,
    "vor": -22.45,
    "war": -0.27
-  },
-  {
-   "player": "5872",
-   "pos": "WR",
-   "nfl": "SF",
-   "g": 13,
-   "gs": 4,
-   "pts": 40.9,
-   "ppg": 10.23,
-   "best": 17.4,
-   "bench_pts": 71.9,
-   "wins": 1,
-   "paa": -12.8,
-   "vor": -0.38,
-   "war": -0.0
   },
   {
    "player": "2505",
@@ -479,16 +512,31 @@
    "player": "11834",
    "pos": "WR",
    "nfl": "NO",
-   "g": 13,
+   "g": 14,
    "gs": 3,
    "pts": 30.5,
    "ppg": 10.17,
    "best": 16.4,
-   "bench_pts": 102.2,
+   "bench_pts": 108.3,
    "wins": 2,
    "paa": -9.11,
-   "vor": -0.46,
-   "war": -0.01
+   "vor": -6.34,
+   "war": -0.07
+  },
+  {
+   "player": "7021",
+   "pos": "RB",
+   "nfl": "PIT",
+   "g": 5,
+   "gs": 4,
+   "pts": 21.75,
+   "ppg": 5.44,
+   "best": 7.9,
+   "bench_pts": 5.9,
+   "wins": 1,
+   "paa": -38.91,
+   "vor": -29.33,
+   "war": -0.35
   },
   {
    "player": "CLE",
@@ -506,36 +554,6 @@
    "war": 0.04
   },
   {
-   "player": "9229",
-   "pos": "QB",
-   "nfl": "IND",
-   "g": 13,
-   "gs": 2,
-   "pts": 18.72,
-   "ppg": 9.36,
-   "best": 18.72,
-   "bench_pts": 1.22,
-   "wins": 1,
-   "paa": -9.23,
-   "vor": -8.72,
-   "war": -0.1
-  },
-  {
-   "player": "7021",
-   "pos": "RB",
-   "nfl": "PIT",
-   "g": 4,
-   "gs": 3,
-   "pts": 15.9,
-   "ppg": 5.3,
-   "best": 7.9,
-   "bench_pts": 5.9,
-   "wins": 1,
-   "paa": -30.93,
-   "vor": -22.41,
-   "war": -0.26
-  },
-  {
    "player": "4037",
    "pos": "WR",
    "nfl": "TB",
@@ -547,8 +565,8 @@
    "bench_pts": 63.3,
    "wins": 1,
    "paa": -25.32,
-   "vor": -15.86,
-   "war": -0.19
+   "vor": -21.74,
+   "war": -0.26
   },
   {
    "player": "650",
@@ -562,8 +580,8 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": -5.55,
-   "vor": -7.96,
-   "war": -0.09
+   "vor": -6.54,
+   "war": -0.08
   },
   {
    "player": "CAR",
@@ -599,12 +617,12 @@
    "player": "13414",
    "pos": "RB",
    "nfl": "SF",
-   "g": 13,
+   "g": 14,
    "gs": 2,
    "pts": 5.4,
    "ppg": 2.7,
    "best": 3.2,
-   "bench_pts": 65.0,
+   "bench_pts": 78.6,
    "wins": 0,
    "paa": -23.43,
    "vor": -20.14,
@@ -629,7 +647,7 @@
    "player": "8142",
    "pos": "WR",
    "nfl": "IND",
-   "g": 13,
+   "g": 14,
    "gs": 0,
    "pts": 0.0,
    "ppg": null,
@@ -719,7 +737,7 @@
    "player": "9504",
    "pos": "WR",
    "nfl": "HOU",
-   "g": 3,
+   "g": 4,
    "gs": 0,
    "pts": 0.0,
    "ppg": null,
@@ -740,6 +758,21 @@
    "ppg": null,
    "best": null,
    "bench_pts": 7.0,
+   "wins": 0,
+   "paa": 0.0,
+   "vor": 0.0,
+   "war": 0.0
+  },
+  {
+   "player": "8110",
+   "pos": "TE",
+   "nfl": "DAL",
+   "g": 2,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
    "wins": 0,
    "paa": 0.0,
    "vor": 0.0,
@@ -791,21 +824,6 @@
    "war": 0.0
   },
   {
-   "player": "8110",
-   "pos": "TE",
-   "nfl": "DAL",
-   "g": 1,
-   "gs": 0,
-   "pts": 0.0,
-   "ppg": null,
-   "best": null,
-   "bench_pts": 0.0,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
-  },
-  {
    "player": "CIN",
    "pos": "DEF",
    "nfl": "CIN",
@@ -833,8 +851,8 @@
     },
     {
      "player": "9758",
-     "gs": 4,
-     "pts": 76.34
+     "gs": 5,
+     "pts": 91.3
     }
    ]
   },
@@ -844,8 +862,8 @@
    "players": [
     {
      "player": "12534",
-     "gs": 7,
-     "pts": 72.2
+     "gs": 8,
+     "pts": 90.5
     },
     {
      "player": "5967",
@@ -858,14 +876,14 @@
      "pts": 41.4
     },
     {
+     "player": "7021",
+     "gs": 4,
+     "pts": 21.75
+    },
+    {
      "player": "8408",
      "gs": 3,
      "pts": 27.7
-    },
-    {
-     "player": "7021",
-     "gs": 3,
-     "pts": 15.9
     },
     {
      "player": "13414",
@@ -880,8 +898,8 @@
    "players": [
     {
      "player": "12501",
-     "gs": 8,
-     "pts": 150.0
+     "gs": 9,
+     "pts": 175.4
     },
     {
      "player": "9487",
@@ -895,8 +913,8 @@
     },
     {
      "player": "5872",
-     "gs": 4,
-     "pts": 40.9
+     "gs": 5,
+     "pts": 55.2
     },
     {
      "player": "4037",
@@ -911,8 +929,8 @@
    "players": [
     {
      "player": "5001",
-     "gs": 8,
-     "pts": 70.8
+     "gs": 9,
+     "pts": 76.9
     },
     {
      "player": "2505",
@@ -937,8 +955,8 @@
     },
     {
      "player": "8408",
-     "gs": 3,
-     "pts": 33.4
+     "gs": 4,
+     "pts": 45.6
     },
     {
      "player": "11834",
@@ -968,8 +986,8 @@
     },
     {
      "player": "9229",
-     "gs": 2,
-     "pts": 18.72
+     "gs": 3,
+     "pts": 46.12
     },
     {
      "player": "4037",
@@ -1124,19 +1142,9 @@
  "similar": [
   {
    "season": "2025",
-   "franchise": 12,
-   "team": "Happy Feet",
-   "score": 684,
-   "w": 3,
-   "l": 11,
-   "ppg": 89.23,
-   "result": "Ultimate Loser"
-  },
-  {
-   "season": "2025",
    "franchise": 2,
    "team": "Storm FC",
-   "score": 580,
+   "score": 659,
    "w": 4,
    "l": 10,
    "ppg": 100.72,
@@ -1146,7 +1154,7 @@
    "season": "2024",
    "franchise": 4,
    "team": "Win one game",
-   "score": 550,
+   "score": 649,
    "w": 6,
    "l": 8,
    "ppg": 116.19,
@@ -1154,23 +1162,33 @@
   },
   {
    "season": "2025",
-   "franchise": 4,
-   "team": "Win one game",
-   "score": 510,
+   "franchise": 12,
+   "team": "Happy Feet",
+   "score": 636,
    "w": 3,
    "l": 11,
-   "ppg": 100.87,
-   "result": "10th"
+   "ppg": 89.23,
+   "result": "Ultimate Loser"
   },
   {
    "season": "2023",
+   "franchise": 12,
+   "team": "Happy Feet",
+   "score": 603,
+   "w": 4,
+   "l": 10,
+   "ppg": 111.81,
+   "result": "11th"
+  },
+  {
+   "season": "2024",
    "franchise": 9,
-   "team": "The McCaffrican Americans",
-   "score": 505,
-   "w": 6,
-   "l": 8,
-   "ppg": 119.28,
-   "result": "10th"
+   "team": "Clandestine Ball Busters",
+   "score": 588,
+   "w": 5,
+   "l": 9,
+   "ppg": 121.37,
+   "result": "11th"
   }
  ],
  "pickups": [
@@ -1238,9 +1256,9 @@
     "tony"
    ],
    "until": null,
-   "g": 13,
-   "gs": 8,
-   "pts": 70.8,
+   "g": 14,
+   "gs": 9,
+   "pts": 76.9,
    "wins": 4,
    "best": 26.0
   },
@@ -1408,7 +1426,7 @@
     "tony"
    ],
    "until": null,
-   "g": 3,
+   "g": 4,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -1442,7 +1460,7 @@
     "tony"
    ],
    "until": null,
-   "g": 1,
+   "g": 2,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -1587,8 +1605,8 @@
    "managers": [
     "tony"
    ],
-   "gs": 2,
-   "pts": 17.3,
+   "gs": 3,
+   "pts": 24.6,
    "next": 7,
    "next_team": "the dart side 🛸💍"
   },
@@ -1671,8 +1689,8 @@
    "managers": [
     "tony"
    ],
-   "gs": 1,
-   "pts": 7.0,
+   "gs": 2,
+   "pts": 17.0,
    "next": 7,
    "next_team": "the dart side 🛸💍"
   },
@@ -1948,6 +1966,17 @@
    "team": "Im Stroud Of You"
   },
   {
+   "player": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "pts": 27.4,
+   "game": "2026-14-4-5",
+   "season": "2026",
+   "week": 14,
+   "franchise": 4,
+   "team": "Im Stroud Of You"
+  },
+  {
    "player": "5001",
    "name": "Dalton Schultz",
    "pos": "TE",
@@ -1968,17 +1997,6 @@
    "week": 13,
    "franchise": 4,
    "team": "Im Stroud Of You"
-  },
-  {
-   "player": "9758",
-   "name": "C.J. Stroud",
-   "pos": "QB",
-   "pts": 25.04,
-   "game": "2026-12-4-8",
-   "season": "2026",
-   "week": 12,
-   "franchise": 4,
-   "team": "Im Stroud Of You"
   }
  ],
  "awards": [],
@@ -1997,34 +2015,52 @@
    "managers": [
     "tony"
    ]
-  }
- ],
- "upcoming": [
+  },
   {
-   "week": 14,
-   "opp": 5,
-   "opp_team": "St. Brown VS Board💍",
-   "opp_record": "9-4",
-   "opp_seed": 3,
-   "chance": 0.228,
-   "proj": 103.65,
-   "opp_proj": 145.67
+   "list": "Most Points by a Player in a Season",
+   "scope": 4,
+   "rank": 1,
+   "value": "261.36",
+   "href": "franchise.html?id=4#franchise-records",
+   "player": "9758",
+   "season": "2026",
+   "franchise": 4,
+   "team": "Im Stroud Of You"
   }
  ],
  "injuries": {
-  "games": 41,
+  "games": 45,
   "players": 11,
-  "lost": 36.77,
-  "rank": 6,
+  "lost": 24.01,
+  "rank": 8,
   "games_rank": 6,
   "of": 12,
   "rows": [
+   {
+    "player": "9487",
+    "name": "Parker Washington",
+    "pos": "WR",
+    "missed": 3,
+    "lost": 10.5,
+    "injuries": [
+     "Shoulder"
+    ],
+    "weeks": [
+     12,
+     13,
+     14
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 11
+   },
    {
     "player": "5872",
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "missed": 4,
-    "lost": 15.2,
+    "lost": 7.36,
     "injuries": [
      "Hamstring",
      "Shoulder"
@@ -2038,25 +2074,7 @@
     "kinds": [
      "Out"
     ],
-    "gs": 4
-   },
-   {
-    "player": "9487",
-    "name": "Parker Washington",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 10.92,
-    "injuries": [
-     "Shoulder"
-    ],
-    "weeks": [
-     12,
-     13
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 11
+    "gs": 5
    },
    {
     "player": "12534",
@@ -2078,33 +2096,7 @@
      "Out",
      "Questionable"
     ],
-    "gs": 7
-   },
-   {
-    "player": "8142",
-    "name": "Alec Pierce",
-    "pos": "WR",
-    "missed": 10,
-    "lost": 4.5,
-    "injuries": [
-     "Heel"
-    ],
-    "weeks": [
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 0
+    "gs": 8
    },
    {
     "player": "6797",
@@ -2122,6 +2114,33 @@
      "Out"
     ],
     "gs": 10
+   },
+   {
+    "player": "8142",
+    "name": "Alec Pierce",
+    "pos": "WR",
+    "missed": 11,
+    "lost": 0.0,
+    "injuries": [
+     "Heel"
+    ],
+    "weeks": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 0
    },
    {
     "player": "13302",
@@ -2167,25 +2186,44 @@
     "kinds": [
      "IR"
     ],
-    "gs": 6
+    "gs": 7
    },
    {
     "player": "9504",
     "name": "Kayshon Boutte",
     "pos": "WR",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Hip"
     ],
     "weeks": [
      12,
-     13
+     13,
+     14
     ],
     "kinds": [
      "Out"
     ],
     "gs": 0
+   },
+   {
+    "player": "7567",
+    "name": "Kenny Gainwell",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 0.0,
+    "injuries": [
+     "Shoulder"
+    ],
+    "weeks": [
+     13,
+     14
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 5
    },
    {
     "player": "8110",
@@ -2203,23 +2241,6 @@
      "Out"
     ],
     "gs": 0
-   },
-   {
-    "player": "7567",
-    "name": "Kenny Gainwell",
-    "pos": "RB",
-    "missed": 1,
-    "lost": 0.0,
-    "injuries": [
-     "Shoulder"
-    ],
-    "weeks": [
-     13
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 5
    },
    {
     "player": "4177",
@@ -2253,7 +2274,7 @@
    1,
    4,
    5,
-   0,
+   4,
    0,
    0,
    0

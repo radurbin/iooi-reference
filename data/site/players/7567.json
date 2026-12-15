@@ -65,7 +65,7 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "TB",
-   "g": 13,
+   "g": 14,
    "gs": 5,
    "pts": 41.4,
    "bench_pts": 46.6,
@@ -78,7 +78,7 @@
   }
  ],
  "totals": {
-  "g": 34,
+  "g": 35,
   "gs": 14,
   "pts": 148.5,
   "bench_pts": 134.0,
@@ -744,6 +744,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-4-5",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
@@ -755,15 +771,6 @@
    "pts": 142.35,
    "ppg": 10.95,
    "war": 0.05
-  },
-  {
-   "player": "8408",
-   "name": "Jordan Mason",
-   "score": 967,
-   "gs": 14,
-   "pts": 155.9,
-   "ppg": 11.14,
-   "war": 0.08
   },
   {
    "player": "6845",
@@ -782,6 +789,15 @@
    "pts": 126.6,
    "ppg": 10.55,
    "war": 0.01
+  },
+  {
+   "player": "8408",
+   "name": "Jordan Mason",
+   "score": 957,
+   "gs": 15,
+   "pts": 168.1,
+   "ppg": 11.21,
+   "war": 0.08
   },
   {
    "player": "5248",
@@ -805,8 +821,8 @@
    "stat": "Points",
    "value": 148.5,
    "digits": 2,
-   "rank": 194,
-   "of": 428
+   "rank": 197,
+   "of": 430
   },
   {
    "group": "Career",
@@ -814,8 +830,8 @@
    "stat": "Games Started",
    "value": 14,
    "digits": 0,
-   "rank": 189,
-   "of": 428
+   "rank": 191,
+   "of": 430
   },
   {
    "group": "Career",
@@ -824,7 +840,7 @@
    "value": 0.06,
    "digits": 2,
    "rank": 190,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -833,7 +849,7 @@
    "value": 5.3,
    "digits": 1,
    "rank": 191,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -841,8 +857,8 @@
    "stat": "PAA",
    "value": -53.7,
    "digits": 1,
-   "rank": 372,
-   "of": 428
+   "rank": 374,
+   "of": 430
   },
   {
    "group": "Career",
@@ -850,8 +866,8 @@
    "stat": "Best Game",
    "value": 31.4,
    "digits": 2,
-   "rank": 96,
-   "of": 428
+   "rank": 97,
+   "of": 430
   },
   {
    "group": "Career",
@@ -868,7 +884,7 @@
    "stat": "Bench Points",
    "value": 134.0,
    "digits": 2,
-   "rank": 124,
+   "rank": 126,
    "of": 518
   },
   {
@@ -877,7 +893,7 @@
    "stat": "Points",
    "value": 148.5,
    "digits": 2,
-   "rank": 45,
+   "rank": 46,
    "of": 100
   },
   {
@@ -886,7 +902,7 @@
    "stat": "Games Started",
    "value": 14,
    "digits": 0,
-   "rank": 45,
+   "rank": 46,
    "of": 100
   },
   {
@@ -1024,8 +1040,8 @@
    "stat": "Points",
    "value": 41.4,
    "digits": 2,
-   "rank": 146,
-   "of": 257,
+   "rank": 149,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1034,8 +1050,8 @@
    "stat": "Points",
    "value": 41.4,
    "digits": 2,
-   "rank": 41,
-   "of": 61,
+   "rank": 42,
+   "of": 62,
    "season": "2026"
   },
   {
@@ -1044,8 +1060,8 @@
    "stat": "Points, 2025",
    "value": 101.3,
    "digits": 2,
-   "rank": 374,
-   "of": 1034,
+   "rank": 383,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1054,8 +1070,8 @@
    "stat": "Points, 2026",
    "value": 41.4,
    "digits": 2,
-   "rank": 638,
-   "of": 1034,
+   "rank": 641,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1064,15 +1080,15 @@
    "stat": "Points, 2023",
    "value": 5.8,
    "digits": 2,
-   "rank": 940,
-   "of": 1034,
+   "rank": 944,
+   "of": 1039,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 4.1,
-  "rank": 215,
-  "of": 428,
+  "rank": 214,
+  "of": 430,
   "war": 0.6,
   "starts": 3.5,
   "black_ink": 0.0,
@@ -1392,6 +1408,11 @@
     "2026",
     13,
     4.1
+   ],
+   [
+    "2026",
+    14,
+    4.1
    ]
   ],
   "benchmark": 100
@@ -1440,7 +1461,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 1,
+    "rostered": 2,
     "games": [
      {
       "week": 13,
@@ -1453,8 +1474,8 @@
       "week": 14,
       "kind": "IR",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 4,
+      "team": "Im Stroud Of You"
      }
     ]
    }
@@ -1502,7 +1523,7 @@
       "team": "Im Stroud Of You"
      }
     ],
-    "rostered": 1,
+    "rostered": 2,
     "lost": 0.0
    }
   ],

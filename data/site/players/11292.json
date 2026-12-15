@@ -49,29 +49,29 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "NE",
-   "g": 3,
-   "gs": 0,
-   "pts": 0.0,
+   "g": 4,
+   "gs": 1,
+   "pts": 3.12,
    "bench_pts": 37.22,
-   "ppg": null,
-   "best": null,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
+   "ppg": 3.12,
+   "best": 3.12,
+   "wins": 1,
+   "paa": -14.38,
+   "vor": -10.6,
+   "war": -0.13
   }
  ],
  "totals": {
-  "g": 16,
-  "gs": 1,
-  "pts": 2.7,
+  "g": 17,
+  "gs": 2,
+  "pts": 5.82,
   "bench_pts": 86.32,
-  "ppg": 2.7,
-  "best": 2.7,
-  "wins": 1,
-  "paa": -13.75,
-  "vor": -12.02,
-  "war": -0.14
+  "ppg": 2.91,
+  "best": 3.12,
+  "wins": 2,
+  "paa": -28.13,
+  "vor": -22.62,
+  "war": -0.27
  },
  "nfl": [
   {
@@ -397,6 +397,25 @@
    "pts": 22.3,
    "proj": 12.27,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-3-7",
+   "kind": "regular",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": "SUPER_FLEX",
+   "started": true,
+   "pts": 3.12,
+   "proj": 12.25,
+   "won": true,
+   "paa": -14.38,
+   "vor": -10.6,
+   "war": -0.1252791018796912
   }
  ],
  "status": {
@@ -409,55 +428,55 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 2.7,
+   "value": 5.82,
    "digits": 2,
-   "rank": 397,
-   "of": 428
+   "rank": 382,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 1,
+   "value": 2,
    "digits": 0,
-   "rank": 367,
-   "of": 428
+   "rank": 337,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.27,
    "digits": 2,
-   "rank": 319,
-   "of": 428
+   "rank": 371,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -12.0,
+   "value": -22.6,
    "digits": 1,
-   "rank": 322,
-   "of": 428
+   "rank": 372,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -13.8,
+   "value": -28.1,
    "digits": 1,
-   "rank": 254,
-   "of": 428
+   "rank": 316,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Best Game",
-   "value": 2.7,
+   "value": 3.12,
    "digits": 2,
    "rank": 396,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -465,35 +484,35 @@
    "stat": "Bench Points",
    "value": 86.32,
    "digits": 2,
-   "rank": 218,
+   "rank": 221,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 2.7,
+   "value": 5.82,
    "digits": 2,
-   "rank": 68,
-   "of": 69
+   "rank": 67,
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 1,
+   "value": 2,
    "digits": 0,
-   "rank": 61,
-   "of": 69
+   "rank": 54,
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.27,
    "digits": 2,
-   "rank": 58,
-   "of": 69
+   "rank": 64,
+   "of": 70
   },
   {
    "group": "Franchise",
@@ -521,7 +540,7 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 61,
+   "rank": 60,
    "of": 84,
    "franchise": 4
   },
@@ -534,6 +553,46 @@
    "rank": 12,
    "of": 12,
    "franchise": 4
+  },
+  {
+   "group": "Franchise",
+   "scope": "Kolkata Kommies",
+   "stat": "Points",
+   "value": 3.12,
+   "digits": 2,
+   "rank": 70,
+   "of": 71,
+   "franchise": 3
+  },
+  {
+   "group": "Franchise",
+   "scope": "Kolkata Kommies",
+   "stat": "Games Started",
+   "value": 1,
+   "digits": 0,
+   "rank": 56,
+   "of": 71,
+   "franchise": 3
+  },
+  {
+   "group": "Franchise",
+   "scope": "Kolkata Kommies",
+   "stat": "WAR",
+   "value": -0.13,
+   "digits": 2,
+   "rank": 59,
+   "of": 71,
+   "franchise": 3
+  },
+  {
+   "group": "Franchise",
+   "scope": "Kolkata Kommies",
+   "stat": "Points, QBs",
+   "value": 3.12,
+   "digits": 2,
+   "rank": 13,
+   "of": 13,
+   "franchise": 3
   },
   {
    "group": "Season",
@@ -557,22 +616,52 @@
   },
   {
    "group": "Season",
+   "scope": "2026 League",
+   "stat": "Points",
+   "value": 3.12,
+   "digits": 2,
+   "rank": 241,
+   "of": 262,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "2026 QBs",
+   "stat": "Points",
+   "value": 3.12,
+   "digits": 2,
+   "rank": 44,
+   "of": 45,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 3.12,
+   "digits": 2,
+   "rank": 978,
+   "of": 1039,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2023",
    "value": 2.7,
    "digits": 2,
-   "rank": 981,
-   "of": 1034,
+   "rank": 986,
+   "of": 1039,
    "season": "2023"
   }
  ],
  "similar": [],
  "hof": {
-  "score": 0.25,
-  "rank": 375,
-  "of": 428,
+  "score": 0.5,
+  "rank": 349,
+  "of": 430,
   "war": 0.0,
-  "starts": 0.25,
+  "starts": 0.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -840,6 +929,11 @@
     "2026",
     13,
     0.25
+   ],
+   [
+    "2026",
+    14,
+    0.5
    ]
   ],
   "benchmark": 100

@@ -88,10 +88,10 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "LV",
-   "g": 13,
+   "g": 14,
    "gs": 1,
    "pts": 9.2,
-   "bench_pts": 97.7,
+   "bench_pts": 103.4,
    "ppg": 9.2,
    "best": 9.2,
    "wins": 1,
@@ -101,10 +101,10 @@
   }
  ],
  "totals": {
-  "g": 30,
+  "g": 31,
   "gs": 3,
   "pts": 11.2,
-  "bench_pts": 155.2,
+  "bench_pts": 160.9,
   "ppg": 3.73,
   "best": 9.2,
   "wins": 2,
@@ -702,6 +702,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-8-10",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 5.7,
+   "proj": 6.61,
+   "won": false
   }
  ],
  "status": {
@@ -716,8 +732,8 @@
    "stat": "Points",
    "value": 11.2,
    "digits": 2,
-   "rank": 356,
-   "of": 428
+   "rank": 357,
+   "of": 430
   },
   {
    "group": "Career",
@@ -725,8 +741,8 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 311,
-   "of": 428
+   "rank": 312,
+   "of": 430
   },
   {
    "group": "Career",
@@ -734,8 +750,8 @@
    "stat": "WAR",
    "value": -0.2,
    "digits": 2,
-   "rank": 350,
-   "of": 428
+   "rank": 349,
+   "of": 430
   },
   {
    "group": "Career",
@@ -743,8 +759,8 @@
    "stat": "VOR",
    "value": -16.8,
    "digits": 1,
-   "rank": 351,
-   "of": 428
+   "rank": 350,
+   "of": 430
   },
   {
    "group": "Career",
@@ -752,8 +768,8 @@
    "stat": "PAA",
    "value": -12.6,
    "digits": 1,
-   "rank": 241,
-   "of": 428
+   "rank": 242,
+   "of": 430
   },
   {
    "group": "Career",
@@ -761,16 +777,16 @@
    "stat": "Best Game",
    "value": 9.2,
    "digits": 2,
-   "rank": 345,
-   "of": 428
+   "rank": 347,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 155.2,
+   "value": 160.9,
    "digits": 2,
-   "rank": 99,
+   "rank": 96,
    "of": 518
   },
   {
@@ -816,7 +832,7 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 52,
+   "rank": 53,
    "of": 75,
    "franchise": 10
   },
@@ -846,8 +862,8 @@
    "stat": "Points",
    "value": 2.0,
    "digits": 2,
-   "rank": 58,
-   "of": 63,
+   "rank": 61,
+   "of": 66,
    "franchise": 5
   },
   {
@@ -856,8 +872,8 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 33,
-   "of": 63,
+   "rank": 34,
+   "of": 66,
    "franchise": 5
   },
   {
@@ -866,8 +882,8 @@
    "stat": "WAR",
    "value": -0.2,
    "digits": 2,
-   "rank": 60,
-   "of": 63,
+   "rank": 63,
+   "of": 66,
    "franchise": 5
   },
   {
@@ -926,8 +942,8 @@
    "stat": "Points",
    "value": 9.2,
    "digits": 2,
-   "rank": 218,
-   "of": 257,
+   "rank": 221,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -936,8 +952,8 @@
    "stat": "Points",
    "value": 9.2,
    "digits": 2,
-   "rank": 26,
-   "of": 31,
+   "rank": 27,
+   "of": 32,
    "season": "2026"
   },
   {
@@ -946,8 +962,8 @@
    "stat": "Points, 2026",
    "value": 9.2,
    "digits": 2,
-   "rank": 896,
-   "of": 1034,
+   "rank": 899,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -956,8 +972,8 @@
    "stat": "Points, 2025",
    "value": 2.0,
    "digits": 2,
-   "rank": 993,
-   "of": 1034,
+   "rank": 998,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -966,8 +982,8 @@
    "stat": "Points, 2023",
    "value": 0.0,
    "digits": 2,
-   "rank": 1016,
-   "of": 1034,
+   "rank": 1021,
+   "of": 1039,
    "season": "2023"
   }
  ],
@@ -975,7 +991,7 @@
  "hof": {
   "score": 0.75,
   "rank": 326,
-  "of": 428,
+  "of": 430,
   "war": 0.0,
   "starts": 0.75,
   "black_ink": 0.0,
@@ -1299,6 +1315,11 @@
    [
     "2026",
     13,
+    0.75
+   ],
+   [
+    "2026",
+    14,
     0.75
    ]
   ],

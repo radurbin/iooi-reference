@@ -120,10 +120,10 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "HOU",
-   "g": 8,
+   "g": 9,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 55.5,
+   "bench_pts": 61.5,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -133,10 +133,10 @@
   }
  ],
  "totals": {
-  "g": 64,
+  "g": 65,
   "gs": 19,
   "pts": 232.3,
-  "bench_pts": 122.1,
+  "bench_pts": 128.1,
   "ppg": 12.23,
   "best": 29.6,
   "wins": 6,
@@ -1283,26 +1283,33 @@
    "pts": 6.5,
    "proj": 7.58,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-8-10",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": null,
+   "started": false,
+   "pts": 6.0,
+   "proj": 7.83,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "10222",
    "name": "Jayden Reed",
-   "score": 971,
+   "score": 973,
    "gs": 18,
    "pts": 222.6,
    "ppg": 12.37,
-   "war": 0.16
-  },
-  {
-   "player": "8148",
-   "name": "Jameson Williams",
-   "score": 938,
-   "gs": 21,
-   "pts": 255.9,
-   "ppg": 12.19,
-   "war": 0.32
+   "war": 0.14
   },
   {
    "player": "2309",
@@ -1316,20 +1323,29 @@
   {
    "player": "4037",
    "name": "Chris Godwin Jr.",
-   "score": 890,
+   "score": 895,
    "gs": 19,
    "pts": 256.4,
    "ppg": 13.49,
-   "war": 0.38
+   "war": 0.31
   },
   {
-   "player": "5947",
-   "name": "Jakobi Meyers",
-   "score": 879,
-   "gs": 14,
-   "pts": 181.6,
-   "ppg": 12.97,
-   "war": 0.23
+   "player": "8148",
+   "name": "Jameson Williams",
+   "score": 883,
+   "gs": 22,
+   "pts": 287.5,
+   "ppg": 13.07,
+   "war": 0.43
+  },
+  {
+   "player": "4950",
+   "name": "Christian Kirk",
+   "score": 875,
+   "gs": 20,
+   "pts": 215.66,
+   "ppg": 10.78,
+   "war": -0.3
   }
  ],
  "status": {
@@ -1344,8 +1360,8 @@
    "stat": "Points",
    "value": 232.3,
    "digits": 2,
-   "rank": 141,
-   "of": 428
+   "rank": 144,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1353,8 +1369,8 @@
    "stat": "Games Started",
    "value": 19,
    "digits": 0,
-   "rank": 158,
-   "of": 428
+   "rank": 159,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1363,7 +1379,7 @@
    "value": 0.06,
    "digits": 2,
    "rank": 190,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1372,7 +1388,7 @@
    "value": 4.8,
    "digits": 1,
    "rank": 195,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1381,7 +1397,7 @@
    "value": -21.2,
    "digits": 1,
    "rank": 288,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1389,8 +1405,8 @@
    "stat": "Best Game",
    "value": 29.6,
    "digits": 2,
-   "rank": 116,
-   "of": 428
+   "rank": 117,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1398,16 +1414,16 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 12.23,
    "digits": 2,
-   "rank": 124,
+   "rank": 127,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 122.1,
+   "value": 128.1,
    "digits": 2,
-   "rank": 147,
+   "rank": 140,
    "of": 518
   },
   {
@@ -1417,7 +1433,7 @@
    "value": 232.3,
    "digits": 2,
    "rank": 44,
-   "of": 130
+   "of": 131
   },
   {
    "group": "Career",
@@ -1426,7 +1442,7 @@
    "value": 19,
    "digits": 0,
    "rank": 46,
-   "of": 130
+   "of": 131
   },
   {
    "group": "Career",
@@ -1434,8 +1450,8 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 50,
-   "of": 130
+   "rank": 49,
+   "of": 131
   },
   {
    "group": "Franchise",
@@ -1523,8 +1539,8 @@
    "stat": "Points, 2024",
    "value": 119.4,
    "digits": 2,
-   "rank": 325,
-   "of": 1034,
+   "rank": 330,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1533,15 +1549,15 @@
    "stat": "Points, 2023",
    "value": 112.9,
    "digits": 2,
-   "rank": 345,
-   "of": 1034,
+   "rank": 350,
+   "of": 1039,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 5.35,
-  "rank": 195,
-  "of": 428,
+  "rank": 193,
+  "of": 430,
   "war": 0.6,
   "starts": 4.75,
   "black_ink": 0.0,
@@ -1865,6 +1881,11 @@
    [
     "2026",
     13,
+    5.35
+   ],
+   [
+    "2026",
+    14,
     5.35
    ]
   ],

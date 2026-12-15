@@ -98,15 +98,15 @@
    "best": 26.9,
    "wins": 4,
    "paa": -11.51,
-   "vor": 13.74,
-   "war": 0.16
+   "vor": 0.02,
+   "war": 0.0
   },
   {
    "season": "2026",
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "ARI",
-   "g": 2,
+   "g": 3,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 0.0,
@@ -119,7 +119,7 @@
   }
  ],
  "totals": {
-  "g": 57,
+  "g": 58,
   "gs": 13,
   "pts": 187.18,
   "bench_pts": 300.7,
@@ -127,8 +127,8 @@
   "best": 33.5,
   "wins": 9,
   "paa": 15.32,
-  "vor": 48.49,
-  "war": 0.57
+  "vor": 34.77,
+  "war": 0.41
  },
  "nfl": [
   {
@@ -157,7 +157,7 @@
    "team": "ARI",
    "g": 9,
    "pts": 122.48,
-   "rank": 38
+   "rank": 40
   }
  ],
  "history": [
@@ -956,8 +956,8 @@
    "proj": 9.94,
    "won": false,
    "paa": -11.48,
-   "vor": -6.52,
-   "war": -0.07705846643920629
+   "vor": -8.48,
+   "war": -0.10022328150375297
   },
   {
    "season": "2026",
@@ -991,8 +991,8 @@
    "proj": 14.53,
    "won": true,
    "paa": 1.85,
-   "vor": 6.18,
-   "war": 0.07304008015249921
+   "vor": 4.22,
+   "war": 0.049875265087952536
   },
   {
    "season": "2026",
@@ -1010,8 +1010,8 @@
    "proj": 16.23,
    "won": true,
    "paa": -6.01,
-   "vor": -1.54,
-   "war": -0.01820092612214382
+   "vor": -3.5,
+   "war": -0.041365741186690494
   },
   {
    "season": "2026",
@@ -1029,8 +1029,8 @@
    "proj": 13.6,
    "won": false,
    "paa": -5.2,
-   "vor": -3.12,
-   "war": -0.036874603572135525
+   "vor": -5.08,
+   "war": -0.060039418636682204
   },
   {
    "season": "2026",
@@ -1048,8 +1048,8 @@
    "proj": 12.59,
    "won": false,
    "paa": -2.79,
-   "vor": 0.48,
-   "war": 0.005673015934174696
+   "vor": -1.48,
+   "war": -0.01749179913037198
   },
   {
    "season": "2026",
@@ -1067,8 +1067,8 @@
    "proj": 15.41,
    "won": true,
    "paa": 13.76,
-   "vor": 16.58,
-   "war": 0.19595542539295094
+   "vor": 14.62,
+   "war": 0.1727906103284043
   },
   {
    "season": "2026",
@@ -1086,8 +1086,8 @@
    "proj": null,
    "won": true,
    "paa": -1.64,
-   "vor": 1.68,
-   "war": 0.019855555769611434
+   "vor": -0.28,
+   "war": -0.0033092592949352396
   },
   {
    "season": "2026",
@@ -1152,53 +1152,69 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-1-9",
+   "kind": "regular",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "7049",
    "name": "Jauan Jennings",
-   "score": 945,
+   "score": 957,
    "gs": 12,
    "pts": 167.3,
    "ppg": 13.94,
    "war": 0.37
   },
   {
+   "player": "13279",
+   "name": "Carnell Tate",
+   "score": 941,
+   "gs": 11,
+   "pts": 164.4,
+   "ppg": 14.95,
+   "war": 0.35
+  },
+  {
+   "player": "5947",
+   "name": "Jakobi Meyers",
+   "score": 934,
+   "gs": 15,
+   "pts": 205.4,
+   "ppg": 13.69,
+   "war": 0.34
+  },
+  {
    "player": "1689",
    "name": "Adam Thielen",
-   "score": 925,
+   "score": 926,
    "gs": 13,
    "pts": 200.0,
    "ppg": 15.38,
    "war": 0.48
   },
   {
-   "player": "13279",
-   "name": "Carnell Tate",
-   "score": 924,
-   "gs": 10,
-   "pts": 141.2,
-   "ppg": 14.12,
-   "war": 0.45
-  },
-  {
-   "player": "8126",
-   "name": "Wan'Dale Robinson",
-   "score": 903,
-   "gs": 12,
-   "pts": 158.8,
-   "ppg": 13.23,
-   "war": 0.37
-  },
-  {
    "player": "12519",
    "name": "Luther Burden III",
-   "score": 902,
-   "gs": 10,
-   "pts": 136.3,
-   "ppg": 13.63,
-   "war": 0.39
+   "score": 917,
+   "gs": 11,
+   "pts": 150.4,
+   "ppg": 13.67,
+   "war": 0.18
   }
  ],
  "status": {
@@ -1213,8 +1229,8 @@
    "stat": "Points",
    "value": 187.18,
    "digits": 2,
-   "rank": 167,
-   "of": 428
+   "rank": 171,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1222,26 +1238,26 @@
    "stat": "Games Started",
    "value": 13,
    "digits": 0,
-   "rank": 201,
-   "of": 428
+   "rank": 202,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.57,
+   "value": 0.41,
    "digits": 2,
-   "rank": 105,
-   "of": 428
+   "rank": 124,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 48.5,
+   "value": 34.8,
    "digits": 1,
-   "rank": 105,
-   "of": 428
+   "rank": 124,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1249,8 +1265,8 @@
    "stat": "PAA",
    "value": 15.3,
    "digits": 1,
-   "rank": 77,
-   "of": 428
+   "rank": 78,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1259,7 +1275,7 @@
    "value": 33.5,
    "digits": 2,
    "rank": 75,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1267,7 +1283,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 14.4,
    "digits": 2,
-   "rank": 73,
+   "rank": 72,
    "of": 259
   },
   {
@@ -1276,7 +1292,7 @@
    "stat": "Bench Points",
    "value": 300.7,
    "digits": 2,
-   "rank": 18,
+   "rank": 20,
    "of": 518
   },
   {
@@ -1285,8 +1301,8 @@
    "stat": "Points",
    "value": 187.18,
    "digits": 2,
-   "rank": 49,
-   "of": 130
+   "rank": 51,
+   "of": 131
   },
   {
    "group": "Career",
@@ -1294,17 +1310,17 @@
    "stat": "Games Started",
    "value": 13,
    "digits": 0,
-   "rank": 56,
-   "of": 130
+   "rank": 57,
+   "of": 131
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.57,
+   "value": 0.41,
    "digits": 2,
-   "rank": 29,
-   "of": 130
+   "rank": 34,
+   "of": 131
   },
   {
    "group": "Franchise",
@@ -1370,9 +1386,9 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": 0.7,
+   "value": 0.54,
    "digits": 2,
-   "rank": 10,
+   "rank": 13,
    "of": 58,
    "franchise": 7
   },
@@ -1452,8 +1468,8 @@
    "stat": "Points",
    "value": 85.98,
    "digits": 2,
-   "rank": 92,
-   "of": 257,
+   "rank": 100,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1462,8 +1478,8 @@
    "stat": "Points",
    "value": 85.98,
    "digits": 2,
-   "rank": 27,
-   "of": 68,
+   "rank": 29,
+   "of": 69,
    "season": "2026"
   },
   {
@@ -1472,8 +1488,8 @@
    "stat": "Points, 2025",
    "value": 88.4,
    "digits": 2,
-   "rank": 412,
-   "of": 1034,
+   "rank": 418,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1482,8 +1498,8 @@
    "stat": "Points, 2026",
    "value": 85.98,
    "digits": 2,
-   "rank": 426,
-   "of": 1034,
+   "rank": 434,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1492,8 +1508,8 @@
    "stat": "Points, 2024",
    "value": 12.8,
    "digits": 2,
-   "rank": 850,
-   "of": 1034,
+   "rank": 854,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1502,16 +1518,16 @@
    "stat": "Points, 2023",
    "value": 0.0,
    "digits": 2,
-   "rank": 1016,
-   "of": 1034,
+   "rank": 1021,
+   "of": 1039,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 12.95,
-  "rank": 108,
-  "of": 428,
-  "war": 5.7,
+  "score": 11.35,
+  "rank": 119,
+  "of": 430,
+  "war": 4.1,
   "starts": 3.25,
   "black_ink": 0.0,
   "awards": 4.0,
@@ -1779,62 +1795,67 @@
    [
     "2026",
     2,
-    9.05
+    8.85
    ],
    [
     "2026",
     3,
-    9.05
+    8.85
    ],
    [
     "2026",
     4,
-    10.1
+    9.6
    ],
    [
     "2026",
     5,
-    10.15
+    9.45
    ],
    [
     "2026",
     6,
-    10.0
+    9.1
    ],
    [
     "2026",
     7,
-    10.35
+    9.15
    ],
    [
     "2026",
     8,
-    12.5
+    11.1
    ],
    [
     "2026",
     9,
-    12.95
+    11.35
    ],
    [
     "2026",
     10,
-    12.95
+    11.35
    ],
    [
     "2026",
     11,
-    12.95
+    11.35
    ],
    [
     "2026",
     12,
-    12.95
+    11.35
    ],
    [
     "2026",
     13,
-    12.95
+    11.35
+   ],
+   [
+    "2026",
+    14,
+    11.35
    ]
   ],
   "benchmark": 100
@@ -1897,7 +1918,7 @@
     "season": "2026",
     "nfl": "ARI",
     "missed": 4,
-    "lost": 13.16,
+    "lost": 5.32,
     "injuries": [
      "Neck"
     ],
@@ -2018,7 +2039,7 @@
      }
     ],
     "rostered": 4,
-    "lost": 13.16
+    "lost": 5.32
    }
   ],
   "now": {

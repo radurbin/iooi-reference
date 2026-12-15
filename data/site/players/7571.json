@@ -104,7 +104,7 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "BAL",
-   "g": 2,
+   "g": 3,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 0.0,
@@ -117,7 +117,7 @@
   }
  ],
  "totals": {
-  "g": 46,
+  "g": 47,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 258.1,
@@ -155,7 +155,7 @@
    "team": "BAL",
    "g": 12,
    "pts": 78.8,
-   "rank": 68
+   "rank": 69
   }
  ],
  "history": [
@@ -947,6 +947,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-1-9",
+   "kind": "regular",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 1,
+   "opp_team": "Mojo Dojo Casa Team 💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -1052,14 +1068,14 @@
     "kinds": [
      "Doubtful"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 14,
       "kind": "Doubtful",
       "injury": "Illness",
-      "franchise": null,
-      "team": null
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
      }
     ]
    }
@@ -1145,8 +1161,13 @@
     "kinds": [
      "Doubtful"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

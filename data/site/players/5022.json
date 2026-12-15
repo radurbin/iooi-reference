@@ -88,7 +88,7 @@
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "PHI",
-   "g": 13,
+   "g": 14,
    "gs": 8,
    "pts": 72.5,
    "bench_pts": 9.8,
@@ -101,7 +101,7 @@
   }
  ],
  "totals": {
-  "g": 64,
+  "g": 65,
   "gs": 35,
   "pts": 308.2,
   "bench_pts": 165.7,
@@ -1306,53 +1306,69 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-2-6",
+   "kind": "regular",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "7553",
    "name": "Kyle Pitts Sr.",
-   "score": 870,
-   "gs": 41,
-   "pts": 352.3,
-   "ppg": 8.59,
-   "war": -0.59
+   "score": 852,
+   "gs": 42,
+   "pts": 359.1,
+   "ppg": 8.55,
+   "war": -0.61
   },
   {
    "player": "10236",
    "name": "Dalton Kincaid",
-   "score": 853,
-   "gs": 41,
-   "pts": 337.0,
-   "ppg": 8.22,
+   "score": 839,
+   "gs": 42,
+   "pts": 344.8,
+   "ppg": 8.21,
    "war": -0.74
   },
   {
    "player": "8110",
    "name": "Jake Ferguson",
-   "score": 802,
+   "score": 803,
    "gs": 34,
    "pts": 350.0,
    "ppg": 10.29,
    "war": 0.3
   },
   {
+   "player": "7600",
+   "name": "Pat Freiermuth",
+   "score": 753,
+   "gs": 23,
+   "pts": 211.5,
+   "ppg": 9.2,
+   "war": -0.1
+  },
+  {
    "player": "5012",
    "name": "Mark Andrews",
-   "score": 732,
+   "score": 734,
    "gs": 47,
    "pts": 437.9,
    "ppg": 9.32,
    "war": -0.23
-  },
-  {
-   "player": "7600",
-   "name": "Pat Freiermuth",
-   "score": 731,
-   "gs": 22,
-   "pts": 202.3,
-   "ppg": 9.2,
-   "war": -0.11
   }
  ],
  "status": {
@@ -1377,8 +1393,8 @@
    "stat": "Points",
    "value": 308.2,
    "digits": 2,
-   "rank": 109,
-   "of": 428
+   "rank": 110,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1386,8 +1402,8 @@
    "stat": "Games Started",
    "value": 35,
    "digits": 0,
-   "rank": 75,
-   "of": 428
+   "rank": 77,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1395,8 +1411,8 @@
    "stat": "WAR",
    "value": -0.36,
    "digits": 2,
-   "rank": 392,
-   "of": 428
+   "rank": 391,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1404,8 +1420,8 @@
    "stat": "VOR",
    "value": -30.1,
    "digits": 1,
-   "rank": 392,
-   "of": 428
+   "rank": 391,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1413,8 +1429,8 @@
    "stat": "PAA",
    "value": -67.0,
    "digits": 1,
-   "rank": 392,
-   "of": 428
+   "rank": 394,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1422,8 +1438,8 @@
    "stat": "Best Game",
    "value": 27.0,
    "digits": 2,
-   "rank": 141,
-   "of": 428
+   "rank": 142,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1431,7 +1447,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 8.81,
    "digits": 2,
-   "rank": 194,
+   "rank": 196,
    "of": 259
   },
   {
@@ -1440,7 +1456,7 @@
    "stat": "Bench Points",
    "value": 165.7,
    "digits": 2,
-   "rank": 81,
+   "rank": 86,
    "of": 518
   },
   {
@@ -1477,7 +1493,7 @@
    "value": 62.4,
    "digits": 2,
    "rank": 29,
-   "of": 68,
+   "of": 71,
    "franchise": 3
   },
   {
@@ -1487,7 +1503,7 @@
    "value": 9,
    "digits": 0,
    "rank": 24,
-   "of": 68,
+   "of": 71,
    "franchise": 3
   },
   {
@@ -1496,8 +1512,8 @@
    "stat": "WAR",
    "value": -0.26,
    "digits": 2,
-   "rank": 62,
-   "of": 68,
+   "rank": 65,
+   "of": 71,
    "franchise": 3
   },
   {
@@ -1526,7 +1542,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 25,
+   "rank": 26,
    "of": 40,
    "franchise": 6
   },
@@ -1536,7 +1552,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 25,
+   "rank": 24,
    "of": 40,
    "franchise": 6
   },
@@ -1576,7 +1592,7 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 62,
+   "rank": 60,
    "of": 75,
    "franchise": 10
   },
@@ -1656,8 +1672,8 @@
    "stat": "Points",
    "value": 72.5,
    "digits": 2,
-   "rank": 109,
-   "of": 257,
+   "rank": 115,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1666,8 +1682,8 @@
    "stat": "Points",
    "value": 72.5,
    "digits": 2,
-   "rank": 12,
-   "of": 31,
+   "rank": 13,
+   "of": 32,
    "season": "2026"
   },
   {
@@ -1676,8 +1692,8 @@
    "stat": "Points, 2023",
    "value": 119.2,
    "digits": 2,
-   "rank": 327,
-   "of": 1034,
+   "rank": 332,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1686,8 +1702,8 @@
    "stat": "Points, 2024",
    "value": 72.5,
    "digits": 2,
-   "rank": 482,
-   "of": 1034,
+   "rank": 488,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1696,8 +1712,8 @@
    "stat": "Points, 2026",
    "value": 72.5,
    "digits": 2,
-   "rank": 482,
-   "of": 1034,
+   "rank": 488,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1706,15 +1722,15 @@
    "stat": "Points, 2025",
    "value": 44.0,
    "digits": 2,
-   "rank": 624,
-   "of": 1034,
+   "rank": 627,
+   "of": 1039,
    "season": "2025"
   }
  ],
  "hof": {
   "score": 8.75,
-  "rank": 145,
-  "of": 428,
+  "rank": 148,
+  "of": 430,
   "war": 0.0,
   "starts": 8.75,
   "black_ink": 0.0,
@@ -2039,6 +2055,11 @@
     "2026",
     13,
     8.75
+   ],
+   [
+    "2026",
+    14,
+    8.75
    ]
   ],
   "benchmark": 100
@@ -2193,7 +2214,7 @@
     "season": "2026",
     "nfl": "PHI",
     "missed": 4,
-    "lost": 1.62,
+    "lost": 2.16,
     "injuries": [
      "Knee",
      "Shoulder"
@@ -2207,7 +2228,7 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 3,
+    "rostered": 4,
     "games": [
      {
       "week": 3,
@@ -2234,8 +2255,8 @@
       "week": 14,
       "kind": "Out",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 6,
+      "team": "got that DAWG"
      }
     ]
    }
@@ -2384,8 +2405,8 @@
       "team": "got that DAWG"
      }
     ],
-    "rostered": 1,
-    "lost": 0.54
+    "rostered": 2,
+    "lost": 1.08
    }
   ],
   "now": {

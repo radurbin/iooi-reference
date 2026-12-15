@@ -72,29 +72,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "KC",
-   "g": 13,
+   "g": 14,
    "gs": 10,
    "pts": 103.8,
-   "bench_pts": 0.0,
+   "bench_pts": 5.5,
    "ppg": 10.38,
    "best": 18.3,
    "wins": 3,
    "paa": -33.52,
-   "vor": 0.6,
-   "war": 0.01
+   "vor": -19.0,
+   "war": -0.22
   }
  ],
  "totals": {
-  "g": 64,
+  "g": 65,
   "gs": 25,
   "pts": 348.7,
-  "bench_pts": 164.9,
+  "bench_pts": 170.4,
   "ppg": 13.95,
   "best": 29.4,
   "wins": 10,
   "paa": 16.58,
-  "vor": 76.85,
-  "war": 0.91
+  "vor": 57.25,
+  "war": 0.68
  },
  "nfl": [
   {
@@ -1042,8 +1042,8 @@
    "proj": 12.87,
    "won": true,
    "paa": -3.79,
-   "vor": -0.42,
-   "war": -0.0049638889424028585
+   "vor": -2.38,
+   "war": -0.028128704006949532
   },
   {
    "season": "2026",
@@ -1061,8 +1061,8 @@
    "proj": 13.98,
    "won": false,
    "paa": -2.98,
-   "vor": 1.98,
-   "war": 0.02340119072847062
+   "vor": 0.02,
+   "war": 0.00023637566392394567
   },
   {
    "season": "2026",
@@ -1080,8 +1080,8 @@
    "proj": 12.26,
    "won": true,
    "paa": 2.18,
-   "vor": 5.48,
-   "war": 0.06476693191516111
+   "vor": 3.52,
+   "war": 0.04160211685061444
   },
   {
    "season": "2026",
@@ -1099,8 +1099,8 @@
    "proj": 14.03,
    "won": false,
    "paa": -14.65,
-   "vor": -10.32,
-   "war": -0.12196984258475597
+   "vor": -12.28,
+   "war": -0.14513465764930264
   },
   {
    "season": "2026",
@@ -1166,8 +1166,8 @@
    "proj": 13.26,
    "won": true,
    "paa": 5.16,
-   "vor": 7.98,
-   "war": 0.09431388990565433
+   "vor": 6.02,
+   "war": 0.07114907484110765
   },
   {
    "season": "2026",
@@ -1185,8 +1185,8 @@
    "proj": 15.63,
    "won": false,
    "paa": -3.74,
-   "vor": -0.42,
-   "war": -0.0049638889424028585
+   "vor": -2.38,
+   "war": -0.028128704006949532
   },
   {
    "season": "2026",
@@ -1204,8 +1204,8 @@
    "proj": 14.97,
    "won": false,
    "paa": -0.02,
-   "vor": 2.88,
-   "war": 0.034038095605048176
+   "vor": 0.92,
+   "war": 0.010873280540501502
   },
   {
    "season": "2026",
@@ -1223,8 +1223,8 @@
    "proj": 15.67,
    "won": false,
    "paa": -1.86,
-   "vor": 0.98,
-   "war": 0.011582407532273338
+   "vor": -0.98,
+   "war": -0.011582407532273338
   },
   {
    "season": "2026",
@@ -1242,8 +1242,8 @@
    "proj": 11.96,
    "won": false,
    "paa": -9.37,
-   "vor": -6.42,
-   "war": -0.07587658811958656
+   "vor": -8.38,
+   "war": -0.09904140318413325
   },
   {
    "season": "2026",
@@ -1261,55 +1261,71 @@
    "proj": 13.65,
    "won": false,
    "paa": -4.45,
-   "vor": -1.12,
-   "war": -0.013237037179740958
+   "vor": -3.08,
+   "war": -0.03640185224428764
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-8-10",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": null,
+   "started": false,
+   "pts": 5.5,
+   "proj": 13.32,
+   "won": true
   }
  ],
  "similar": [
   {
-   "player": "12526",
-   "name": "Tetairoa McMillan",
-   "score": 968,
-   "gs": 26,
-   "pts": 354.1,
-   "ppg": 13.62,
-   "war": 0.97
-  },
-  {
    "player": "4039",
    "name": "Cooper Kupp",
-   "score": 936,
+   "score": 969,
    "gs": 24,
    "pts": 334.7,
    "ppg": 13.95,
    "war": 0.56
   },
   {
+   "player": "12526",
+   "name": "Tetairoa McMillan",
+   "score": 954,
+   "gs": 27,
+   "pts": 372.2,
+   "ppg": 13.79,
+   "war": 0.76
+  },
+  {
    "player": "5045",
    "name": "Courtland Sutton",
-   "score": 931,
+   "score": 932,
    "gs": 28,
    "pts": 383.4,
    "ppg": 13.69,
-   "war": 0.81
+   "war": 0.78
   },
   {
    "player": "6803",
    "name": "Brandon Aiyuk",
-   "score": 897,
+   "score": 922,
    "gs": 22,
    "pts": 306.1,
    "ppg": 13.91,
    "war": 0.46
   },
   {
-   "player": "5846",
-   "name": "DK Metcalf",
-   "score": 848,
-   "gs": 31,
-   "pts": 408.1,
-   "ppg": 13.16,
-   "war": 0.52
+   "player": "8148",
+   "name": "Jameson Williams",
+   "score": 889,
+   "gs": 22,
+   "pts": 287.5,
+   "ppg": 13.07,
+   "war": 0.43
   }
  ],
  "status": {
@@ -1324,8 +1340,8 @@
    "stat": "Points",
    "value": 348.7,
    "digits": 2,
-   "rank": 96,
-   "of": 428
+   "rank": 99,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1333,26 +1349,26 @@
    "stat": "Games Started",
    "value": 25,
    "digits": 0,
-   "rank": 119,
-   "of": 428
+   "rank": 120,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.68,
    "digits": 2,
-   "rank": 84,
-   "of": 428
+   "rank": 98,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 76.8,
+   "value": 57.2,
    "digits": 1,
-   "rank": 85,
-   "of": 428
+   "rank": 98,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1360,8 +1376,8 @@
    "stat": "PAA",
    "value": 16.6,
    "digits": 1,
-   "rank": 75,
-   "of": 428
+   "rank": 76,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1369,8 +1385,8 @@
    "stat": "Best Game",
    "value": 29.4,
    "digits": 2,
-   "rank": 118,
-   "of": 428
+   "rank": 119,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1385,9 +1401,9 @@
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 164.9,
+   "value": 170.4,
    "digits": 2,
-   "rank": 83,
+   "rank": 81,
    "of": 518
   },
   {
@@ -1396,8 +1412,8 @@
    "stat": "Points",
    "value": 348.7,
    "digits": 2,
-   "rank": 32,
-   "of": 130
+   "rank": 33,
+   "of": 131
   },
   {
    "group": "Career",
@@ -1405,17 +1421,17 @@
    "stat": "Games Started",
    "value": 25,
    "digits": 0,
-   "rank": 36,
-   "of": 130
+   "rank": 37,
+   "of": 131
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.68,
    "digits": 2,
-   "rank": 26,
-   "of": 130
+   "rank": 28,
+   "of": 131
   },
   {
    "group": "Franchise",
@@ -1441,9 +1457,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 0.42,
+   "value": 0.19,
    "digits": 2,
-   "rank": 13,
+   "rank": 20,
    "of": 71,
    "franchise": 8
   },
@@ -1473,7 +1489,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 24,
+   "rank": 25,
    "of": 77,
    "franchise": 2
   },
@@ -1483,7 +1499,7 @@
    "stat": "WAR",
    "value": 0.49,
    "digits": 2,
-   "rank": 16,
+   "rank": 15,
    "of": 77,
    "franchise": 2
   },
@@ -1563,8 +1579,8 @@
    "stat": "Points",
    "value": 103.8,
    "digits": 2,
-   "rank": 73,
-   "of": 257,
+   "rank": 82,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1573,8 +1589,8 @@
    "stat": "Points",
    "value": 103.8,
    "digits": 2,
-   "rank": 24,
-   "of": 68,
+   "rank": 25,
+   "of": 69,
    "season": "2026"
   },
   {
@@ -1583,8 +1599,8 @@
    "stat": "Points, 2025",
    "value": 126.0,
    "digits": 2,
-   "rank": 302,
-   "of": 1034,
+   "rank": 307,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1593,8 +1609,8 @@
    "stat": "Points, 2026",
    "value": 103.8,
    "digits": 2,
-   "rank": 366,
-   "of": 1034,
+   "rank": 375,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1603,8 +1619,8 @@
    "stat": "Points, 2024",
    "value": 64.9,
    "digits": 2,
-   "rank": 512,
-   "of": 1034,
+   "rank": 518,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1613,16 +1629,16 @@
    "stat": "Points, 2023",
    "value": 54.0,
    "digits": 2,
-   "rank": 567,
-   "of": 1034,
+   "rank": 572,
+   "of": 1039,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 15.35,
-  "rank": 99,
-  "of": 428,
-  "war": 9.1,
+  "score": 13.05,
+  "rank": 107,
+  "of": 430,
+  "war": 6.8,
   "starts": 6.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1885,67 +1901,72 @@
    [
     "2026",
     1,
-    13.0
+    12.7
    ],
    [
     "2026",
     2,
-    13.45
+    12.95
    ],
    [
     "2026",
     3,
-    14.3
+    13.6
    ],
    [
     "2026",
     4,
-    13.35
+    12.45
    ],
    [
     "2026",
     5,
-    13.35
+    12.45
    ],
    [
     "2026",
     6,
-    13.35
+    12.45
    ],
    [
     "2026",
     7,
-    13.35
+    12.45
    ],
    [
     "2026",
     8,
-    14.6
+    13.4
    ],
    [
     "2026",
     9,
-    14.75
+    13.35
    ],
    [
     "2026",
     10,
-    15.4
+    13.7
    ],
    [
     "2026",
     11,
-    15.75
+    13.85
    ],
    [
     "2026",
     12,
-    15.2
+    13.1
    ],
    [
     "2026",
     13,
-    15.35
+    13.05
+   ],
+   [
+    "2026",
+    14,
+    13.05
    ]
   ],
   "benchmark": 100

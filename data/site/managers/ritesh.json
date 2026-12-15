@@ -71,14 +71,14 @@
    "season": "2026",
    "franchise": 3,
    "team": "Kolkata Kommies",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "t": 0,
-   "pf": 2055.69,
-   "pa": 1683.94,
+   "pf": 2191.85,
+   "pa": 1802.88,
    "playoff_w": 0,
    "playoff_l": 0,
-   "pct": 0.692,
+   "pct": 0.714,
    "transactions": 72,
    "trades": 5,
    "partial_season": false,
@@ -86,14 +86,14 @@
   }
  ],
  "totals": {
-  "w": 28,
+  "w": 29,
   "l": 27,
   "t": 0,
-  "pf": 7420.89,
-  "pa": 7148.65,
+  "pf": 7557.05,
+  "pa": 7267.59,
   "playoff_w": 0,
   "playoff_l": 2,
-  "pct": 0.509,
+  "pct": 0.518,
   "transactions": 176,
   "trades": 16
  },
@@ -107,13 +107,13 @@
     "name": "Jaxon Smith-Njigba",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 64,
-    "gs": 39,
-    "pts": 810.16,
+    "g": 65,
+    "gs": 40,
+    "pts": 852.26,
     "best": 42.5,
-    "wins": 19,
-    "vor": 384.97,
-    "war": 4.55
+    "wins": 20,
+    "vor": 391.27,
+    "war": 4.62
    },
    {
     "player": "5859",
@@ -146,7 +146,7 @@
     "name": "Javonte Williams",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 30,
+    "g": 31,
     "gs": 26,
     "pts": 442.9,
     "best": 36.2,
@@ -159,13 +159,13 @@
     "name": "Ashton Jeanty",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 30,
-    "gs": 24,
-    "pts": 386.0,
+    "g": 31,
+    "gs": 25,
+    "pts": 400.1,
     "best": 35.0,
-    "wins": 15,
-    "vor": 133.86,
-    "war": 1.58
+    "wins": 16,
+    "vor": 135.19,
+    "war": 1.6
    },
    {
     "player": "1166",
@@ -185,7 +185,7 @@
     "name": "Lamar Jackson",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 30,
+    "g": 31,
     "gs": 17,
     "pts": 278.42,
     "best": 29.36,
@@ -198,39 +198,52 @@
     "name": "Rhamondre Stevenson",
     "pos": "RB",
     "years": "2024, 2026",
-    "g": 47,
-    "gs": 18,
-    "pts": 260.1,
-    "best": 43.8,
-    "wins": 9,
-    "vor": 73.2,
-    "war": 0.87
-   },
-   {
-    "player": "5927",
-    "name": "Terry McLaurin",
-    "pos": "WR",
-    "years": "2024-2026",
-    "g": 47,
+    "g": 48,
     "gs": 19,
-    "pts": 249.3,
-    "best": 27.3,
+    "pts": 268.9,
+    "best": 43.8,
     "wins": 10,
-    "vor": 33.88,
-    "war": 0.4
+    "vor": 69.23,
+    "war": 0.82
    },
    {
     "player": "7564",
     "name": "Ja'Marr Chase",
     "pos": "WR",
     "years": "2026",
-    "g": 13,
-    "gs": 12,
-    "pts": 240.1,
+    "g": 14,
+    "gs": 13,
+    "pts": 255.1,
     "best": 34.1,
-    "wins": 8,
-    "vor": 116.26,
-    "war": 1.37
+    "wins": 9,
+    "vor": 95.46,
+    "war": 1.13
+   },
+   {
+    "player": "5927",
+    "name": "Terry McLaurin",
+    "pos": "WR",
+    "years": "2024-2026",
+    "g": 48,
+    "gs": 19,
+    "pts": 249.3,
+    "best": 27.3,
+    "wins": 10,
+    "vor": 31.92,
+    "war": 0.38
+   },
+   {
+    "player": "3163",
+    "name": "Jared Goff",
+    "pos": "QB",
+    "years": "2026",
+    "g": 14,
+    "gs": 13,
+    "pts": 249.12,
+    "best": 30.08,
+    "wins": 9,
+    "vor": 70.76,
+    "war": 0.84
    },
    {
     "player": "4018",
@@ -244,19 +257,6 @@
     "wins": 7,
     "vor": 64.9,
     "war": 0.77
-   },
-   {
-    "player": "3163",
-    "name": "Jared Goff",
-    "pos": "QB",
-    "years": "2026",
-    "g": 13,
-    "gs": 12,
-    "pts": 222.68,
-    "best": 30.08,
-    "wins": 8,
-    "vor": 58.04,
-    "war": 0.69
    },
    {
     "player": "1689",
@@ -380,13 +380,26 @@
     "name": "Michael Penix Jr.",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 30,
+    "g": 31,
     "gs": 11,
     "pts": 142.98,
     "best": 24.02,
     "wins": 6,
     "vor": 5.5,
     "war": 0.07
+   },
+   {
+    "player": "CLE",
+    "name": "Cleveland Browns",
+    "pos": "DEF",
+    "years": "2023, 2026",
+    "g": 16,
+    "gs": 12,
+    "pts": 133.0,
+    "best": 23.0,
+    "wins": 6,
+    "vor": 44.82,
+    "war": 0.53
    },
    {
     "player": "6943",
@@ -400,19 +413,6 @@
     "wins": 7,
     "vor": -19.1,
     "war": -0.23
-   },
-   {
-    "player": "CLE",
-    "name": "Cleveland Browns",
-    "pos": "DEF",
-    "years": "2023",
-    "g": 15,
-    "gs": 11,
-    "pts": 123.0,
-    "best": 23.0,
-    "wins": 5,
-    "vor": 42.59,
-    "war": 0.5
    },
    {
     "player": "2747",
@@ -448,7 +448,7 @@
      "name": "Lamar Jackson",
      "pos": "QB",
      "years": "2025-2026",
-     "g": 30,
+     "g": 31,
      "gs": 17,
      "pts": 278.42,
      "best": 29.36,
@@ -461,13 +461,13 @@
      "name": "Jared Goff",
      "pos": "QB",
      "years": "2026",
-     "g": 13,
-     "gs": 12,
-     "pts": 222.68,
+     "g": 14,
+     "gs": 13,
+     "pts": 249.12,
      "best": 30.08,
-     "wins": 8,
-     "vor": 58.04,
-     "war": 0.69
+     "wins": 9,
+     "vor": 70.76,
+     "war": 0.84
     }
    ],
    "RB": [
@@ -476,7 +476,7 @@
      "name": "Javonte Williams",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 30,
+     "g": 31,
      "gs": 26,
      "pts": 442.9,
      "best": 36.2,
@@ -489,26 +489,26 @@
      "name": "Ashton Jeanty",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 30,
-     "gs": 24,
-     "pts": 386.0,
+     "g": 31,
+     "gs": 25,
+     "pts": 400.1,
      "best": 35.0,
-     "wins": 15,
-     "vor": 133.86,
-     "war": 1.58
+     "wins": 16,
+     "vor": 135.19,
+     "war": 1.6
     },
     {
      "player": "7611",
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "years": "2024, 2026",
-     "g": 47,
-     "gs": 18,
-     "pts": 260.1,
+     "g": 48,
+     "gs": 19,
+     "pts": 268.9,
      "best": 43.8,
-     "wins": 9,
-     "vor": 73.2,
-     "war": 0.87
+     "wins": 10,
+     "vor": 69.23,
+     "war": 0.82
     }
    ],
    "WR": [
@@ -517,13 +517,13 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 64,
-     "gs": 39,
-     "pts": 810.16,
+     "g": 65,
+     "gs": 40,
+     "pts": 852.26,
      "best": 42.5,
-     "wins": 19,
-     "vor": 384.97,
-     "war": 4.55
+     "wins": 20,
+     "vor": 391.27,
+     "war": 4.62
     },
     {
      "player": "5859",
@@ -584,12 +584,12 @@
      "name": "Tucker Kraft",
      "pos": "TE",
      "years": "2026",
-     "g": 13,
-     "gs": 11,
-     "pts": 100.15,
+     "g": 14,
+     "gs": 12,
+     "pts": 108.85,
      "best": 18.1,
-     "wins": 8,
-     "vor": 5.55,
+     "wins": 9,
+     "vor": 5.65,
      "war": 0.07
     }
    ],
@@ -630,8 +630,8 @@
      "pts": 79.5,
      "best": 22.3,
      "wins": 6,
-     "vor": -1.54,
-     "war": -0.02
+     "vor": 4.14,
+     "war": 0.05
     }
    ],
    "DEF": [
@@ -639,14 +639,14 @@
      "player": "CLE",
      "name": "Cleveland Browns",
      "pos": "DEF",
-     "years": "2023",
-     "g": 15,
-     "gs": 11,
-     "pts": 123.0,
+     "years": "2023, 2026",
+     "g": 16,
+     "gs": 12,
+     "pts": 133.0,
      "best": 23.0,
-     "wins": 5,
-     "vor": 42.59,
-     "war": 0.5
+     "wins": 6,
+     "vor": 44.82,
+     "war": 0.53
     },
     {
      "player": "JAX",
@@ -698,7 +698,7 @@
    "name": "Javonte Williams",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 30,
+   "g": 31,
    "gs": 26,
    "pts": 442.9,
    "best": 36.2,
@@ -712,13 +712,13 @@
    "name": "Ashton Jeanty",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 30,
-   "gs": 24,
-   "pts": 386.0,
+   "g": 31,
+   "gs": 25,
+   "pts": 400.1,
    "best": 35.0,
-   "wins": 15,
-   "vor": 133.86,
-   "war": 1.58
+   "wins": 16,
+   "vor": 135.19,
+   "war": 1.6
   },
   {
    "slot": "WR",
@@ -726,13 +726,13 @@
    "name": "Jaxon Smith-Njigba",
    "pos": "WR",
    "years": "2023-2026",
-   "g": 64,
-   "gs": 39,
-   "pts": 810.16,
+   "g": 65,
+   "gs": 40,
+   "pts": 852.26,
    "best": 42.5,
-   "wins": 19,
-   "vor": 384.97,
-   "war": 4.55
+   "wins": 20,
+   "vor": 391.27,
+   "war": 4.62
   },
   {
    "slot": "WR",
@@ -782,7 +782,7 @@
    "name": "Lamar Jackson",
    "pos": "QB",
    "years": "2025-2026",
-   "g": 30,
+   "g": 31,
    "gs": 17,
    "pts": 278.42,
    "best": 29.36,
@@ -809,14 +809,14 @@
    "player": "CLE",
    "name": "Cleveland Browns",
    "pos": "DEF",
-   "years": "2023",
-   "g": 15,
-   "gs": 11,
-   "pts": 123.0,
+   "years": "2023, 2026",
+   "g": 16,
+   "gs": 12,
+   "pts": 133.0,
    "best": 23.0,
-   "wins": 5,
-   "vor": 42.59,
-   "war": 0.5
+   "wins": 6,
+   "vor": 44.82,
+   "war": 0.53
   }
  ],
  "best_games": [
@@ -839,6 +839,17 @@
    "game": "2026-02-2-3",
    "season": "2026",
    "week": 2,
+   "franchise": 3,
+   "team": "Kolkata Kommies"
+  },
+  {
+   "player": "9488",
+   "name": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "pts": 42.1,
+   "game": "2026-14-3-7",
+   "season": "2026",
+   "week": 14,
    "franchise": 3,
    "team": "Kolkata Kommies"
   },
@@ -1083,17 +1094,6 @@
    "week": 2,
    "franchise": 3,
    "team": "Kolkata Kommies"
-  },
-  {
-   "player": "5859",
-   "name": "A.J. Brown",
-   "pos": "WR",
-   "pts": 29.7,
-   "game": "2023-07-8-10",
-   "season": "2023",
-   "week": 7,
-   "franchise": 10,
-   "team": "You Like That?"
   }
  ],
  "records_held": [
@@ -1316,10 +1316,10 @@
    "season": "2026",
    "franchise": 3,
    "team": "Kolkata Kommies",
-   "games": 39,
-   "players": 11,
-   "lost": 14.88,
-   "rank": 11,
+   "games": 45,
+   "players": 12,
+   "lost": 17.36,
+   "rank": 9,
    "of": 12
   }
  ],
@@ -1351,7 +1351,7 @@
    "player": "5927",
    "name": "Terry McLaurin",
    "pos": "WR",
-   "missed": 14,
+   "missed": 15,
    "lost": 8.26,
    "injuries": [
     "Quadricep",
@@ -1407,7 +1407,7 @@
    "player": "13417",
    "name": "De'Zhaun Stribling",
    "pos": "WR",
-   "missed": 11,
+   "missed": 12,
    "lost": 0.0,
    "injuries": [
     "Ankle"
@@ -1430,12 +1430,12 @@
    "player": "4881",
    "name": "Lamar Jackson",
    "pos": "QB",
-   "missed": 10,
-   "lost": 34.76,
+   "missed": 11,
+   "lost": 37.24,
    "injuries": [
+    "Thumb",
     "Hamstring",
     "Ankle",
-    "Thumb",
     "Back"
    ],
    "kinds": [
@@ -1464,10 +1464,11 @@
    "player": "11559",
    "name": "Michael Penix Jr.",
    "pos": "QB",
-   "missed": 9,
+   "missed": 10,
    "lost": 13.16,
    "injuries": [
-    "Knee"
+    "Knee",
+    "Shoulder"
    ],
    "kinds": [
     "IR",
@@ -1690,6 +1691,29 @@
    ]
   },
   {
+   "player": "11638",
+   "name": "Ricky Pearsall",
+   "pos": "WR",
+   "missed": 5,
+   "lost": 0.0,
+   "injuries": [
+    "Knee - PCL"
+   ],
+   "kinds": [
+    "IR"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 3,
+     "team": "Kolkata Kommies"
+    }
+   ]
+  },
+  {
    "player": "6806",
    "name": "J.K. Dobbins",
    "pos": "RB",
@@ -1707,37 +1731,6 @@
    "teams": [
     {
      "season": "2024",
-     "franchise": 3,
-     "team": "Kolkata Kommies"
-    }
-   ]
-  },
-  {
-   "player": "6786",
-   "name": "CeeDee Lamb",
-   "pos": "WR",
-   "missed": 4,
-   "lost": 20.44,
-   "injuries": [
-    "Ankle",
-    "Shoulder"
-   ],
-   "kinds": [
-    "IR",
-    "Out"
-   ],
-   "seasons": [
-    "2024",
-    "2025"
-   ],
-   "teams": [
-    {
-     "season": "2024",
-     "franchise": 3,
-     "team": "Kolkata Kommies"
-    },
-    {
-     "season": "2025",
      "franchise": 3,
      "team": "Kolkata Kommies"
     }

@@ -81,29 +81,29 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "BUF",
-   "g": 13,
+   "g": 14,
    "gs": 3,
    "pts": 29.0,
-   "bench_pts": 96.8,
+   "bench_pts": 119.7,
    "ppg": 9.67,
    "best": 11.4,
    "wins": 1,
    "paa": -11.0,
-   "vor": -1.96,
-   "war": -0.02
+   "vor": -7.84,
+   "war": -0.09
   }
  ],
  "totals": {
-  "g": 51,
+  "g": 52,
   "gs": 27,
   "pts": 284.5,
-  "bench_pts": 187.2,
+  "bench_pts": 210.1,
   "ppg": 10.54,
   "best": 21.6,
   "wins": 10,
   "paa": -72.9,
-  "vor": -12.96,
-  "war": -0.15
+  "vor": -18.84,
+  "war": -0.22
  },
  "nfl": [
   {
@@ -132,7 +132,7 @@
    "team": "BUF",
    "g": 13,
    "pts": 148.7,
-   "rank": 23
+   "rank": 24
   }
  ],
  "history": [
@@ -983,8 +983,8 @@
    "proj": 9.24,
    "won": false,
    "paa": -1.74,
-   "vor": 1.08,
-   "war": 0.012764285851893067
+   "vor": -0.88,
+   "war": -0.01040052921265361
   },
   {
    "season": "2026",
@@ -1002,8 +1002,8 @@
    "proj": 9.06,
    "won": false,
    "paa": -3.84,
-   "vor": -0.52,
-   "war": -0.0061457672620225876
+   "vor": -2.48,
+   "war": -0.029310582326569263
   },
   {
    "season": "2026",
@@ -1021,8 +1021,8 @@
    "proj": 10.04,
    "won": true,
    "paa": -5.42,
-   "vor": -2.52,
-   "war": -0.029783333654417155
+   "vor": -4.48,
+   "war": -0.05294814871896383
   },
   {
    "season": "2026",
@@ -1071,6 +1071,22 @@
    "pts": 20.0,
    "proj": 10.35,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-11-12",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 22.9,
+   "proj": 9.23,
+   "won": true
   }
  ],
  "similar": [
@@ -1081,43 +1097,43 @@
    "gs": 26,
    "pts": 266.7,
    "ppg": 10.26,
-   "war": -0.2
-  },
-  {
-   "player": "8121",
-   "name": "Romeo Doubs",
-   "score": 947,
-   "gs": 25,
-   "pts": 274.8,
-   "ppg": 10.99,
-   "war": -0.05
+   "war": -0.27
   },
   {
    "player": "1426",
    "name": "DeAndre Hopkins",
-   "score": 944,
+   "score": 951,
    "gs": 25,
    "pts": 267.1,
    "ppg": 10.68,
    "war": -0.37
   },
   {
+   "player": "8121",
+   "name": "Romeo Doubs",
+   "score": 949,
+   "gs": 25,
+   "pts": 274.8,
+   "ppg": 10.99,
+   "war": -0.16
+  },
+  {
    "player": "11620",
    "name": "Rome Odunze",
-   "score": 933,
-   "gs": 25,
-   "pts": 250.2,
-   "ppg": 10.01,
-   "war": -0.29
+   "score": 947,
+   "gs": 26,
+   "pts": 262.0,
+   "ppg": 10.08,
+   "war": -0.39
   },
   {
    "player": "9756",
    "name": "Jordan Addison",
-   "score": 898,
-   "gs": 30,
-   "pts": 340.9,
-   "ppg": 11.36,
-   "war": 0.01
+   "score": 888,
+   "gs": 31,
+   "pts": 351.0,
+   "ppg": 11.32,
+   "war": -0.18
   }
  ],
  "status": {
@@ -1132,8 +1148,8 @@
    "stat": "Points",
    "value": 284.5,
    "digits": 2,
-   "rank": 114,
-   "of": 428
+   "rank": 116,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1142,25 +1158,25 @@
    "value": 27,
    "digits": 0,
    "rank": 108,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.22,
    "digits": 2,
-   "rank": 325,
-   "of": 428
+   "rank": 358,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -13.0,
+   "value": -18.8,
    "digits": 1,
-   "rank": 328,
-   "of": 428
+   "rank": 359,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1168,8 +1184,8 @@
    "stat": "PAA",
    "value": -72.9,
    "digits": 1,
-   "rank": 404,
-   "of": 428
+   "rank": 405,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1177,8 +1193,8 @@
    "stat": "Best Game",
    "value": 21.6,
    "digits": 2,
-   "rank": 210,
-   "of": 428
+   "rank": 211,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1186,16 +1202,16 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 10.54,
    "digits": 2,
-   "rank": 156,
+   "rank": 155,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 187.2,
+   "value": 210.1,
    "digits": 2,
-   "rank": 59,
+   "rank": 49,
    "of": 518
   },
   {
@@ -1204,8 +1220,8 @@
    "stat": "Points",
    "value": 284.5,
    "digits": 2,
-   "rank": 37,
-   "of": 130
+   "rank": 38,
+   "of": 131
   },
   {
    "group": "Career",
@@ -1214,16 +1230,16 @@
    "value": 27,
    "digits": 0,
    "rank": 32,
-   "of": 130
+   "of": 131
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.22,
    "digits": 2,
-   "rank": 98,
-   "of": 130
+   "rank": 104,
+   "of": 131
   },
   {
    "group": "Franchise",
@@ -1249,9 +1265,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": -0.06,
+   "value": -0.13,
    "digits": 2,
-   "rank": 25,
+   "rank": 34,
    "of": 45,
    "franchise": 11
   },
@@ -1291,7 +1307,7 @@
    "stat": "WAR",
    "value": -0.01,
    "digits": 2,
-   "rank": 42,
+   "rank": 40,
    "of": 77,
    "franchise": 2
   },
@@ -1311,7 +1327,7 @@
    "stat": "Points",
    "value": 110.1,
    "digits": 2,
-   "rank": 18,
+   "rank": 19,
    "of": 68,
    "franchise": 9
   },
@@ -1341,7 +1357,7 @@
    "stat": "Points, WRs",
    "value": 110.1,
    "digits": 2,
-   "rank": 5,
+   "rank": 6,
    "of": 16,
    "franchise": 9
   },
@@ -1391,8 +1407,8 @@
    "stat": "Points",
    "value": 29.0,
    "digits": 2,
-   "rank": 166,
-   "of": 257,
+   "rank": 172,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1401,8 +1417,8 @@
    "stat": "Points",
    "value": 29.0,
    "digits": 2,
-   "rank": 42,
-   "of": 68,
+   "rank": 44,
+   "of": 69,
    "season": "2026"
   },
   {
@@ -1411,8 +1427,8 @@
    "stat": "Points, 2025",
    "value": 134.8,
    "digits": 2,
-   "rank": 283,
-   "of": 1034,
+   "rank": 285,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1421,8 +1437,8 @@
    "stat": "Points, 2024",
    "value": 120.7,
    "digits": 2,
-   "rank": 322,
-   "of": 1034,
+   "rank": 328,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1431,15 +1447,15 @@
    "stat": "Points, 2026",
    "value": 29.0,
    "digits": 2,
-   "rank": 703,
-   "of": 1034,
+   "rank": 709,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 6.75,
-  "rank": 170,
-  "of": 428,
+  "rank": 168,
+  "of": 430,
   "war": 0.0,
   "starts": 6.75,
   "black_ink": 0.0,
@@ -1708,6 +1724,11 @@
    [
     "2026",
     13,
+    6.75
+   ],
+   [
+    "2026",
+    14,
     6.75
    ]
   ],

@@ -156,14 +156,14 @@
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "w": 6,
-   "l": 7,
+   "l": 8,
    "t": 0,
-   "pf": 1852.23,
-   "pa": 1774.45,
-   "max_pf": 2079.93,
-   "all_play_w": 80,
-   "all_play_l": 63,
-   "expected_w": 7.27,
+   "pf": 1971.17,
+   "pa": 1910.61,
+   "max_pf": 2206.87,
+   "all_play_w": 85,
+   "all_play_l": 69,
+   "expected_w": 7.73,
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
@@ -172,20 +172,20 @@
    "transactions": 42,
    "trades": 3,
    "seed": 6,
-   "efficiency": 0.8905,
-   "luck": -1.27,
-   "ppg": 142.48,
-   "pct": 0.462,
+   "efficiency": 0.8932,
+   "luck": -1.73,
+   "ppg": 140.8,
+   "pct": 0.429,
    "result": null
   }
  ],
  "totals": {
   "w": 28,
-  "l": 27,
+  "l": 28,
   "t": 0,
-  "pct": 0.509,
-  "pf": 7365.47,
-  "pa": 7063.86,
+  "pct": 0.5,
+  "pf": 7484.41,
+  "pa": 7200.02,
   "transactions": 108,
   "trades": 13,
   "toilet_w": 0,
@@ -207,7 +207,7 @@
     "player": "3294",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 64,
+    "g": 65,
     "gs": 48,
     "pts": 953.28,
     "best": 37.86,
@@ -220,14 +220,27 @@
     "player": "9493",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 63,
+    "g": 64,
     "gs": 43,
     "pts": 893.6,
     "best": 46.5,
     "wins": 22,
     "paa": 305.41,
-    "vor": 406.01,
-    "war": 4.8
+    "vor": 392.29,
+    "war": 4.64
+   },
+   {
+    "player": "11604",
+    "pos": "TE",
+    "years": "2024-2026",
+    "g": 48,
+    "gs": 35,
+    "pts": 537.2,
+    "best": 43.3,
+    "wins": 13,
+    "paa": 162.39,
+    "vor": 211.2,
+    "war": 2.5
    },
    {
     "player": "6813",
@@ -241,19 +254,6 @@
     "paa": 150.9,
     "vor": 266.88,
     "war": 3.15
-   },
-   {
-    "player": "11604",
-    "pos": "TE",
-    "years": "2024-2026",
-    "g": 47,
-    "gs": 34,
-    "pts": 528.7,
-    "best": 43.3,
-    "wins": 13,
-    "paa": 164.41,
-    "vor": 211.3,
-    "war": 2.5
    },
    {
     "player": "3321",
@@ -272,7 +272,7 @@
     "player": "6819",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 64,
+    "g": 65,
     "gs": 33,
     "pts": 445.1,
     "best": 27.5,
@@ -285,14 +285,14 @@
     "player": "11635",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 47,
-    "gs": 35,
-    "pts": 424.85,
+    "g": 48,
+    "gs": 36,
+    "pts": 442.85,
     "best": 29.4,
     "wins": 16,
-    "paa": -41.75,
-    "vor": 44.27,
-    "war": 0.52
+    "paa": -39.88,
+    "vor": 32.35,
+    "war": 0.38
    },
    {
     "player": "1234",
@@ -311,14 +311,14 @@
     "player": "8228",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 30,
-    "gs": 23,
-    "pts": 332.5,
+    "g": 31,
+    "gs": 24,
+    "pts": 343.2,
     "best": 38.3,
     "wins": 14,
-    "paa": -11.59,
-    "vor": 84.77,
-    "war": 1.0
+    "paa": -14.72,
+    "vor": 82.7,
+    "war": 0.98
    },
    {
     "player": "7528",
@@ -337,7 +337,7 @@
     "player": "12512",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 30,
+    "g": 31,
     "gs": 21,
     "pts": 257.4,
     "best": 26.4,
@@ -389,7 +389,7 @@
     "player": "12508",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 30,
+    "g": 31,
     "gs": 11,
     "pts": 207.7,
     "best": 28.42,
@@ -408,8 +408,8 @@
     "best": 33.5,
     "wins": 8,
     "paa": 30.38,
-    "vor": 59.74,
-    "war": 0.71
+    "vor": 46.02,
+    "war": 0.54
    },
    {
     "player": "12711",
@@ -421,20 +421,20 @@
     "best": 15.2,
     "wins": 10,
     "paa": 9.94,
-    "vor": 12.57,
-    "war": 0.15
+    "vor": 16.12,
+    "war": 0.19
    },
    {
     "player": "13345",
     "pos": "RB",
     "years": "2026",
-    "g": 13,
-    "gs": 5,
-    "pts": 114.1,
+    "g": 14,
+    "gs": 6,
+    "pts": 126.4,
     "best": 37.3,
     "wins": 4,
-    "paa": 37.04,
-    "vor": 50.25,
+    "paa": 35.51,
+    "vor": 49.78,
     "war": 0.59
    },
    {
@@ -503,10 +503,23 @@
     "war": -0.15
    },
    {
+    "player": "3451",
+    "pos": "K",
+    "years": "2026",
+    "g": 9,
+    "gs": 8,
+    "pts": 93.7,
+    "best": 18.1,
+    "wins": 3,
+    "paa": 18.82,
+    "vor": 18.34,
+    "war": 0.22
+   },
+   {
     "player": "GB",
     "pos": "DEF",
     "years": "2023, 2026",
-    "g": 13,
+    "g": 14,
     "gs": 13,
     "pts": 81.0,
     "best": 16.0,
@@ -514,19 +527,6 @@
     "paa": -29.43,
     "vor": -14.49,
     "war": -0.17
-   },
-   {
-    "player": "3451",
-    "pos": "K",
-    "years": "2026",
-    "g": 8,
-    "gs": 7,
-    "pts": 77.5,
-    "best": 18.1,
-    "wins": 3,
-    "paa": 10.28,
-    "vor": 6.59,
-    "war": 0.08
    }
   ],
   "by_pos": {
@@ -535,7 +535,7 @@
      "player": "3294",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 64,
+     "g": 65,
      "gs": 48,
      "pts": 953.28,
      "best": 37.86,
@@ -561,7 +561,7 @@
      "player": "12508",
      "pos": "QB",
      "years": "2025-2026",
-     "g": 30,
+     "g": 31,
      "gs": 11,
      "pts": 207.7,
      "best": 28.42,
@@ -589,14 +589,14 @@
      "player": "8228",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 30,
-     "gs": 23,
-     "pts": 332.5,
+     "g": 31,
+     "gs": 24,
+     "pts": 343.2,
      "best": 38.3,
      "wins": 14,
-     "paa": -11.59,
-     "vor": 84.77,
-     "war": 1.0
+     "paa": -14.72,
+     "vor": 82.7,
+     "war": 0.98
     },
     {
      "player": "7528",
@@ -617,14 +617,14 @@
      "player": "9493",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 63,
+     "g": 64,
      "gs": 43,
      "pts": 893.6,
      "best": 46.5,
      "wins": 22,
      "paa": 305.41,
-     "vor": 406.01,
-     "war": 4.8
+     "vor": 392.29,
+     "war": 4.64
     },
     {
      "player": "3321",
@@ -643,7 +643,7 @@
      "player": "6819",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 64,
+     "g": 65,
      "gs": 33,
      "pts": 445.1,
      "best": 27.5,
@@ -658,13 +658,13 @@
      "player": "11604",
      "pos": "TE",
      "years": "2024-2026",
-     "g": 47,
-     "gs": 34,
-     "pts": 528.7,
+     "g": 48,
+     "gs": 35,
+     "pts": 537.2,
      "best": 43.3,
      "wins": 13,
-     "paa": 164.41,
-     "vor": 211.3,
+     "paa": 162.39,
+     "vor": 211.2,
      "war": 2.5
     },
     {
@@ -718,21 +718,21 @@
      "best": 15.2,
      "wins": 10,
      "paa": 9.94,
-     "vor": 12.57,
-     "war": 0.15
+     "vor": 16.12,
+     "war": 0.19
     },
     {
      "player": "3451",
      "pos": "K",
      "years": "2026",
-     "g": 8,
-     "gs": 7,
-     "pts": 77.5,
+     "g": 9,
+     "gs": 8,
+     "pts": 93.7,
      "best": 18.1,
      "wins": 3,
-     "paa": 10.28,
-     "vor": 6.59,
-     "war": 0.08
+     "paa": 18.82,
+     "vor": 18.34,
+     "war": 0.22
     }
    ],
    "DEF": [
@@ -753,7 +753,7 @@
      "player": "GB",
      "pos": "DEF",
      "years": "2023, 2026",
-     "g": 13,
+     "g": 14,
      "gs": 13,
      "pts": 81.0,
      "best": 16.0,
@@ -816,8 +816,8 @@
    "signings": 22,
    "adds": 30,
    "releases": 31,
-   "gs": 35,
-   "pts": 343.84
+   "gs": 38,
+   "pts": 368.74
   }
  ],
  "best_games": [
@@ -1324,7 +1324,7 @@
    "list": "Career WAR",
    "scope": 7,
    "rank": 1,
-   "value": "4.80",
+   "value": "4.64",
    "href": "franchise.html?id=7#all-time-leaders",
    "player": "9493",
    "franchise": 7
@@ -1433,21 +1433,21 @@
    {
     "season": "2026",
     "team": "the dart side 🛸💍",
-    "games": 43,
+    "games": 46,
     "players": 13,
-    "lost": 135.71,
+    "lost": 126.84,
     "rank": 1,
-    "games_rank": 5,
+    "games_rank": 4,
     "of": 12,
     "worst": {
      "player": "9493",
      "name": "Puka Nacua",
      "pos": "WR",
      "missed": 3,
-     "lost": 45.03
+     "lost": 39.15
     },
     "w": 6,
-    "l": 7
+    "l": 8
    }
   ],
   "players": [
@@ -1494,11 +1494,11 @@
     "player": "12508",
     "name": "Jaxson Dart",
     "pos": "QB",
-    "missed": 12,
-    "lost": 40.36,
+    "missed": 13,
+    "lost": 43.29,
     "injuries": [
-     "Knee",
      "Knee - Meniscus",
+     "Knee",
      "Concussion"
     ],
     "kinds": [
@@ -1515,7 +1515,7 @@
     "name": "Puka Nacua",
     "pos": "WR",
     "missed": 9,
-    "lost": 93.1,
+    "lost": 87.22,
     "injuries": [
      "Knee",
      "Hip",
@@ -1665,6 +1665,26 @@
     ]
    },
    {
+    "player": "12505",
+    "name": "Jalen Royals",
+    "pos": "WR",
+    "missed": 5,
+    "lost": 0.0,
+    "injuries": [
+     "Knee",
+     "Ankle"
+    ],
+    "kinds": [
+     "IR",
+     "Out",
+     "Questionable"
+    ],
+    "seasons": [
+     "2025",
+     "2026"
+    ]
+   },
+   {
     "player": "13345",
     "name": "Jonah Coleman",
     "pos": "RB",
@@ -1700,31 +1720,11 @@
     ]
    },
    {
-    "player": "12505",
-    "name": "Jalen Royals",
-    "pos": "WR",
-    "missed": 4,
-    "lost": 0.0,
-    "injuries": [
-     "Knee",
-     "Ankle"
-    ],
-    "kinds": [
-     "IR",
-     "Out",
-     "Questionable"
-    ],
-    "seasons": [
-     "2025",
-     "2026"
-    ]
-   },
-   {
     "player": "11635",
     "name": "Ladd McConkey",
     "pos": "WR",
     "missed": 3,
-    "lost": 5.42,
+    "lost": 3.26,
     "injuries": [
      "Knee",
      "Foot",
@@ -1742,10 +1742,10 @@
   "total": {
    "franchise": 7,
    "name": "the dart side 🛸💍",
-   "games": 138,
-   "lost": 359.12,
+   "games": 141,
+   "lost": 350.25,
    "seasons": 4,
-   "per_season": 89.78,
+   "per_season": 87.56,
    "worst": "2024"
   }
  }

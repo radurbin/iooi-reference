@@ -72,10 +72,10 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "LAC",
-   "g": 13,
+   "g": 14,
    "gs": 10,
    "pts": 126.49,
-   "bench_pts": 5.26,
+   "bench_pts": 38.74,
    "ppg": 12.65,
    "best": 23.24,
    "wins": 2,
@@ -85,10 +85,10 @@
   }
  ],
  "totals": {
-  "g": 64,
+  "g": 65,
   "gs": 53,
   "pts": 867.44,
-  "bench_pts": 34.56,
+  "bench_pts": 68.04,
   "ppg": 16.37,
   "best": 30.2,
   "wins": 18,
@@ -1354,53 +1354,69 @@
    "pts": 5.26,
    "proj": 12.48,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-4-5",
+   "kind": "regular",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 33.48,
+   "proj": 15.57,
+   "won": false
   }
  ],
  "similar": [
   {
    "player": "421",
    "name": "Matthew Stafford",
-   "score": 976,
-   "gs": 53,
-   "pts": 853.52,
-   "ppg": 16.1,
-   "war": 2.02
-  },
-  {
-   "player": "6804",
-   "name": "Jordan Love",
-   "score": 922,
-   "gs": 52,
-   "pts": 891.06,
-   "ppg": 17.14,
-   "war": 2.51
+   "score": 956,
+   "gs": 54,
+   "pts": 858.66,
+   "ppg": 15.9,
+   "war": 1.92
   },
   {
    "player": "4892",
    "name": "Baker Mayfield",
-   "score": 885,
-   "gs": 50,
-   "pts": 787.64,
-   "ppg": 15.75,
-   "war": 1.59
+   "score": 926,
+   "gs": 51,
+   "pts": 815.88,
+   "ppg": 16.0,
+   "war": 1.76
+  },
+  {
+   "player": "6804",
+   "name": "Jordan Love",
+   "score": 890,
+   "gs": 53,
+   "pts": 920.54,
+   "ppg": 17.37,
+   "war": 2.69
   },
   {
    "player": "9758",
    "name": "C.J. Stroud",
-   "score": 821,
-   "gs": 44,
-   "pts": 736.14,
-   "ppg": 16.73,
-   "war": 1.79
+   "score": 843,
+   "gs": 45,
+   "pts": 751.1,
+   "ppg": 16.69,
+   "war": 1.8
   },
   {
    "player": "7523",
    "name": "Trevor Lawrence",
-   "score": 773,
-   "gs": 42,
-   "pts": 756.96,
-   "ppg": 18.02,
-   "war": 2.55
+   "score": 797,
+   "gs": 43,
+   "pts": 768.36,
+   "ppg": 17.87,
+   "war": 2.52
   }
  ],
  "status": {
@@ -1416,7 +1432,7 @@
    "value": 867.44,
    "digits": 2,
    "rank": 18,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1424,8 +1440,8 @@
    "stat": "Games Started",
    "value": 53,
    "digits": 0,
-   "rank": 10,
-   "of": 428
+   "rank": 11,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1433,8 +1449,8 @@
    "stat": "WAR",
    "value": 2.12,
    "digits": 2,
-   "rank": 46,
-   "of": 428
+   "rank": 42,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1442,8 +1458,8 @@
    "stat": "VOR",
    "value": 179.7,
    "digits": 1,
-   "rank": 46,
-   "of": 428
+   "rank": 42,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1452,7 +1468,7 @@
    "value": -25.1,
    "digits": 1,
    "rank": 301,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1460,8 +1476,8 @@
    "stat": "Best Game",
    "value": 30.2,
    "digits": 2,
-   "rank": 110,
-   "of": 428
+   "rank": 111,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1469,16 +1485,16 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 16.37,
    "digits": 2,
-   "rank": 43,
+   "rank": 41,
    "of": 259
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 34.56,
+   "value": 68.04,
    "digits": 2,
-   "rank": 356,
+   "rank": 256,
    "of": 518
   },
   {
@@ -1488,7 +1504,7 @@
    "value": 867.44,
    "digits": 2,
    "rank": 9,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Career",
@@ -1496,8 +1512,8 @@
    "stat": "Games Started",
    "value": 53,
    "digits": 0,
-   "rank": 3,
-   "of": 69
+   "rank": 4,
+   "of": 70
   },
   {
    "group": "Career",
@@ -1506,7 +1522,7 @@
    "value": 2.12,
    "digits": 2,
    "rank": 13,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Franchise",
@@ -1614,8 +1630,8 @@
    "stat": "Points",
    "value": 126.49,
    "digits": 2,
-   "rank": 60,
-   "of": 257,
+   "rank": 64,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1624,8 +1640,8 @@
    "stat": "Points",
    "value": 126.49,
    "digits": 2,
-   "rank": 16,
-   "of": 43,
+   "rank": 17,
+   "of": 45,
    "season": "2026"
   },
   {
@@ -1634,8 +1650,8 @@
    "stat": "Points, 2024",
    "value": 257.36,
    "digits": 2,
-   "rank": 63,
-   "of": 1034,
+   "rank": 67,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1644,8 +1660,8 @@
    "stat": "Points, 2025",
    "value": 249.43,
    "digits": 2,
-   "rank": 72,
-   "of": 1034,
+   "rank": 77,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1654,8 +1670,8 @@
    "stat": "Points, 2023",
    "value": 234.16,
    "digits": 2,
-   "rank": 86,
-   "of": 1034,
+   "rank": 93,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1664,15 +1680,15 @@
    "stat": "Points, 2026",
    "value": 126.49,
    "digits": 2,
-   "rank": 301,
-   "of": 1034,
+   "rank": 305,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 34.45,
-  "rank": 44,
-  "of": 428,
+  "rank": 43,
+  "of": 430,
   "war": 21.2,
   "starts": 13.25,
   "black_ink": 0.0,
@@ -1997,23 +2013,17 @@
     "2026",
     13,
     34.45
+   ],
+   [
+    "2026",
+    14,
+    34.45
    ]
   ],
   "benchmark": 100
  },
  "black_ink": null,
  "records_held": [
-  {
-   "list": "Most Points by a Player in a Season",
-   "scope": 4,
-   "rank": 1,
-   "value": "257.36",
-   "href": "franchise.html?id=4#franchise-records",
-   "player": "6797",
-   "season": "2024",
-   "franchise": 4,
-   "team": "Win one game"
-  },
   {
    "list": "Career Points",
    "scope": 4,

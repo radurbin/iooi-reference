@@ -72,28 +72,28 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "KC",
-   "g": 13,
-   "gs": 9,
-   "pts": 233.3,
+   "g": 14,
+   "gs": 10,
+   "pts": 245.7,
    "bench_pts": 0.0,
-   "ppg": 25.92,
+   "ppg": 24.57,
    "best": 38.1,
    "wins": 6,
-   "paa": 92.23,
-   "vor": 118.37,
-   "war": 1.4
+   "paa": 90.8,
+   "vor": 118.0,
+   "war": 1.39
   }
  ],
  "totals": {
-  "g": 64,
-  "gs": 46,
-  "pts": 735.45,
+  "g": 65,
+  "gs": 47,
+  "pts": 747.85,
   "bench_pts": 22.0,
-  "ppg": 15.99,
+  "ppg": 15.91,
   "best": 38.1,
   "wins": 25,
-  "paa": 82.33,
-  "vor": 270.82,
+  "paa": 80.9,
+  "vor": 270.45,
   "war": 3.2
  },
  "nfl": [
@@ -1328,49 +1328,68 @@
    "paa": 8.18,
    "vor": 8.23,
    "war": 0.09726858570470365
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-2-6",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "RB",
+   "started": true,
+   "pts": 12.4,
+   "proj": 25.05,
+   "won": false,
+   "paa": -1.43,
+   "vor": -0.37,
+   "war": -0.004372949782592995
   }
  ],
  "similar": [
   {
    "player": "5850",
    "name": "Josh Jacobs",
-   "score": 934,
-   "gs": 46,
-   "pts": 698.0,
-   "ppg": 15.17,
-   "war": 2.97
+   "score": 951,
+   "gs": 47,
+   "pts": 718.0,
+   "ppg": 15.28,
+   "war": 3.06
   },
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 892,
-   "gs": 51,
-   "pts": 814.5,
-   "ppg": 15.97,
-   "war": 3.47
+   "score": 876,
+   "gs": 52,
+   "pts": 841.1,
+   "ppg": 16.18,
+   "war": 3.64
   },
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 874,
-   "gs": 49,
-   "pts": 709.01,
-   "ppg": 14.47,
-   "war": 2.68
+   "score": 869,
+   "gs": 50,
+   "pts": 718.71,
+   "ppg": 14.37,
+   "war": 2.64
   },
   {
    "player": "4866",
    "name": "Saquon Barkley",
-   "score": 824,
-   "gs": 52,
-   "pts": 854.6,
-   "ppg": 16.43,
-   "war": 4.03
+   "score": 834,
+   "gs": 53,
+   "pts": 861.7,
+   "ppg": 16.26,
+   "war": 3.96
   },
   {
    "player": "6790",
    "name": "D'Andre Swift",
-   "score": 807,
+   "score": 821,
    "gs": 54,
    "pts": 766.2,
    "ppg": 14.19,
@@ -1397,19 +1416,19 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 735.45,
+   "value": 747.85,
    "digits": 2,
    "rank": 32,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
-   "rank": 36,
-   "of": 428
+   "rank": 32,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1418,25 +1437,25 @@
    "value": 3.2,
    "digits": 2,
    "rank": 25,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 270.8,
+   "value": 270.4,
    "digits": 1,
    "rank": 25,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 82.3,
+   "value": 80.9,
    "digits": 1,
-   "rank": 37,
-   "of": 428
+   "rank": 38,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1445,15 +1464,15 @@
    "value": 38.1,
    "digits": 2,
    "rank": 45,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.99,
+   "value": 15.91,
    "digits": 2,
-   "rank": 49,
+   "rank": 50,
    "of": 259
   },
   {
@@ -1462,14 +1481,14 @@
    "stat": "Bench Points",
    "value": 22.0,
    "digits": 2,
-   "rank": 398,
+   "rank": 401,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 735.45,
+   "value": 747.85,
    "digits": 2,
    "rank": 10,
    "of": 100
@@ -1478,9 +1497,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
-   "rank": 12,
+   "rank": 11,
    "of": 100
   },
   {
@@ -1496,9 +1515,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 233.3,
+   "value": 245.7,
    "digits": 2,
-   "rank": 10,
+   "rank": 11,
    "of": 77,
    "franchise": 2
   },
@@ -1506,9 +1525,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 9,
+   "value": 10,
    "digits": 0,
-   "rank": 21,
+   "rank": 20,
    "of": 77,
    "franchise": 2
   },
@@ -1516,7 +1535,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 1.4,
+   "value": 1.39,
    "digits": 2,
    "rank": 5,
    "of": 77,
@@ -1526,9 +1545,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, RBs",
-   "value": 233.3,
+   "value": 245.7,
    "digits": 2,
-   "rank": 3,
+   "rank": 4,
    "of": 15,
    "franchise": 2
   },
@@ -1636,30 +1655,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 233.3,
+   "value": 245.7,
    "digits": 2,
-   "rank": 17,
-   "of": 257,
+   "rank": 19,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 233.3,
+   "value": 245.7,
    "digits": 2,
-   "rank": 8,
-   "of": 61,
+   "rank": 9,
+   "of": 62,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 233.3,
+   "value": 245.7,
    "digits": 2,
-   "rank": 89,
-   "of": 1034,
+   "rank": 81,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1668,8 +1687,8 @@
    "stat": "Points, 2023",
    "value": 173.8,
    "digits": 2,
-   "rank": 199,
-   "of": 1034,
+   "rank": 204,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1678,8 +1697,8 @@
    "stat": "Points, 2024",
    "value": 167.3,
    "digits": 2,
-   "rank": 212,
-   "of": 1034,
+   "rank": 214,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1688,17 +1707,17 @@
    "stat": "Points, 2025",
    "value": 161.05,
    "digits": 2,
-   "rank": 227,
-   "of": 1034,
+   "rank": 230,
+   "of": 1039,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 43.5,
-  "rank": 28,
-  "of": 428,
+  "score": 43.75,
+  "rank": 29,
+  "of": 430,
   "war": 32.0,
-  "starts": 11.5,
+  "starts": 11.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2021,6 +2040,11 @@
     "2026",
     13,
     43.5
+   ],
+   [
+    "2026",
+    14,
+    43.75
    ]
   ],
   "benchmark": 100

@@ -60,29 +60,29 @@
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "nfl": "LAC",
-   "g": 13,
-   "gs": 9,
-   "pts": 83.45,
+   "g": 14,
+   "gs": 10,
+   "pts": 101.45,
    "bench_pts": 12.6,
-   "ppg": 9.27,
+   "ppg": 10.15,
    "best": 20.7,
    "wins": 4,
-   "paa": -39.91,
-   "vor": -9.43,
-   "war": -0.11
+   "paa": -38.04,
+   "vor": -21.35,
+   "war": -0.25
   }
  ],
  "totals": {
-  "g": 47,
-  "gs": 35,
-  "pts": 424.85,
+  "g": 48,
+  "gs": 36,
+  "pts": 442.85,
   "bench_pts": 57.2,
-  "ppg": 12.14,
+  "ppg": 12.3,
   "best": 29.4,
   "wins": 16,
-  "paa": -41.75,
-  "vor": 44.27,
-  "war": 0.52
+  "paa": -39.88,
+  "vor": 32.35,
+  "war": 0.38
  },
  "nfl": [
   {
@@ -754,8 +754,8 @@
    "proj": 13.22,
    "won": false,
    "paa": 5.51,
-   "vor": 8.88,
-   "war": 0.10495079478223189
+   "vor": 6.92,
+   "war": 0.0817859797176852
   },
   {
    "season": "2026",
@@ -773,8 +773,8 @@
    "proj": 13.09,
    "won": false,
    "paa": -8.78,
-   "vor": -3.82,
-   "war": -0.04514775180947362
+   "vor": -5.78,
+   "war": -0.0683125668740203
   },
   {
    "season": "2026",
@@ -792,8 +792,8 @@
    "proj": 14.15,
    "won": false,
    "paa": -3.02,
-   "vor": 0.28,
-   "war": 0.0033092592949352396
+   "vor": -1.68,
+   "war": -0.019855555769611434
   },
   {
    "season": "2026",
@@ -811,8 +811,8 @@
    "proj": null,
    "won": true,
    "paa": -14.65,
-   "vor": -10.32,
-   "war": -0.12196984258475597
+   "vor": -12.28,
+   "war": -0.14513465764930264
   },
   {
    "season": "2026",
@@ -846,8 +846,8 @@
    "proj": 11.26,
    "won": false,
    "paa": -9.7,
-   "vor": -7.62,
-   "war": -0.0900591279550233
+   "vor": -9.58,
+   "war": -0.11322394301956998
   },
   {
    "season": "2026",
@@ -897,8 +897,8 @@
    "proj": 13.03,
    "won": true,
    "paa": -13.64,
-   "vor": -10.32,
-   "war": -0.12196984258475597
+   "vor": -12.28,
+   "war": -0.14513465764930264
   },
   {
    "season": "2026",
@@ -932,8 +932,8 @@
    "proj": 12.2,
    "won": false,
    "paa": 7.54,
-   "vor": 10.38,
-   "war": 0.12267896957652781
+   "vor": 8.42,
+   "war": 0.09951415451198113
   },
   {
    "season": "2026",
@@ -951,8 +951,8 @@
    "proj": 11.83,
    "won": true,
    "paa": -7.47,
-   "vor": -4.52,
-   "war": -0.053420900046811715
+   "vor": -6.48,
+   "war": -0.07658571511135841
   },
   {
    "season": "2026",
@@ -970,37 +970,47 @@
    "proj": 11.96,
    "won": true,
    "paa": 4.3,
-   "vor": 7.63,
-   "war": 0.09017731578698528
+   "vor": 5.67,
+   "war": 0.0670125007224386
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-3-7",
+   "kind": "regular",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": "WR",
+   "started": true,
+   "pts": 18.0,
+   "proj": 13.41,
+   "won": false,
+   "paa": 1.87,
+   "vor": 5.72,
+   "war": 0.06760343988224846
   }
  ],
  "similar": [
   {
    "player": "5846",
    "name": "DK Metcalf",
-   "score": 894,
+   "score": 883,
    "gs": 31,
    "pts": 408.1,
    "ppg": 13.16,
-   "war": 0.52
+   "war": 0.49
   },
   {
    "player": "6819",
    "name": "Michael Pittman Jr.",
-   "score": 888,
+   "score": 882,
    "gs": 33,
    "pts": 445.1,
    "ppg": 13.49,
    "war": 0.72
-  },
-  {
-   "player": "5927",
-   "name": "Terry McLaurin",
-   "score": 880,
-   "gs": 32,
-   "pts": 375.2,
-   "ppg": 11.72,
-   "war": -0.01
   },
   {
    "player": "4981",
@@ -1012,13 +1022,22 @@
    "war": -0.1
   },
   {
+   "player": "5927",
+   "name": "Terry McLaurin",
+   "score": 872,
+   "gs": 32,
+   "pts": 375.2,
+   "ppg": 11.72,
+   "war": -0.03
+  },
+  {
    "player": "9756",
    "name": "Jordan Addison",
-   "score": 840,
-   "gs": 30,
-   "pts": 340.9,
-   "ppg": 11.36,
-   "war": 0.01
+   "score": 826,
+   "gs": 31,
+   "pts": 351.0,
+   "ppg": 11.32,
+   "war": -0.18
   }
  ],
  "status": {
@@ -1031,46 +1050,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 424.85,
+   "value": 442.85,
    "digits": 2,
-   "rank": 77,
-   "of": 428
+   "rank": 75,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 35,
+   "value": 36,
    "digits": 0,
-   "rank": 75,
-   "of": 428
+   "rank": 74,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.52,
+   "value": 0.38,
    "digits": 2,
-   "rank": 110,
-   "of": 428
+   "rank": 128,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 44.3,
+   "value": 32.4,
    "digits": 1,
-   "rank": 110,
-   "of": 428
+   "rank": 128,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -41.8,
+   "value": -39.9,
    "digits": 1,
    "rank": 356,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1078,16 +1097,16 @@
    "stat": "Best Game",
    "value": 29.4,
    "digits": 2,
-   "rank": 118,
-   "of": 428
+   "rank": 119,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 12.14,
+   "value": 12.3,
    "digits": 2,
-   "rank": 127,
+   "rank": 125,
    "of": 259
   },
   {
@@ -1096,41 +1115,41 @@
    "stat": "Bench Points",
    "value": 57.2,
    "digits": 2,
-   "rank": 280,
+   "rank": 286,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 424.85,
+   "value": 442.85,
    "digits": 2,
    "rank": 26,
-   "of": 130
+   "of": 131
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 35,
+   "value": 36,
    "digits": 0,
    "rank": 22,
-   "of": 130
+   "of": 131
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 0.52,
+   "value": 0.38,
    "digits": 2,
-   "rank": 31,
-   "of": 130
+   "rank": 35,
+   "of": 131
   },
   {
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "Points",
-   "value": 424.85,
+   "value": 442.85,
    "digits": 2,
    "rank": 7,
    "of": 58,
@@ -1140,7 +1159,7 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "Games Started",
-   "value": 35,
+   "value": 36,
    "digits": 0,
    "rank": 3,
    "of": 58,
@@ -1150,9 +1169,9 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": 0.53,
+   "value": 0.39,
    "digits": 2,
-   "rank": 14,
+   "rank": 16,
    "of": 58,
    "franchise": 7
   },
@@ -1160,7 +1179,7 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "Points, WRs",
-   "value": 424.85,
+   "value": 442.85,
    "digits": 2,
    "rank": 4,
    "of": 15,
@@ -1210,20 +1229,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 83.45,
+   "value": 101.45,
    "digits": 2,
-   "rank": 94,
-   "of": 257,
+   "rank": 85,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 83.45,
+   "value": 101.45,
    "digits": 2,
-   "rank": 28,
-   "of": 68,
+   "rank": 27,
+   "of": 69,
    "season": "2026"
   },
   {
@@ -1232,8 +1251,8 @@
    "stat": "Points, 2025",
    "value": 178.4,
    "digits": 2,
-   "rank": 190,
-   "of": 1034,
+   "rank": 199,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1242,27 +1261,27 @@
    "stat": "Points, 2024",
    "value": 163.0,
    "digits": 2,
-   "rank": 224,
-   "of": 1034,
+   "rank": 227,
+   "of": 1039,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 83.45,
+   "value": 101.45,
    "digits": 2,
-   "rank": 430,
-   "of": 1034,
+   "rank": 382,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 17.95,
-  "rank": 84,
-  "of": 428,
-  "war": 5.2,
-  "starts": 8.75,
+  "score": 16.8,
+  "rank": 87,
+  "of": 430,
+  "war": 3.8,
+  "starts": 9.0,
   "black_ink": 0.0,
   "awards": 4.0,
   "history": [
@@ -1439,67 +1458,72 @@
    [
     "2026",
     1,
-    18.15
+    17.95
    ],
    [
     "2026",
     2,
-    17.9
+    17.5
    ],
    [
     "2026",
     3,
-    18.25
+    17.55
    ],
    [
     "2026",
     4,
-    17.3
+    16.3
    ],
    [
     "2026",
     5,
-    17.3
+    16.3
    ],
    [
     "2026",
     6,
-    16.65
+    15.45
    ],
    [
     "2026",
     7,
-    16.65
+    15.45
    ],
    [
     "2026",
     8,
-    16.65
+    15.45
    ],
    [
     "2026",
     9,
-    15.6
+    14.2
    ],
    [
     "2026",
     10,
-    15.6
+    14.2
    ],
    [
     "2026",
     11,
-    17.15
+    15.45
    ],
    [
     "2026",
     12,
-    16.8
+    15.0
    ],
    [
     "2026",
     13,
-    17.95
+    15.85
+   ],
+   [
+    "2026",
+    14,
+    16.8
    ]
   ],
   "benchmark": 100
@@ -1537,7 +1561,7 @@
     "season": "2026",
     "nfl": "LAC",
     "missed": 2,
-    "lost": 2.16,
+    "lost": 0.0,
     "injuries": [
      "Foot",
      "Back"
@@ -1611,7 +1635,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 1.08
+    "lost": 0.0
    },
    {
     "season": "2026",
@@ -1633,7 +1657,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 1.08
+    "lost": 0.0
    }
   ],
   "now": null

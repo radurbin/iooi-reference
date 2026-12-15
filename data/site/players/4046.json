@@ -82,19 +82,35 @@
    "paa": 27.61,
    "vor": 61.38,
    "war": 0.73
+  },
+  {
+   "season": "2026",
+   "franchise": 2,
+   "team": "Storm FC",
+   "nfl": "KC",
+   "g": 1,
+   "gs": 1,
+   "pts": 14.32,
+   "bench_pts": 0.0,
+   "ppg": 14.32,
+   "best": 14.32,
+   "wins": 0,
+   "paa": -3.18,
+   "vor": 0.6,
+   "war": 0.01
   }
  ],
  "totals": {
-  "g": 64,
-  "gs": 55,
-  "pts": 1025.0,
+  "g": 65,
+  "gs": 56,
+  "pts": 1039.32,
   "bench_pts": 13.44,
-  "ppg": 18.64,
+  "ppg": 18.56,
   "best": 35.62,
   "wins": 28,
-  "paa": 111.08,
-  "vor": 308.04,
-  "war": 3.64
+  "paa": 107.9,
+  "vor": 308.64,
+  "war": 3.65
  },
  "nfl": [
   {
@@ -1394,53 +1410,72 @@
    "paa": -0.11,
    "vor": -0.02,
    "war": -0.00023637566392394567
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-2-6",
+   "kind": "regular",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "QB",
+   "started": true,
+   "pts": 14.32,
+   "proj": 20.61,
+   "won": false,
+   "paa": -3.18,
+   "vor": 0.6,
+   "war": 0.00709126991771837
   }
  ],
  "similar": [
   {
    "player": "3163",
    "name": "Jared Goff",
-   "score": 934,
-   "gs": 52,
-   "pts": 965.52,
-   "ppg": 18.57,
-   "war": 3.53
+   "score": 941,
+   "gs": 53,
+   "pts": 991.96,
+   "ppg": 18.72,
+   "war": 3.68
   },
   {
    "player": "8183",
    "name": "Brock Purdy",
-   "score": 864,
-   "gs": 49,
-   "pts": 976.94,
+   "score": 861,
+   "gs": 50,
+   "pts": 997.22,
    "ppg": 19.94,
-   "war": 3.9
-  },
-  {
-   "player": "3294",
-   "name": "Dak Prescott",
-   "score": 853,
-   "gs": 48,
-   "pts": 953.28,
-   "ppg": 19.86,
-   "war": 3.82
+   "war": 3.98
   },
   {
    "player": "6904",
    "name": "Jalen Hurts",
-   "score": 848,
+   "score": 838,
    "gs": 50,
    "pts": 1004.6,
    "ppg": 20.09,
    "war": 4.26
   },
   {
-   "player": "4881",
-   "name": "Lamar Jackson",
-   "score": 827,
-   "gs": 47,
-   "pts": 944.6,
-   "ppg": 20.1,
-   "war": 3.95
+   "player": "3294",
+   "name": "Dak Prescott",
+   "score": 837,
+   "gs": 48,
+   "pts": 953.28,
+   "ppg": 19.86,
+   "war": 3.82
+  },
+  {
+   "player": "6804",
+   "name": "Jordan Love",
+   "score": 815,
+   "gs": 53,
+   "pts": 920.54,
+   "ppg": 17.37,
+   "war": 2.69
   }
  ],
  "status": {
@@ -1453,46 +1488,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 1025.0,
+   "value": 1039.32,
    "digits": 2,
    "rank": 8,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 55,
+   "value": 56,
    "digits": 0,
-   "rank": 7,
-   "of": 428
+   "rank": 6,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 3.64,
+   "value": 3.65,
    "digits": 2,
-   "rank": 20,
-   "of": 428
+   "rank": 22,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 308.0,
+   "value": 308.6,
    "digits": 1,
-   "rank": 20,
-   "of": 428
+   "rank": 22,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 111.1,
+   "value": 107.9,
    "digits": 1,
-   "rank": 25,
-   "of": 428
+   "rank": 27,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1501,15 +1536,15 @@
    "value": 35.62,
    "digits": 2,
    "rank": 63,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 18.64,
+   "value": 18.56,
    "digits": 2,
-   "rank": 17,
+   "rank": 20,
    "of": 259
   },
   {
@@ -1518,43 +1553,43 @@
    "stat": "Bench Points",
    "value": 13.44,
    "digits": 2,
-   "rank": 430,
+   "rank": 431,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 1025.0,
+   "value": 1039.32,
    "digits": 2,
    "rank": 2,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 55,
+   "value": 56,
    "digits": 0,
    "rank": 2,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 3.64,
+   "value": 3.65,
    "digits": 2,
-   "rank": 6,
-   "of": 69
+   "rank": 7,
+   "of": 70
   },
   {
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 511.8,
+   "value": 526.12,
    "digits": 2,
-   "rank": 3,
+   "rank": 2,
    "of": 77,
    "franchise": 2
   },
@@ -1562,7 +1597,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 29,
+   "value": 30,
    "digits": 0,
    "rank": 4,
    "of": 77,
@@ -1572,7 +1607,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 1.42,
+   "value": 1.43,
    "digits": 2,
    "rank": 4,
    "of": 77,
@@ -1582,7 +1617,7 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, QBs",
-   "value": 511.8,
+   "value": 526.12,
    "digits": 2,
    "rank": 2,
    "of": 11,
@@ -1692,20 +1727,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 226.02,
+   "value": 240.34,
    "digits": 2,
-   "rank": 19,
-   "of": 257,
+   "rank": 20,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 226.02,
+   "value": 240.34,
    "digits": 2,
-   "rank": 6,
-   "of": 43,
+   "rank": 7,
+   "of": 45,
    "season": "2026"
   },
   {
@@ -1714,8 +1749,8 @@
    "stat": "Points, 2025",
    "value": 287.18,
    "digits": 2,
-   "rank": 36,
-   "of": 1034,
+   "rank": 38,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1724,8 +1759,8 @@
    "stat": "Points, 2023",
    "value": 268.22,
    "digits": 2,
-   "rank": 53,
-   "of": 1034,
+   "rank": 57,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1734,27 +1769,27 @@
    "stat": "Points, 2024",
    "value": 243.58,
    "digits": 2,
-   "rank": 80,
-   "of": 1034,
+   "rank": 85,
+   "of": 1039,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 226.02,
+   "value": 240.34,
    "digits": 2,
-   "rank": 98,
-   "of": 1034,
+   "rank": 87,
+   "of": 1039,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 50.15,
+  "score": 50.5,
   "rank": 21,
-  "of": 428,
-  "war": 36.4,
-  "starts": 13.75,
+  "of": 430,
+  "war": 36.5,
+  "starts": 14.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2077,6 +2112,11 @@
     "2026",
     13,
     50.15
+   ],
+   [
+    "2026",
+    14,
+    50.5
    ]
   ],
   "benchmark": 100

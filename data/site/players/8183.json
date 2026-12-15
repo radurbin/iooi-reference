@@ -72,29 +72,29 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "SF",
-   "g": 13,
-   "gs": 11,
-   "pts": 259.08,
+   "g": 14,
+   "gs": 12,
+   "pts": 279.36,
    "bench_pts": 0.0,
-   "ppg": 23.55,
+   "ppg": 23.28,
    "best": 31.86,
-   "wins": 7,
-   "paa": 71.8,
-   "vor": 108.16,
-   "war": 1.28
+   "wins": 8,
+   "paa": 74.58,
+   "vor": 114.72,
+   "war": 1.36
   }
  ],
  "totals": {
-  "g": 64,
-  "gs": 49,
-  "pts": 976.94,
+  "g": 65,
+  "gs": 50,
+  "pts": 997.22,
   "bench_pts": 16.8,
   "ppg": 19.94,
   "best": 36.92,
-  "wins": 29,
-  "paa": 159.14,
-  "vor": 330.38,
-  "war": 3.9
+  "wins": 30,
+  "paa": 161.92,
+  "vor": 336.94,
+  "war": 3.98
  },
  "nfl": [
   {
@@ -1311,13 +1311,41 @@
    "paa": 16.01,
    "vor": 16.1,
    "war": 0.19028240945877628
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-11-12",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": "QB",
+   "started": true,
+   "pts": 20.28,
+   "proj": 19.22,
+   "won": true,
+   "paa": 2.78,
+   "vor": 6.56,
+   "war": 0.07753121776705417
   }
  ],
  "similar": [
   {
+   "player": "6904",
+   "name": "Jalen Hurts",
+   "score": 959,
+   "gs": 50,
+   "pts": 1004.6,
+   "ppg": 20.09,
+   "war": 4.26
+  },
+  {
    "player": "3294",
    "name": "Dak Prescott",
-   "score": 973,
+   "score": 950,
    "gs": 48,
    "pts": 953.28,
    "ppg": 19.86,
@@ -1326,38 +1354,29 @@
   {
    "player": "4881",
    "name": "Lamar Jackson",
-   "score": 959,
+   "score": 939,
    "gs": 47,
    "pts": 944.6,
    "ppg": 20.1,
    "war": 3.95
   },
   {
-   "player": "6904",
-   "name": "Jalen Hurts",
-   "score": 941,
-   "gs": 50,
-   "pts": 1004.6,
-   "ppg": 20.09,
-   "war": 4.26
-  },
-  {
    "player": "3163",
    "name": "Jared Goff",
-   "score": 887,
-   "gs": 52,
-   "pts": 965.52,
-   "ppg": 18.57,
-   "war": 3.53
+   "score": 900,
+   "gs": 53,
+   "pts": 991.96,
+   "ppg": 18.72,
+   "war": 3.68
   },
   {
    "player": "4046",
    "name": "Patrick Mahomes",
-   "score": 864,
-   "gs": 55,
-   "pts": 1025.0,
-   "ppg": 18.64,
-   "war": 3.64
+   "score": 861,
+   "gs": 56,
+   "pts": 1039.32,
+   "ppg": 18.56,
+   "war": 3.65
   }
  ],
  "status": {
@@ -1370,46 +1389,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 976.94,
+   "value": 997.22,
    "digits": 2,
    "rank": 11,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 49,
+   "value": 50,
    "digits": 0,
-   "rank": 26,
-   "of": 428
+   "rank": 24,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 3.9,
+   "value": 3.98,
    "digits": 2,
-   "rank": 17,
-   "of": 428
+   "rank": 15,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 330.4,
+   "value": 336.9,
    "digits": 1,
-   "rank": 17,
-   "of": 428
+   "rank": 15,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 159.1,
+   "value": 161.9,
    "digits": 1,
    "rank": 16,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1418,7 +1437,7 @@
    "value": 36.92,
    "digits": 2,
    "rank": 52,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1426,7 +1445,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 19.94,
    "digits": 2,
-   "rank": 9,
+   "rank": 8,
    "of": 259
   },
   {
@@ -1435,41 +1454,41 @@
    "stat": "Bench Points",
    "value": 16.8,
    "digits": 2,
-   "rank": 416,
+   "rank": 417,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 976.94,
+   "value": 997.22,
    "digits": 2,
    "rank": 4,
-   "of": 69
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 49,
+   "value": 50,
    "digits": 0,
-   "rank": 9,
-   "of": 69
+   "rank": 8,
+   "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 3.9,
+   "value": 3.98,
    "digits": 2,
-   "rank": 4,
-   "of": 69
+   "rank": 3,
+   "of": 70
   },
   {
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points",
-   "value": 976.94,
+   "value": 997.22,
    "digits": 2,
    "rank": 2,
    "of": 45,
@@ -1479,7 +1498,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Games Started",
-   "value": 49,
+   "value": 50,
    "digits": 0,
    "rank": 5,
    "of": 45,
@@ -1489,7 +1508,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 3.91,
+   "value": 3.99,
    "digits": 2,
    "rank": 2,
    "of": 45,
@@ -1499,7 +1518,7 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "Points, QBs",
-   "value": 976.94,
+   "value": 997.22,
    "digits": 2,
    "rank": 1,
    "of": 8,
@@ -1569,20 +1588,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 259.08,
+   "value": 279.36,
    "digits": 2,
-   "rank": 10,
-   "of": 257,
+   "rank": 7,
+   "of": 262,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 259.08,
+   "value": 279.36,
    "digits": 2,
-   "rank": 4,
-   "of": 43,
+   "rank": 2,
+   "of": 45,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 279.36,
+   "digits": 2,
+   "rank": 44,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1591,8 +1620,8 @@
    "stat": "Points, 2023",
    "value": 278.8,
    "digits": 2,
-   "rank": 45,
-   "of": 1034,
+   "rank": 47,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1601,19 +1630,9 @@
    "stat": "Points, 2024",
    "value": 266.86,
    "digits": 2,
-   "rank": 55,
-   "of": 1034,
+   "rank": 59,
+   "of": 1039,
    "season": "2024"
-  },
-  {
-   "group": "Season",
-   "scope": "All single seasons",
-   "stat": "Points, 2026",
-   "value": 259.08,
-   "digits": 2,
-   "rank": 61,
-   "of": 1034,
-   "season": "2026"
   },
   {
    "group": "Season",
@@ -1621,17 +1640,17 @@
    "stat": "Points, 2025",
    "value": 172.2,
    "digits": 2,
-   "rank": 200,
-   "of": 1034,
+   "rank": 205,
+   "of": 1039,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 51.25,
+  "score": 52.3,
   "rank": 20,
-  "of": 428,
-  "war": 39.0,
-  "starts": 12.25,
+  "of": 430,
+  "war": 39.8,
+  "starts": 12.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1954,6 +1973,11 @@
     "2026",
     13,
     51.25
+   ],
+   [
+    "2026",
+    14,
+    52.3
    ]
   ],
   "benchmark": 100

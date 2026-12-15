@@ -65,10 +65,10 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "JAX",
-   "g": 13,
+   "g": 14,
    "gs": 2,
    "pts": 23.2,
-   "bench_pts": 72.7,
+   "bench_pts": 73.45,
    "ppg": 11.6,
    "best": 13.8,
    "wins": 0,
@@ -78,10 +78,10 @@
   }
  ],
  "totals": {
-  "g": 33,
+  "g": 34,
   "gs": 7,
   "pts": 55.0,
-  "bench_pts": 145.45,
+  "bench_pts": 146.2,
   "ppg": 7.86,
   "best": 13.8,
   "wins": 1,
@@ -114,8 +114,8 @@
   {
    "season": "2026",
    "team": "JAX",
-   "g": 11,
-   "pts": 95.9,
+   "g": 12,
+   "pts": 96.65,
    "rank": 21
   }
  ],
@@ -704,6 +704,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-8-10",
+   "kind": "regular",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 0.75,
+   "proj": 9.33,
+   "won": false
   }
  ],
  "status": {
@@ -718,8 +734,8 @@
    "stat": "Points",
    "value": 55.0,
    "digits": 2,
-   "rank": 267,
-   "of": 428
+   "rank": 268,
+   "of": 430
   },
   {
    "group": "Career",
@@ -728,7 +744,7 @@
    "value": 7,
    "digits": 0,
    "rank": 260,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -736,8 +752,8 @@
    "stat": "WAR",
    "value": -0.12,
    "digits": 2,
-   "rank": 301,
-   "of": 428
+   "rank": 294,
+   "of": 430
   },
   {
    "group": "Career",
@@ -745,8 +761,8 @@
    "stat": "VOR",
    "value": -10.4,
    "digits": 1,
-   "rank": 310,
-   "of": 428
+   "rank": 305,
+   "of": 430
   },
   {
    "group": "Career",
@@ -754,8 +770,8 @@
    "stat": "PAA",
    "value": -18.7,
    "digits": 1,
-   "rank": 282,
-   "of": 428
+   "rank": 281,
+   "of": 430
   },
   {
    "group": "Career",
@@ -764,15 +780,15 @@
    "value": 13.8,
    "digits": 2,
    "rank": 301,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 145.45,
+   "value": 146.2,
    "digits": 2,
-   "rank": 108,
+   "rank": 111,
    "of": 518
   },
   {
@@ -858,7 +874,7 @@
    "stat": "Games Started",
    "value": 6,
    "digits": 0,
-   "rank": 29,
+   "rank": 30,
    "of": 75,
    "franchise": 10
   },
@@ -868,7 +884,7 @@
    "stat": "WAR",
    "value": -0.11,
    "digits": 2,
-   "rank": 56,
+   "rank": 54,
    "of": 75,
    "franchise": 10
   },
@@ -928,8 +944,8 @@
    "stat": "Points",
    "value": 23.2,
    "digits": 2,
-   "rank": 176,
-   "of": 257,
+   "rank": 179,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -938,8 +954,8 @@
    "stat": "Points",
    "value": 23.2,
    "digits": 2,
-   "rank": 20,
-   "of": 31,
+   "rank": 21,
+   "of": 32,
    "season": "2026"
   },
   {
@@ -948,8 +964,8 @@
    "stat": "Points, 2026",
    "value": 23.2,
    "digits": 2,
-   "rank": 743,
-   "of": 1034,
+   "rank": 746,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -958,8 +974,8 @@
    "stat": "Points, 2025",
    "value": 20.4,
    "digits": 2,
-   "rank": 774,
-   "of": 1034,
+   "rank": 779,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -968,16 +984,16 @@
    "stat": "Points, 2024",
    "value": 11.4,
    "digits": 2,
-   "rank": 869,
-   "of": 1034,
+   "rank": 873,
+   "of": 1039,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.75,
-  "rank": 276,
-  "of": 428,
+  "rank": 275,
+  "of": 430,
   "war": 0.0,
   "starts": 1.75,
   "black_ink": 0.0,
@@ -1207,6 +1223,11 @@
     "2026",
     13,
     1.75
+   ],
+   [
+    "2026",
+    14,
+    1.75
    ]
   ],
   "benchmark": 100
@@ -1318,7 +1339,7 @@
     "season": "2026",
     "nfl": "JAX",
     "missed": 1,
-    "lost": 0.12,
+    "lost": 0.0,
     "injuries": [
      "Concussion"
     ],
@@ -1411,7 +1432,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 0.12
+    "lost": 0.0
    }
   ],
   "now": null

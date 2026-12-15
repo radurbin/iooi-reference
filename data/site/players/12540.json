@@ -33,7 +33,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "TEN",
-   "g": 13,
+   "g": 14,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 52.0,
@@ -46,7 +46,7 @@
   }
  ],
  "totals": {
-  "g": 30,
+  "g": 31,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 167.4,
@@ -70,7 +70,7 @@
    "team": "TEN",
    "g": 11,
    "pts": 52.0,
-   "rank": 94
+   "rank": 95
   }
  ],
  "history": [
@@ -562,6 +562,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-8-10",
+   "kind": "regular",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -576,7 +592,7 @@
    "stat": "Bench Points",
    "value": 167.4,
    "digits": 2,
-   "rank": 79,
+   "rank": 84,
    "of": 518
   }
  ],
@@ -601,7 +617,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 1,
+    "rostered": 2,
     "games": [
      {
       "week": 13,
@@ -614,8 +630,8 @@
       "week": 14,
       "kind": "IR",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -641,7 +657,7 @@
       "team": "BBL KIZZY"
      }
     ],
-    "rostered": 1,
+    "rostered": 2,
     "lost": 0.0
    }
   ],

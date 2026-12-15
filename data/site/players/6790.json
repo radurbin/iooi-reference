@@ -72,7 +72,7 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "CHI",
-   "g": 13,
+   "g": 14,
    "gs": 12,
    "pts": 217.3,
    "bench_pts": 0.0,
@@ -85,7 +85,7 @@
   }
  ],
  "totals": {
-  "g": 64,
+  "g": 65,
   "gs": 54,
   "pts": 766.2,
   "bench_pts": 75.2,
@@ -1326,22 +1326,38 @@
    "paa": -8.12,
    "vor": -8.07,
    "war": -0.09537758039331208
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-11-12",
+   "kind": "regular",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 903,
-   "gs": 49,
-   "pts": 709.01,
-   "ppg": 14.47,
-   "war": 2.68
+   "score": 923,
+   "gs": 50,
+   "pts": 718.71,
+   "ppg": 14.37,
+   "war": 2.64
   },
   {
    "player": "7588",
    "name": "Javonte Williams",
-   "score": 849,
+   "score": 851,
    "gs": 47,
    "pts": 665.8,
    "ppg": 14.17,
@@ -1350,29 +1366,29 @@
   {
    "player": "5850",
    "name": "Josh Jacobs",
-   "score": 836,
-   "gs": 46,
-   "pts": 698.0,
-   "ppg": 15.17,
-   "war": 2.97
-  },
-  {
-   "player": "6813",
-   "name": "Jonathan Taylor",
-   "score": 822,
-   "gs": 51,
-   "pts": 814.5,
-   "ppg": 15.97,
-   "war": 3.47
+   "score": 847,
+   "gs": 47,
+   "pts": 718.0,
+   "ppg": 15.28,
+   "war": 3.06
   },
   {
    "player": "8151",
    "name": "Kenneth Walker III",
-   "score": 807,
-   "gs": 46,
-   "pts": 735.45,
-   "ppg": 15.99,
+   "score": 821,
+   "gs": 47,
+   "pts": 747.85,
+   "ppg": 15.91,
    "war": 3.2
+  },
+  {
+   "player": "6813",
+   "name": "Jonathan Taylor",
+   "score": 796,
+   "gs": 52,
+   "pts": 841.1,
+   "ppg": 16.18,
+   "war": 3.64
   }
  ],
  "status": {
@@ -1387,8 +1403,8 @@
    "stat": "Points",
    "value": 766.2,
    "digits": 2,
-   "rank": 28,
-   "of": 428
+   "rank": 29,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1397,7 +1413,7 @@
    "value": 54,
    "digits": 0,
    "rank": 8,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1405,8 +1421,8 @@
    "stat": "WAR",
    "value": 2.5,
    "digits": 2,
-   "rank": 34,
-   "of": 428
+   "rank": 33,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1414,8 +1430,8 @@
    "stat": "VOR",
    "value": 211.3,
    "digits": 1,
-   "rank": 34,
-   "of": 428
+   "rank": 33,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1423,8 +1439,8 @@
    "stat": "PAA",
    "value": 3.5,
    "digits": 1,
-   "rank": 113,
-   "of": 428
+   "rank": 114,
+   "of": 430
   },
   {
    "group": "Career",
@@ -1433,7 +1449,7 @@
    "value": 34.2,
    "digits": 2,
    "rank": 72,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1441,7 +1457,7 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 14.19,
    "digits": 2,
-   "rank": 78,
+   "rank": 79,
    "of": 259
   },
   {
@@ -1450,7 +1466,7 @@
    "stat": "Bench Points",
    "value": 75.2,
    "digits": 2,
-   "rank": 238,
+   "rank": 243,
    "of": 518
   },
   {
@@ -1586,8 +1602,8 @@
    "stat": "Points",
    "value": 217.3,
    "digits": 2,
-   "rank": 24,
-   "of": 257,
+   "rank": 28,
+   "of": 262,
    "season": "2026"
   },
   {
@@ -1596,8 +1612,8 @@
    "stat": "Points",
    "value": 217.3,
    "digits": 2,
-   "rank": 10,
-   "of": 61,
+   "rank": 11,
+   "of": 62,
    "season": "2026"
   },
   {
@@ -1606,8 +1622,8 @@
    "stat": "Points, 2026",
    "value": 217.3,
    "digits": 2,
-   "rank": 118,
-   "of": 1034,
+   "rank": 122,
+   "of": 1039,
    "season": "2026"
   },
   {
@@ -1616,8 +1632,8 @@
    "stat": "Points, 2023",
    "value": 199.3,
    "digits": 2,
-   "rank": 149,
-   "of": 1034,
+   "rank": 156,
+   "of": 1039,
    "season": "2023"
   },
   {
@@ -1626,8 +1642,8 @@
    "stat": "Points, 2024",
    "value": 192.1,
    "digits": 2,
-   "rank": 163,
-   "of": 1034,
+   "rank": 169,
+   "of": 1039,
    "season": "2024"
   },
   {
@@ -1636,15 +1652,15 @@
    "stat": "Points, 2025",
    "value": 157.5,
    "digits": 2,
-   "rank": 237,
-   "of": 1034,
+   "rank": 241,
+   "of": 1039,
    "season": "2025"
   }
  ],
  "hof": {
   "score": 38.5,
   "rank": 34,
-  "of": 428,
+  "of": 430,
   "war": 25.0,
   "starts": 13.5,
   "black_ink": 0.0,
@@ -1969,6 +1985,11 @@
     "2026",
     13,
     38.5
+   ],
+   [
+    "2026",
+    14,
+    38.5
    ]
   ],
   "benchmark": 100
@@ -2006,7 +2027,7 @@
     "season": "2026",
     "nfl": "CHI",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 5.34,
     "injuries": [
      "Knee"
     ],
@@ -2016,14 +2037,14 @@
     "kinds": [
      "Questionable"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 14,
       "kind": "Questionable",
       "injury": "Knee",
-      "franchise": null,
-      "team": null
+      "franchise": 11,
+      "team": "BubbaNASTIES"
      }
     ]
    }
@@ -2064,9 +2085,14 @@
     "kinds": [
      "Questionable"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 11,
+      "team": "BubbaNASTIES"
+     }
+    ],
+    "rostered": 1,
+    "lost": 5.34
    }
   ],
   "now": {

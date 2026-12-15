@@ -75,29 +75,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "MIN",
-   "g": 13,
-   "gs": 0,
-   "pts": 0.0,
+   "g": 14,
+   "gs": 1,
+   "pts": 11.3,
    "bench_pts": 129.4,
-   "ppg": null,
-   "best": null,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
+   "ppg": 11.3,
+   "best": 11.3,
+   "wins": 1,
+   "paa": 0.78,
+   "vor": 2.7,
+   "war": 0.03
   }
  ],
  "totals": {
-  "g": 64,
-  "gs": 17,
-  "pts": 226.9,
+  "g": 65,
+  "gs": 18,
+  "pts": 238.2,
   "bench_pts": 319.4,
-  "ppg": 13.35,
+  "ppg": 13.23,
   "best": 30.4,
-  "wins": 9,
-  "paa": 43.6,
-  "vor": 52.12,
-  "war": 0.62
+  "wins": 10,
+  "paa": 44.38,
+  "vor": 54.82,
+  "war": 0.65
  },
  "nfl": [
   {
@@ -1241,53 +1241,72 @@
    "pts": 10.8,
    "proj": 10.53,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "date": "2026-12-10",
+   "game": "2026-14-1-9",
+   "kind": "regular",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "TE",
+   "started": true,
+   "pts": 11.3,
+   "proj": 11.88,
+   "won": true,
+   "paa": 0.78,
+   "vor": 2.7,
+   "war": 0.03191071462973267
   }
  ],
  "similar": [
   {
    "player": "4033",
    "name": "David Njoku",
-   "score": 922,
+   "score": 948,
    "gs": 20,
    "pts": 261.4,
    "ppg": 13.07,
    "war": 0.76
   },
   {
+   "player": "12506",
+   "name": "Harold Fannin Jr.",
+   "score": 856,
+   "gs": 20,
+   "pts": 230.55,
+   "ppg": 11.53,
+   "war": 0.66
+  },
+  {
    "player": "12518",
    "name": "Tyler Warren",
-   "score": 845,
+   "score": 852,
    "gs": 18,
    "pts": 207.2,
    "ppg": 11.51,
    "war": 0.55
   },
   {
-   "player": "12506",
-   "name": "Harold Fannin Jr.",
-   "score": 824,
-   "gs": 19,
-   "pts": 214.05,
-   "ppg": 11.27,
-   "war": 0.57
+   "player": "8131",
+   "name": "Isaiah Likely",
+   "score": 803,
+   "gs": 10,
+   "pts": 141.8,
+   "ppg": 14.18,
+   "war": 0.64
   },
   {
    "player": "4144",
    "name": "Jonnu Smith",
-   "score": 824,
+   "score": 802,
    "gs": 10,
    "pts": 133.2,
    "ppg": 13.32,
    "war": 0.38
-  },
-  {
-   "player": "8131",
-   "name": "Isaiah Likely",
-   "score": 806,
-   "gs": 9,
-   "pts": 120.7,
-   "ppg": 13.41,
-   "war": 0.49
   }
  ],
  "status": {
@@ -1300,46 +1319,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 226.9,
+   "value": 238.2,
    "digits": 2,
-   "rank": 145,
-   "of": 428
+   "rank": 143,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
-   "rank": 172,
-   "of": 428
+   "rank": 168,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.62,
+   "value": 0.65,
    "digits": 2,
-   "rank": 101,
-   "of": 428
+   "rank": 100,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 52.1,
+   "value": 54.8,
    "digits": 1,
-   "rank": 101,
-   "of": 428
+   "rank": 100,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 43.6,
+   "value": 44.4,
    "digits": 1,
    "rank": 55,
-   "of": 428
+   "of": 430
   },
   {
    "group": "Career",
@@ -1347,16 +1366,16 @@
    "stat": "Best Game",
    "value": 30.4,
    "digits": 2,
-   "rank": 107,
-   "of": 428
+   "rank": 108,
+   "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.35,
+   "value": 13.23,
    "digits": 2,
-   "rank": 102,
+   "rank": 106,
    "of": 259
   },
   {
@@ -1365,14 +1384,14 @@
    "stat": "Bench Points",
    "value": 319.4,
    "digits": 2,
-   "rank": 14,
+   "rank": 16,
    "of": 518
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 226.9,
+   "value": 238.2,
    "digits": 2,
    "rank": 14,
    "of": 52
@@ -1381,25 +1400,25 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
-   "rank": 20,
+   "rank": 19,
    "of": 52
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 0.62,
+   "value": 0.65,
    "digits": 2,
-   "rank": 7,
+   "rank": 8,
    "of": 52
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 226.9,
+   "value": 238.2,
    "digits": 2,
    "rank": 10,
    "of": 79,
@@ -1409,7 +1428,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
    "rank": 11,
    "of": 79,
@@ -1419,9 +1438,9 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 0.62,
+   "value": 0.65,
    "digits": 2,
-   "rank": 11,
+   "rank": 10,
    "of": 79,
    "franchise": 1
   },
@@ -1429,7 +1448,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, TEs",
-   "value": 226.9,
+   "value": 238.2,
    "digits": 2,
    "rank": 2,
    "of": 3,
@@ -1497,13 +1516,43 @@
   },
   {
    "group": "Season",
+   "scope": "2026 League",
+   "stat": "Points",
+   "value": 11.3,
+   "digits": 2,
+   "rank": 214,
+   "of": 262,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "2026 TEs",
+   "stat": "Points",
+   "value": 11.3,
+   "digits": 2,
+   "rank": 25,
+   "of": 32,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2023",
    "value": 219.0,
    "digits": 2,
-   "rank": 113,
-   "of": 1034,
+   "rank": 118,
+   "of": 1039,
    "season": "2023"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 11.3,
+   "digits": 2,
+   "rank": 874,
+   "of": 1039,
+   "season": "2026"
   },
   {
    "group": "Season",
@@ -1511,8 +1560,8 @@
    "stat": "Points, 2025",
    "value": 4.6,
    "digits": 2,
-   "rank": 957,
-   "of": 1034,
+   "rank": 961,
+   "of": 1039,
    "season": "2025"
   },
   {
@@ -1521,17 +1570,17 @@
    "stat": "Points, 2024",
    "value": 3.3,
    "digits": 2,
-   "rank": 970,
-   "of": 1034,
+   "rank": 974,
+   "of": 1039,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 17.45,
-  "rank": 86,
-  "of": 428,
-  "war": 6.2,
-  "starts": 4.25,
+  "score": 18.0,
+  "rank": 82,
+  "of": 430,
+  "war": 6.5,
+  "starts": 4.5,
   "black_ink": 1.0,
   "awards": 6.0,
   "history": [
@@ -1854,6 +1903,11 @@
     "2026",
     13,
     17.45
+   ],
+   [
+    "2026",
+    14,
+    18.0
    ]
   ],
   "benchmark": 100
