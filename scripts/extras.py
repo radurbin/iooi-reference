@@ -1501,9 +1501,10 @@ def this_week(league, players, files, seasons, games, streak_data, rivalry_data,
     season, week = league["current_season"], league["current_week"]
     raw = ROOT / "data" / "raw" / season
     path = raw / "matchups" / f"{week:02d}.json"
-    rows = [r for r in load(path) if r.get("matchup_id")] if path.exists() else []
+    all_rows = load(path) if path.exists() else []
+    rows = [r for r in all_rows if r.get("matchup_id")]
     out = {"season": season, "week": week, "matchups": [], "fetched": datetime.fromtimestamp(path.stat().st_mtime, timezone.utc).isoformat(timespec="minutes") if path.exists() else None}
-    if not rows or seasons[season]["status"] == "complete":
+    if not all_rows or seasons[season]["status"] == "complete":
         return out
     nfl_season = load(ROOT / "data" / "nfl" / f"{season}.json")
     # Before the week's first game the projections are kept apart from the scored weeks.
@@ -1673,12 +1674,34 @@ def this_week(league, players, files, seasons, games, streak_data, rivalry_data,
         return (f"Young Sexy race: [[p:{pid}|{rookie_name[pid]}]] of {team} came into the week {ordinal(place)} among rookie {pos}s, {gap:.2f} NFL points behind {lead}, "
                 f"and could take the lead. He is projected for {mine_proj:.2f}; {them}.")
 
-    pairs = defaultdict(list)
-    for row in rows:
-        pairs[row["matchup_id"]].append(row)
-    matchups = [sorted((side(r) for r in pair), key=lambda x: x["seed"]) for _, pair in sorted(pairs.items()) if len(pair) == 2]
-    projected = {x["franchise"]: x["proj"] for m in matchups for x in m}
-    for a, b in matchups:
+    if week <= 14:
+        pairs = defaultdict(list)
+        for row in rows:
+            pairs[row["matchup_id"]].append(row)
+        plans = [("regular", None, pair) for _, pair in sorted(pairs.items()) if len(pair) == 2]
+    elif week == 15:
+        # Sleeper leaves the regular-season placeholder schedule in this week's matchups until the league rolls
+        # over to the postseason (Tuesday morning), so draw the first round from the final seeds instead. Seeds
+        # 1-2 and 11-12 have a bye; the rest play 3 v 6 and 4 v 5 in the Dynasty Playoffs, 7 v 10 and 8 v 9 in the Toilet Bowl.
+        by_seed = {r["seed"]: r["franchise"] for r in standings.values()}
+        by_roster = {r["roster_id"]: r for r in all_rows}
+        first_round = (("winners", "Dynasty Playoffs First Round", (3, 6)),
+                       ("winners", "Dynasty Playoffs First Round", (4, 5)),
+                       ("toilet", "Toilet Bowl First Round", (7, 10)),
+                       ("toilet", "Toilet Bowl First Round", (8, 9)))
+        plans = [(mkind, mlabel, [by_roster[by_seed[s]] for s in seeds if by_seed.get(s) in by_roster])
+                 for mkind, mlabel, seeds in first_round]
+        plans = [p for p in plans if len(p[2]) == 2]
+        out["byes"] = [{"kind": mkind, "franchise": by_seed[s], "team": standings[by_seed[s]]["team"], "seed": s}
+                       for mkind, seeds in (("winners", (1, 2)), ("toilet", (11, 12))) for s in seeds if s in by_seed]
+    else:
+        pairs = defaultdict(list)
+        for row in rows:
+            pairs[row["matchup_id"]].append(row)
+        plans = [("postseason", None, pair) for _, pair in sorted(pairs.items()) if len(pair) == 2]
+    matchups = [(mkind, mlabel, sorted((side(r) for r in pair), key=lambda x: x["seed"])) for mkind, mlabel, pair in plans]
+    projected = {x["franchise"]: x["proj"] for _, _, pair in matchups for x in pair}
+    for mkind, mlabel, (a, b) in matchups:
         a["chance"] = round(1 / (1 + 10 ** ((b["elo"] - a["elo"]) / 400)), 3)
         b["chance"] = round(1 - a["chance"], 3)
         key = "~".join(str(x) for x in sorted((a["franchise"], b["franchise"]), key=str))
@@ -1774,7 +1797,7 @@ def this_week(league, players, files, seasons, games, streak_data, rivalry_data,
             notes.append("First meeting between these franchises.")
         if abs(a["chance"] - 0.5) <= 0.03:
             notes.append("Elo rates this a coin flip.")
-        out["matchups"].append({"kind": kind, "a": a, "b": b, "history": history, "notes": notes, "elo_gap": abs(a["elo"] - b["elo"])})
+        out["matchups"].append({"kind": mkind, "label": mlabel, "a": a, "b": b, "history": history, "notes": notes, "elo_gap": abs(a["elo"] - b["elo"])})
     last = [g for g in games if g["season"] == season and g["week"] == week - 1]
     out["last_week"] = [{"id": g["id"], "label": g["label"], "teams": sorted(({"franchise": t["franchise"], "team": t["team"], "points": t["points"]} for t in g["teams"]), key=lambda t: -t["points"])} for g in last]
     return out

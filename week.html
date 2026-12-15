@@ -26,6 +26,7 @@ page("This Week", async (main) => {
     return "This Week";
   }
   const team = (x) => tsLink(w.season, x.franchise, x.team);
+  const byeList = (kind) => (w.byes || []).filter((b) => b.kind === kind).flatMap((b, i) => [i ? ", " : "", tsLink(w.season, b.franchise, b.team), ` (${b.seed})`]);
   const streak = (x) => (x.streak ? `${x.streak.won ? "W" : "L"}${x.streak.n}` : "");
   const slot = (s) => ({ SUPER_FLEX: "Superflex", FLEX: "Flex", DEF: "D/ST" }[s] ?? s);
   const started = w.matchups.some((m) => m.a.points || m.b.points);
@@ -76,10 +77,15 @@ page("This Week", async (main) => {
       ["Lineups and scores as of", fetched],
       ["Standings", sLink(w.season, `${w.season} season`)],
     ]),
+    w.byes?.length ? h("p", { class: "note" }, [
+      h("b", {}, "First-round byes: "),
+      "Dynasty Playoffs: ", byeList("winners"), "; Toilet Bowl: ", byeList("toilet"), ".",
+    ]) : null,
     section("Matchups", statTable({
       sortable: false, rows: w.matchups,
       columns: [
         { label: "Matchup", render: (m) => [team(m.a), ` (${m.a.w}-${m.a.l}) vs `, team(m.b), ` (${m.b.w}-${m.b.l})`], title: "Higher seed listed first" },
+        w.matchups.some((m) => m.label) ? { label: "Round", render: (m) => m.label ?? "" } : null,
         { label: "Favorite", render: (m) => (m.a.chance >= m.b.chance ? m.a : m.b).team, cls: "win", title: "The team Elo gives the better chance" },
         { label: "Win chance", render: (m) => fmt.eff(Math.max(m.a.chance, m.b.chance)), num: true, title: "The favorite's chance of winning, from the two Elo ratings" },
         { label: "Projected", render: (m) => `${fmt.pts(m.a.proj)} - ${fmt.pts(m.b.proj)}`, cls: "c", title: "Sleeper's projected score for the lineups as set" },
@@ -87,7 +93,7 @@ page("This Week", async (main) => {
         { label: "Series", render: (m) => (m.history.games ? `${m.history.a_w}-${m.history.b_w}` : "First meeting"), cls: "c", title: "All-time record between the two, first team listed first" },
       ].filter(Boolean),
     }), h("p", { class: "note" }, "Elo and Sleeper's projections are separate measures: Elo judges the teams on results to date, projections judge this week's lineups.")),
-    w.matchups.map((m) => section(`${m.a.team} vs ${m.b.team}`,
+    w.matchups.map((m) => section(`${m.label ? `${m.label}: ` : ""}${m.a.team} vs ${m.b.team}`,
       h("div", { class: "matchup" }, tape(m), h("div", { class: "story" },
         history(m),
         m.notes.length ? [h("p", {}, h("b", {}, "Storylines")), h("ul", {}, m.notes.map((n) => h("li", {}, rich(n))))] : null)),
