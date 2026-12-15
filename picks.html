@@ -20,7 +20,6 @@
 <script>
 page("Draft Pick Ledger", async (main) => {
   const [d, players] = await Promise.all([load("picks"), load("players")]);
-  const rd = (n) => `${ordinal(n)} round`;
   const path = (p) => [fLink(p.original), p.moves.flatMap((m) => [" → ", fLink(m.to, m.to_team), " (", tLink(m.trade, m.date), ")"])];
   const held = (fid, season) => d.future.filter((p) => p.holder === fid && p.season === season).sort((a, b) => a.round - b.round);
   const cell = (fid, season) => {
@@ -49,9 +48,6 @@ page("Draft Pick Ledger", async (main) => {
         { label: "1sts", value: (r) => r.firsts, num: true, title: "First-round picks held" },
       ],
     }), h("p", { class: "note" }, "Numbers are rounds, each linking to the pick's own page. A starred round is a pick acquired from another franchise; hover for whose it was.")),
-    d.swaps.length ? section("Conditional Picks", h("ul", { class: "meta" }, d.swaps.map((s) => h("li", {}, h("b", {}, `${s.season} ${rd(s.round)}: `),
-      "of the picks originally belonging to ", fLink(s.originals[0]), " and ", fLink(s.originals[1]), ", the better goes to ", fLink(s.better_to), " and the worse to ", fLink(s.worse_to),
-      " (", tLink(s.trade, s.date), "). Shown above with their current holders until the order is set.")))) : null,
     section("Traded Future Picks", statTable({
       rows: traded,
       columns: [
