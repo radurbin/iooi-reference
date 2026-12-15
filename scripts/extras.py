@@ -1162,6 +1162,38 @@ def young_sexy_changes(season, week, players):
     return "; ".join(found) + " ([[x:young_sexy.html|the race]])."
 
 
+def season_record_marks(records, season):
+    """League records (firsts, ties included) set by a season's team-season rows, as weekly-recap text."""
+    rows = records.get("team_seasons") or []
+    mine = [r for r in rows if r["season"] == season]
+    if not mine:
+        return ""
+    marks = defaultdict(list)
+    for key, name, higher, how in SEASON_LISTS:
+        values = [r[key] for r in rows if r.get(key) is not None]
+        if not values:
+            continue
+        best = max(values) if higher else min(values)
+        tied = sum(1 for v in values if v == best) > 1
+        for r in mine:
+            if r.get(key) == best:
+                marks[(r["franchise"], r["team"])].append((SEASON_LIST_PHRASES.get(name, name.lower()), show(r[key], how), tied))
+    if not marks:
+        return ""
+    join = lambda items: items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+    clauses = []
+    for (fid, team), items in marks.items():
+        set_items = [f"{phrase} ({value})" for phrase, value, tied in items if not tied]
+        tied_items = [f"{phrase} ({value})" for phrase, value, tied in items if tied]
+        bits = []
+        if set_items:
+            bits.append("set the league record for " + join(set_items))
+        if tied_items:
+            bits.append("tied the league record for " + join(tied_items))
+        clauses.append(f"[[f:{fid}|{team}]] " + " and ".join(bits))
+    return "; ".join(clauses) + "."
+
+
 def last_week_honors(games, players, records, reached, logs, stints, team_runs=(), player_runs=(), stretch=None, seasons=None, clinch_data=None):
     """Accolades from the most recent completed week, as lines for the front page."""
     if not games:
@@ -1267,6 +1299,11 @@ def last_week_honors(games, players, records, reached, logs, stints, team_runs=(
             franchise_marks.append(f"{f(side)} had {joined(found)} {box(g)}")
     if franchise_marks:
         lines.append({"label": "Franchise Records", "text": "; ".join(franchise_marks) + "."})
+    # League records from the regular season that just ended, once the final team-season rows are in the record book.
+    if week == REGULAR_SEASON_WEEKS and mine[0]["kind"] == "regular":
+        season_marks = season_record_marks(records, season)
+        if season_marks:
+            lines.append({"label": "Season Records", "text": season_marks})
     # Climbing the career points lists: the league's top places, then the top of each franchise's and manager's list.
     names = lambda pids: joined([p(q) for q in pids[:3]] + ([f"{len(pids) - 3} other{'s' if len(pids) > 4 else ''}"] if len(pids) > 3 else []))
     passing = lambda m: f", passing {names(m['passed'])}" if m["passed"] else ""
@@ -1901,6 +1938,7 @@ def ring_of_honor(franchises, careers, logs, players, games, awards, status):
 
 REPLACEMENT_POS = ("QB", "RB", "WR", "TE", "K", "DEF")
 RECORD_TOP = 10   # places on a league list that count as a record-book entry on a team-season page
+REGULAR_SEASON_WEEKS = 14   # a team season joins the lists once all of these are played
 
 # Team-season lists, as in the record book: (key, list name, better is higher, how to show the value).
 SEASON_LISTS = [
@@ -1916,6 +1954,19 @@ SEASON_LISTS = [
     ("transactions", "Most Transactions", True, "int"), ("transactions", "Fewest Transactions", False, "int"),
     ("trades", "Most Trades", True, "int"), ("trades", "Fewest Trades", False, "int"),
 ]
+SEASON_LIST_PHRASES = {
+    "Most Wins": "most wins in a season", "Fewest Wins": "fewest wins in a season",
+    "Most Points For": "most points for in a season", "Fewest Points For": "fewest points for in a season",
+    "Most Points Against": "most points against in a season", "Fewest Points Against": "fewest points against in a season",
+    "Best Point Differential": "best point differential in a season", "Worst Point Differential": "worst point differential in a season",
+    "Highest Max PF": "highest Max PF in a season", "Lowest Max PF": "lowest Max PF in a season",
+    "Most Points Left on the Bench": "most points left on the bench in a season", "Fewest Points Left on the Bench": "fewest points left on the bench in a season",
+    "Best Lineup Efficiency": "best lineup efficiency in a season", "Worst Lineup Efficiency": "worst lineup efficiency in a season",
+    "Best All-Play Win%": "best all-play win percentage in a season", "Worst All-Play Win%": "worst all-play win percentage in a season",
+    "Luckiest Seasons": "luckiest season", "Unluckiest Seasons": "unluckiest season",
+    "Most Transactions": "most transactions in a season", "Fewest Transactions": "fewest transactions in a season",
+    "Most Trades": "most trades in a season", "Fewest Trades": "fewest trades in a season",
+}
 FRANCHISE_LOWS = {"Lowest Score", "Worst Loss", "Fewest Wins", "Fewest Points For", "Unluckiest Season"}
 # A franchise's own records: the season lists it keeps, from SEASON_LISTS.
 FRANCHISE_SEASON_LISTS = {"Most Wins", "Fewest Wins", "Most Points For", "Fewest Points For", "Highest Max PF", "Best Point Differential", "Luckiest Seasons", "Unluckiest Seasons"}
@@ -2115,9 +2166,9 @@ def main():
             t = team_season(season, s, f["id"], games, players, careers, draft, trades, similar, waiver_log, joined)
             t["best_games"] = best_games(players, logs, lambda a, fid=f["id"]: a["franchise"] == fid and a["season"] == season, 10)
             dump(SITE / "teams" / f"{season}-{f['id']}.json", t)
-            if s["status"] == "complete":
+            if s["status"] == "complete" or s["weeks_played"] >= REGULAR_SEASON_WEEKS:
                 season_rows.append(season_record_row(t["row"], t["managers"]))
-    # Team-season lists for the record book: complete seasons only, so a part season never tops "fewest".
+    # Team-season lists for the record book: seasons whose regular season is finished, so a part season never tops "fewest".
     path = SITE / "records.json"
     dump(path, {**load(path), "team_seasons": season_rows})
 

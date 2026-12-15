@@ -78,7 +78,7 @@ page("Team Season", async (main) => {
       })] : null,
       t.record_entries?.length ? [h("h3", {}, "Record Book Entries"), recordTable(t.record_entries, players, { rank: true, scope: "self" })] : null,
       h("p", { class: "note" }, [done ? "" : "Awards are given once the season is complete. ", "Record book entries are the top-ten places this team and its players set this season on the league's ",
-        h("a", { href: "records.html" }, "record book"), " and ", h("a", { href: "leaders.html" }, "season leader"), " lists, and the franchise records it set, as they stand today. Team-season lists count complete seasons only."])) : null,
+        h("a", { href: "records.html" }, "record book"), " and ", h("a", { href: "leaders.html" }, "season leader"), " lists, and the franchise records it set, as they stand today. Team-season lists include a season once its regular season is over."])) : null,
     section("Schedule and Results", statTable({
       sortable: false, rows: t.schedule,
       columns: [

@@ -100,7 +100,7 @@ page("Franchise", async (main) => {
     }), h("p", { class: "note" }, ["Trades are filed under the league year they were made in. A pickup is credited with what the player did as a starter for this team until he left it. Full lists are in the ", h("a", { href: "trades.html" }, "trade register"), " and on the ", h("a", { href: "waivers.html" }, "waiver wire page"), "."])),
     rookie,
     f.records?.length ? section("Franchise Records", recordTable(f.records, players),
-      h("p", { class: "note" }, "The franchise's bests and worsts in every game since 2023, and in its complete regular seasons. Player records count only games and seasons for this franchise. Ties are all listed.")) : null,
+      h("p", { class: "note" }, "The franchise's bests and worsts in every game since 2023, and in every regular season that is finished. Player records count only games and seasons for this franchise. Ties are all listed.")) : null,
     f.records_held?.length ? section("League Records Held", recordTable(f.records_held, players, { holder: false }),
       h("p", { class: "note" }, ["First places on the ", h("a", { href: "records.html" }, "record book"), " lists that this franchise holds today."])) : null,
     section("All-Time Leaders", statTable({ rows: rank(f.leaders.overall, (r) => r.pts), columns: leaderCols }),

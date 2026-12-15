@@ -73,6 +73,14 @@ matchups already fetched: the remaining schedule comes from the future weeks' ma
 or incomplete, or a played game has no winner, it marks nothing rather than guess. In the last regular-season week
 (from 2026) the storylines also give each team's points-for race for the 6th seed. The method is in the file's docstring.
 
+### Record book and the weekly recap
+
+Team-season record lists ("Most Wins" and the rest) include a season once its 14-game regular season is
+over (`REGULAR_SEASON_WEEKS` in `scripts/extras.py`), even while the playoffs are still being played;
+a part season never tops "Fewest". When the last regular-season week ends, the front page's "Last week
+in iooi" recap adds a Season Records line naming the new league records (or ties) set in those lists.
+Franchise season records and team-page record entries update at the same point.
+
 ### The Sleeper token
 
 Three things come only from Sleeper's private endpoint and need a logged-in user's token: league-office events posted in the league chat (team renames, nickname changes, scoring changes, trades under review, vetoes), the vote tally on each trade, and the official weekly scores. `scripts/sync_chat.py` reads only the chat messages posted since its last run, keeps the system events with profile details removed, and discards everything else. The chat itself is never stored here.

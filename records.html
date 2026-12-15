@@ -74,7 +74,7 @@ page("Record Book", async (main) => {
   })];
   const byRecord = (desc) => (x, y) => (desc ? y.w - x.w || y.pf - x.pf : x.w - y.w || x.pf - y.pf);
   const teamSeasons = seasons.length ? section("Team Season Records",
-    h("p", { class: "note" }, `Regular seasons only (14 games), from the complete seasons: ${covered.join(", ")}. A season in progress joins the lists once it is over. Scoring rules have changed by amendment, so point totals from different seasons are not strictly comparable. Ties share a place.`),
+    h("p", { class: "note" }, `Regular seasons only (14 games), from every season whose regular season is finished: ${covered.join(", ")}. A new season joins the lists when its regular season ends. Scoring rules have changed by amendment, so point totals from different seasons are not strictly comparable. Ties share a place.`),
     pair("Wins", (r) => r.w, (v) => v, "Regular-season wins"),
     pair("Points For", (r) => r.pf, fmt.pts, "Points scored by the starting lineup"),
     pair("Points Against", (r) => r.pa, fmt.pts, "Points scored by opponents"),
