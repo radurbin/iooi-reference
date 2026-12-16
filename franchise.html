@@ -41,14 +41,16 @@ page("Franchise", async (main) => {
   ];
   const t = f.totals;
   const complete = new Set(L.seasons.filter((s) => s.status === "complete").map((s) => s.season));
+  const settled = new Set(L.seasons.filter((s) => s.status === "complete" || s.weeks_played >= 14).map((s) => s.season));
   main.append(
     h("div", { class: "crumbs" }, h("a", { href: "index.html#franchises" }, "Franchises"), ` › ${f.name}`),
     bio({
       name: f.name,
-      awards: f.seasons.filter((s) => complete.has(s.season)).flatMap((s) => [
-        s.finish === 1 ? ["iooi Champ", s.season, "gold"] : null, s.finish === 2 ? ["Runner-up", s.season] : null,
+      awards: f.seasons.filter((s) => settled.has(s.season)).flatMap((s) => [
+        complete.has(s.season) && s.finish === 1 ? ["iooi Champ", s.season, "gold"] : null,
+        complete.has(s.season) && s.finish === 2 ? ["Runner-up", s.season] : null,
         s.seed <= 6 ? ["Playoffs", s.season] : null, s.seed === 1 ? ["Top Seed", s.season] : null,
-        s.result === "Ultimate Loser" ? ["Ultimate Loser", s.season, "red"] : null]).filter(Boolean),
+        complete.has(s.season) && s.result === "Ultimate Loser" ? ["Ultimate Loser", s.season, "red"] : null]).filter(Boolean),
       lines: [
         ["Seasons", `${f.seasons.length} (${f.seasons[0].season} to ${f.seasons.at(-1).season})`],
         ["Manager(s)", mLinks(f.owners)],

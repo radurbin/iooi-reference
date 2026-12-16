@@ -149,20 +149,24 @@ def player_streaks(players, logs):
 
 def postseason_runs(seasons, franchises):
     done = [s for s in seasons.values() if s["status"] == "complete"]
+    complete_seasons = {s["season"] for s in done}
+    # A berth is settled once the regular season is over; titles, best finish and since-title still wait for the postseason.
+    played = [s for s in seasons.values() if s["status"] == "complete" or s["weeks_played"] >= REGULAR_SEASON_WEEKS]
     rows = []
     for f in franchises:
-        made = [(s["season"], next(r for r in s["standings"] if r["franchise"] == f["id"])) for s in done]
+        made = [(s["season"], next(r for r in s["standings"] if r["franchise"] == f["id"])) for s in played]
         flags = [row["seed"] <= 6 for _, row in made]
         streak = 0
         for flag in reversed(flags):
             if flag != flags[-1]:
                 break
             streak += 1
-        titles = [season for season, row in made if row["finish"] == 1]
-        best = min(row["finish"] for _, row in made)
+        finals = [(season, row) for season, row in made if season in complete_seasons]
+        titles = [season for season, row in finals if row["finish"] == 1]
+        best = min(row["finish"] for _, row in finals)
         rows.append({"franchise": f["id"], "appearances": sum(flags), "seasons": len(flags), "in_playoffs": flags[-1], "streak": streak,
                      "titles": titles, "since_title": len(done) - 1 - [s["season"] for s in done].index(titles[-1]) if titles else None,
-                     "best_finish": best, "best_seasons": [season for season, row in made if row["finish"] == best]})
+                     "best_finish": best, "best_seasons": [season for season, row in finals if row["finish"] == best]})
     names = {f["id"]: f["name"].lower() for f in franchises}
     return sorted(rows, key=lambda r: (-r["appearances"], names[r["franchise"]]))
 
@@ -1377,7 +1381,7 @@ def home(league, seasons, players, careers, picks, honors, clinch_data=None):
         out = [r for r in s["standings"] if r["seed"] > 6]
         out.sort(key=(lambda r: r["max_pf"]) if int(draft) >= 2027 else (lambda r: -r["seed"]))
         holder = {p["original"]: p["holder"] for p in picks["future"] if p["season"] == draft and p["round"] == 1}
-        lottery = {"draft": draft, "basis": "max_pf" if int(draft) >= 2027 else "standing", "final": s["status"] == "complete",
+        lottery = {"draft": draft, "basis": "max_pf" if int(draft) >= 2027 else "standing", "final": s["status"] == "complete" or s["weeks_played"] >= REGULAR_SEASON_WEEKS,
                    "rows": [{"franchise": r["franchise"], "team": r["team"], "max_pf": r["max_pf"], "odds": odds, "holder": holder.get(r["franchise"], r["franchise"])}
                             for r, odds in zip(out, LOTTERY_ODDS)]}
     return {"season": season, "status": s["status"], "weeks_played": s["weeks_played"], "faces": faces, "birthdays": birthdays,

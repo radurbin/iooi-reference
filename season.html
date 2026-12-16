@@ -47,7 +47,7 @@ page("Season", async (main) => {
   main.append(
     h("h1", {}, `${y} Dynasty iooi Season`),
     meta([
-      ["Status", complete ? "Complete" : started ? `In progress, ${season.weeks_played} ${season.weeks_played === 1 ? "week" : "weeks"} played` : "Not yet started"],
+      ["Status", complete ? "Complete" : started ? (season.status === "post_season" || season.weeks_played >= 14 ? "Regular season complete, playoffs in progress" : `In progress, ${season.weeks_played} ${season.weeks_played === 1 ? "week" : "weeks"} played`) : "Not yet started"],
       ["Champion", complete && name(season.champion)],
       ["Runner-up", complete && name(season.runner_up)],
       ["Ultimate Loser", complete && name(season.ultimate_loser)],

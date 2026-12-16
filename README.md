@@ -81,6 +81,13 @@ a part season never tops "Fewest". When the last regular-season week ends, the f
 in iooi" recap adds a Season Records line naming the new league records (or ties) set in those lists.
 Franchise season records and team-page record entries update at the same point.
 
+Playoff berths count from the same point: the Playoff Runs and Droughts table and the Playoff Appearances totals
+(franchise pages and the home all-time table) include a season once its regular season is over and the seeds are
+fixed, even while the playoffs are still being played. Championship titles, best finish and seasons-since-title
+still wait for the postseason. The home page's lottery note switches from "If the season ended today" to "Final
+lottery order" once the regular season is over, and the season page reads "Regular season complete, playoffs in
+progress" for a season between the two phases.
+
 ### The Sleeper token
 
 Three things come only from Sleeper's private endpoint and need a logged-in user's token: league-office events posted in the league chat (team renames, nickname changes, scoring changes, trades under review, vetoes), the vote tally on each trade, and the official weekly scores. `scripts/sync_chat.py` reads only the chat messages posted since its last run, keeps the system events with profile details removed, and discards everything else. The chat itself is never stored here.

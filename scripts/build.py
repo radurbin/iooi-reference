@@ -1704,6 +1704,7 @@ def main():
     for fid in range(1, 13):
         rows = [season_rows[s][fid] for s in season_ids]
         done = [r for r in rows if seasons[r["season"]]["league"]["status"] == "complete"]
+        settled = [r for r in rows if seasons[r["season"]]["league"]["status"] == "complete" or seasons[r["season"]]["last_week"] >= REGULAR_WEEKS[-1]]
         franchises[fid] = {
             "id": fid, "name": name_on(latest, fid, date.today().isoformat()),
             "owners": people.owners_on(fid, date.today().isoformat()),
@@ -1717,7 +1718,7 @@ def main():
                 "transactions": sum(r["transactions"] for r in rows), "trades": sum(r["trades"] for r in rows),
                 "toilet_w": sum(r["toilet_w"] for r in rows), "toilet_l": sum(r["toilet_l"] for r in rows),
                 "playoff_w": sum(r["playoff_w"] for r in rows), "playoff_l": sum(r["playoff_l"] for r in rows),
-                "playoff_appearances": sum(1 for r in done if r["finish"] and r["finish"] <= 6),
+                "playoff_appearances": sum(1 for r in settled if r["seed"] <= 6),
                 "championships": [r["season"] for r in done if r["finish"] == 1],
                 "runner_up": [r["season"] for r in done if r["finish"] == 2],
                 "ultimate_loser": [r["season"] for r in done if r["finish"] == 12],

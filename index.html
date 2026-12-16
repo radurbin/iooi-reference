@@ -137,7 +137,9 @@ page("Dynasty iooi History", async (main) => {
         { label: "Most points", render: team("most_points"), title: "Most regular-season points" },
         { label: "Ultimate Loser", render: team("ultimate_loser"), title: "Loser of the Toilet Bowl" },
       ],
-    }), L.current_week > 1 ? h("p", { class: "note" }, `${L.current_season} is in progress; top seed and most points are through week ${L.current_week - 1}.`) : null),
+    }), L.current_week > 1 ? h("p", { class: "note" }, L.current_week > 14
+      ? `${L.current_season} regular season is complete; top seed and most points are final, and the champion is still to be decided.`
+      : `${L.current_season} is in progress; top seed and most points are through week ${L.current_week - 1}.`) : null),
     section("Franchises", statTable({
       rows: rank([...all.franchises].sort((a, b) => b.pct - a.pct || b.pf - a.pf), (f) => f.pct),
       columns: [
@@ -151,7 +153,7 @@ page("Dynasty iooi History", async (main) => {
         { label: "PA", value: (f) => f.pa, render: (f) => fmt.pts(f.pa), num: true, title: "Regular-season points against" },
         { label: "Trans", value: (f) => f.transactions, num: true, title: "Completed trades, waiver claims and free-agent moves" },
         { label: "Trades", value: (f) => f.trades, num: true },
-        { label: "Plyf", value: (f) => f.playoff_appearances, num: true, title: "Playoff appearances" },
+        { label: "Plyf", value: (f) => f.playoff_appearances, num: true, title: "Playoff appearances, counting a season once its regular season is over" },
         { label: "Plyf W-L", value: (f) => f.playoff_w - f.playoff_l, render: (f) => `${f.playoff_w}-${f.playoff_l}`, num: true },
         { label: "Titles", value: (f) => f.championships.length, render: (f) => f.championships.join(", "), num: true },
         { label: "Ult. Loser", value: (f) => f.ultimate_loser.length, render: (f) => f.ultimate_loser.join(", "), num: true },
