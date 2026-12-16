@@ -1940,7 +1940,7 @@ def main():
     dump(SITE / "league.json", {
         "name": "Dynasty iooi", "founded": 2023, "commissioner": "riley", "current_season": latest,
         # The fantasy week now under way, 1-17; 0 in the offseason, the preseason and after the final.
-        "current_week": (seasons[latest]["last_week"] + 1 if seasons[latest]["league"]["status"] == "in_season" and seasons[latest]["last_week"] < WEEKS[-1]
+        "current_week": (seasons[latest]["last_week"] + 1 if seasons[latest]["league"]["status"] in ("in_season", "post_season") and seasons[latest]["last_week"] < WEEKS[-1]
                          and state["season"] == latest and state.get("season_type", "regular") == "regular" else 0),
         "updated": updated,
         "seasons": [season_summary(s, seasons[s], season_rows[s]) for s in season_ids],
