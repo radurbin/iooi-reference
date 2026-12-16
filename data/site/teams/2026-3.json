@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 72,
+  "transactions": 76,
   "trades": 5,
   "seed": 2,
   "efficiency": 0.9088,
@@ -35,7 +35,7 @@
   "pct": 0.714,
   "result": null
  },
- "status": "in_season",
+ "status": "post_season",
  "ranks": {
   "pf": 1,
   "pa": 4,
@@ -1017,6 +1017,38 @@
    "paa": -2.82,
    "vor": -7.77,
    "war": -0.09
+  },
+  {
+   "player": "8111",
+   "pos": "TE",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
+   "player": "12787",
+   "pos": "RB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -2186,7 +2218,7 @@
    "managers": [
     "ritesh"
    ],
-   "until": null,
+   "until": "2026-12-16",
    "g": 1,
    "gs": 1,
    "pts": 10.0,
@@ -2203,12 +2235,63 @@
    "managers": [
     "ritesh"
    ],
-   "until": null,
+   "until": "2026-12-16",
    "g": 1,
    "gs": 1,
    "pts": 5.9,
    "wins": 1,
    "best": 5.9
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "type": "signing",
+   "player": "8111",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "managers": [
+    "ritesh"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "type": "signing",
+   "player": "SF",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "managers": [
+    "ritesh"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "type": "signing",
+   "player": "12787",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "managers": [
+    "ritesh"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -2859,6 +2942,48 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "player": "12520",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "managers": [
+    "ritesh"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "player": "CLE",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "managers": [
+    "ritesh"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "player": "5045",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "managers": [
+    "ritesh"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2881,6 +3006,7 @@
   "12520": "Xavier Restrepo",
   "12524": "Shedeur Sanders",
   "12527": "Ashton Jeanty",
+  "12787": "Josh Williams",
   "13322": "Sam Roush",
   "13350": "Joe Fagnano",
   "13394": "Josh Cameron",
@@ -2899,6 +3025,7 @@
   "7571": "Rashod Bateman",
   "7588": "Javonte Williams",
   "7611": "Rhamondre Stevenson",
+  "8111": "Cade Otton",
   "9230": "Tanner McKee",
   "9484": "Tucker Kraft",
   "9488": "Jaxon Smith-Njigba",
@@ -3152,7 +3279,7 @@
    "list": "Most Transactions",
    "scope": "league",
    "rank": 1,
-   "value": "72",
+   "value": "76",
    "href": "records.html#team-season-records",
    "season": "2026",
    "franchise": 3,

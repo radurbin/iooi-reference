@@ -27,7 +27,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 43,
+  "transactions": 44,
   "trades": 4,
   "seed": 11,
   "efficiency": 0.8724,
@@ -36,7 +36,7 @@
   "pct": 0.286,
   "result": null
  },
- "status": "in_season",
+ "status": "post_season",
  "ranks": {
   "pf": 11,
   "pa": 10,
@@ -958,6 +958,22 @@
    "paa": -18.22,
    "vor": -17.54,
    "war": -0.21
+  },
+  {
+   "player": "12472",
+   "pos": "RB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1524,7 +1540,7 @@
    "managers": [
     "charlie"
    ],
-   "until": null,
+   "until": "2026-12-14",
    "g": 13,
    "gs": 4,
    "pts": 36.2,
@@ -1798,6 +1814,23 @@
    ],
    "until": null,
    "g": 2,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-14",
+   "season": "2026",
+   "type": "claim",
+   "player": "12472",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ],
+   "until": null,
+   "g": 0,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2224,6 +2257,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-14",
+   "season": "2026",
+   "player": "6130",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2235,6 +2282,7 @@
   "11539": "Jake Bates",
   "11630": "Roman Wilson",
   "11631": "Brian Thomas Jr.",
+  "12472": "Raheim Sanders",
   "12481": "Cam Skattebo",
   "12524": "Shedeur Sanders",
   "12718": "Konata Mumpfield",
