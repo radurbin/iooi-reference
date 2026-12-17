@@ -27,7 +27,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 44,
+  "transactions": 45,
   "trades": 4,
   "seed": 11,
   "efficiency": 0.8724,
@@ -1795,7 +1795,7 @@
    "managers": [
     "charlie"
    ],
-   "until": null,
+   "until": "2026-12-16",
    "g": 2,
    "gs": 2,
    "pts": -2.0,
@@ -1824,6 +1824,23 @@
    "season": "2026",
    "type": "claim",
    "player": "12472",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "type": "signing",
+   "player": "WAS",
    "franchise": 12,
    "team": "Team Win One Game",
    "managers": [
@@ -2271,6 +2288,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "player": "BUF",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2518,6 +2549,19 @@
    "scope": "league",
    "rank": 5,
    "value": ".266",
+   "href": "records.html#team-season-records",
+   "season": "2026",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "managers": [
+    "charlie"
+   ]
+  },
+  {
+   "list": "Most Transactions",
+   "scope": "league",
+   "rank": 10,
+   "value": "45",
    "href": "records.html#team-season-records",
    "season": "2026",
    "franchise": 12,

@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 43,
+  "transactions": 46,
   "trades": 7,
   "seed": 12,
   "efficiency": 0.7609,
@@ -646,7 +646,7 @@
   {
    "player": "13348",
    "pos": "RB",
-   "nfl": null,
+   "nfl": "JAX",
    "g": 14,
    "gs": 0,
    "pts": 0.0,
@@ -837,6 +837,38 @@
    "paa": -52.13,
    "vor": -49.85,
    "war": -0.59
+  },
+  {
+   "player": "5119",
+   "pos": "K",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
+   "player": "PIT",
+   "pos": "DEF",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1540,7 +1572,7 @@
    "managers": [
     "elis"
    ],
-   "until": null,
+   "until": "2026-12-16",
    "g": 9,
    "gs": 0,
    "pts": 0.0,
@@ -1625,7 +1657,7 @@
    "managers": [
     "elis"
    ],
-   "until": null,
+   "until": "2026-12-16",
    "g": 5,
    "gs": 5,
    "pts": -11.0,
@@ -1644,6 +1676,40 @@
    ],
    "until": null,
    "g": 2,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "type": "signing",
+   "player": "5119",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "managers": [
+    "elis"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "type": "signing",
+   "player": "PIT",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "managers": [
+    "elis"
+   ],
+   "until": null,
+   "g": 0,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2076,6 +2142,34 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "player": "12547",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "managers": [
+    "elis"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
+  },
+  {
+   "date": "2026-12-16",
+   "season": "2026",
+   "player": "TEN",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "managers": [
+    "elis"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2103,6 +2197,7 @@
   "13533": "Barion Brown",
   "3257": "Jacoby Brissett",
   "3451": "Ka'imi Fairbairn",
+  "5119": "Jason Sanders",
   "6803": "Brandon Aiyuk",
   "7021": "Rico Dowdle",
   "7526": "Jaylen Waddle",
@@ -2114,6 +2209,7 @@
   "9754": "Quentin Johnston",
   "9756": "Jordan Addison",
   "NE": "New England Patriots",
+  "PIT": "Pittsburgh Steelers",
   "TEN": "Tennessee Titans"
  },
  "best_games": [
@@ -2354,6 +2450,19 @@
    "scope": "league",
    "rank": 6,
    "value": "+1.45",
+   "href": "records.html#team-season-records",
+   "season": "2026",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "managers": [
+    "elis"
+   ]
+  },
+  {
+   "list": "Most Transactions",
+   "scope": "league",
+   "rank": 9,
+   "value": "46",
    "href": "records.html#team-season-records",
    "season": "2026",
    "franchise": 10,

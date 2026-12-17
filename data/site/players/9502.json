@@ -2140,6 +2140,7 @@
     "missed": 6,
     "lost": 0.0,
     "injuries": [
+     "Shoulder",
      "Knee"
     ],
     "weeks": [
@@ -2158,28 +2159,28 @@
      {
       "week": 1,
       "kind": "IR",
-      "injury": "Knee",
+      "injury": "Shoulder",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 2,
       "kind": "IR",
-      "injury": "Knee",
+      "injury": "Shoulder",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 3,
       "kind": "IR",
-      "injury": "Knee",
+      "injury": "Shoulder",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 4,
       "kind": "IR",
-      "injury": "Knee",
+      "injury": "Shoulder",
       "franchise": 6,
       "team": "got that DAWG"
      },
@@ -2347,7 +2348,7 @@
     ],
     "missed": 6,
     "nfl": "HOU",
-    "injury": "Knee",
+    "injury": "Shoulder",
     "kinds": [
      "IR"
     ],
@@ -2365,6 +2366,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Shoulder",
+   "since": null,
+   "streak": 0
+  }
  }
 }
