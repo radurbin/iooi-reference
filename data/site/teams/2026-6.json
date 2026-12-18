@@ -355,8 +355,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 25.74,
-   "vor": 42.84,
-   "war": 0.51
+   "vor": 62.04,
+   "war": 0.73
   },
   {
    "player": "9997",
@@ -370,8 +370,8 @@
    "bench_pts": 15.5,
    "wins": 8,
    "paa": 31.42,
-   "vor": 48.02,
-   "war": 0.57
+   "vor": 65.62,
+   "war": 0.78
   },
   {
    "player": "9224",
@@ -415,8 +415,8 @@
    "bench_pts": 16.9,
    "wins": 3,
    "paa": -13.85,
-   "vor": 2.58,
-   "war": 0.03
+   "vor": 16.98,
+   "war": 0.2
   },
   {
    "player": "8148",
@@ -430,8 +430,8 @@
    "bench_pts": 97.8,
    "wins": 5,
    "paa": 4.06,
-   "vor": 13.32,
-   "war": 0.16
+   "vor": 22.92,
+   "war": 0.27
   },
   {
    "player": "5022",
@@ -520,8 +520,8 @@
    "bench_pts": 10.4,
    "wins": 2,
    "paa": -13.88,
-   "vor": -11.16,
-   "war": -0.13
+   "vor": -7.96,
+   "war": -0.09
   },
   {
    "player": "PHI",
@@ -1772,17 +1772,37 @@
  "injuries": {
   "games": 46,
   "players": 11,
-  "lost": 14.77,
-  "rank": 11,
+  "lost": 23.49,
+  "rank": 9,
   "games_rank": 4,
   "of": 12,
   "rows": [
+   {
+    "player": "2216",
+    "name": "Mike Evans",
+    "pos": "WR",
+    "missed": 3,
+    "lost": 7.68,
+    "injuries": [
+     "Ribs",
+     "Achilles"
+    ],
+    "weeks": [
+     7,
+     9,
+     10
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 9
+   },
    {
     "player": "9997",
     "name": "Zay Flowers",
     "pos": "WR",
     "missed": 1,
-    "lost": 4.27,
+    "lost": 5.87,
     "injuries": [
      "Hamstring"
     ],
@@ -1799,7 +1819,7 @@
     "name": "George Pickens",
     "pos": "WR",
     "missed": 1,
-    "lost": 3.57,
+    "lost": 5.17,
     "injuries": [
      "Hamstring"
     ],
@@ -1854,32 +1874,13 @@
     "gs": 8
    },
    {
-    "player": "2216",
-    "name": "Mike Evans",
-    "pos": "WR",
-    "missed": 3,
-    "lost": 2.16,
-    "injuries": [
-     "Ribs",
-     "Achilles"
-    ],
-    "weeks": [
-     7,
-     9,
-     10
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 9
-   },
-   {
     "player": "8205",
     "name": "Isiah Pacheco",
     "pos": "RB",
     "missed": 12,
     "lost": 0.0,
     "injuries": [
+     "Ankle",
      "Back"
     ],
     "weeks": [

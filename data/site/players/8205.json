@@ -1329,7 +1329,7 @@
    "stat": "WAR",
    "value": 0.5,
    "digits": 2,
-   "rank": 112,
+   "rank": 117,
    "of": 430
   },
   {
@@ -1338,7 +1338,7 @@
    "stat": "VOR",
    "value": 42.3,
    "digits": 1,
-   "rank": 112,
+   "rank": 117,
    "of": 430
   },
   {
@@ -1577,7 +1577,7 @@
  ],
  "hof": {
   "score": 10.75,
-  "rank": 127,
+  "rank": 128,
   "of": 430,
   "war": 5.0,
   "starts": 3.75,
@@ -2085,6 +2085,7 @@
     "missed": 12,
     "lost": 0.0,
     "injuries": [
+     "Ankle",
      "Back"
     ],
     "weeks": [
@@ -2109,49 +2110,49 @@
      {
       "week": 1,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 2,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 3,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 4,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 5,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 7,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
      {
       "week": 8,
       "kind": "IR",
-      "injury": "Back",
+      "injury": "Ankle",
       "franchise": 6,
       "team": "got that DAWG"
      },
@@ -2291,7 +2292,7 @@
     ],
     "missed": 12,
     "nfl": "DET",
-    "injury": "Back",
+    "injury": "Ankle",
     "kinds": [
      "IR"
     ],
@@ -2305,6 +2306,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Ankle",
+   "since": null,
+   "streak": 12
+  }
  }
 }

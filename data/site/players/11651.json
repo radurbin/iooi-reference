@@ -469,7 +469,7 @@
    "stat": "WAR",
    "value": 0.24,
    "digits": 2,
-   "rank": 150,
+   "rank": 153,
    "of": 430
   },
   {
@@ -478,7 +478,7 @@
    "stat": "VOR",
    "value": 19.9,
    "digits": 1,
-   "rank": 153,
+   "rank": 156,
    "of": 430
   },
   {
@@ -861,7 +861,7 @@
    {
     "season": "2026",
     "nfl": "SF",
-    "missed": 13,
+    "missed": 14,
     "lost": 0.0,
     "injuries": [
      "Pectoral"
@@ -879,7 +879,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "PUP"
@@ -976,6 +977,13 @@
       "injury": "Pectoral",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 15,
+      "kind": "PUP",
+      "injury": "Pectoral",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1006,7 +1014,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 14,
+    "to": 15,
     "weeks": [
      1,
      2,
@@ -1020,9 +1028,10 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 13,
+    "missed": 14,
     "nfl": "SF",
     "injury": "Pectoral",
     "kinds": [

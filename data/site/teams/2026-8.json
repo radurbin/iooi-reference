@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 44,
+  "transactions": 45,
   "trades": 7,
   "seed": 8,
   "efficiency": 0.8646,
@@ -325,8 +325,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 36.39,
-   "vor": 56.22,
-   "war": 0.66
+   "vor": 73.82,
+   "war": 0.87
   },
   {
    "player": "4217",
@@ -355,8 +355,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 14.81,
-   "vor": 31.92,
-   "war": 0.38
+   "vor": 49.52,
+   "war": 0.59
   },
   {
    "player": "11564",
@@ -385,8 +385,8 @@
    "bench_pts": 5.5,
    "wins": 3,
    "paa": -33.52,
-   "vor": -19.0,
-   "war": -0.22
+   "vor": -3.0,
+   "war": -0.04
   },
   {
    "player": "5850",
@@ -550,8 +550,8 @@
    "bench_pts": 73.0,
    "wins": 2,
    "paa": -3.88,
-   "vor": -0.34,
-   "war": -0.0
+   "vor": 4.46,
+   "war": 0.05
   },
   {
    "player": "5870",
@@ -610,8 +610,8 @@
    "bench_pts": 43.8,
    "wins": 1,
    "paa": -16.42,
-   "vor": -14.96,
-   "war": -0.18
+   "vor": -11.76,
+   "war": -0.14
   },
   {
    "player": "11647",
@@ -670,8 +670,8 @@
    "bench_pts": 32.3,
    "wins": 0,
    "paa": -11.17,
-   "vor": -10.18,
-   "war": -0.12
+   "vor": -8.58,
+   "war": -0.1
   },
   {
    "player": "13833",
@@ -976,6 +976,22 @@
   {
    "player": "11648",
    "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
+   "player": "7694",
+   "pos": "TE",
    "nfl": null,
    "g": 0,
    "gs": 0,
@@ -1960,6 +1976,23 @@
    "pts": 0.0,
    "wins": 0,
    "best": null
+  },
+  {
+   "date": "2026-12-17",
+   "season": "2026",
+   "type": "signing",
+   "player": "7694",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "managers": [
+    "evan"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -2491,6 +2524,7 @@
   "6801": "Tee Higgins",
   "7527": "Mac Jones",
   "7569": "Nico Collins",
+  "7694": "Tommy Tremble",
   "8155": "Breece Hall",
   "8161": "Malik Willis",
   "8210": "Chig Okonkwo",
@@ -2696,6 +2730,19 @@
    ]
   },
   {
+   "list": "Most Transactions",
+   "scope": "league",
+   "rank": 10,
+   "value": "45",
+   "href": "records.html#team-season-records",
+   "season": "2026",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "managers": [
+    "evan"
+   ]
+  },
+  {
    "list": "Most Trades",
    "scope": "league",
    "rank": 10,
@@ -2754,7 +2801,7 @@
  "injuries": {
   "games": 52,
   "players": 16,
-  "lost": 57.57,
+  "lost": 63.97,
   "rank": 4,
   "games_rank": 3,
   "of": 12,
@@ -2777,6 +2824,24 @@
      "Out"
     ],
     "gs": 9
+   },
+   {
+    "player": "6801",
+    "name": "Tee Higgins",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 13.42,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     12,
+     13
+    ],
+    "kinds": [
+     "Questionable"
+    ],
+    "gs": 11
    },
    {
     "player": "9753",
@@ -2803,20 +2868,20 @@
     "gs": 3
    },
    {
-    "player": "6801",
-    "name": "Tee Higgins",
+    "player": "7569",
+    "name": "Nico Collins",
     "pos": "WR",
     "missed": 2,
-    "lost": 10.22,
+    "lost": 9.0,
     "injuries": [
      "Hamstring"
     ],
     "weeks": [
-     12,
-     13
+     2,
+     3
     ],
     "kinds": [
-     "Questionable"
+     "Out"
     ],
     "gs": 11
    },
@@ -2838,24 +2903,6 @@
      "Questionable"
     ],
     "gs": 5
-   },
-   {
-    "player": "7569",
-    "name": "Nico Collins",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 5.8,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     2,
-     3
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 11
    },
    {
     "player": "8155",

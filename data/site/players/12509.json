@@ -48,8 +48,8 @@
    "best": 3.6,
    "wins": 0,
    "paa": -11.19,
-   "vor": -8.68,
-   "war": -0.1
+   "vor": -7.08,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 9.4,
   "wins": 2,
   "paa": -67.07,
-  "vor": -57.28,
-  "war": -0.68
+  "vor": -55.68,
+  "war": -0.66
  },
  "nfl": [
   {
@@ -489,8 +489,8 @@
    "proj": 9.8,
    "won": false,
    "paa": -11.19,
-   "vor": -8.68,
-   "war": -0.10258703814299241
+   "vor": -7.08,
+   "war": -0.08367698502907676
   },
   {
    "season": "2026",
@@ -641,7 +641,7 @@
   {
    "player": "5038",
    "name": "Michael Gallup",
-   "score": 882,
+   "score": 881,
    "gs": 10,
    "pts": 51.2,
    "ppg": 5.12,
@@ -659,7 +659,7 @@
   {
    "player": "7090",
    "name": "Darnell Mooney",
-   "score": 676,
+   "score": 677,
    "gs": 14,
    "pts": 107.8,
    "ppg": 7.7,
@@ -672,7 +672,7 @@
    "gs": 8,
    "pts": 65.4,
    "ppg": 8.18,
-   "war": -0.3
+   "war": -0.28
   },
   {
    "player": "9754",
@@ -681,7 +681,7 @@
    "gs": 14,
    "pts": 116.2,
    "ppg": 8.3,
-   "war": -0.49
+   "war": -0.44
   }
  ],
  "status": {
@@ -712,18 +712,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.68,
+   "value": -0.66,
    "digits": 2,
-   "rank": 415,
+   "rank": 419,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -57.3,
+   "value": -55.7,
    "digits": 1,
-   "rank": 415,
+   "rank": 419,
    "of": 430
   },
   {
@@ -784,9 +784,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.68,
+   "value": -0.66,
    "digits": 2,
-   "rank": 125,
+   "rank": 129,
    "of": 131
   },
   {
@@ -853,9 +853,9 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "WAR",
-   "value": -0.1,
+   "value": -0.08,
    "digits": 2,
-   "rank": 52,
+   "rank": 51,
    "of": 75,
    "franchise": 10
   },
@@ -1104,15 +1104,16 @@
    {
     "season": "2026",
     "nfl": "LAC",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
-     "Hamstring",
-     "Back"
+     "Back",
+     "Hamstring"
     ],
     "weeks": [
      6,
-     14
+     14,
+     15
     ],
     "kinds": [
      "Out",
@@ -1133,6 +1134,13 @@
       "injury": "Back",
       "franchise": 10,
       "team": "Maddison Beer’s Boys"
+     },
+     {
+      "week": 15,
+      "kind": "Questionable",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1163,11 +1171,12 @@
    {
     "season": "2026",
     "from": 14,
-    "to": 14,
+    "to": 15,
     "weeks": [
-     14
+     14,
+     15
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "LAC",
     "injury": "Back",
     "kinds": [
@@ -1184,10 +1193,10 @@
    }
   ],
   "now": {
-   "status": "Questionable",
+   "status": "Out",
    "injury": "Back",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

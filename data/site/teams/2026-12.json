@@ -311,8 +311,8 @@
    "bench_pts": 5.7,
    "wins": 3,
    "paa": 12.31,
-   "vor": 29.32,
-   "war": 0.35
+   "vor": 46.92,
+   "war": 0.55
   },
   {
    "player": "4892",
@@ -386,8 +386,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": -20.26,
-   "vor": -7.52,
-   "war": -0.09
+   "vor": 6.88,
+   "war": 0.08
   },
   {
    "player": "10859",
@@ -446,8 +446,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 28.41,
-   "vor": 34.16,
-   "war": 0.4
+   "vor": 38.96,
+   "war": 0.46
   },
   {
    "player": "8136",
@@ -521,8 +521,8 @@
    "bench_pts": 61.7,
    "wins": 2,
    "paa": -16.05,
-   "vor": -9.82,
-   "war": -0.12
+   "vor": -3.42,
+   "war": -0.04
   },
   {
    "player": "6130",
@@ -596,8 +596,8 @@
    "bench_pts": 36.2,
    "wins": 2,
    "paa": -24.09,
-   "vor": -19.44,
-   "war": -0.23
+   "vor": -14.64,
+   "war": -0.17
   },
   {
    "player": "5012",
@@ -671,8 +671,8 @@
    "bench_pts": 1.4,
    "wins": 0,
    "paa": -8.69,
-   "vor": -7.28,
-   "war": -0.09
+   "vor": -5.68,
+   "war": -0.07
   },
   {
    "player": "GB",
@@ -701,8 +701,8 @@
    "bench_pts": 6.6,
    "wins": 0,
    "paa": -10.5,
-   "vor": -10.38,
-   "war": -0.12
+   "vor": -8.78,
+   "war": -0.1
   },
   {
    "player": "8122",
@@ -761,8 +761,8 @@
    "bench_pts": 19.1,
    "wins": 0,
    "paa": -14.79,
-   "vor": -12.28,
-   "war": -0.15
+   "vor": -10.68,
+   "war": -0.13
   },
   {
    "player": "10218",
@@ -791,8 +791,8 @@
    "bench_pts": 3.2,
    "wins": 0,
    "paa": -13.59,
-   "vor": -12.28,
-   "war": -0.15
+   "vor": -10.68,
+   "war": -0.13
   },
   {
    "player": "6768",
@@ -2589,11 +2589,29 @@
  "injuries": {
   "games": 43,
   "players": 15,
-  "lost": 16.45,
+  "lost": 21.25,
   "rank": 10,
   "games_rank": 8,
   "of": 12,
   "rows": [
+   {
+    "player": "13279",
+    "name": "Carnell Tate",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 9.56,
+    "injuries": [
+     "Shoulder"
+    ],
+    "weeks": [
+     8,
+     10
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 11
+   },
    {
     "player": "4017",
     "name": "Deshaun Watson",
@@ -2614,24 +2632,6 @@
      "Questionable"
     ],
     "gs": 5
-   },
-   {
-    "player": "13279",
-    "name": "Carnell Tate",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 6.36,
-    "injuries": [
-     "Shoulder"
-    ],
-    "weeks": [
-     8,
-     10
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 11
    },
    {
     "player": "8155",
@@ -2656,7 +2656,7 @@
     "name": "Stefon Diggs",
     "pos": "WR",
     "missed": 1,
-    "lost": 0.01,
+    "lost": 1.61,
     "injuries": [
      "Hamstring"
     ],
