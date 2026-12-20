@@ -25,8 +25,8 @@
    "best": 1.9,
    "wins": 0,
    "paa": -10.5,
-   "vor": -8.78,
-   "war": -0.1
+   "vor": -9.1,
+   "war": -0.11
   },
   {
    "season": "2026",
@@ -54,8 +54,8 @@
   "best": 1.9,
   "wins": 0,
   "paa": -10.5,
-  "vor": -8.78,
-  "war": -0.1
+  "vor": -9.1,
+  "war": -0.11
  },
  "nfl": [
   {
@@ -70,7 +70,7 @@
    "team": "PHI",
    "g": 13,
    "pts": 82.5,
-   "rank": 63
+   "rank": 64
   }
  ],
  "history": [
@@ -123,8 +123,8 @@
    "proj": 4.6,
    "won": false,
    "paa": -10.5,
-   "vor": -8.78,
-   "war": -0.10376891646261215
+   "vor": -9.1,
+   "war": -0.10755092708539528
   },
   {
    "season": "2026",
@@ -202,18 +202,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.1,
+   "value": -0.11,
    "digits": 2,
-   "rank": 279,
+   "rank": 296,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -8.8,
+   "value": -9.1,
    "digits": 1,
-   "rank": 288,
+   "rank": 301,
    "of": 430
   },
   {
@@ -265,9 +265,9 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.1,
+   "value": -0.11,
    "digits": 2,
-   "rank": 73,
+   "rank": 79,
    "of": 131
   },
   {
@@ -294,9 +294,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.1,
+   "value": -0.11,
    "digits": 2,
-   "rank": 28,
+   "rank": 30,
    "of": 52,
    "franchise": 12
   },
@@ -451,6 +451,31 @@
       "team": null
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "PHI",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Knee"
+    ],
+    "weeks": [
+     15
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 15,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -469,6 +494,23 @@
     "injury": "Shoulder",
     "kinds": [
      "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 15,
+    "to": 15,
+    "weeks": [
+     15
+    ],
+    "missed": 1,
+    "nfl": "PHI",
+    "injury": "Knee",
+    "kinds": [
+     "Out"
     ],
     "teams": [],
     "rostered": 0,

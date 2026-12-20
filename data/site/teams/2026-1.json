@@ -326,8 +326,8 @@
    "bench_pts": 0.0,
    "wins": 12,
    "paa": 69.22,
-   "vor": 108.79,
-   "war": 1.29
+   "vor": 152.99,
+   "war": 1.81
   },
   {
    "player": "6786",
@@ -341,8 +341,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": 87.19,
-   "vor": 115.9,
-   "war": 1.37
+   "vor": 112.7,
+   "war": 1.33
   },
   {
    "player": "9228",
@@ -386,8 +386,8 @@
    "bench_pts": 4.1,
    "wins": 10,
    "paa": 5.16,
-   "vor": 47.06,
-   "war": 0.56
+   "vor": 87.86,
+   "war": 1.04
   },
   {
    "player": "8146",
@@ -401,8 +401,8 @@
    "bench_pts": 0.0,
    "wins": 10,
    "paa": -9.74,
-   "vor": 29.04,
-   "war": 0.34
+   "vor": 25.2,
+   "war": 0.3
   },
   {
    "player": "11792",
@@ -416,8 +416,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": 5.22,
-   "vor": 6.1,
-   "war": 0.07
+   "vor": 12.2,
+   "war": 0.14
   },
   {
    "player": "4866",
@@ -431,8 +431,8 @@
    "bench_pts": 27.3,
    "wins": 7,
    "paa": -58.29,
-   "vor": -28.03,
-   "war": -0.33
+   "vor": 2.57,
+   "war": 0.03
   },
   {
    "player": "5967",
@@ -446,8 +446,8 @@
    "bench_pts": 16.2,
    "wins": 4,
    "paa": 20.28,
-   "vor": 28.82,
-   "war": 0.34
+   "vor": 42.42,
+   "war": 0.5
   },
   {
    "player": "2133",
@@ -461,8 +461,8 @@
    "bench_pts": 41.0,
    "wins": 5,
    "paa": -6.65,
-   "vor": 9.1,
-   "war": 0.11
+   "vor": 7.5,
+   "war": 0.09
   },
   {
    "player": "5947",
@@ -476,7 +476,7 @@
    "bench_pts": 108.95,
    "wins": 2,
    "paa": 11.32,
-   "vor": 19.74,
+   "vor": 19.1,
    "war": 0.23
   },
   {
@@ -521,8 +521,8 @@
    "bench_pts": 67.3,
    "wins": 0,
    "paa": 3.17,
-   "vor": 10.23,
-   "war": 0.12
+   "vor": 13.63,
+   "war": 0.16
   },
   {
    "player": "JAX",
@@ -551,7 +551,7 @@
    "bench_pts": 104.7,
    "wins": 2,
    "paa": -11.52,
-   "vor": -3.96,
+   "vor": -4.6,
    "war": -0.05
   },
   {
@@ -566,8 +566,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": -7.89,
-   "vor": -12.26,
-   "war": -0.14
+   "vor": -10.43,
+   "war": -0.12
   },
   {
    "player": "MIN",
@@ -611,7 +611,7 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": -0.95,
-   "vor": -1.12,
+   "vor": -0.51,
    "war": -0.01
   },
   {
@@ -641,7 +641,7 @@
    "bench_pts": 124.6,
    "wins": 0,
    "paa": -5.99,
-   "vor": -3.08,
+   "vor": -3.4,
    "war": -0.04
   },
   {
@@ -2706,7 +2706,7 @@
  "injuries": {
   "games": 42,
   "players": 13,
-  "lost": 53.93,
+  "lost": 70.24,
   "rank": 5,
   "games_rank": 9,
   "of": 12,
@@ -2716,7 +2716,7 @@
     "name": "Davante Adams",
     "pos": "WR",
     "missed": 7,
-    "lost": 45.99,
+    "lost": 43.75,
     "injuries": [
      "Hamstring"
     ],
@@ -2733,6 +2733,29 @@
      "IR"
     ],
     "gs": 5
+   },
+   {
+    "player": "12489",
+    "name": "RJ Harvey",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 17.6,
+    "injuries": [
+     "Knee",
+     "Hamstring"
+    ],
+    "weeks": [
+     2,
+     8,
+     9,
+     11,
+     12
+    ],
+    "kinds": [
+     "IR",
+     "Questionable"
+    ],
+    "gs": 0
    },
    {
     "player": "5844",
@@ -2756,7 +2779,7 @@
     "name": "Garrett Wilson",
     "pos": "WR",
     "missed": 1,
-    "lost": 2.42,
+    "lost": 2.1,
     "injuries": [
      "Concussion"
     ],
@@ -2769,21 +2792,37 @@
     "gs": 12
    },
    {
-    "player": "13296",
-    "name": "Caleb Douglas",
-    "pos": "WR",
-    "missed": 3,
-    "lost": 0.96,
+    "player": "4866",
+    "name": "Saquon Barkley",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 1.74,
     "injuries": [
-     "Ankle"
+     "Hamstring"
     ],
     "weeks": [
-     3,
-     4,
-     5
+     5,
+     6
     ],
     "kinds": [
      "Out"
+    ],
+    "gs": 9
+   },
+   {
+    "player": "4137",
+    "name": "James Conner",
+    "pos": "RB",
+    "missed": 1,
+    "lost": 1.73,
+    "injuries": [
+     "Foot"
+    ],
+    "weeks": [
+     7
+    ],
+    "kinds": [
+     "IR"
     ],
     "gs": 0
    },
@@ -2792,7 +2831,7 @@
     "name": "Emeka Egbuka",
     "pos": "WR",
     "missed": 2,
-    "lost": 0.84,
+    "lost": 0.2,
     "injuries": [
      "Concussion",
      "Foot"
@@ -2805,29 +2844,6 @@
      "Out"
     ],
     "gs": 2
-   },
-   {
-    "player": "12489",
-    "name": "RJ Harvey",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 0.6,
-    "injuries": [
-     "Knee",
-     "Hamstring"
-    ],
-    "weeks": [
-     2,
-     8,
-     9,
-     11,
-     12
-    ],
-    "kinds": [
-     "IR",
-     "Questionable"
-    ],
-    "gs": 0
    },
    {
     "player": "11638",
@@ -2897,22 +2913,23 @@
     "gs": 0
    },
    {
-    "player": "4866",
-    "name": "Saquon Barkley",
-    "pos": "RB",
-    "missed": 2,
+    "player": "13296",
+    "name": "Caleb Douglas",
+    "pos": "WR",
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
-     "Hamstring"
+     "Ankle"
     ],
     "weeks": [
-     5,
-     6
+     3,
+     4,
+     5
     ],
     "kinds": [
      "Out"
     ],
-    "gs": 9
+    "gs": 0
    },
    {
     "player": "11618",
@@ -2928,23 +2945,6 @@
     ],
     "kinds": [
      "Doubtful"
-    ],
-    "gs": 0
-   },
-   {
-    "player": "4137",
-    "name": "James Conner",
-    "pos": "RB",
-    "missed": 1,
-    "lost": 0.0,
-    "injuries": [
-     "Foot"
-    ],
-    "weeks": [
-     7
-    ],
-    "kinds": [
-     "IR"
     ],
     "gs": 0
    },

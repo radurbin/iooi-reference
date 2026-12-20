@@ -181,7 +181,7 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Knee - MCL"
@@ -189,7 +189,8 @@
     "weeks": [
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -212,6 +213,13 @@
      },
      {
       "week": 14,
+      "kind": "IR",
+      "injury": "Knee - MCL",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Knee - MCL",
       "franchise": null,
@@ -245,13 +253,14 @@
    {
     "season": "2026",
     "from": 12,
-    "to": 14,
+    "to": 15,
     "weeks": [
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "SEA",
     "injury": "Knee - MCL",
     "kinds": [

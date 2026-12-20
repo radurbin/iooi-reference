@@ -551,7 +551,7 @@
    "stat": "WAR",
    "value": -0.29,
    "digits": 2,
-   "rank": 76,
+   "rank": 75,
    "of": 77,
    "franchise": 2
   },
@@ -812,7 +812,7 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 7,
+    "missed": 8,
     "lost": 0.0,
     "injuries": [
      "Shoulder"
@@ -824,7 +824,8 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -879,6 +880,13 @@
       "injury": "Shoulder",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -911,7 +919,7 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 14,
+    "to": 15,
     "weeks": [
      7,
      8,
@@ -919,9 +927,10 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 7,
+    "missed": 8,
     "nfl": "SEA",
     "injury": "Shoulder",
     "kinds": [

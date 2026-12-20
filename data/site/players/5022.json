@@ -1411,7 +1411,7 @@
    "stat": "WAR",
    "value": -0.36,
    "digits": 2,
-   "rank": 394,
+   "rank": 396,
    "of": 430
   },
   {
@@ -1420,7 +1420,7 @@
    "stat": "VOR",
    "value": -30.1,
    "digits": 1,
-   "rank": 394,
+   "rank": 396,
    "of": 430
   },
   {
@@ -1592,7 +1592,7 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 61,
+   "rank": 64,
    "of": 75,
    "franchise": 10
   },
@@ -1729,7 +1729,7 @@
  ],
  "hof": {
   "score": 8.75,
-  "rank": 149,
+  "rank": 153,
   "of": 430,
   "war": 0.0,
   "starts": 8.75,
@@ -2213,17 +2213,18 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 4,
+    "missed": 5,
     "lost": 2.16,
     "injuries": [
-     "Knee",
-     "Shoulder"
+     "Shoulder",
+     "Knee"
     ],
     "weeks": [
      3,
      4,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "Out"
@@ -2257,6 +2258,13 @@
       "injury": "Shoulder",
       "franchise": 6,
       "team": "got that DAWG"
+     },
+     {
+      "week": 15,
+      "kind": "Out",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2388,12 +2396,13 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 14,
+    "to": 15,
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "PHI",
     "injury": "Shoulder",
     "kinds": [
@@ -2413,7 +2422,7 @@
    "status": "Out",
    "injury": "Shoulder",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

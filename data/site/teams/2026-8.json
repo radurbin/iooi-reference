@@ -310,8 +310,8 @@
    "bench_pts": 0.0,
    "wins": 5,
    "paa": 95.35,
-   "vor": 135.79,
-   "war": 1.6
+   "vor": 179.99,
+   "war": 2.13
   },
   {
    "player": "6801",
@@ -325,8 +325,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 36.39,
-   "vor": 73.82,
-   "war": 0.87
+   "vor": 70.3,
+   "war": 0.83
   },
   {
    "player": "4217",
@@ -355,8 +355,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 14.81,
-   "vor": 49.52,
-   "war": 0.59
+   "vor": 46.0,
+   "war": 0.54
   },
   {
    "player": "11564",
@@ -385,8 +385,8 @@
    "bench_pts": 5.5,
    "wins": 3,
    "paa": -33.52,
-   "vor": -3.0,
-   "war": -0.04
+   "vor": -6.2,
+   "war": -0.07
   },
   {
    "player": "5850",
@@ -400,8 +400,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": 5.45,
-   "vor": 16.05,
-   "war": 0.19
+   "vor": 33.05,
+   "war": 0.39
   },
   {
    "player": "2747",
@@ -415,8 +415,8 @@
    "bench_pts": 0.0,
    "wins": 5,
    "paa": -5.26,
-   "vor": -6.38,
-   "war": -0.08
+   "vor": -0.89,
+   "war": -0.01
   },
   {
    "player": "8161",
@@ -460,8 +460,8 @@
    "bench_pts": 18.4,
    "wins": 2,
    "paa": -14.13,
-   "vor": 3.25,
-   "war": 0.04
+   "vor": 20.25,
+   "war": 0.24
   },
   {
    "player": "DEN",
@@ -490,8 +490,8 @@
    "bench_pts": 34.1,
    "wins": 2,
    "paa": 10.65,
-   "vor": 15.69,
-   "war": 0.19
+   "vor": 25.89,
+   "war": 0.31
   },
   {
    "player": "12518",
@@ -520,8 +520,8 @@
    "bench_pts": 13.2,
    "wins": 1,
    "paa": -15.88,
-   "vor": -0.33,
-   "war": -0.0
+   "vor": 13.27,
+   "war": 0.16
   },
   {
    "player": "LAR",
@@ -550,8 +550,8 @@
    "bench_pts": 73.0,
    "wins": 2,
    "paa": -3.88,
-   "vor": 4.46,
-   "war": 0.05
+   "vor": 3.5,
+   "war": 0.04
   },
   {
    "player": "5870",
@@ -610,8 +610,8 @@
    "bench_pts": 43.8,
    "wins": 1,
    "paa": -16.42,
-   "vor": -11.76,
-   "war": -0.14
+   "vor": -12.4,
+   "war": -0.15
   },
   {
    "player": "11647",
@@ -625,8 +625,8 @@
    "bench_pts": 11.1,
    "wins": 0,
    "paa": -5.7,
-   "vor": -5.07,
-   "war": -0.06
+   "vor": -1.67,
+   "war": -0.02
   },
   {
    "player": "9511",
@@ -640,8 +640,8 @@
    "bench_pts": 34.1,
    "wins": 1,
    "paa": -8.95,
-   "vor": -6.27,
-   "war": -0.07
+   "vor": -2.87,
+   "war": -0.03
   },
   {
    "player": "6650",
@@ -655,8 +655,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -16.27,
-   "vor": -15.84,
-   "war": -0.19
+   "vor": -14.62,
+   "war": -0.17
   },
   {
    "player": "10218",
@@ -670,8 +670,8 @@
    "bench_pts": 32.3,
    "wins": 0,
    "paa": -11.17,
-   "vor": -8.58,
-   "war": -0.1
+   "vor": -8.9,
+   "war": -0.11
   },
   {
    "player": "13833",
@@ -685,8 +685,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -7.72,
-   "vor": -7.42,
-   "war": -0.09
+   "vor": -6.81,
+   "war": -0.08
   },
   {
    "player": "12484",
@@ -1274,7 +1274,7 @@
    "pts_team": 36.5,
    "starts_league": 3,
    "pts_league": 36.5,
-   "nfl_pts": 109.5
+   "nfl_pts": 121.4
   },
   {
    "round": 3,
@@ -2801,11 +2801,36 @@
  "injuries": {
   "games": 52,
   "players": 16,
-  "lost": 63.97,
-  "rank": 4,
+  "lost": 104.63,
+  "rank": 3,
   "games_rank": 3,
   "of": 12,
   "rows": [
+   {
+    "player": "9753",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "missed": 7,
+    "lost": 31.71,
+    "injuries": [
+     "Knee",
+     "Concussion"
+    ],
+    "weeks": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "kinds": [
+     "Out",
+     "PUP"
+    ],
+    "gs": 3
+   },
    {
     "player": "11564",
     "name": "Drake Maye",
@@ -2826,71 +2851,31 @@
     "gs": 9
    },
    {
-    "player": "6801",
-    "name": "Tee Higgins",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 13.42,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     12,
-     13
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 11
-   },
-   {
-    "player": "9753",
-    "name": "Zach Charbonnet",
+    "player": "8155",
+    "name": "Breece Hall",
     "pos": "RB",
-    "missed": 7,
-    "lost": 13.37,
+    "missed": 3,
+    "lost": 13.71,
     "injuries": [
-     "Knee"
+     "Quadricep"
     ],
     "weeks": [
-     1,
-     2,
-     3,
-     4,
-     5,
      6,
-     7
+     7,
+     8
     ],
     "kinds": [
      "Out",
-     "PUP"
+     "Questionable"
     ],
-    "gs": 3
-   },
-   {
-    "player": "7569",
-    "name": "Nico Collins",
-    "pos": "WR",
-    "missed": 2,
-    "lost": 9.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     2,
-     3
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 11
+    "gs": 4
    },
    {
     "player": "5850",
     "name": "Josh Jacobs",
     "pos": "RB",
     "missed": 2,
-    "lost": 6.42,
+    "lost": 13.22,
     "injuries": [
      "Finger"
     ],
@@ -2905,24 +2890,64 @@
     "gs": 5
    },
    {
-    "player": "8155",
-    "name": "Breece Hall",
-    "pos": "RB",
-    "missed": 3,
-    "lost": 3.51,
+    "player": "6801",
+    "name": "Tee Higgins",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 12.78,
     "injuries": [
-     "Quadricep"
+     "Hamstring"
+    ],
+    "weeks": [
+     12,
+     13
+    ],
+    "kinds": [
+     "Questionable"
+    ],
+    "gs": 11
+   },
+   {
+    "player": "7569",
+    "name": "Nico Collins",
+    "pos": "WR",
+    "missed": 2,
+    "lost": 8.36,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     2,
+     3
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 11
+   },
+   {
+    "player": "5892",
+    "name": "David Montgomery",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 6.6,
+    "injuries": [
+     "Groin",
+     "Foot"
     ],
     "weeks": [
      6,
      7,
-     8
+     9,
+     10,
+     14
     ],
     "kinds": [
+     "IR",
      "Out",
      "Questionable"
     ],
-    "gs": 4
+    "gs": 5
    },
    {
     "player": "12518",
@@ -2971,30 +2996,6 @@
      "IR"
     ],
     "gs": 0
-   },
-   {
-    "player": "5892",
-    "name": "David Montgomery",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 0.0,
-    "injuries": [
-     "Groin",
-     "Foot"
-    ],
-    "weeks": [
-     6,
-     7,
-     9,
-     10,
-     14
-    ],
-    "kinds": [
-     "IR",
-     "Out",
-     "Questionable"
-    ],
-    "gs": 5
    },
    {
     "player": "8161",

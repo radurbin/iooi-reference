@@ -325,8 +325,8 @@
    "bench_pts": 0.0,
    "wins": 7,
    "paa": 11.55,
-   "vor": 55.87,
-   "war": 0.66
+   "vor": 100.07,
+   "war": 1.18
   },
   {
    "player": "6790",
@@ -340,8 +340,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 26.77,
-   "vor": 64.06,
-   "war": 0.76
+   "vor": 104.86,
+   "war": 1.24
   },
   {
    "player": "6794",
@@ -355,8 +355,8 @@
    "bench_pts": 8.4,
    "wins": 7,
    "paa": 38.11,
-   "vor": 74.22,
-   "war": 0.88
+   "vor": 70.7,
+   "war": 0.84
   },
   {
    "player": "12519",
@@ -370,8 +370,8 @@
    "bench_pts": 24.8,
    "wins": 5,
    "paa": -3.83,
-   "vor": 32.92,
-   "war": 0.39
+   "vor": 29.4,
+   "war": 0.35
   },
   {
    "player": "8131",
@@ -430,8 +430,8 @@
    "bench_pts": 0.0,
    "wins": 7,
    "paa": -34.5,
-   "vor": -7.66,
-   "war": -0.09
+   "vor": 19.54,
+   "war": 0.23
   },
   {
    "player": "DET",
@@ -475,8 +475,8 @@
    "bench_pts": 57.85,
    "wins": 4,
    "paa": -26.38,
-   "vor": -7.36,
-   "war": -0.09
+   "vor": -9.6,
+   "war": -0.11
   },
   {
    "player": "7042",
@@ -490,8 +490,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 2.84,
-   "vor": 0.3,
-   "war": 0.0
+   "vor": 3.35,
+   "war": 0.04
   },
   {
    "player": "4195",
@@ -505,8 +505,8 @@
    "bench_pts": 40.6,
    "wins": 4,
    "paa": -36.46,
-   "vor": -37.58,
-   "war": -0.44
+   "vor": -32.09,
+   "war": -0.38
   },
   {
    "player": "8134",
@@ -520,8 +520,8 @@
    "bench_pts": 119.7,
    "wins": 1,
    "paa": -11.0,
-   "vor": -3.04,
-   "war": -0.04
+   "vor": -4.0,
+   "war": -0.05
   },
   {
    "player": "SF",
@@ -550,7 +550,7 @@
    "bench_pts": 72.0,
    "wins": 0,
    "paa": -7.09,
-   "vor": -2.98,
+   "vor": -3.3,
    "war": -0.04
   },
   {
@@ -1456,11 +1456,32 @@
  "injuries": {
   "games": 16,
   "players": 7,
-  "lost": 27.84,
+  "lost": 43.06,
   "rank": 7,
   "games_rank": 12,
   "of": 12,
   "rows": [
+   {
+    "player": "7543",
+    "name": "Travis Etienne Jr.",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 12.2,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 8
+   },
    {
     "player": "8183",
     "name": "Brock Purdy",
@@ -1475,6 +1496,23 @@
     ],
     "kinds": [
      "Out"
+    ],
+    "gs": 12
+   },
+   {
+    "player": "6790",
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "missed": 1,
+    "lost": 8.68,
+    "injuries": [
+     "Knee"
+    ],
+    "weeks": [
+     14
+    ],
+    "kinds": [
+     "Questionable"
     ],
     "gs": 12
    },
@@ -1501,7 +1539,7 @@
     "name": "Justin Jefferson",
     "pos": "WR",
     "missed": 1,
-    "lost": 6.0,
+    "lost": 5.68,
     "injuries": [
      "Ankle"
     ],
@@ -1512,44 +1550,6 @@
      "Out"
     ],
     "gs": 11
-   },
-   {
-    "player": "6790",
-    "name": "D'Andre Swift",
-    "pos": "RB",
-    "missed": 1,
-    "lost": 5.34,
-    "injuries": [
-     "Knee"
-    ],
-    "weeks": [
-     14
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 12
-   },
-   {
-    "player": "7543",
-    "name": "Travis Etienne Jr.",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 0.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     4,
-     5,
-     6,
-     7,
-     9
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 8
    },
    {
     "player": "12483",

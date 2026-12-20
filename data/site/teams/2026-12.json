@@ -311,8 +311,8 @@
    "bench_pts": 5.7,
    "wins": 3,
    "paa": 12.31,
-   "vor": 46.92,
-   "war": 0.55
+   "vor": 43.4,
+   "war": 0.51
   },
   {
    "player": "4892",
@@ -341,8 +341,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": -47.8,
-   "vor": -8.17,
-   "war": -0.1
+   "vor": 29.23,
+   "war": 0.35
   },
   {
    "player": "11539",
@@ -356,8 +356,8 @@
    "bench_pts": 15.7,
    "wins": 4,
    "paa": 2.2,
-   "vor": 2.08,
-   "war": 0.02
+   "vor": 8.79,
+   "war": 0.1
   },
   {
    "player": "13337",
@@ -371,8 +371,8 @@
    "bench_pts": 51.4,
    "wins": 4,
    "paa": -5.18,
-   "vor": 15.91,
-   "war": 0.19
+   "vor": 39.71,
+   "war": 0.47
   },
   {
    "player": "2449",
@@ -386,8 +386,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": -20.26,
-   "vor": 6.88,
-   "war": 0.08
+   "vor": 4.0,
+   "war": 0.05
   },
   {
    "player": "10859",
@@ -446,8 +446,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 28.41,
-   "vor": 38.96,
-   "war": 0.46
+   "vor": 38.0,
+   "war": 0.45
   },
   {
    "player": "8136",
@@ -461,8 +461,8 @@
    "bench_pts": 3.0,
    "wins": 2,
    "paa": -63.1,
-   "vor": -46.56,
-   "war": -0.55
+   "vor": -19.36,
+   "war": -0.23
   },
   {
    "player": "7553",
@@ -491,8 +491,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -1.95,
-   "vor": 9.29,
-   "war": 0.11
+   "vor": 19.49,
+   "war": 0.23
   },
   {
    "player": "BAL",
@@ -521,8 +521,8 @@
    "bench_pts": 61.7,
    "wins": 2,
    "paa": -16.05,
-   "vor": -3.42,
-   "war": -0.04
+   "vor": -4.7,
+   "war": -0.06
   },
   {
    "player": "6130",
@@ -536,8 +536,8 @@
    "bench_pts": 12.6,
    "wins": 0,
    "paa": -21.1,
-   "vor": -14.88,
-   "war": -0.18
+   "vor": -1.28,
+   "war": -0.02
   },
   {
    "player": "2020",
@@ -551,8 +551,8 @@
    "bench_pts": 49.2,
    "wins": 0,
    "paa": 10.68,
-   "vor": 7.14,
-   "war": 0.08
+   "vor": 8.97,
+   "war": 0.11
   },
   {
    "player": "5854",
@@ -596,8 +596,8 @@
    "bench_pts": 36.2,
    "wins": 2,
    "paa": -24.09,
-   "vor": -14.64,
-   "war": -0.17
+   "vor": -15.6,
+   "war": -0.18
   },
   {
    "player": "5012",
@@ -671,7 +671,7 @@
    "bench_pts": 1.4,
    "wins": 0,
    "paa": -8.69,
-   "vor": -5.68,
+   "vor": -6.0,
    "war": -0.07
   },
   {
@@ -701,8 +701,8 @@
    "bench_pts": 6.6,
    "wins": 0,
    "paa": -10.5,
-   "vor": -8.78,
-   "war": -0.1
+   "vor": -9.1,
+   "war": -0.11
   },
   {
    "player": "8122",
@@ -716,8 +716,8 @@
    "bench_pts": 15.55,
    "wins": 0,
    "paa": -15.6,
-   "vor": -11.67,
-   "war": -0.14
+   "vor": -8.27,
+   "war": -0.1
   },
   {
    "player": "13278",
@@ -761,7 +761,7 @@
    "bench_pts": 19.1,
    "wins": 0,
    "paa": -14.79,
-   "vor": -10.68,
+   "vor": -11.0,
    "war": -0.13
   },
   {
@@ -791,7 +791,7 @@
    "bench_pts": 3.2,
    "wins": 0,
    "paa": -13.59,
-   "vor": -10.68,
+   "vor": -11.0,
    "war": -0.13
   },
   {
@@ -2589,17 +2589,35 @@
  "injuries": {
   "games": 43,
   "players": 15,
-  "lost": 21.25,
-  "rank": 10,
+  "lost": 32.41,
+  "rank": 9,
   "games_rank": 8,
   "of": 12,
   "rows": [
+   {
+    "player": "8155",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 9.14,
+    "injuries": [
+     "Quadricep"
+    ],
+    "weeks": [
+     4,
+     5
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 3
+   },
    {
     "player": "13279",
     "name": "Carnell Tate",
     "pos": "WR",
     "missed": 2,
-    "lost": 9.56,
+    "lost": 8.92,
     "injuries": [
      "Shoulder"
     ],
@@ -2634,29 +2652,31 @@
     "gs": 5
    },
    {
-    "player": "8155",
-    "name": "Breece Hall",
+    "player": "12481",
+    "name": "Cam Skattebo",
     "pos": "RB",
     "missed": 2,
-    "lost": 2.34,
+    "lost": 5.32,
     "injuries": [
-     "Quadricep"
+     "Hamstring",
+     "Calf"
     ],
     "weeks": [
-     4,
-     5
+     9,
+     13
     ],
     "kinds": [
+     "Doubtful",
      "Out"
     ],
-    "gs": 3
+    "gs": 11
    },
    {
     "player": "2449",
     "name": "Stefon Diggs",
     "pos": "WR",
     "missed": 1,
-    "lost": 1.61,
+    "lost": 1.29,
     "injuries": [
      "Hamstring"
     ],
@@ -2773,26 +2793,6 @@
      "Out"
     ],
     "gs": 4
-   },
-   {
-    "player": "12481",
-    "name": "Cam Skattebo",
-    "pos": "RB",
-    "missed": 2,
-    "lost": 0.0,
-    "injuries": [
-     "Hamstring",
-     "Calf"
-    ],
-    "weeks": [
-     9,
-     13
-    ],
-    "kinds": [
-     "Doubtful",
-     "Out"
-    ],
-    "gs": 11
    },
    {
     "player": "13477",

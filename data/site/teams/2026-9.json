@@ -311,8 +311,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 68.13,
-   "vor": 111.09,
-   "war": 1.31
+   "vor": 155.29,
+   "war": 1.84
   },
   {
    "player": "7523",
@@ -356,8 +356,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 9.11,
-   "vor": 51.36,
-   "war": 0.61
+   "vor": 47.2,
+   "war": 0.56
   },
   {
    "player": "8144",
@@ -371,8 +371,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 31.56,
-   "vor": 62.8,
-   "war": 0.74
+   "vor": 59.6,
+   "war": 0.7
   },
   {
    "player": "11646",
@@ -386,8 +386,8 @@
    "bench_pts": 33.8,
    "wins": 3,
    "paa": -41.0,
-   "vor": -7.38,
-   "war": -0.09
+   "vor": -10.9,
+   "war": -0.13
   },
   {
    "player": "10236",
@@ -416,8 +416,8 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": 3.9,
-   "vor": 22.55,
-   "war": 0.27
+   "vor": 39.55,
+   "war": 0.47
   },
   {
    "player": "MIN",
@@ -446,8 +446,8 @@
    "bench_pts": 100.6,
    "wins": 1,
    "paa": -4.8,
-   "vor": 13.2,
-   "war": 0.16
+   "vor": 11.6,
+   "war": 0.14
   },
   {
    "player": "6650",
@@ -461,8 +461,8 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": 13.55,
-   "vor": 14.7,
-   "war": 0.17
+   "vor": 17.75,
+   "war": 0.21
   },
   {
    "player": "5119",
@@ -476,8 +476,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 8.01,
-   "vor": 8.74,
-   "war": 0.1
+   "vor": 10.57,
+   "war": 0.12
   },
   {
    "player": "1373",
@@ -506,8 +506,8 @@
    "bench_pts": 23.5,
    "wins": 1,
    "paa": -48.6,
-   "vor": -33.65,
-   "war": -0.4
+   "vor": -16.65,
+   "war": -0.2
   },
   {
    "player": "12530",
@@ -521,8 +521,8 @@
    "bench_pts": 111.25,
    "wins": 0,
    "paa": -4.16,
-   "vor": 0.89,
-   "war": 0.01
+   "vor": 0.25,
+   "war": 0.0
   },
   {
    "player": "GB",
@@ -551,8 +551,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -5.92,
-   "vor": -7.44,
-   "war": -0.09
+   "vor": -6.22,
+   "war": -0.07
   },
   {
    "player": "10859",
@@ -581,8 +581,8 @@
    "bench_pts": 75.0,
    "wins": 0,
    "paa": -22.75,
-   "vor": -16.54,
-   "war": -0.2
+   "vor": -9.74,
+   "war": -0.12
   },
   {
    "player": "13330",
@@ -611,8 +611,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -8.78,
-   "vor": -7.37,
-   "war": -0.09
+   "vor": -3.97,
+   "war": -0.05
   },
   {
    "player": "13287",
@@ -626,8 +626,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -13.5,
-   "vor": -9.57,
-   "war": -0.11
+   "vor": -6.17,
+   "war": -0.07
   },
   {
    "player": "4993",
@@ -656,8 +656,8 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": -15.08,
-   "vor": -15.84,
-   "war": -0.19
+   "vor": -14.62,
+   "war": -0.17
   },
   {
    "player": "DAL",
@@ -686,8 +686,8 @@
    "bench_pts": 27.0,
    "wins": 1,
    "paa": -11.5,
-   "vor": -10.87,
-   "war": -0.13
+   "vor": -7.47,
+   "war": -0.09
   },
   {
    "player": "13311",
@@ -2649,17 +2649,41 @@
  "injuries": {
   "games": 27,
   "players": 9,
-  "lost": 8.52,
+  "lost": 15.04,
   "rank": 12,
   "games_rank": 11,
   "of": 12,
   "rows": [
    {
+    "player": "13287",
+    "name": "Jeremiyah Love",
+    "pos": "RB",
+    "missed": 7,
+    "lost": 5.6,
+    "injuries": [
+     "Ankle"
+    ],
+    "weeks": [
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "kinds": [
+     "IR",
+     "Out"
+    ],
+    "gs": 1
+   },
+   {
     "player": "10232",
     "name": "Michael Wilson",
     "pos": "WR",
     "missed": 2,
-    "lost": 5.86,
+    "lost": 5.22,
     "injuries": [
      "Neck"
     ],
@@ -2673,45 +2697,11 @@
     "gs": 0
    },
    {
-    "player": "10236",
-    "name": "Dalton Kincaid",
-    "pos": "TE",
-    "missed": 1,
-    "lost": 1.35,
-    "injuries": [
-     "Thumb"
-    ],
-    "weeks": [
-     11
-    ],
-    "kinds": [
-     "Doubtful"
-    ],
-    "gs": 9
-   },
-   {
-    "player": "11646",
-    "name": "Jalen Coker",
-    "pos": "WR",
-    "missed": 1,
-    "lost": 1.31,
-    "injuries": [
-     "Quadricep"
-    ],
-    "weeks": [
-     4
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 11
-   },
-   {
     "player": "8154",
     "name": "Brian Robinson Jr.",
     "pos": "RB",
     "missed": 7,
-    "lost": 0.0,
+    "lost": 2.52,
     "injuries": [
      "Hamstring"
     ],
@@ -2731,28 +2721,38 @@
     "gs": 0
    },
    {
-    "player": "13287",
-    "name": "Jeremiyah Love",
-    "pos": "RB",
-    "missed": 7,
-    "lost": 0.0,
+    "player": "11646",
+    "name": "Jalen Coker",
+    "pos": "WR",
+    "missed": 1,
+    "lost": 0.99,
     "injuries": [
-     "Ankle"
+     "Quadricep"
     ],
     "weeks": [
-     6,
-     7,
-     9,
-     10,
-     11,
-     12,
-     13
+     4
     ],
     "kinds": [
-     "IR",
-     "Out"
+     "Questionable"
     ],
-    "gs": 1
+    "gs": 11
+   },
+   {
+    "player": "10236",
+    "name": "Dalton Kincaid",
+    "pos": "TE",
+    "missed": 1,
+    "lost": 0.71,
+    "injuries": [
+     "Thumb"
+    ],
+    "weeks": [
+     11
+    ],
+    "kinds": [
+     "Doubtful"
+    ],
+    "gs": 9
    },
    {
     "player": "13286",

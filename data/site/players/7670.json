@@ -777,7 +777,7 @@
    {
     "season": "2026",
     "nfl": "BUF",
-    "missed": 6,
+    "missed": 7,
     "lost": 0.0,
     "injuries": [
      "Hamstring",
@@ -789,7 +789,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR",
@@ -834,6 +835,13 @@
      },
      {
       "week": 14,
+      "kind": "IR",
+      "injury": "Hamstring",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Hamstring",
       "franchise": null,
@@ -972,15 +980,16 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 14,
+    "to": 15,
     "weeks": [
      10,
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 5,
+    "missed": 6,
     "nfl": "BUF",
     "injury": "Hamstring",
     "kinds": [

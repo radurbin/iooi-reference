@@ -89,8 +89,8 @@
    "best": 5.2,
    "wins": 1,
    "paa": -16.42,
-   "vor": -11.76,
-   "war": -0.14
+   "vor": -12.4,
+   "war": -0.15
   }
  ],
  "totals": {
@@ -102,7 +102,7 @@
   "best": 5.2,
   "wins": 2,
   "paa": -38.06,
-  "vor": -29.26,
+  "vor": -29.9,
   "war": -0.35
  },
  "nfl": [
@@ -132,7 +132,7 @@
    "team": "PHI",
    "g": 6,
    "pts": 53.4,
-   "rank": 92
+   "rank": 93
   }
  ],
  "history": [
@@ -593,8 +593,8 @@
    "proj": 9.35,
    "won": true,
    "paa": -8.42,
-   "vor": -5.48,
-   "war": -0.06476693191516111
+   "vor": -5.8,
+   "war": -0.06854894253794425
   },
   {
    "season": "2026",
@@ -644,8 +644,8 @@
    "proj": 4.8,
    "won": false,
    "paa": -8.0,
-   "vor": -6.28,
-   "war": -0.07422195847211895
+   "vor": -6.6,
+   "war": -0.07800396909490206
   }
  ],
  "status": {
@@ -677,16 +677,16 @@
    "stat": "WAR",
    "value": -0.35,
    "digits": 2,
-   "rank": 393,
+   "rank": 395,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -29.3,
+   "value": -29.9,
    "digits": 1,
-   "rank": 393,
+   "rank": 395,
    "of": 430
   },
   {
@@ -767,9 +767,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": -0.14,
+   "value": -0.15,
    "digits": 2,
-   "rank": 65,
+   "rank": 66,
    "of": 71,
    "franchise": 8
   },
@@ -887,7 +887,7 @@
  "similar": [],
  "hof": {
   "score": 1.0,
-  "rank": 309,
+  "rank": 310,
   "of": 430,
   "war": 0.0,
   "starts": 1.0,
@@ -1211,7 +1211,7 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 7,
+    "missed": 8,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -1223,7 +1223,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR",
@@ -1275,6 +1276,13 @@
      },
      {
       "week": 14,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Ankle",
       "franchise": null,
@@ -1339,7 +1347,7 @@
    {
     "season": "2026",
     "from": 7,
-    "to": 14,
+    "to": 15,
     "weeks": [
      7,
      8,
@@ -1347,9 +1355,10 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 7,
+    "missed": 8,
     "nfl": "PHI",
     "injury": "Ankle",
     "kinds": [

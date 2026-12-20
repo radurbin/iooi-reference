@@ -77,7 +77,7 @@
    "team": "CHI",
    "g": 11,
    "pts": 94.7,
-   "rank": 22
+   "rank": 23
   }
  ],
  "history": [
@@ -734,7 +734,7 @@
    "stat": "WAR",
    "value": 0.24,
    "digits": 2,
-   "rank": 153,
+   "rank": 161,
    "of": 430
   },
   {
@@ -743,7 +743,7 @@
    "stat": "VOR",
    "value": 20.6,
    "digits": 1,
-   "rank": 153,
+   "rank": 161,
    "of": 430
   },
   {
@@ -912,7 +912,7 @@
  ],
  "hof": {
   "score": 5.9,
-  "rank": 189,
+  "rank": 196,
   "of": 430,
   "war": 2.4,
   "starts": 3.5,
@@ -1109,14 +1109,15 @@
    {
     "season": "2026",
     "nfl": "CHI",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.02,
     "injuries": [
      "Knee"
     ],
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "Out"
@@ -1136,6 +1137,13 @@
       "injury": "Knee",
       "franchise": 5,
       "team": "St. Brown VS Board💍"
+     },
+     {
+      "week": 15,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1166,12 +1174,13 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 14,
+    "to": 15,
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "CHI",
     "injury": "Knee",
     "kinds": [
@@ -1191,7 +1200,7 @@
    "status": "Out",
    "injury": "Knee",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

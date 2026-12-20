@@ -325,8 +325,8 @@
    "bench_pts": 25.9,
    "wins": 3,
    "paa": 53.32,
-   "vor": 90.02,
-   "war": 1.06
+   "vor": 86.5,
+   "war": 1.02
   },
   {
    "player": "9487",
@@ -340,8 +340,8 @@
    "bench_pts": 0.0,
    "wins": 3,
    "paa": 6.94,
-   "vor": 40.32,
-   "war": 0.48
+   "vor": 36.8,
+   "war": 0.43
   },
   {
    "player": "6797",
@@ -370,8 +370,8 @@
    "bench_pts": 6.6,
    "wins": 3,
    "paa": 9.98,
-   "vor": 35.31,
-   "war": 0.42
+   "vor": 59.11,
+   "war": 0.7
   },
   {
    "player": "12534",
@@ -385,8 +385,8 @@
    "bench_pts": 21.4,
    "wins": 2,
    "paa": -32.73,
-   "vor": -11.66,
-   "war": -0.14
+   "vor": 15.54,
+   "war": 0.18
   },
   {
    "player": "5001",
@@ -415,8 +415,8 @@
    "bench_pts": 11.1,
    "wins": 1,
    "paa": -39.61,
-   "vor": -16.09,
-   "war": -0.19
+   "vor": 7.71,
+   "war": 0.09
   },
   {
    "player": "7839",
@@ -430,8 +430,8 @@
    "bench_pts": 5.0,
    "wins": 1,
    "paa": 10.63,
-   "vor": 10.0,
-   "war": 0.12
+   "vor": 13.05,
+   "war": 0.15
   },
   {
    "player": "5872",
@@ -445,8 +445,8 @@
    "bench_pts": 71.9,
    "wins": 1,
    "paa": -14.63,
-   "vor": 1.8,
-   "war": 0.02
+   "vor": 0.2,
+   "war": 0.0
   },
   {
    "player": "10213",
@@ -460,8 +460,8 @@
    "bench_pts": 92.7,
    "wins": 2,
    "paa": -32.73,
-   "vor": -13.78,
-   "war": -0.16
+   "vor": -15.7,
+   "war": -0.19
   },
   {
    "player": "9229",
@@ -490,8 +490,8 @@
    "bench_pts": 46.6,
    "wins": 2,
    "paa": -38.59,
-   "vor": -22.45,
-   "war": -0.27
+   "vor": -5.45,
+   "war": -0.06
   },
   {
    "player": "2505",
@@ -520,8 +520,8 @@
    "bench_pts": 108.3,
    "wins": 2,
    "paa": -9.11,
-   "vor": -1.54,
-   "war": -0.02
+   "vor": -2.5,
+   "war": -0.03
   },
   {
    "player": "7021",
@@ -535,8 +535,8 @@
    "bench_pts": 5.9,
    "wins": 1,
    "paa": -38.91,
-   "vor": -29.33,
-   "war": -0.35
+   "vor": -15.73,
+   "war": -0.19
   },
   {
    "player": "CLE",
@@ -565,8 +565,8 @@
    "bench_pts": 63.3,
    "wins": 1,
    "paa": -25.32,
-   "vor": -16.94,
-   "war": -0.2
+   "vor": -17.9,
+   "war": -0.21
   },
   {
    "player": "650",
@@ -580,8 +580,8 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": -5.55,
-   "vor": -6.54,
-   "war": -0.08
+   "vor": -5.32,
+   "war": -0.06
   },
   {
    "player": "CAR",
@@ -625,8 +625,8 @@
    "bench_pts": 78.6,
    "wins": 0,
    "paa": -23.43,
-   "vor": -20.14,
-   "war": -0.24
+   "vor": -13.34,
+   "war": -0.16
   },
   {
    "player": "MIA",
@@ -2123,17 +2123,39 @@
  "injuries": {
   "games": 45,
   "players": 11,
-  "lost": 35.2,
+  "lost": 48.91,
   "rank": 6,
   "games_rank": 6,
   "of": 12,
   "rows": [
    {
+    "player": "12534",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 23.0,
+    "injuries": [
+     "Thumb"
+    ],
+    "weeks": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 8
+   },
+   {
     "player": "9487",
     "name": "Parker Washington",
     "pos": "WR",
     "missed": 3,
-    "lost": 15.3,
+    "lost": 14.34,
     "injuries": [
      "Shoulder"
     ],
@@ -2152,7 +2174,7 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "missed": 4,
-    "lost": 11.96,
+    "lost": 10.68,
     "injuries": [
      "Hamstring",
      "Shoulder"
@@ -2169,33 +2191,48 @@
     "gs": 5
    },
    {
-    "player": "12534",
-    "name": "Kyle Monangai",
+    "player": "6797",
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "missed": 1,
+    "lost": 0.85,
+    "injuries": [
+     "Concussion"
+    ],
+    "weeks": [
+     12
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 10
+   },
+   {
+    "player": "8408",
+    "name": "Jordan Mason",
     "pos": "RB",
-    "missed": 5,
-    "lost": 6.1,
+    "missed": 4,
+    "lost": 0.04,
     "injuries": [
      "Thumb"
     ],
     "weeks": [
-     5,
-     6,
-     7,
-     8,
-     9
+     2,
+     3,
+     4,
+     5
     ],
     "kinds": [
-     "Out",
-     "Questionable"
+     "IR"
     ],
-    "gs": 8
+    "gs": 7
    },
    {
     "player": "8142",
     "name": "Alec Pierce",
     "pos": "WR",
     "missed": 11,
-    "lost": 0.99,
+    "lost": 0.0,
     "injuries": [
      "Heel"
     ],
@@ -2216,23 +2253,6 @@
      "IR"
     ],
     "gs": 0
-   },
-   {
-    "player": "6797",
-    "name": "Justin Herbert",
-    "pos": "QB",
-    "missed": 1,
-    "lost": 0.85,
-    "injuries": [
-     "Concussion"
-    ],
-    "weeks": [
-     12
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 10
    },
    {
     "player": "13302",
@@ -2259,26 +2279,6 @@
      "IR"
     ],
     "gs": 0
-   },
-   {
-    "player": "8408",
-    "name": "Jordan Mason",
-    "pos": "RB",
-    "missed": 4,
-    "lost": 0.0,
-    "injuries": [
-     "Thumb"
-    ],
-    "weeks": [
-     2,
-     3,
-     4,
-     5
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 7
    },
    {
     "player": "9504",
