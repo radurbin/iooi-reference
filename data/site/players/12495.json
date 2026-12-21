@@ -48,8 +48,8 @@
    "best": 19.9,
    "wins": 4,
    "paa": -14.42,
-   "vor": 26.08,
-   "war": 0.31
+   "vor": 24.46,
+   "war": 0.29
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 19.9,
   "wins": 7,
   "paa": -141.19,
-  "vor": -39.4,
-  "war": -0.47
+  "vor": -41.02,
+  "war": -0.48
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "MIA",
    "g": 12,
    "pts": 143.8,
-   "rank": 26
+   "rank": 27
   }
  ],
  "history": [
@@ -479,8 +479,8 @@
    "proj": 14.65,
    "won": true,
    "paa": 2.23,
-   "vor": 10.43,
-   "war": 0.12326990873633767
+   "vor": 10.16,
+   "war": 0.12007883727336441
   },
   {
    "season": "2026",
@@ -514,8 +514,8 @@
    "proj": 16.32,
    "won": true,
    "paa": -4.53,
-   "vor": -0.37,
-   "war": -0.004372949782592995
+   "vor": -0.64,
+   "war": -0.0075640212455662615
   },
   {
    "season": "2026",
@@ -533,8 +533,8 @@
    "proj": 14.63,
    "won": true,
    "paa": -1.29,
-   "vor": 8.13,
-   "war": 0.09608670738508393
+   "vor": 7.86,
+   "war": 0.09289563592211066
   },
   {
    "season": "2026",
@@ -552,8 +552,8 @@
    "proj": 12.89,
    "won": false,
    "paa": -4.38,
-   "vor": 0.43,
-   "war": 0.005082076774364831
+   "vor": 0.16,
+   "war": 0.0018910053113915654
   },
   {
    "season": "2026",
@@ -571,8 +571,8 @@
    "proj": 14.45,
    "won": true,
    "paa": 0.07,
-   "vor": 10.53,
-   "war": 0.12445178705595739
+   "vor": 10.26,
+   "war": 0.12126071559298413
   },
   {
    "season": "2026",
@@ -590,8 +590,8 @@
    "proj": 11.11,
    "won": false,
    "paa": -6.52,
-   "vor": -3.07,
-   "war": -0.03628366441232566
+   "vor": -3.34,
+   "war": -0.03947473587529893
   },
   {
    "season": "2026",
@@ -627,7 +627,7 @@
    "gs": 17,
    "pts": 143.9,
    "ppg": 8.46,
-   "war": -0.24
+   "war": -0.25
   },
   {
    "player": "6151",
@@ -641,7 +641,7 @@
   {
    "player": "12469",
    "name": "Dylan Sampson",
-   "score": 846,
+   "score": 845,
    "gs": 9,
    "pts": 62.25,
    "ppg": 6.92,
@@ -685,18 +685,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.47,
+   "value": -0.48,
    "digits": 2,
-   "rank": 405,
+   "rank": 408,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -39.4,
+   "value": -41.0,
    "digits": 1,
-   "rank": 405,
+   "rank": 408,
    "of": 430
   },
   {
@@ -757,7 +757,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.47,
+   "value": -0.48,
    "digits": 2,
    "rank": 97,
    "of": 100
@@ -786,7 +786,7 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 0.31,
+   "value": 0.29,
    "digits": 2,
    "rank": 18,
    "of": 71,
@@ -1077,16 +1077,18 @@
    {
     "season": "2026",
     "nfl": "MIA",
-    "missed": 1,
-    "lost": 2.61,
+    "missed": 2,
+    "lost": 2.34,
     "injuries": [
      "Ankle"
     ],
     "weeks": [
-     14
+     14,
+     15
     ],
     "kinds": [
-     "Doubtful"
+     "Doubtful",
+     "Questionable"
     ],
     "rostered": 1,
     "games": [
@@ -1096,6 +1098,13 @@
       "injury": "Ankle",
       "franchise": 3,
       "team": "Kolkata Kommies"
+     },
+     {
+      "week": 15,
+      "kind": "Questionable",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1104,15 +1113,17 @@
    {
     "season": "2026",
     "from": 14,
-    "to": 14,
+    "to": 15,
     "weeks": [
-     14
+     14,
+     15
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "MIA",
     "injury": "Ankle",
     "kinds": [
-     "Doubtful"
+     "Doubtful",
+     "Questionable"
     ],
     "teams": [
      {
@@ -1121,14 +1132,14 @@
      }
     ],
     "rostered": 1,
-    "lost": 2.61
+    "lost": 2.34
    }
   ],
   "now": {
-   "status": "Questionable",
+   "status": "Out",
    "injury": "Ankle",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

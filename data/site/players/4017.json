@@ -64,8 +64,8 @@
    "best": 22.18,
    "wins": 3,
    "paa": -6.09,
-   "vor": 8.06,
-   "war": 0.1
+   "vor": 12.36,
+   "war": 0.15
   }
  ],
  "totals": {
@@ -77,8 +77,8 @@
   "best": 22.18,
   "wins": 9,
   "paa": -54.88,
-  "vor": -15.76,
-  "war": -0.19
+  "vor": -11.46,
+  "war": -0.14
  },
  "nfl": [
   {
@@ -662,8 +662,8 @@
    "proj": 14.46,
    "won": true,
    "paa": -1.6,
-   "vor": -0.1,
-   "war": -0.0011818783196197284
+   "vor": 0.76,
+   "war": 0.008982275229109936
   },
   {
    "season": "2026",
@@ -681,8 +681,8 @@
    "proj": 14.2,
    "won": false,
    "paa": -6.99,
-   "vor": -0.92,
-   "war": -0.010873280540501502
+   "vor": -0.06,
+   "war": -0.000709126991771837
   },
   {
    "season": "2026",
@@ -700,8 +700,8 @@
    "proj": 14.29,
    "won": false,
    "paa": -5.69,
-   "vor": -3.46,
-   "war": -0.0408929898588426
+   "vor": -2.6,
+   "war": -0.030728836310112938
   },
   {
    "season": "2026",
@@ -767,8 +767,8 @@
    "proj": 15.48,
    "won": true,
    "paa": 4.53,
-   "vor": 8.46,
-   "war": 0.09998690583982903
+   "vor": 9.32,
+   "war": 0.11015105938855868
   },
   {
    "season": "2026",
@@ -802,8 +802,8 @@
    "proj": 15.62,
    "won": true,
    "paa": 3.66,
-   "vor": 4.08,
-   "war": 0.04822063544048492
+   "vor": 4.94,
+   "war": 0.058384788989214585
   },
   {
    "season": "2026",
@@ -846,21 +846,21 @@
    "gs": 13,
    "pts": 164.56,
    "ppg": 12.66,
-   "war": -0.17
+   "war": -0.15
   },
   {
    "player": "11559",
    "name": "Michael Penix Jr.",
-   "score": 934,
+   "score": 935,
    "gs": 11,
    "pts": 142.98,
    "ppg": 13.0,
-   "war": 0.07
+   "war": 0.12
   },
   {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 899,
+   "score": 901,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
@@ -869,7 +869,7 @@
   {
    "player": "4179",
    "name": "Joshua Dobbs",
-   "score": 895,
+   "score": 894,
    "gs": 9,
    "pts": 109.08,
    "ppg": 12.12,
@@ -878,7 +878,7 @@
   {
    "player": "9999",
    "name": "Will Levis",
-   "score": 826,
+   "score": 824,
    "gs": 11,
    "pts": 114.72,
    "ppg": 10.43,
@@ -913,18 +913,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.19,
+   "value": -0.14,
    "digits": 2,
-   "rank": 351,
+   "rank": 321,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -15.8,
+   "value": -11.5,
    "digits": 1,
-   "rank": 352,
+   "rank": 324,
    "of": 430
   },
   {
@@ -985,9 +985,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.19,
+   "value": -0.14,
    "digits": 2,
-   "rank": 62,
+   "rank": 59,
    "of": 70
   },
   {
@@ -1014,9 +1014,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.1,
+   "value": 0.15,
    "digits": 2,
-   "rank": 18,
+   "rank": 12,
    "of": 52,
    "franchise": 12
   },
@@ -1056,7 +1056,7 @@
    "stat": "WAR",
    "value": -0.28,
    "digits": 2,
-   "rank": 64,
+   "rank": 63,
    "of": 68,
    "franchise": 9
   },
@@ -1838,8 +1838,8 @@
    {
     "season": "2026",
     "nfl": "CLE",
-    "missed": 3,
-    "lost": 7.74,
+    "missed": 4,
+    "lost": 10.32,
     "injuries": [
      "Knee - ACL",
      "Concussion"
@@ -1847,7 +1847,8 @@
     "weeks": [
      9,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR",
@@ -1875,6 +1876,13 @@
       "injury": "Knee - ACL",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Knee - ACL",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2036,17 +2044,18 @@
      }
     ],
     "rostered": 1,
-    "lost": 2.58
+    "lost": 3.44
    },
    {
     "season": "2026",
     "from": 13,
-    "to": 14,
+    "to": 15,
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "CLE",
     "injury": "Knee - ACL",
     "kinds": [
@@ -2059,14 +2068,14 @@
      }
     ],
     "rostered": 2,
-    "lost": 5.16
+    "lost": 6.88
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Knee - ACL",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

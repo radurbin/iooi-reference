@@ -68,7 +68,7 @@
    "team": "DAL",
    "g": 7,
    "pts": 26.6,
-   "rank": 81
+   "rank": 82
   }
  ],
  "history": [
@@ -670,7 +670,7 @@
    {
     "season": "2026",
     "nfl": "DAL",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Knee - ACL + MCL",
@@ -680,7 +680,8 @@
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
     "kinds": [
      "IR"
@@ -710,6 +711,13 @@
      },
      {
       "week": 13,
+      "kind": "IR",
+      "injury": "Knee - ACL + MCL",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Knee - ACL + MCL",
       "franchise": null,
@@ -776,14 +784,15 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 13,
+    "to": 15,
     "weeks": [
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "DAL",
     "injury": "Knee - ACL + MCL",
     "kinds": [

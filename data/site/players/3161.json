@@ -325,7 +325,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 204,
+   "rank": 202,
    "of": 430
   },
   {
@@ -388,7 +388,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 40,
+   "rank": 41,
    "of": 70
   },
   {
@@ -712,6 +712,31 @@
       "team": null
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "MIN",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Back"
+    ],
+    "weeks": [
+     15
+    ],
+    "kinds": [
+     "Inactive"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 15,
+      "kind": "Inactive",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -735,6 +760,23 @@
     "injury": "Shoulder",
     "kinds": [
      "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 15,
+    "to": 15,
+    "weeks": [
+     15
+    ],
+    "missed": 1,
+    "nfl": "MIN",
+    "injury": "Back",
+    "kinds": [
+     "Inactive"
     ],
     "teams": [],
     "rostered": 0,

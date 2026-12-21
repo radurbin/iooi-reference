@@ -55,8 +55,8 @@
    "best": 27.7,
    "wins": 0,
    "paa": -7.73,
-   "vor": 1.06,
-   "war": 0.01
+   "vor": 2.78,
+   "war": 0.03
   }
  ],
  "totals": {
@@ -68,8 +68,8 @@
   "best": 28.42,
   "wins": 8,
   "paa": 14.95,
-  "vor": 76.94,
-  "war": 0.91
+  "vor": 78.66,
+  "war": 0.93
  },
  "nfl": [
   {
@@ -84,7 +84,7 @@
    "team": "NYG",
    "g": 2,
    "pts": 28.5,
-   "rank": 48
+   "rank": 49
   }
  ],
  "history": [
@@ -414,8 +414,8 @@
    "proj": 18.96,
    "won": false,
    "paa": 9.21,
-   "vor": 13.98,
-   "war": 0.16522658908283802
+   "vor": 14.84,
+   "war": 0.17539074263156768
   },
   {
    "season": "2026",
@@ -433,8 +433,8 @@
    "proj": 18.18,
    "won": false,
    "paa": -16.94,
-   "vor": -12.92,
-   "war": -0.1526986788948689
+   "vor": -12.06,
+   "war": -0.14253452534613925
   },
   {
    "season": "2026",
@@ -631,6 +631,15 @@
  ],
  "similar": [
   {
+   "player": "3257",
+   "name": "Jacoby Brissett",
+   "score": 848,
+   "gs": 15,
+   "pts": 251.56,
+   "ppg": 16.77,
+   "war": 0.82
+  },
+  {
    "player": "8162",
    "name": "Sam Howell",
    "score": 848,
@@ -640,27 +649,18 @@
    "war": 0.26
   },
   {
-   "player": "3257",
-   "name": "Jacoby Brissett",
-   "score": 847,
-   "gs": 15,
-   "pts": 251.56,
-   "ppg": 16.77,
-   "war": 0.75
-  },
-  {
    "player": "9229",
    "name": "Anthony Richardson Sr.",
    "score": 770,
    "gs": 17,
    "pts": 267.78,
    "ppg": 15.75,
-   "war": 0.54
+   "war": 0.57
   },
   {
    "player": "7591",
    "name": "Justin Fields",
-   "score": 719,
+   "score": 720,
    "gs": 24,
    "pts": 401.96,
    "ppg": 16.75,
@@ -673,7 +673,7 @@
    "gs": 24,
    "pts": 407.12,
    "ppg": 16.96,
-   "war": 1.37
+   "war": 1.4
   }
  ],
  "status": {
@@ -704,18 +704,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.93,
    "digits": 2,
-   "rank": 86,
+   "rank": 85,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 76.9,
+   "value": 78.7,
    "digits": 1,
-   "rank": 86,
+   "rank": 85,
    "of": 430
   },
   {
@@ -776,7 +776,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.93,
    "digits": 2,
    "rank": 22,
    "of": 70
@@ -805,7 +805,7 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": 0.91,
+   "value": 0.93,
    "digits": 2,
    "rank": 7,
    "of": 58,
@@ -883,10 +883,10 @@
   }
  ],
  "hof": {
-  "score": 21.85,
-  "rank": 73,
+  "score": 22.05,
+  "rank": 72,
   "of": 430,
-  "war": 9.1,
+  "war": 9.3,
   "starts": 2.75,
   "black_ink": 0.0,
   "awards": 10.0,
@@ -979,72 +979,72 @@
    [
     "2026",
     1,
-    23.1
+    23.2
    ],
    [
     "2026",
     2,
-    21.85
+    22.05
    ],
    [
     "2026",
     3,
-    21.85
+    22.05
    ],
    [
     "2026",
     4,
-    21.85
+    22.05
    ],
    [
     "2026",
     5,
-    21.85
+    22.05
    ],
    [
     "2026",
     6,
-    21.85
+    22.05
    ],
    [
     "2026",
     7,
-    21.85
+    22.05
    ],
    [
     "2026",
     8,
-    21.85
+    22.05
    ],
    [
     "2026",
     9,
-    21.85
+    22.05
    ],
    [
     "2026",
     10,
-    21.85
+    22.05
    ],
    [
     "2026",
     11,
-    21.85
+    22.05
    ],
    [
     "2026",
     12,
-    21.85
+    22.05
    ],
    [
     "2026",
     13,
-    21.85
+    22.05
    ],
    [
     "2026",
     14,
-    21.85
+    22.05
    ]
   ],
   "benchmark": 100
@@ -1089,8 +1089,8 @@
    {
     "season": "2026",
     "nfl": "NYG",
-    "missed": 11,
-    "lost": 32.23,
+    "missed": 12,
+    "lost": 41.69,
     "injuries": [
      "Knee - Meniscus",
      "Knee"
@@ -1106,7 +1106,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -1189,6 +1190,13 @@
       "injury": "Knee - Meniscus",
       "franchise": 7,
       "team": "the dart side 🛸💍"
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Knee - Meniscus",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1220,7 +1228,7 @@
    {
     "season": "2026",
     "from": 3,
-    "to": 14,
+    "to": 15,
     "weeks": [
      3,
      4,
@@ -1232,9 +1240,10 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 11,
+    "missed": 12,
     "nfl": "NYG",
     "injury": "Knee - Meniscus",
     "kinds": [
@@ -1247,14 +1256,14 @@
      }
     ],
     "rostered": 11,
-    "lost": 32.23
+    "lost": 41.69
    }
   ],
   "now": {
    "status": "IR",
    "injury": "Knee - Meniscus",
    "since": null,
-   "streak": 11
+   "streak": 12
   }
  }
 }

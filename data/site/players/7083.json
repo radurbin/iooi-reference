@@ -73,8 +73,8 @@
    "best": 13.9,
    "wins": 0,
    "paa": -2.05,
-   "vor": 0.18,
-   "war": 0.0
+   "vor": 1.04,
+   "war": 0.01
   }
  ],
  "totals": {
@@ -86,8 +86,8 @@
   "best": 16.74,
   "wins": 2,
   "paa": -9.81,
-  "vor": 2.72,
-  "war": 0.03
+  "vor": 3.58,
+  "war": 0.04
  },
  "nfl": [
   {
@@ -116,7 +116,7 @@
    "team": "BAL",
    "g": 5,
    "pts": 56.48,
-   "rank": 38
+   "rank": 40
   }
  ],
  "history": [
@@ -422,8 +422,8 @@
    "proj": 12.83,
    "won": false,
    "paa": -2.05,
-   "vor": 0.18,
-   "war": 0.002127380975315511
+   "vor": 1.04,
+   "war": 0.012291534524045175
   },
   {
    "season": "2026",
@@ -469,18 +469,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.03,
+   "value": 0.04,
    "digits": 2,
-   "rank": 208,
+   "rank": 202,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 2.7,
+   "value": 3.6,
    "digits": 1,
-   "rank": 208,
+   "rank": 202,
    "of": 430
   },
   {
@@ -532,7 +532,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.03,
+   "value": 0.04,
    "digits": 2,
    "rank": 41,
    "of": 70
@@ -563,7 +563,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 35,
+   "rank": 34,
    "of": 71,
    "franchise": 3
   },
@@ -641,9 +641,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.0,
+   "value": 0.01,
    "digits": 2,
-   "rank": 36,
+   "rank": 35,
    "of": 66,
    "franchise": 5
   },
@@ -750,10 +750,10 @@
  ],
  "similar": [],
  "hof": {
-  "score": 1.05,
-  "rank": 309,
+  "score": 1.15,
+  "rank": 308,
   "of": 430,
-  "war": 0.3,
+  "war": 0.4,
   "starts": 0.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -946,47 +946,47 @@
    [
     "2026",
     6,
-    1.05
+    1.15
    ],
    [
     "2026",
     7,
-    1.05
+    1.15
    ],
    [
     "2026",
     8,
-    1.05
+    1.15
    ],
    [
     "2026",
     9,
-    1.05
+    1.15
    ],
    [
     "2026",
     10,
-    1.05
+    1.15
    ],
    [
     "2026",
     11,
-    1.05
+    1.15
    ],
    [
     "2026",
     12,
-    1.05
+    1.15
    ],
    [
     "2026",
     13,
-    1.05
+    1.15
    ],
    [
     "2026",
     14,
-    1.05
+    1.15
    ]
   ],
   "benchmark": 100
@@ -1055,7 +1055,7 @@
    {
     "season": "2026",
     "nfl": "BAL",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Toe"
@@ -1064,7 +1064,8 @@
      10,
      11,
      12,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -1094,6 +1095,13 @@
      },
      {
       "week": 14,
+      "kind": "IR",
+      "injury": "Toe",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Toe",
       "franchise": null,
@@ -1140,14 +1148,15 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 14,
+    "to": 15,
     "weeks": [
      10,
      11,
      12,
-     14
+     14,
+     15
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "BAL",
     "injury": "Toe",
     "kinds": [

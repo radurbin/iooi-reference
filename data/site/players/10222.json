@@ -80,8 +80,8 @@
    "best": 5.0,
    "wins": 0,
    "paa": -8.69,
-   "vor": -6.0,
-   "war": -0.07
+   "vor": -6.44,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -93,7 +93,7 @@
   "best": 33.1,
   "wins": 6,
   "paa": -26.33,
-  "vor": 12.95,
+  "vor": 12.51,
   "war": 0.15
  },
  "nfl": [
@@ -123,7 +123,7 @@
    "team": "GB",
    "g": 2,
    "pts": 6.4,
-   "rank": 180
+   "rank": 181
   }
  ],
  "history": [
@@ -1015,8 +1015,8 @@
    "proj": 12.14,
    "won": false,
    "paa": -8.69,
-   "vor": -6.0,
-   "war": -0.07091269917718371
+   "vor": -6.44,
+   "war": -0.07611296378351051
   },
   {
    "season": "2026",
@@ -1249,20 +1249,20 @@
   {
    "player": "4037",
    "name": "Chris Godwin Jr.",
-   "score": 903,
+   "score": 904,
    "gs": 19,
    "pts": 256.4,
    "ppg": 13.49,
-   "war": 0.36
+   "war": 0.34
   },
   {
    "player": "9487",
    "name": "Parker Washington",
-   "score": 889,
+   "score": 891,
    "gs": 13,
    "pts": 165.4,
    "ppg": 12.72,
-   "war": 0.27
+   "war": 0.22
   },
   {
    "player": "5947",
@@ -1271,7 +1271,7 @@
    "gs": 15,
    "pts": 205.4,
    "ppg": 13.69,
-   "war": 0.37
+   "war": 0.36
   }
  ],
  "status": {
@@ -1304,16 +1304,16 @@
    "stat": "WAR",
    "value": 0.15,
    "digits": 2,
-   "rank": 176,
+   "rank": 174,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 12.9,
+   "value": 12.5,
    "digits": 1,
-   "rank": 176,
+   "rank": 174,
    "of": 430
   },
   {
@@ -1403,9 +1403,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.15,
+   "value": 0.14,
    "digits": 2,
-   "rank": 12,
+   "rank": 15,
    "of": 52,
    "franchise": 12
   },
@@ -1542,7 +1542,7 @@
  ],
  "hof": {
   "score": 6.0,
-  "rank": 194,
+  "rank": 193,
   "of": 430,
   "war": 1.5,
   "starts": 4.5,
@@ -2006,7 +2006,7 @@
    {
     "season": "2026",
     "nfl": "GB",
-    "missed": 11,
+    "missed": 12,
     "lost": 0.0,
     "injuries": [
      "Neck"
@@ -2022,7 +2022,8 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR",
@@ -2106,6 +2107,13 @@
       "injury": "Neck",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Neck",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2167,7 +2175,7 @@
    {
     "season": "2026",
     "from": 3,
-    "to": 14,
+    "to": 15,
     "weeks": [
      3,
      4,
@@ -2179,9 +2187,10 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 11,
+    "missed": 12,
     "nfl": "GB",
     "injury": "Neck",
     "kinds": [
@@ -2206,7 +2215,7 @@
    "status": "IR",
    "injury": "Neck",
    "since": null,
-   "streak": 11
+   "streak": 12
   }
  }
 }

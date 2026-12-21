@@ -57,8 +57,8 @@
    "best": 12.2,
    "wins": 2,
    "paa": -9.48,
-   "vor": -3.1,
-   "war": -0.04
+   "vor": -3.98,
+   "war": -0.05
   }
  ],
  "totals": {
@@ -70,8 +70,8 @@
   "best": 12.2,
   "wins": 3,
   "paa": -38.38,
-  "vor": -24.3,
-  "war": -0.29
+  "vor": -25.18,
+  "war": -0.3
  },
  "nfl": [
   {
@@ -93,7 +93,7 @@
    "team": "MIA",
    "g": 11,
    "pts": 102.91,
-   "rank": 53
+   "rank": 57
   }
  ],
  "history": [
@@ -760,8 +760,8 @@
    "proj": 11.58,
    "won": true,
    "paa": -2.59,
-   "vor": 1.2,
-   "war": 0.01418253983543674
+   "vor": 0.76,
+   "war": 0.008982275229109936
   },
   {
    "season": "2026",
@@ -795,8 +795,8 @@
    "proj": 9.76,
    "won": true,
    "paa": -6.89,
-   "vor": -4.3,
-   "war": -0.05082076774364832
+   "vor": -4.74,
+   "war": -0.056021032349975124
   },
   {
    "season": "2026",
@@ -922,18 +922,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.29,
+   "value": -0.3,
    "digits": 2,
-   "rank": 382,
+   "rank": 383,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -24.3,
+   "value": -25.2,
    "digits": 1,
-   "rank": 384,
+   "rank": 385,
    "of": 430
   },
   {
@@ -985,7 +985,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.29,
+   "value": -0.3,
    "digits": 2,
    "rank": 114,
    "of": 131
@@ -1014,9 +1014,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": -0.29,
+   "value": -0.3,
    "digits": 2,
-   "rank": 75,
+   "rank": 76,
    "of": 77,
    "franchise": 2
   },
@@ -1094,7 +1094,7 @@
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 288,
+  "rank": 290,
   "of": 430,
   "war": 0.0,
   "starts": 1.5,
@@ -1393,14 +1393,15 @@
    {
     "season": "2026",
     "nfl": "MIA",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Knee - ACL"
     ],
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -1416,6 +1417,13 @@
      },
      {
       "week": 14,
+      "kind": "IR",
+      "injury": "Knee - ACL",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Knee - ACL",
       "franchise": null,
@@ -1453,12 +1461,13 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 14,
+    "to": 15,
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "MIA",
     "injury": "Knee - ACL",
     "kinds": [

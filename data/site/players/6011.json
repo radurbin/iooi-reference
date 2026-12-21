@@ -57,8 +57,8 @@
    "best": 7.14,
    "wins": 1,
    "paa": -26.9,
-   "vor": -20.3,
-   "war": -0.24
+   "vor": -18.58,
+   "war": -0.22
   }
  ],
  "totals": {
@@ -70,8 +70,8 @@
   "best": 27.1,
   "wins": 9,
   "paa": -36.85,
-  "vor": -14.72,
-  "war": -0.17
+  "vor": -13.0,
+  "war": -0.15
  },
  "nfl": [
   {
@@ -615,8 +615,8 @@
    "proj": 10.72,
    "won": false,
    "paa": -9.25,
-   "vor": -6.58,
-   "war": -0.07776759343097812
+   "vor": -5.72,
+   "war": -0.06760343988224846
   },
   {
    "season": "2026",
@@ -634,8 +634,8 @@
    "proj": null,
    "won": true,
    "paa": -17.65,
-   "vor": -13.72,
-   "war": -0.16215370545182672
+   "vor": -12.86,
+   "war": -0.15198955190309707
   },
   {
    "season": "2026",
@@ -662,16 +662,16 @@
    "gs": 14,
    "pts": 180.28,
    "ppg": 12.88,
-   "war": -0.19
+   "war": -0.14
   },
   {
    "player": "11559",
    "name": "Michael Penix Jr.",
-   "score": 947,
+   "score": 945,
    "gs": 11,
    "pts": 142.98,
    "ppg": 13.0,
-   "war": 0.07
+   "war": 0.12
   },
   {
    "player": "4179",
@@ -728,18 +728,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.17,
+   "value": -0.15,
    "digits": 2,
-   "rank": 342,
+   "rank": 333,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -14.7,
+   "value": -13.0,
    "digits": 1,
-   "rank": 345,
+   "rank": 337,
    "of": 430
   },
   {
@@ -800,9 +800,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.17,
+   "value": -0.15,
    "digits": 2,
-   "rank": 59,
+   "rank": 61,
    "of": 70
   },
   {
@@ -829,9 +829,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.24,
+   "value": -0.22,
    "digits": 2,
-   "rank": 41,
+   "rank": 39,
    "of": 52,
    "franchise": 12
   },
@@ -978,7 +978,7 @@
  ],
  "hof": {
   "score": 3.25,
-  "rank": 232,
+  "rank": 230,
   "of": 430,
   "war": 0.0,
   "starts": 3.25,
@@ -1377,7 +1377,7 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Elbow"
@@ -1386,7 +1386,8 @@
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
     "kinds": [
      "IR"
@@ -1416,6 +1417,13 @@
      },
      {
       "week": 13,
+      "kind": "IR",
+      "injury": "Elbow",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Elbow",
       "franchise": null,
@@ -1471,14 +1479,15 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 13,
+    "to": 15,
     "weeks": [
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "ARI",
     "injury": "Elbow",
     "kinds": [

@@ -41,8 +41,8 @@
    "best": 17.0,
    "wins": 4,
    "paa": -9.23,
-   "vor": 17.62,
-   "war": 0.21
+   "vor": 16.54,
+   "war": 0.2
   },
   {
    "season": "2026",
@@ -70,8 +70,8 @@
   "best": 27.0,
   "wins": 9,
   "paa": -90.94,
-  "vor": 20.97,
-  "war": 0.25
+  "vor": 19.89,
+  "war": 0.24
  },
  "nfl": [
   {
@@ -84,9 +84,9 @@
   {
    "season": "2026",
    "team": "WAS",
-   "g": 9,
-   "pts": 114.9,
-   "rank": 34
+   "g": 10,
+   "pts": 117.5,
+   "rank": 35
   }
  ],
  "history": [
@@ -535,8 +535,8 @@
    "proj": 14.78,
    "won": true,
    "paa": -9.6,
-   "vor": -1.47,
-   "war": -0.017373611298410006
+   "vor": -1.74,
+   "war": -0.020564682761383273
   },
   {
    "season": "2026",
@@ -650,8 +650,8 @@
    "proj": 8.45,
    "won": true,
    "paa": 2.82,
-   "vor": 7.63,
-   "war": 0.09017731578698528
+   "vor": 7.36,
+   "war": 0.08698624432401202
   },
   {
    "season": "2026",
@@ -669,8 +669,8 @@
    "proj": 10.23,
    "won": true,
    "paa": -2.93,
-   "vor": 7.53,
-   "war": 0.08899543746736555
+   "vor": 7.26,
+   "war": 0.08580436600439227
   },
   {
    "season": "2026",
@@ -688,8 +688,8 @@
    "proj": 12.22,
    "won": true,
    "paa": 0.48,
-   "vor": 3.93,
-   "war": 0.04644781796105533
+   "vor": 3.66,
+   "war": 0.04325674649808206
   },
   {
    "season": "2026",
@@ -712,7 +712,7 @@
   {
    "player": "6845",
    "name": "Zack Moss",
-   "score": 908,
+   "score": 909,
    "gs": 14,
    "pts": 140.5,
    "ppg": 10.04,
@@ -725,21 +725,21 @@
    "gs": 14,
    "pts": 148.5,
    "ppg": 10.61,
-   "war": 0.26
+   "war": 0.25
   },
   {
    "player": "8408",
    "name": "Jordan Mason",
-   "score": 893,
+   "score": 894,
    "gs": 15,
    "pts": 168.1,
    "ppg": 11.21,
-   "war": 0.36
+   "war": 0.33
   },
   {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 889,
+   "score": 890,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
@@ -752,7 +752,7 @@
    "gs": 17,
    "pts": 143.9,
    "ppg": 8.46,
-   "war": -0.24
+   "war": -0.25
   }
  ],
  "status": {
@@ -783,7 +783,7 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.25,
+   "value": 0.24,
    "digits": 2,
    "rank": 160,
    "of": 430
@@ -792,9 +792,9 @@
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 21.0,
+   "value": 19.9,
    "digits": 1,
-   "rank": 160,
+   "rank": 163,
    "of": 430
   },
   {
@@ -855,9 +855,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.25,
+   "value": 0.24,
    "digits": 2,
-   "rank": 51,
+   "rank": 50,
    "of": 100
   },
   {
@@ -886,7 +886,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 38,
+   "rank": 36,
    "of": 77,
    "franchise": 2
   },
@@ -924,7 +924,7 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.21,
+   "value": 0.2,
    "digits": 2,
    "rank": 23,
    "of": 66,
@@ -1002,10 +1002,10 @@
   }
  ],
  "hof": {
-  "score": 7.25,
+  "score": 7.15,
   "rank": 171,
   "of": 430,
-  "war": 2.5,
+  "war": 2.4,
   "starts": 4.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1153,17 +1153,17 @@
    [
     "2026",
     12,
-    6.5
+    6.4
    ],
    [
     "2026",
     13,
-    7.25
+    7.15
    ],
    [
     "2026",
     14,
-    7.25
+    7.15
    ]
   ],
   "benchmark": 100
@@ -1176,7 +1176,7 @@
     "season": "2026",
     "nfl": "WAS",
     "missed": 3,
-    "lost": 10.2,
+    "lost": 6.33,
     "injuries": [
      "Groin"
     ],
@@ -1237,9 +1237,14 @@
      }
     ],
     "rostered": 3,
-    "lost": 10.2
+    "lost": 6.33
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "",
+   "since": null,
+   "streak": 0
+  }
  }
 }

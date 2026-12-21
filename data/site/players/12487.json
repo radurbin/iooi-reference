@@ -48,7 +48,7 @@
    "best": 1.9,
    "wins": 1,
    "paa": -10.76,
-   "vor": -6.7,
+   "vor": -6.41,
    "war": -0.08
   }
  ],
@@ -61,7 +61,7 @@
   "best": 1.9,
   "wins": 1,
   "paa": -10.76,
-  "vor": -6.7,
+  "vor": -6.41,
   "war": -0.08
  },
  "nfl": [
@@ -415,8 +415,8 @@
    "proj": 7.65,
    "won": true,
    "paa": -10.76,
-   "vor": -6.7,
-   "war": -0.0791858474145218
+   "vor": -6.41,
+   "war": -0.0757584002876246
   },
   {
    "season": "2026",
@@ -625,16 +625,16 @@
    "stat": "WAR",
    "value": -0.08,
    "digits": 2,
-   "rank": 271,
+   "rank": 268,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -6.7,
+   "value": -6.4,
    "digits": 1,
-   "rank": 272,
+   "rank": 268,
    "of": 430
   },
   {
@@ -688,7 +688,7 @@
    "stat": "WAR",
    "value": -0.08,
    "digits": 2,
-   "rank": 28,
+   "rank": 29,
    "of": 52
   },
   {
@@ -937,7 +937,7 @@
    {
     "season": "2026",
     "nfl": "LAR",
-    "missed": 10,
+    "missed": 11,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -952,7 +952,8 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -1028,6 +1029,13 @@
       "injury": "Ankle",
       "franchise": 2,
       "team": "Storm FC"
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1036,7 +1044,7 @@
    {
     "season": "2026",
     "from": 4,
-    "to": 14,
+    "to": 15,
     "weeks": [
      4,
      5,
@@ -1047,9 +1055,10 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
-    "missed": 10,
+    "missed": 11,
     "nfl": "LAR",
     "injury": "Ankle",
     "kinds": [
@@ -1069,7 +1078,7 @@
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 10
+   "streak": 11
   }
  }
 }

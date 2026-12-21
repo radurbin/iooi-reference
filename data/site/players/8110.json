@@ -75,8 +75,8 @@
    "best": 20.3,
    "wins": 2,
    "paa": -5.91,
-   "vor": 3.4,
-   "war": 0.04
+   "vor": 4.56,
+   "war": 0.05
   },
   {
    "season": "2026",
@@ -104,8 +104,8 @@
   "best": 23.9,
   "wins": 16,
   "paa": -14.34,
-  "vor": 25.34,
-  "war": 0.3
+  "vor": 26.5,
+  "war": 0.31
  },
  "nfl": [
   {
@@ -1086,8 +1086,8 @@
    "proj": 9.08,
    "won": false,
    "paa": -6.07,
-   "vor": -6.0,
-   "war": -0.07091269917718371
+   "vor": -5.71,
+   "war": -0.06748525205028649
   },
   {
    "season": "2026",
@@ -1105,8 +1105,8 @@
    "proj": 9.63,
    "won": false,
    "paa": 7.71,
-   "vor": 11.7,
-   "war": 0.1382797633955082
+   "vor": 11.99,
+   "war": 0.14170721052240542
   },
   {
    "season": "2026",
@@ -1172,8 +1172,8 @@
    "proj": 9.15,
    "won": true,
    "paa": -6.06,
-   "vor": -3.8,
-   "war": -0.04491137614554967
+   "vor": -3.51,
+   "war": -0.041483929018652464
   },
   {
    "season": "2026",
@@ -1223,8 +1223,8 @@
    "proj": 8.3,
    "won": true,
    "paa": -1.49,
-   "vor": 1.5,
-   "war": 0.017728174794295927
+   "vor": 1.79,
+   "war": 0.02115562192119314
   },
   {
    "season": "2026",
@@ -1272,38 +1272,38 @@
   {
    "player": "5022",
    "name": "Dallas Goedert",
-   "score": 803,
+   "score": 807,
    "gs": 35,
    "pts": 308.2,
    "ppg": 8.81,
-   "war": -0.36
+   "war": -0.33
   },
   {
    "player": "9484",
    "name": "Tucker Kraft",
-   "score": 781,
+   "score": 779,
    "gs": 24,
    "pts": 264.95,
    "ppg": 11.04,
-   "war": 0.58
+   "war": 0.62
   },
   {
    "player": "7553",
    "name": "Kyle Pitts Sr.",
-   "score": 718,
+   "score": 721,
    "gs": 42,
    "pts": 359.1,
    "ppg": 8.55,
-   "war": -0.61
+   "war": -0.59
   },
   {
    "player": "7600",
    "name": "Pat Freiermuth",
-   "score": 716,
+   "score": 718,
    "gs": 23,
    "pts": 211.5,
    "ppg": 9.2,
-   "war": -0.1
+   "war": -0.07
   }
  ],
  "status": {
@@ -1334,18 +1334,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.3,
+   "value": 0.31,
    "digits": 2,
-   "rank": 151,
+   "rank": 148,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 25.3,
+   "value": 26.5,
    "digits": 1,
-   "rank": 152,
+   "rank": 149,
    "of": 430
   },
   {
@@ -1406,7 +1406,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 0.3,
+   "value": 0.31,
    "digits": 2,
    "rank": 13,
    "of": 52
@@ -1435,9 +1435,9 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 0.53,
+   "value": 0.54,
    "digits": 2,
-   "rank": 14,
+   "rank": 15,
    "of": 77,
    "franchise": 2
   },
@@ -1613,10 +1613,10 @@
   }
  ],
  "hof": {
-  "score": 13.5,
+  "score": 13.6,
   "rank": 109,
   "of": 430,
-  "war": 3.0,
+  "war": 3.1,
   "starts": 8.5,
   "black_ink": 0.0,
   "awards": 2.0,
@@ -1899,47 +1899,47 @@
    [
     "2026",
     6,
-    13.05
+    13.15
    ],
    [
     "2026",
     7,
-    13.05
+    13.15
    ],
    [
     "2026",
     8,
-    13.05
+    13.15
    ],
    [
     "2026",
     9,
-    13.5
+    13.6
    ],
    [
     "2026",
     10,
-    13.5
+    13.6
    ],
    [
     "2026",
     11,
-    13.5
+    13.6
    ],
    [
     "2026",
     12,
-    13.5
+    13.6
    ],
    [
     "2026",
     13,
-    13.5
+    13.6
    ],
    [
     "2026",
     14,
-    13.5
+    13.6
    ]
   ],
   "benchmark": 100
@@ -1994,7 +1994,7 @@
    {
     "season": "2026",
     "nfl": "DAL",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
      "Knee"
@@ -2003,10 +2003,12 @@
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
     "kinds": [
-     "Out"
+     "Out",
+     "Questionable"
     ],
     "rostered": 1,
     "games": [
@@ -2037,6 +2039,13 @@
       "injury": "Knee",
       "franchise": 4,
       "team": "Im Stroud Of You"
+     },
+     {
+      "week": 15,
+      "kind": "Questionable",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2090,18 +2099,20 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 13,
+    "to": 15,
     "weeks": [
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
-    "missed": 4,
+    "missed": 5,
     "nfl": "DAL",
     "injury": "Knee",
     "kinds": [
-     "Out"
+     "Out",
+     "Questionable"
     ],
     "teams": [
      {
@@ -2114,10 +2125,10 @@
    }
   ],
   "now": {
-   "status": "Questionable",
+   "status": "Out",
    "injury": "Knee - MCL",
    "since": null,
-   "streak": 4
+   "streak": 5
   }
  }
 }

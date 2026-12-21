@@ -125,7 +125,7 @@
    "team": "DET",
    "g": 1,
    "pts": 10.2,
-   "rank": 106
+   "rank": 107
   }
  ],
  "history": [
@@ -1256,11 +1256,11 @@
   {
    "player": "12490",
    "name": "Bhayshul Tuten",
-   "score": 973,
+   "score": 976,
    "gs": 16,
    "pts": 203.0,
    "ppg": 12.69,
-   "war": 0.65
+   "war": 0.61
   },
   {
    "player": "11586",
@@ -1269,7 +1269,7 @@
    "gs": 13,
    "pts": 165.6,
    "ppg": 12.74,
-   "war": 0.53
+   "war": 0.49
   },
   {
    "player": "4098",
@@ -1287,7 +1287,7 @@
    "gs": 16,
    "pts": 191.3,
    "ppg": 11.96,
-   "war": 0.56
+   "war": 0.54
   },
   {
    "player": "8143",
@@ -1329,7 +1329,7 @@
    "stat": "WAR",
    "value": 0.5,
    "digits": 2,
-   "rank": 124,
+   "rank": 117,
    "of": 430
   },
   {
@@ -1338,7 +1338,7 @@
    "stat": "VOR",
    "value": 42.3,
    "digits": 1,
-   "rank": 124,
+   "rank": 118,
    "of": 430
   },
   {
@@ -1401,7 +1401,7 @@
    "stat": "WAR",
    "value": 0.5,
    "digits": 2,
-   "rank": 41,
+   "rank": 40,
    "of": 100
   },
   {
@@ -1577,7 +1577,7 @@
  ],
  "hof": {
   "score": 10.75,
-  "rank": 130,
+  "rank": 129,
   "of": 430,
   "war": 5.0,
   "starts": 3.75,
@@ -2082,7 +2082,7 @@
    {
     "season": "2026",
     "nfl": "DET",
-    "missed": 12,
+    "missed": 13,
     "lost": 0.0,
     "injuries": [
      "Ankle",
@@ -2100,10 +2100,12 @@
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
     "kinds": [
-     "IR"
+     "IR",
+     "Out"
     ],
     "rostered": 12,
     "games": [
@@ -2190,6 +2192,13 @@
       "injury": "Back",
       "franchise": 6,
       "team": "got that DAWG"
+     },
+     {
+      "week": 15,
+      "kind": "Out",
+      "injury": "Ankle",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2304,13 +2313,30 @@
     ],
     "rostered": 12,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 15,
+    "to": 15,
+    "weeks": [
+     15
+    ],
+    "missed": 1,
+    "nfl": "DET",
+    "injury": "Ankle",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Ankle",
    "since": null,
-   "streak": 12
+   "streak": 1
   }
  }
 }

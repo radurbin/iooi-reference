@@ -64,8 +64,8 @@
    "best": 23.2,
    "wins": 3,
    "paa": -19.27,
-   "vor": -4.28,
-   "war": -0.05
+   "vor": 0.02,
+   "war": 0.0
   }
  ],
  "totals": {
@@ -77,8 +77,8 @@
   "best": 24.02,
   "wins": 6,
   "paa": -45.92,
-  "vor": 5.5,
-  "war": 0.07
+  "vor": 9.8,
+  "war": 0.12
  },
  "nfl": [
   {
@@ -100,7 +100,7 @@
    "team": "ATL",
    "g": 10,
    "pts": 118.3,
-   "rank": 26
+   "rank": 27
   }
  ],
  "history": [
@@ -775,8 +775,8 @@
    "proj": 14.71,
    "won": false,
    "paa": -5.19,
-   "vor": 0.88,
-   "war": 0.01040052921265361
+   "vor": 1.74,
+   "war": 0.020564682761383273
   },
   {
    "season": "2026",
@@ -794,8 +794,8 @@
    "proj": 13.92,
    "won": true,
    "paa": 7.25,
-   "vor": 9.48,
-   "war": 0.11204206469995025
+   "vor": 10.34,
+   "war": 0.12220621824867992
   },
   {
    "season": "2026",
@@ -845,8 +845,8 @@
    "proj": 16.25,
    "won": true,
    "paa": -2.61,
-   "vor": 0.06,
-   "war": 0.000709126991771837
+   "vor": 0.92,
+   "war": 0.010873280540501502
   },
   {
    "season": "2026",
@@ -864,8 +864,8 @@
    "proj": 14.5,
    "won": true,
    "paa": -4.91,
-   "vor": -0.98,
-   "war": -0.011582407532273338
+   "vor": -0.12,
+   "war": -0.001418253983543674
   },
   {
    "season": "2026",
@@ -915,8 +915,8 @@
    "proj": 16.48,
    "won": false,
    "paa": -13.81,
-   "vor": -13.72,
-   "war": -0.16215370545182672
+   "vor": -12.86,
+   "war": -0.15198955190309707
   },
   {
    "season": "2026",
@@ -939,25 +939,25 @@
   {
    "player": "6011",
    "name": "Gardner Minshew II",
-   "score": 947,
+   "score": 945,
    "gs": 13,
    "pts": 164.56,
    "ppg": 12.66,
-   "war": -0.17
+   "war": -0.15
   },
   {
    "player": "4017",
    "name": "Deshaun Watson",
-   "score": 934,
+   "score": 935,
    "gs": 14,
    "pts": 180.28,
    "ppg": 12.88,
-   "war": -0.19
+   "war": -0.14
   },
   {
    "player": "4179",
    "name": "Joshua Dobbs",
-   "score": 915,
+   "score": 912,
    "gs": 9,
    "pts": 109.08,
    "ppg": 12.12,
@@ -966,7 +966,7 @@
   {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 892,
+   "score": 891,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
@@ -975,7 +975,7 @@
   {
    "player": "9999",
    "name": "Will Levis",
-   "score": 818,
+   "score": 816,
    "gs": 11,
    "pts": 114.72,
    "ppg": 10.43,
@@ -1010,18 +1010,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.07,
+   "value": 0.12,
    "digits": 2,
-   "rank": 191,
+   "rank": 182,
    "of": 430
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 5.5,
+   "value": 9.8,
    "digits": 1,
-   "rank": 193,
+   "rank": 185,
    "of": 430
   },
   {
@@ -1082,7 +1082,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.07,
+   "value": 0.12,
    "digits": 2,
    "rank": 37,
    "of": 70
@@ -1111,9 +1111,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 0.07,
+   "value": 0.12,
    "digits": 2,
-   "rank": 34,
+   "rank": 25,
    "of": 71,
    "franchise": 3
   },
@@ -1189,10 +1189,10 @@
   }
  ],
  "hof": {
-  "score": 3.45,
-  "rank": 229,
+  "score": 3.95,
+  "rank": 219,
   "of": 430,
-  "war": 0.7,
+  "war": 1.2,
   "starts": 2.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1390,52 +1390,52 @@
    [
     "2026",
     5,
-    3.05
+    3.15
    ],
    [
     "2026",
     6,
-    4.4
+    4.6
    ],
    [
     "2026",
     7,
-    4.4
+    4.6
    ],
    [
     "2026",
     8,
-    4.4
+    4.6
    ],
    [
     "2026",
     9,
-    4.65
+    4.95
    ],
    [
     "2026",
     10,
-    4.8
+    5.2
    ],
    [
     "2026",
     11,
-    4.8
+    5.2
    ],
    [
     "2026",
     12,
-    4.8
+    5.2
    ],
    [
     "2026",
     13,
-    3.45
+    3.95
    ],
    [
     "2026",
     14,
-    3.45
+    3.95
    ]
   ],
   "benchmark": 100
@@ -1521,7 +1521,7 @@
    {
     "season": "2026",
     "nfl": "ATL",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Knee",
@@ -1530,7 +1530,8 @@
     "weeks": [
      1,
      2,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR",
@@ -1558,6 +1559,13 @@
       "injury": "Shoulder",
       "franchise": 3,
       "team": "Kolkata Kommies"
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1638,11 +1646,12 @@
    {
     "season": "2026",
     "from": 14,
-    "to": 14,
+    "to": 15,
     "weeks": [
-     14
+     14,
+     15
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "ATL",
     "injury": "Shoulder",
     "kinds": [
@@ -1662,7 +1671,7 @@
    "status": "IR",
    "injury": "Shoulder",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

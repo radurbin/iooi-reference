@@ -70,7 +70,7 @@
    "team": "TEN",
    "g": 11,
    "pts": 52.0,
-   "rank": 95
+   "rank": 100
   }
  ],
  "history": [
@@ -605,14 +605,15 @@
    {
     "season": "2026",
     "nfl": "TEN",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Shoulder"
     ],
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -632,6 +633,13 @@
       "injury": "Shoulder",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 15,
+      "kind": "IR",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -640,12 +648,13 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 14,
+    "to": 15,
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "TEN",
     "injury": "Shoulder",
     "kinds": [
@@ -665,7 +674,7 @@
    "status": "IR",
    "injury": "Shoulder",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

@@ -47,7 +47,7 @@
    "team": "NO",
    "g": 11,
    "pts": 14.9,
-   "rank": 154
+   "rank": 156
   }
  ],
  "history": [
@@ -148,15 +148,16 @@
    {
     "season": "2026",
     "nfl": "NO",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
-     "Hamstring",
-     "Knee"
+     "Knee",
+     "Hamstring"
     ],
     "weeks": [
      3,
-     14
+     14,
+     15
     ],
     "kinds": [
      "Out"
@@ -172,6 +173,13 @@
      },
      {
       "week": 14,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 15,
       "kind": "Out",
       "injury": "Knee",
       "franchise": null,
@@ -206,11 +214,12 @@
    {
     "season": "2026",
     "from": 14,
-    "to": 14,
+    "to": 15,
     "weeks": [
-     14
+     14,
+     15
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "NO",
     "injury": "Knee",
     "kinds": [
