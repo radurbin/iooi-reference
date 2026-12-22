@@ -1735,6 +1735,43 @@ def this_week(league, players, files, seasons, games, streak_data, rivalry_data,
         plans = [p for p in plans if len(p[2]) == 2]
         out["byes"] = [{"kind": mkind, "franchise": by_seed[s], "team": standings[by_seed[s]]["team"], "seed": s}
                        for mkind, seeds in (("winners", (1, 2)), ("toilet", (11, 12))) for s in seeds if s in by_seed]
+    elif week == 16 and sum(1 for r in all_rows if r.get("matchup_id")) < len(all_rows):
+        # Sleeper can still have the week's rows without matchup_ids the morning after round one. Draw the
+        # semifinals from the seeds and the first-round results: the 4 v 5 and 3 v 6 winners meet seeds 1
+        # and 2 (their losers play for fifth); in the Toilet Bowl the lower score advances, so those teams
+        # meet seeds 12 and 11 (the higher scores play for seventh).
+        from build import WINNERS_LABEL, TOILET_LABEL
+        by_seed = {r["seed"]: r["franchise"] for r in standings.values()}
+        by_roster = {r["roster_id"]: r for r in all_rows}
+        seed_of = {r["franchise"]: r["seed"] for r in standings.values()}
+        prev_path = raw / "matchups" / f"{week - 1:02d}.json"
+        groups = defaultdict(list)
+        for r in (load(prev_path) if prev_path.exists() else []):
+            if r.get("matchup_id") and r["roster_id"] in by_roster and r["roster_id"] in seed_of:
+                groups[r["matchup_id"]].append(r)
+        winners, toilet, second_round = {}, {}, []
+        for group in groups.values():
+            if len(group) != 2:
+                continue
+            one, two = group
+            seeds = tuple(sorted((seed_of[one["roster_id"]], seed_of[two["roster_id"]])))
+            high, low = (one, two) if (one.get("points") or 0.0) >= (two.get("points") or 0.0) else (two, one)
+            if seeds[1] <= 6:
+                winners[seeds] = (high["roster_id"], low["roster_id"])   # winner, loser
+            elif seeds[0] >= 7:
+                toilet[seeds] = (low["roster_id"], high["roster_id"])    # advancer, other: the lower score advances in the Toilet Bowl
+        w45, w36, t89, t710 = winners.get((4, 5)), winners.get((3, 6)), toilet.get((8, 9)), toilet.get((7, 10))
+        if w45 and w36:
+            second_round += [("winners", WINNERS_LABEL[(2, None)], (by_seed[1], w45[0])),
+                             ("winners", WINNERS_LABEL[(2, None)], (by_seed[2], w36[0])),
+                             ("winners", WINNERS_LABEL[(2, 5)], (w45[1], w36[1]))]
+        if t89 and t710:
+            second_round += [("toilet", TOILET_LABEL[(2, None)], (by_seed[12], t89[0])),
+                             ("toilet", TOILET_LABEL[(2, None)], (by_seed[11], t710[0])),
+                             ("toilet", TOILET_LABEL[(2, 5)], (t89[1], t710[1]))]
+        plans = [(mkind, mlabel, [by_roster[f] for f in fids if f in by_roster])
+                 for mkind, mlabel, fids in second_round]
+        plans = [p for p in plans if len(p[2]) == 2]
     else:
         pairs = defaultdict(list)
         for row in rows:
