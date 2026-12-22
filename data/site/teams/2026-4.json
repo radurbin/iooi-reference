@@ -24,7 +24,7 @@
   "playoff_w": 0,
   "playoff_l": 0,
   "toilet_w": 0,
-  "toilet_l": 0,
+  "toilet_l": 1,
   "finish": null,
   "transactions": 32,
   "trades": 3,
@@ -295,6 +295,24 @@
     "player": "9229",
     "pts": 27.4
    }
+  },
+  {
+   "id": "2026-15-4-11",
+   "week": 15,
+   "date": "2026-12-17",
+   "kind": "toilet",
+   "label": "Toilet Bowl First Round",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "pts": 79.5,
+   "opp_pts": 143.48,
+   "won": false,
+   "record": null,
+   "max": 101.54,
+   "top": {
+    "player": "9229",
+    "pts": 17.2
+   }
   }
  ],
  "roster": [
@@ -302,42 +320,42 @@
    "player": "9758",
    "pos": "QB",
    "nfl": "HOU",
-   "g": 14,
-   "gs": 13,
-   "pts": 261.36,
-   "ppg": 20.1,
+   "g": 15,
+   "gs": 14,
+   "pts": 270.56,
+   "ppg": 19.33,
    "best": 35.56,
    "bench_pts": 0.0,
    "wins": 4,
-   "paa": 42.44,
-   "vor": 94.18,
-   "war": 1.11
+   "paa": 35.05,
+   "vor": 90.52,
+   "war": 1.07
   },
   {
    "player": "12501",
    "pos": "WR",
    "nfl": "GB",
-   "g": 14,
-   "gs": 11,
-   "pts": 207.5,
-   "ppg": 18.86,
+   "g": 15,
+   "gs": 12,
+   "pts": 216.0,
+   "ppg": 18.0,
    "best": 32.4,
    "bench_pts": 25.9,
    "wins": 3,
-   "paa": 53.32,
-   "vor": 81.66,
-   "war": 0.97
+   "paa": 48.24,
+   "vor": 78.72,
+   "war": 0.93
   },
   {
    "player": "9487",
    "pos": "WR",
    "nfl": "JAX",
-   "g": 14,
+   "g": 15,
    "gs": 11,
    "pts": 157.8,
    "ppg": 14.35,
    "best": 30.4,
-   "bench_pts": 0.0,
+   "bench_pts": 8.3,
    "wins": 3,
    "paa": 6.94,
    "vor": 31.96,
@@ -347,12 +365,12 @@
    "player": "6797",
    "pos": "QB",
    "nfl": "LAC",
-   "g": 14,
+   "g": 15,
    "gs": 10,
    "pts": 126.49,
    "ppg": 12.65,
    "best": 23.24,
-   "bench_pts": 38.74,
+   "bench_pts": 62.98,
    "wins": 2,
    "paa": -45.47,
    "vor": -2.11,
@@ -377,46 +395,76 @@
    "player": "12534",
    "pos": "RB",
    "nfl": "CHI",
-   "g": 14,
-   "gs": 8,
-   "pts": 90.5,
-   "ppg": 11.31,
+   "g": 15,
+   "gs": 9,
+   "pts": 104.3,
+   "ppg": 11.59,
    "best": 31.0,
    "bench_pts": 21.4,
    "wins": 2,
-   "paa": -32.73,
-   "vor": 13.38,
-   "war": 0.16
+   "paa": -34.25,
+   "vor": 17.54,
+   "war": 0.21
   },
   {
    "player": "5001",
    "pos": "TE",
    "nfl": "HOU",
-   "g": 14,
-   "gs": 9,
-   "pts": 76.9,
-   "ppg": 8.54,
+   "g": 15,
+   "gs": 10,
+   "pts": 85.5,
+   "ppg": 8.55,
    "best": 26.0,
    "bench_pts": 26.9,
    "wins": 4,
-   "paa": -22.39,
-   "vor": 2.11,
-   "war": 0.02
+   "paa": -22.95,
+   "vor": -0.7,
+   "war": -0.01
   },
   {
    "player": "8408",
    "pos": "RB",
    "nfl": "MIN",
-   "g": 14,
-   "gs": 7,
-   "pts": 73.3,
-   "ppg": 10.47,
+   "g": 15,
+   "gs": 8,
+   "pts": 77.9,
+   "ppg": 9.74,
    "best": 14.7,
    "bench_pts": 11.1,
    "wins": 1,
-   "paa": -39.61,
-   "vor": 5.82,
-   "war": 0.07
+   "paa": -50.33,
+   "vor": 0.78,
+   "war": 0.01
+  },
+  {
+   "player": "5872",
+   "pos": "WR",
+   "nfl": "SF",
+   "g": 15,
+   "gs": 6,
+   "pts": 64.8,
+   "ppg": 10.8,
+   "best": 17.4,
+   "bench_pts": 71.9,
+   "wins": 1,
+   "paa": -18.61,
+   "vor": -3.84,
+   "war": -0.05
+  },
+  {
+   "player": "9229",
+   "pos": "QB",
+   "nfl": "IND",
+   "g": 15,
+   "gs": 4,
+   "pts": 63.32,
+   "ppg": 15.83,
+   "best": 27.4,
+   "bench_pts": 1.22,
+   "wins": 1,
+   "paa": 1.28,
+   "vor": 11.88,
+   "war": 0.14
   },
   {
    "player": "7839",
@@ -434,55 +482,25 @@
    "war": 0.12
   },
   {
-   "player": "5872",
-   "pos": "WR",
-   "nfl": "SF",
-   "g": 14,
-   "gs": 5,
-   "pts": 55.2,
-   "ppg": 11.04,
-   "best": 17.4,
-   "bench_pts": 71.9,
-   "wins": 1,
-   "paa": -14.63,
-   "vor": -2.0,
-   "war": -0.02
-  },
-  {
    "player": "10213",
    "pos": "WR",
    "nfl": "LV",
-   "g": 14,
+   "g": 15,
    "gs": 6,
    "pts": 50.3,
    "ppg": 8.38,
    "best": 21.3,
-   "bench_pts": 92.7,
+   "bench_pts": 102.3,
    "wins": 2,
    "paa": -32.73,
    "vor": -18.34,
    "war": -0.22
   },
   {
-   "player": "9229",
-   "pos": "QB",
-   "nfl": "IND",
-   "g": 14,
-   "gs": 3,
-   "pts": 46.12,
-   "ppg": 15.37,
-   "best": 27.4,
-   "bench_pts": 1.22,
-   "wins": 1,
-   "paa": 0.67,
-   "vor": 7.54,
-   "war": 0.09
-  },
-  {
    "player": "7567",
    "pos": "RB",
    "nfl": "TB",
-   "g": 14,
+   "g": 15,
    "gs": 5,
    "pts": 41.4,
    "ppg": 8.28,
@@ -505,19 +523,19 @@
    "bench_pts": 51.8,
    "wins": 0,
    "paa": -2.69,
-   "vor": 3.46,
-   "war": 0.04
+   "vor": 2.22,
+   "war": 0.03
   },
   {
    "player": "11834",
    "pos": "WR",
    "nfl": "NO",
-   "g": 14,
+   "g": 15,
    "gs": 3,
    "pts": 30.5,
    "ppg": 10.17,
    "best": 16.4,
-   "bench_pts": 108.3,
+   "bench_pts": 109.8,
    "wins": 2,
    "paa": -9.11,
    "vor": -3.82,
@@ -527,16 +545,16 @@
    "player": "7021",
    "pos": "RB",
    "nfl": "PIT",
-   "g": 5,
-   "gs": 4,
-   "pts": 21.75,
-   "ppg": 5.44,
-   "best": 7.9,
+   "g": 6,
+   "gs": 5,
+   "pts": 29.75,
+   "ppg": 5.95,
+   "best": 8.0,
    "bench_pts": 5.9,
    "wins": 1,
-   "paa": -38.91,
-   "vor": -16.81,
-   "war": -0.2
+   "paa": -46.23,
+   "vor": -18.45,
+   "war": -0.22
   },
   {
    "player": "CLE",
@@ -610,19 +628,19 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -3.07,
-   "vor": -2.71,
-   "war": -0.03
+   "vor": -3.02,
+   "war": -0.04
   },
   {
    "player": "13414",
    "pos": "RB",
    "nfl": "SF",
-   "g": 14,
+   "g": 15,
    "gs": 2,
    "pts": 5.4,
    "ppg": 2.7,
    "best": 3.2,
-   "bench_pts": 78.6,
+   "bench_pts": 88.6,
    "wins": 0,
    "paa": -23.43,
    "vor": -13.88,
@@ -647,7 +665,7 @@
    "player": "8142",
    "pos": "WR",
    "nfl": "IND",
-   "g": 14,
+   "g": 15,
    "gs": 0,
    "pts": 0.0,
    "ppg": null,
@@ -749,6 +767,21 @@
    "war": 0.0
   },
   {
+   "player": "8110",
+   "pos": "TE",
+   "nfl": "DAL",
+   "g": 3,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": 0.0,
+   "vor": 0.0,
+   "war": 0.0
+  },
+  {
    "player": "12485",
    "pos": "WR",
    "nfl": "TB",
@@ -758,21 +791,6 @@
    "ppg": null,
    "best": null,
    "bench_pts": 7.0,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
-  },
-  {
-   "player": "8110",
-   "pos": "TE",
-   "nfl": "DAL",
-   "g": 2,
-   "gs": 0,
-   "pts": 0.0,
-   "ppg": null,
-   "best": null,
-   "bench_pts": 0.0,
    "wins": 0,
    "paa": 0.0,
    "vor": 0.0,
@@ -851,8 +869,8 @@
     },
     {
      "player": "9758",
-     "gs": 5,
-     "pts": 91.3
+     "gs": 6,
+     "pts": 100.5
     }
    ]
   },
@@ -862,8 +880,8 @@
    "players": [
     {
      "player": "12534",
-     "gs": 8,
-     "pts": 90.5
+     "gs": 9,
+     "pts": 104.3
     },
     {
      "player": "5967",
@@ -877,8 +895,8 @@
     },
     {
      "player": "7021",
-     "gs": 4,
-     "pts": 21.75
+     "gs": 5,
+     "pts": 29.75
     },
     {
      "player": "8408",
@@ -898,8 +916,8 @@
    "players": [
     {
      "player": "12501",
-     "gs": 9,
-     "pts": 175.4
+     "gs": 10,
+     "pts": 183.9
     },
     {
      "player": "9487",
@@ -907,14 +925,14 @@
      "pts": 92.5
     },
     {
+     "player": "5872",
+     "gs": 6,
+     "pts": 64.8
+    },
+    {
      "player": "10213",
      "gs": 6,
      "pts": 50.3
-    },
-    {
-     "player": "5872",
-     "gs": 5,
-     "pts": 55.2
     },
     {
      "player": "4037",
@@ -929,8 +947,8 @@
    "players": [
     {
      "player": "5001",
-     "gs": 9,
-     "pts": 76.9
+     "gs": 10,
+     "pts": 85.5
     },
     {
      "player": "2505",
@@ -949,14 +967,14 @@
    "starters": 1,
    "players": [
     {
+     "player": "8408",
+     "gs": 5,
+     "pts": 50.2
+    },
+    {
      "player": "9487",
      "gs": 4,
      "pts": 65.3
-    },
-    {
-     "player": "8408",
-     "gs": 4,
-     "pts": 45.6
     },
     {
      "player": "11834",
@@ -986,8 +1004,8 @@
     },
     {
      "player": "9229",
-     "gs": 3,
-     "pts": 46.12
+     "gs": 4,
+     "pts": 63.32
     },
     {
      "player": "4037",
@@ -1256,9 +1274,9 @@
     "tony"
    ],
    "until": null,
-   "g": 14,
-   "gs": 9,
-   "pts": 76.9,
+   "g": 15,
+   "gs": 10,
+   "pts": 85.5,
    "wins": 4,
    "best": 26.0
   },
@@ -1460,7 +1478,7 @@
     "tony"
    ],
    "until": null,
-   "g": 2,
+   "g": 3,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2112,7 +2130,7 @@
    "list": "Most Points by a Player in a Season",
    "scope": 4,
    "rank": 1,
-   "value": "261.36",
+   "value": "270.56",
    "href": "franchise.html?id=4#franchise-records",
    "player": "9758",
    "season": "2026",
@@ -2121,11 +2139,11 @@
   }
  ],
  "injuries": {
-  "games": 45,
+  "games": 48,
   "players": 11,
   "lost": 43.26,
   "rank": 7,
-  "games_rank": 6,
+  "games_rank": 7,
   "of": 12,
   "rows": [
    {
@@ -2148,7 +2166,7 @@
      "Out",
      "Questionable"
     ],
-    "gs": 8
+    "gs": 9
    },
    {
     "player": "9487",
@@ -2188,7 +2206,7 @@
     "kinds": [
      "Out"
     ],
-    "gs": 5
+    "gs": 6
    },
    {
     "player": "6797",
@@ -2211,7 +2229,7 @@
     "player": "8142",
     "name": "Alec Pierce",
     "pos": "WR",
-    "missed": 11,
+    "missed": 12,
     "lost": 0.0,
     "injuries": [
      "Heel"
@@ -2227,7 +2245,8 @@
      10,
      11,
      12,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -2278,7 +2297,7 @@
     "kinds": [
      "IR"
     ],
-    "gs": 7
+    "gs": 8
    },
    {
     "player": "9504",
@@ -2303,14 +2322,15 @@
     "player": "7567",
     "name": "Kenny Gainwell",
     "pos": "RB",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Shoulder"
     ],
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -2321,16 +2341,18 @@
     "player": "8110",
     "name": "Jake Ferguson",
     "pos": "TE",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
-     13
+     13,
+     15
     ],
     "kinds": [
-     "Out"
+     "Out",
+     "Questionable"
     ],
     "gs": 0
    },
@@ -2367,7 +2389,7 @@
    4,
    5,
    4,
-   0,
+   3,
    0,
    0
   ]

@@ -88,29 +88,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "NYG",
-   "g": 8,
-   "gs": 5,
-   "pts": 73.62,
+   "g": 9,
+   "gs": 6,
+   "pts": 82.84,
    "bench_pts": 17.96,
-   "ppg": 14.72,
+   "ppg": 13.81,
    "best": 17.72,
-   "wins": 1,
-   "paa": -6.11,
-   "vor": 9.32,
-   "war": 0.11
+   "wins": 2,
+   "paa": -13.48,
+   "vor": 5.68,
+   "war": 0.07
   }
  ],
  "totals": {
-  "g": 44,
-  "gs": 7,
-  "pts": 76.92,
+  "g": 45,
+  "gs": 8,
+  "pts": 86.14,
   "bench_pts": 132.06,
-  "ppg": 10.99,
+  "ppg": 10.77,
   "best": 17.72,
-  "wins": 3,
-  "paa": -31.91,
-  "vor": -10.34,
-  "war": -0.12
+  "wins": 4,
+  "paa": -39.28,
+  "vor": -13.98,
+  "war": -0.17
  },
  "nfl": [
   {
@@ -946,6 +946,72 @@
    "paa": -5.16,
    "vor": -0.52,
    "war": -0.0061457672620225876
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-8-9",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "QB",
+   "started": true,
+   "pts": 9.22,
+   "proj": 14.04,
+   "won": true,
+   "paa": -7.37,
+   "vor": -3.64,
+   "war": -0.04302037083415811
+  }
+ ],
+ "similar": [
+  {
+   "player": "9999",
+   "name": "Will Levis",
+   "score": 932,
+   "gs": 11,
+   "pts": 114.72,
+   "ppg": 10.43,
+   "war": -0.47
+  },
+  {
+   "player": "4179",
+   "name": "Joshua Dobbs",
+   "score": 910,
+   "gs": 9,
+   "pts": 109.08,
+   "ppg": 12.12,
+   "war": -0.28
+  },
+  {
+   "player": "6011",
+   "name": "Gardner Minshew II",
+   "score": 848,
+   "gs": 13,
+   "pts": 164.56,
+   "ppg": 12.66,
+   "war": -0.15
+  },
+  {
+   "player": "11559",
+   "name": "Michael Penix Jr.",
+   "score": 841,
+   "gs": 11,
+   "pts": 142.98,
+   "ppg": 13.0,
+   "war": 0.12
+  },
+  {
+   "player": "4017",
+   "name": "Deshaun Watson",
+   "score": 825,
+   "gs": 14,
+   "pts": 180.28,
+   "ppg": 12.88,
+   "war": -0.14
   }
  ],
  "status": {
@@ -958,46 +1024,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 76.92,
+   "value": 86.14,
    "digits": 2,
-   "rank": 240,
-   "of": 430
+   "rank": 237,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 7,
+   "value": 8,
    "digits": 0,
-   "rank": 260,
-   "of": 430
+   "rank": 249,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.17,
    "digits": 2,
-   "rank": 305,
-   "of": 430
+   "rank": 346,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -10.3,
+   "value": -14.0,
    "digits": 1,
-   "rank": 310,
-   "of": 430
+   "rank": 346,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -31.9,
+   "value": -39.3,
    "digits": 1,
-   "rank": 323,
-   "of": 430
+   "rank": 352,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1005,8 +1071,17 @@
    "stat": "Best Game",
    "value": 17.72,
    "digits": 2,
-   "rank": 263,
-   "of": 430
+   "rank": 266,
+   "of": 432
+  },
+  {
+   "group": "Career",
+   "scope": "League",
+   "stat": "Points per Start (min. 8 GS)",
+   "value": 10.77,
+   "digits": 2,
+   "rank": 150,
+   "of": 260
   },
   {
    "group": "Career",
@@ -1014,43 +1089,43 @@
    "stat": "Bench Points",
    "value": 132.06,
    "digits": 2,
-   "rank": 130,
-   "of": 518
+   "rank": 131,
+   "of": 523
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 76.92,
+   "value": 86.14,
    "digits": 2,
-   "rank": 42,
-   "of": 70
-  },
-  {
-   "group": "Career",
-   "scope": "All QBs",
-   "stat": "Games Started",
-   "value": 7,
-   "digits": 0,
    "rank": 41,
    "of": 70
   },
   {
    "group": "Career",
    "scope": "All QBs",
+   "stat": "Games Started",
+   "value": 8,
+   "digits": 0,
+   "rank": 40,
+   "of": 70
+  },
+  {
+   "group": "Career",
+   "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.12,
+   "value": -0.17,
    "digits": 2,
-   "rank": 56,
+   "rank": 62,
    "of": 70
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points",
-   "value": 73.62,
+   "value": 82.84,
    "digits": 2,
-   "rank": 23,
+   "rank": 22,
    "of": 71,
    "franchise": 8
   },
@@ -1058,9 +1133,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 5,
+   "value": 6,
    "digits": 0,
-   "rank": 29,
+   "rank": 24,
    "of": 71,
    "franchise": 8
   },
@@ -1068,9 +1143,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 0.11,
+   "value": 0.07,
    "digits": 2,
-   "rank": 26,
+   "rank": 28,
    "of": 71,
    "franchise": 8
   },
@@ -1078,9 +1153,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points, QBs",
-   "value": 73.62,
+   "value": 82.84,
    "digits": 2,
-   "rank": 7,
+   "rank": 6,
    "of": 11,
    "franchise": 8
   },
@@ -1100,7 +1175,7 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 34,
+   "rank": 35,
    "of": 66,
    "franchise": 5
   },
@@ -1148,19 +1223,19 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 73.62,
+   "value": 82.84,
    "digits": 2,
-   "rank": 113,
-   "of": 262,
+   "rank": 106,
+   "of": 265,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 73.62,
+   "value": 82.84,
    "digits": 2,
-   "rank": 25,
+   "rank": 20,
    "of": 45,
    "season": "2026"
   },
@@ -1168,10 +1243,10 @@
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 73.62,
+   "value": 82.84,
    "digits": 2,
-   "rank": 479,
-   "of": 1039,
+   "rank": 442,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -1180,18 +1255,17 @@
    "stat": "Points, 2025",
    "value": 3.3,
    "digits": 2,
-   "rank": 974,
-   "of": 1039,
+   "rank": 977,
+   "of": 1042,
    "season": "2025"
   }
  ],
- "similar": [],
  "hof": {
-  "score": 1.75,
-  "rank": 278,
-  "of": 430,
+  "score": 2.0,
+  "rank": 264,
+  "of": 432,
   "war": 0.0,
-  "starts": 1.75,
+  "starts": 2.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1434,6 +1508,11 @@
     "2026",
     14,
     1.75
+   ],
+   [
+    "2026",
+    15,
+    2.0
    ]
   ],
   "benchmark": 100

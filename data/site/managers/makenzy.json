@@ -70,7 +70,7 @@
    "t": 0,
    "pf": 2048.08,
    "pa": 1863.47,
-   "playoff_w": 0,
+   "playoff_w": 1,
    "playoff_l": 0,
    "pct": 0.571,
    "transactions": 13,
@@ -85,7 +85,7 @@
   "t": 0,
   "pf": 7548.04,
   "pa": 7254.23,
-  "playoff_w": 1,
+  "playoff_w": 2,
   "playoff_l": 3,
   "pct": 0.554,
   "transactions": 44,
@@ -101,59 +101,59 @@
     "name": "Jordan Love",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 53,
-    "pts": 920.54,
+    "g": 66,
+    "gs": 54,
+    "pts": 948.44,
     "best": 36.28,
-    "wins": 30,
-    "vor": 238.3,
-    "war": 2.82
+    "wins": 31,
+    "vor": 253.34,
+    "war": 2.99
    },
    {
     "player": "6770",
     "name": "Joe Burrow",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 42,
-    "pts": 831.12,
+    "g": 66,
+    "gs": 43,
+    "pts": 847.4,
     "best": 39.78,
-    "wins": 22,
-    "vor": 292.44,
-    "war": 3.46
+    "wins": 23,
+    "vor": 295.86,
+    "war": 3.5
    },
    {
     "player": "7594",
     "name": "Chuba Hubbard",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 61,
-    "gs": 38,
-    "pts": 710.5,
+    "g": 62,
+    "gs": 39,
+    "pts": 738.4,
     "best": 46.5,
-    "wins": 22,
-    "vor": 350.69,
-    "war": 4.14
+    "wins": 23,
+    "vor": 368.95,
+    "war": 4.36
    },
    {
     "player": "8137",
     "name": "George Pickens",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 45,
-    "pts": 690.1,
+    "g": 66,
+    "gs": 46,
+    "pts": 704.1,
     "best": 43.5,
-    "wins": 24,
-    "vor": 176.27,
-    "war": 2.08
+    "wins": 25,
+    "vor": 178.83,
+    "war": 2.11
    },
    {
     "player": "4199",
     "name": "Aaron Jones Sr.",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 65,
+    "g": 66,
     "gs": 33,
     "pts": 407.25,
     "best": 26.7,
@@ -162,11 +162,24 @@
     "war": 1.08
    },
    {
+    "player": "9224",
+    "name": "Chase Brown",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 32,
+    "gs": 26,
+    "pts": 389.8,
+    "best": 32.9,
+    "wins": 15,
+    "vor": 152.81,
+    "war": 1.81
+   },
+   {
     "player": "9997",
     "name": "Zay Flowers",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 31,
+    "g": 32,
     "gs": 26,
     "pts": 386.6,
     "best": 28.1,
@@ -175,24 +188,11 @@
     "war": 1.2
    },
    {
-    "player": "9224",
-    "name": "Chase Brown",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 31,
-    "gs": 25,
-    "pts": 377.4,
-    "best": 32.9,
-    "wins": 14,
-    "vor": 150.05,
-    "war": 1.77
-   },
-   {
     "player": "4039",
     "name": "Cooper Kupp",
     "pos": "WR",
     "years": "2023-2025",
-    "g": 65,
+    "g": 66,
     "gs": 24,
     "pts": 334.7,
     "best": 32.0,
@@ -240,11 +240,24 @@
     "war": 0.3
    },
    {
+    "player": "11786",
+    "name": "Cam Little",
+    "pos": "K",
+    "years": "2025-2026",
+    "g": 24,
+    "gs": 22,
+    "pts": 245.5,
+    "best": 21.0,
+    "wins": 12,
+    "vor": 48.52,
+    "war": 0.57
+   },
+   {
     "player": "PHI",
     "name": "Philadelphia Eagles",
     "pos": "DEF",
     "years": "2023-2026",
-    "g": 65,
+    "g": 66,
     "gs": 37,
     "pts": 240.0,
     "best": 20.0,
@@ -266,17 +279,30 @@
     "war": 0.97
    },
    {
-    "player": "11786",
-    "name": "Cam Little",
-    "pos": "K",
+    "player": "8148",
+    "name": "Jameson Williams",
+    "pos": "WR",
     "years": "2025-2026",
-    "g": 23,
+    "g": 28,
+    "gs": 15,
+    "pts": 218.2,
+    "best": 31.6,
+    "wins": 10,
+    "vor": 53.32,
+    "war": 0.63
+   },
+   {
+    "player": "HOU",
+    "name": "Houston Texans",
+    "pos": "DEF",
+    "years": "2024-2026",
+    "g": 47,
     "gs": 21,
-    "pts": 232.6,
-    "best": 21.0,
-    "wins": 11,
-    "vor": 45.05,
-    "war": 0.53
+    "pts": 206.0,
+    "best": 19.0,
+    "wins": 13,
+    "vor": 63.14,
+    "war": 0.75
    },
    {
     "player": "4666",
@@ -292,37 +318,11 @@
     "war": -0.03
    },
    {
-    "player": "8148",
-    "name": "Jameson Williams",
-    "pos": "WR",
-    "years": "2025-2026",
-    "g": 27,
-    "gs": 14,
-    "pts": 204.4,
-    "best": 31.6,
-    "wins": 9,
-    "vor": 50.96,
-    "war": 0.6
-   },
-   {
-    "player": "HOU",
-    "name": "Houston Texans",
-    "pos": "DEF",
-    "years": "2024-2026",
-    "g": 46,
-    "gs": 20,
-    "pts": 200.0,
-    "best": 19.0,
-    "wins": 12,
-    "vor": 64.71,
-    "war": 0.76
-   },
-   {
     "player": "5859",
     "name": "A.J. Brown",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 31,
+    "g": 32,
     "gs": 13,
     "pts": 169.0,
     "best": 35.2,
@@ -348,7 +348,7 @@
     "name": "Sam Darnold",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 27,
+    "g": 28,
     "gs": 10,
     "pts": 143.02,
     "best": 27.64,
@@ -400,26 +400,26 @@
     "name": "Mike Evans",
     "pos": "WR",
     "years": "2026",
-    "g": 14,
-    "gs": 9,
-    "pts": 113.1,
+    "g": 15,
+    "gs": 10,
+    "pts": 128.7,
     "best": 26.3,
-    "wins": 3,
-    "vor": 10.14,
-    "war": 0.12
+    "wins": 4,
+    "vor": 14.3,
+    "war": 0.17
    },
    {
     "player": "5022",
     "name": "Dallas Goedert",
     "pos": "TE",
     "years": "2026",
-    "g": 14,
+    "g": 15,
     "gs": 8,
     "pts": 72.5,
     "best": 23.7,
     "wins": 5,
-    "vor": 6.02,
-    "war": 0.07
+    "vor": 3.54,
+    "war": 0.04
    }
   ],
   "by_pos": {
@@ -429,26 +429,26 @@
      "name": "Jordan Love",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 53,
-     "pts": 920.54,
+     "g": 66,
+     "gs": 54,
+     "pts": 948.44,
      "best": 36.28,
-     "wins": 30,
-     "vor": 238.3,
-     "war": 2.82
+     "wins": 31,
+     "vor": 253.34,
+     "war": 2.99
     },
     {
      "player": "6770",
      "name": "Joe Burrow",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 42,
-     "pts": 831.12,
+     "g": 66,
+     "gs": 43,
+     "pts": 847.4,
      "best": 39.78,
-     "wins": 22,
-     "vor": 292.44,
-     "war": 3.46
+     "wins": 23,
+     "vor": 295.86,
+     "war": 3.5
     },
     {
      "player": "6011",
@@ -470,20 +470,20 @@
      "name": "Chuba Hubbard",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 61,
-     "gs": 38,
-     "pts": 710.5,
+     "g": 62,
+     "gs": 39,
+     "pts": 738.4,
      "best": 46.5,
-     "wins": 22,
-     "vor": 350.69,
-     "war": 4.14
+     "wins": 23,
+     "vor": 368.95,
+     "war": 4.36
     },
     {
      "player": "4199",
      "name": "Aaron Jones Sr.",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 65,
+     "g": 66,
      "gs": 33,
      "pts": 407.25,
      "best": 26.7,
@@ -496,13 +496,13 @@
      "name": "Chase Brown",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 31,
-     "gs": 25,
-     "pts": 377.4,
+     "g": 32,
+     "gs": 26,
+     "pts": 389.8,
      "best": 32.9,
-     "wins": 14,
-     "vor": 150.05,
-     "war": 1.77
+     "wins": 15,
+     "vor": 152.81,
+     "war": 1.81
     }
    ],
    "WR": [
@@ -511,20 +511,20 @@
      "name": "George Pickens",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 45,
-     "pts": 690.1,
+     "g": 66,
+     "gs": 46,
+     "pts": 704.1,
      "best": 43.5,
-     "wins": 24,
-     "vor": 176.27,
-     "war": 2.08
+     "wins": 25,
+     "vor": 178.83,
+     "war": 2.11
     },
     {
      "player": "9997",
      "name": "Zay Flowers",
      "pos": "WR",
      "years": "2025-2026",
-     "g": 31,
+     "g": 32,
      "gs": 26,
      "pts": 386.6,
      "best": 28.1,
@@ -537,7 +537,7 @@
      "name": "Cooper Kupp",
      "pos": "WR",
      "years": "2023-2025",
-     "g": 65,
+     "g": 66,
      "gs": 24,
      "pts": 334.7,
      "best": 32.0,
@@ -578,13 +578,13 @@
      "name": "Dallas Goedert",
      "pos": "TE",
      "years": "2026",
-     "g": 14,
+     "g": 15,
      "gs": 8,
      "pts": 72.5,
      "best": 23.7,
      "wins": 5,
-     "vor": 6.02,
-     "war": 0.07
+     "vor": 3.54,
+     "war": 0.04
     }
    ],
    "K": [
@@ -593,13 +593,13 @@
      "name": "Cam Little",
      "pos": "K",
      "years": "2025-2026",
-     "g": 23,
-     "gs": 21,
-     "pts": 232.6,
+     "g": 24,
+     "gs": 22,
+     "pts": 245.5,
      "best": 21.0,
-     "wins": 11,
-     "vor": 45.05,
-     "war": 0.53
+     "wins": 12,
+     "vor": 48.52,
+     "war": 0.57
     },
     {
      "player": "4666",
@@ -634,7 +634,7 @@
      "name": "Philadelphia Eagles",
      "pos": "DEF",
      "years": "2023-2026",
-     "g": 65,
+     "g": 66,
      "gs": 37,
      "pts": 240.0,
      "best": 20.0,
@@ -647,13 +647,13 @@
      "name": "Houston Texans",
      "pos": "DEF",
      "years": "2024-2026",
-     "g": 46,
-     "gs": 20,
-     "pts": 200.0,
+     "g": 47,
+     "gs": 21,
+     "pts": 206.0,
      "best": 19.0,
-     "wins": 12,
-     "vor": 64.71,
-     "war": 0.76
+     "wins": 13,
+     "vor": 63.14,
+     "war": 0.75
     },
     {
      "player": "ATL",
@@ -678,13 +678,13 @@
    "name": "Jordan Love",
    "pos": "QB",
    "years": "2023-2026",
-   "g": 65,
-   "gs": 53,
-   "pts": 920.54,
+   "g": 66,
+   "gs": 54,
+   "pts": 948.44,
    "best": 36.28,
-   "wins": 30,
-   "vor": 238.3,
-   "war": 2.82
+   "wins": 31,
+   "vor": 253.34,
+   "war": 2.99
   },
   {
    "slot": "RB",
@@ -692,13 +692,13 @@
    "name": "Chuba Hubbard",
    "pos": "RB",
    "years": "2023-2026",
-   "g": 61,
-   "gs": 38,
-   "pts": 710.5,
+   "g": 62,
+   "gs": 39,
+   "pts": 738.4,
    "best": 46.5,
-   "wins": 22,
-   "vor": 350.69,
-   "war": 4.14
+   "wins": 23,
+   "vor": 368.95,
+   "war": 4.36
   },
   {
    "slot": "RB",
@@ -706,7 +706,7 @@
    "name": "Aaron Jones Sr.",
    "pos": "RB",
    "years": "2023-2026",
-   "g": 65,
+   "g": 66,
    "gs": 33,
    "pts": 407.25,
    "best": 26.7,
@@ -720,13 +720,13 @@
    "name": "George Pickens",
    "pos": "WR",
    "years": "2023-2026",
-   "g": 65,
-   "gs": 45,
-   "pts": 690.1,
+   "g": 66,
+   "gs": 46,
+   "pts": 704.1,
    "best": 43.5,
-   "wins": 24,
-   "vor": 176.27,
-   "war": 2.08
+   "wins": 25,
+   "vor": 178.83,
+   "war": 2.11
   },
   {
    "slot": "WR",
@@ -734,7 +734,7 @@
    "name": "Zay Flowers",
    "pos": "WR",
    "years": "2025-2026",
-   "g": 31,
+   "g": 32,
    "gs": 26,
    "pts": 386.6,
    "best": 28.1,
@@ -762,13 +762,13 @@
    "name": "Chase Brown",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 31,
-   "gs": 25,
-   "pts": 377.4,
+   "g": 32,
+   "gs": 26,
+   "pts": 389.8,
    "best": 32.9,
-   "wins": 14,
-   "vor": 150.05,
-   "war": 1.77
+   "wins": 15,
+   "vor": 152.81,
+   "war": 1.81
   },
   {
    "slot": "SUPER_FLEX",
@@ -776,13 +776,13 @@
    "name": "Joe Burrow",
    "pos": "QB",
    "years": "2023-2026",
-   "g": 65,
-   "gs": 42,
-   "pts": 831.12,
+   "g": 66,
+   "gs": 43,
+   "pts": 847.4,
    "best": 39.78,
-   "wins": 22,
-   "vor": 292.44,
-   "war": 3.46
+   "wins": 23,
+   "vor": 295.86,
+   "war": 3.5
   },
   {
    "slot": "K",
@@ -790,13 +790,13 @@
    "name": "Cam Little",
    "pos": "K",
    "years": "2025-2026",
-   "g": 23,
-   "gs": 21,
-   "pts": 232.6,
+   "g": 24,
+   "gs": 22,
+   "pts": 245.5,
    "best": 21.0,
-   "wins": 11,
-   "vor": 45.05,
-   "war": 0.53
+   "wins": 12,
+   "vor": 48.52,
+   "war": 0.57
   },
   {
    "slot": "DEF",
@@ -804,7 +804,7 @@
    "name": "Philadelphia Eagles",
    "pos": "DEF",
    "years": "2023-2026",
-   "g": 65,
+   "g": 66,
    "gs": 37,
    "pts": 240.0,
    "best": 20.0,
@@ -1250,9 +1250,9 @@
    "season": "2026",
    "franchise": 6,
    "team": "got that DAWG",
-   "games": 46,
+   "games": 49,
    "players": 11,
-   "lost": 23.42,
+   "lost": 22.7,
    "rank": 11,
    "of": 12
   }
@@ -1324,11 +1324,44 @@
    "missed": 17,
    "lost": 0.0,
    "injuries": [
-    "Knee"
+    "Knee",
+    "Abdomen"
    ],
    "kinds": [
     "IR",
     "PUP"
+   ],
+   "seasons": [
+    "2025",
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2025",
+     "franchise": 6,
+     "team": "got that DAWG"
+    },
+    {
+     "season": "2026",
+     "franchise": 6,
+     "team": "got that DAWG"
+    }
+   ]
+  },
+  {
+   "player": "8205",
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "missed": 16,
+   "lost": 0.0,
+   "injuries": [
+    "Ankle",
+    "Back",
+    "Knee"
+   ],
+   "kinds": [
+    "IR",
+    "Out"
    ],
    "seasons": [
     "2025",
@@ -1378,19 +1411,19 @@
    ]
   },
   {
-   "player": "8205",
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "missed": 15,
-   "lost": 0.0,
+   "player": "5859",
+   "name": "A.J. Brown",
+   "pos": "WR",
+   "missed": 11,
+   "lost": 4.09,
    "injuries": [
-    "Ankle",
-    "Back",
-    "Knee"
+    "Hamstring",
+    "Ankle"
    ],
    "kinds": [
     "IR",
-    "Out"
+    "Out",
+    "Questionable"
    ],
    "seasons": [
     "2025",
@@ -1436,38 +1469,6 @@
     },
     {
      "season": "2025",
-     "franchise": 6,
-     "team": "got that DAWG"
-    }
-   ]
-  },
-  {
-   "player": "5859",
-   "name": "A.J. Brown",
-   "pos": "WR",
-   "missed": 10,
-   "lost": 4.09,
-   "injuries": [
-    "Hamstring",
-    "Ankle"
-   ],
-   "kinds": [
-    "IR",
-    "Out",
-    "Questionable"
-   ],
-   "seasons": [
-    "2025",
-    "2026"
-   ],
-   "teams": [
-    {
-     "season": "2025",
-     "franchise": 6,
-     "team": "got that DAWG"
-    },
-    {
-     "season": "2026",
      "franchise": 6,
      "team": "got that DAWG"
     }
@@ -1663,6 +1664,30 @@
    ]
   },
   {
+   "player": "5022",
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "missed": 5,
+   "lost": 2.6,
+   "injuries": [
+    "Shoulder",
+    "Knee"
+   ],
+   "kinds": [
+    "Out"
+   ],
+   "seasons": [
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2026",
+     "franchise": 6,
+     "team": "got that DAWG"
+    }
+   ]
+  },
+  {
    "player": "12498",
    "name": "Mason Taylor",
    "pos": "TE",
@@ -1674,38 +1699,6 @@
    ],
    "kinds": [
     "Out"
-   ],
-   "seasons": [
-    "2025",
-    "2026"
-   ],
-   "teams": [
-    {
-     "season": "2025",
-     "franchise": 6,
-     "team": "got that DAWG"
-    },
-    {
-     "season": "2026",
-     "franchise": 6,
-     "team": "got that DAWG"
-    }
-   ]
-  },
-  {
-   "player": "11626",
-   "name": "Xavier Legette",
-   "pos": "WR",
-   "missed": 5,
-   "lost": 0.0,
-   "injuries": [
-    "Knee",
-    "Hamstring"
-   ],
-   "kinds": [
-    "IR",
-    "Out",
-    "Questionable"
    ],
    "seasons": [
     "2025",

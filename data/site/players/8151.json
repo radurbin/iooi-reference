@@ -72,29 +72,29 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "KC",
-   "g": 14,
-   "gs": 10,
-   "pts": 245.7,
+   "g": 15,
+   "gs": 11,
+   "pts": 273.0,
    "bench_pts": 0.0,
-   "ppg": 24.57,
+   "ppg": 24.82,
    "best": 38.1,
    "wins": 6,
-   "paa": 90.8,
-   "vor": 149.3,
-   "war": 1.76
+   "paa": 102.78,
+   "vor": 166.96,
+   "war": 1.97
   }
  ],
  "totals": {
-  "g": 65,
-  "gs": 47,
-  "pts": 747.85,
+  "g": 66,
+  "gs": 48,
+  "pts": 775.15,
   "bench_pts": 22.0,
-  "ppg": 15.91,
+  "ppg": 16.15,
   "best": 38.1,
   "wins": 25,
-  "paa": 80.9,
-  "vor": 301.75,
-  "war": 3.57
+  "paa": 92.88,
+  "vor": 319.41,
+  "war": 3.78
  },
  "nfl": [
   {
@@ -121,9 +121,9 @@
   {
    "season": "2026",
    "team": "KC",
-   "g": 10,
-   "pts": 245.7,
-   "rank": 11
+   "g": 11,
+   "pts": 273.0,
+   "rank": 6
   }
  ],
  "history": [
@@ -1347,53 +1347,72 @@
    "paa": -1.43,
    "vor": 2.76,
    "war": 0.0326198416215045
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-2-6",
+   "kind": "winners",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "RB",
+   "started": true,
+   "pts": 27.3,
+   "proj": 24.62,
+   "won": false,
+   "paa": 11.98,
+   "vor": 17.66,
+   "war": 0.20871971124484404
   }
  ],
  "similar": [
   {
    "player": "5850",
    "name": "Josh Jacobs",
-   "score": 939,
-   "gs": 47,
-   "pts": 718.0,
-   "ppg": 15.28,
-   "war": 3.24
+   "score": 924,
+   "gs": 48,
+   "pts": 737.7,
+   "ppg": 15.37,
+   "war": 3.36
   },
   {
    "player": "6813",
    "name": "Jonathan Taylor",
-   "score": 871,
-   "gs": 52,
-   "pts": 841.1,
-   "ppg": 16.18,
-   "war": 4.12
-  },
-  {
-   "player": "8155",
-   "name": "Breece Hall",
-   "score": 864,
-   "gs": 50,
-   "pts": 718.71,
-   "ppg": 14.37,
-   "war": 2.9
+   "score": 893,
+   "gs": 53,
+   "pts": 851.8,
+   "ppg": 16.07,
+   "war": 4.13
   },
   {
    "player": "4866",
    "name": "Saquon Barkley",
-   "score": 840,
+   "score": 879,
    "gs": 53,
    "pts": 861.7,
    "ppg": 16.26,
    "war": 4.3
   },
   {
-   "player": "6790",
-   "name": "D'Andre Swift",
+   "player": "8150",
+   "name": "Kyren Williams",
+   "score": 853,
+   "gs": 50,
+   "pts": 862.9,
+   "ppg": 17.26,
+   "war": 4.66
+  },
+  {
+   "player": "8155",
+   "name": "Breece Hall",
    "score": 828,
-   "gs": 54,
-   "pts": 766.2,
-   "ppg": 14.19,
-   "war": 2.94
+   "gs": 51,
+   "pts": 725.91,
+   "ppg": 14.23,
+   "war": 2.87
   }
  ],
  "status": {
@@ -1416,46 +1435,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 747.85,
+   "value": 775.15,
    "digits": 2,
-   "rank": 32,
-   "of": 430
+   "rank": 28,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
-   "rank": 32,
-   "of": 430
+   "rank": 31,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 3.57,
+   "value": 3.78,
    "digits": 2,
-   "rank": 24,
-   "of": 430
+   "rank": 23,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 301.8,
+   "value": 319.4,
    "digits": 1,
-   "rank": 24,
-   "of": 430
+   "rank": 23,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 80.9,
+   "value": 92.9,
    "digits": 1,
-   "rank": 38,
-   "of": 430
+   "rank": 33,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1464,16 +1483,16 @@
    "value": 38.1,
    "digits": 2,
    "rank": 45,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.91,
+   "value": 16.15,
    "digits": 2,
-   "rank": 50,
-   "of": 259
+   "rank": 46,
+   "of": 260
   },
   {
    "group": "Career",
@@ -1481,23 +1500,23 @@
    "stat": "Bench Points",
    "value": 22.0,
    "digits": 2,
-   "rank": 401,
-   "of": 518
+   "rank": 403,
+   "of": 523
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 747.85,
+   "value": 775.15,
    "digits": 2,
-   "rank": 10,
+   "rank": 9,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
    "rank": 11,
    "of": 100
@@ -1506,7 +1525,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 3.57,
+   "value": 3.78,
    "digits": 2,
    "rank": 11,
    "of": 100
@@ -1515,40 +1534,40 @@
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points",
-   "value": 245.7,
+   "value": 273.0,
    "digits": 2,
-   "rank": 11,
-   "of": 77,
+   "rank": 9,
+   "of": 79,
    "franchise": 2
   },
   {
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Games Started",
-   "value": 10,
+   "value": 11,
    "digits": 0,
-   "rank": 20,
-   "of": 77,
+   "rank": 18,
+   "of": 79,
    "franchise": 2
   },
   {
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "WAR",
-   "value": 1.76,
+   "value": 1.97,
    "digits": 2,
    "rank": 2,
-   "of": 77,
+   "of": 79,
    "franchise": 2
   },
   {
    "group": "Franchise",
    "scope": "Storm FC",
    "stat": "Points, RBs",
-   "value": 245.7,
+   "value": 273.0,
    "digits": 2,
-   "rank": 4,
-   "of": 15,
+   "rank": 3,
+   "of": 16,
    "franchise": 2
   },
   {
@@ -1655,30 +1674,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 245.7,
+   "value": 273.0,
    "digits": 2,
-   "rank": 19,
-   "of": 262,
+   "rank": 12,
+   "of": 265,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 245.7,
+   "value": 273.0,
    "digits": 2,
-   "rank": 9,
-   "of": 62,
+   "rank": 6,
+   "of": 63,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 245.7,
+   "value": 273.0,
    "digits": 2,
-   "rank": 81,
-   "of": 1039,
+   "rank": 54,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -1687,8 +1706,8 @@
    "stat": "Points, 2023",
    "value": 173.8,
    "digits": 2,
-   "rank": 204,
-   "of": 1039,
+   "rank": 207,
+   "of": 1042,
    "season": "2023"
   },
   {
@@ -1697,8 +1716,8 @@
    "stat": "Points, 2024",
    "value": 167.3,
    "digits": 2,
-   "rank": 214,
-   "of": 1039,
+   "rank": 217,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1707,17 +1726,17 @@
    "stat": "Points, 2025",
    "value": 161.05,
    "digits": 2,
-   "rank": 230,
-   "of": 1039,
+   "rank": 232,
+   "of": 1042,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 47.45,
-  "rank": 27,
-  "of": 430,
-  "war": 35.7,
-  "starts": 11.75,
+  "score": 49.8,
+  "rank": 26,
+  "of": 432,
+  "war": 37.8,
+  "starts": 12.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2045,12 +2064,29 @@
     "2026",
     14,
     47.45
+   ],
+   [
+    "2026",
+    15,
+    49.8
    ]
   ],
   "benchmark": 100
  },
  "black_ink": null,
- "records_held": [],
+ "records_held": [
+  {
+   "list": "Most Points by a Player in a Season",
+   "scope": 2,
+   "rank": 1,
+   "value": "273.00",
+   "href": "franchise.html?id=2#franchise-records",
+   "player": "8151",
+   "season": "2026",
+   "franchise": 2,
+   "team": "Storm FC"
+  }
+ ],
  "injuries": {
   "seasons": [
    {
@@ -2142,7 +2178,7 @@
     "season": "2026",
     "nfl": "KC",
     "missed": 3,
-    "lost": 44.79,
+    "lost": 45.54,
     "injuries": [
      "Groin"
     ],
@@ -2275,7 +2311,7 @@
      }
     ],
     "rostered": 3,
-    "lost": 44.79
+    "lost": 45.54
    }
   ],
   "now": null

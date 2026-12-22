@@ -56,10 +56,10 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "WAS",
-   "g": 6,
+   "g": 7,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 22.1,
+   "bench_pts": 35.5,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -69,10 +69,10 @@
   }
  ],
  "totals": {
-  "g": 23,
+  "g": 24,
   "gs": 1,
   "pts": 4.7,
-  "bench_pts": 47.9,
+  "bench_pts": 61.3,
   "ppg": 4.7,
   "best": 4.7,
   "wins": 1,
@@ -516,6 +516,22 @@
    "pts": 0.0,
    "proj": 8.05,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-8-9",
+   "kind": "toilet",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 13.4,
+   "proj": 6.53,
+   "won": false
   }
  ],
  "status": {
@@ -530,8 +546,8 @@
    "stat": "Points",
    "value": 4.7,
    "digits": 2,
-   "rank": 389,
-   "of": 430
+   "rank": 391,
+   "of": 432
   },
   {
    "group": "Career",
@@ -539,8 +555,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 369,
-   "of": 430
+   "rank": 371,
+   "of": 432
   },
   {
    "group": "Career",
@@ -548,8 +564,8 @@
    "stat": "WAR",
    "value": -0.09,
    "digits": 2,
-   "rank": 275,
-   "of": 430
+   "rank": 272,
+   "of": 432
   },
   {
    "group": "Career",
@@ -557,8 +573,8 @@
    "stat": "VOR",
    "value": -7.7,
    "digits": 1,
-   "rank": 278,
-   "of": 430
+   "rank": 275,
+   "of": 432
   },
   {
    "group": "Career",
@@ -567,7 +583,7 @@
    "value": -8.0,
    "digits": 1,
    "rank": 194,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -575,17 +591,17 @@
    "stat": "Best Game",
    "value": 4.7,
    "digits": 2,
-   "rank": 387,
-   "of": 430
+   "rank": 389,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 47.9,
+   "value": 61.3,
    "digits": 2,
-   "rank": 319,
-   "of": 518
+   "rank": 284,
+   "of": 523
   },
   {
    "group": "Career",
@@ -593,8 +609,8 @@
    "stat": "Points",
    "value": 4.7,
    "digits": 2,
-   "rank": 109,
-   "of": 131
+   "rank": 110,
+   "of": 132
   },
   {
    "group": "Career",
@@ -603,7 +619,7 @@
    "value": 1,
    "digits": 0,
    "rank": 104,
-   "of": 131
+   "of": 132
   },
   {
    "group": "Career",
@@ -612,7 +628,7 @@
    "value": -0.09,
    "digits": 2,
    "rank": 69,
-   "of": 131
+   "of": 132
   },
   {
    "group": "Franchise",
@@ -680,16 +696,16 @@
    "stat": "Points, 2023",
    "value": 4.7,
    "digits": 2,
-   "rank": 960,
-   "of": 1039,
+   "rank": 963,
+   "of": 1042,
    "season": "2023"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 378,
-  "of": 430,
+  "rank": 382,
+  "of": 432,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -1018,6 +1034,11 @@
    [
     "2026",
     14,
+    0.25
+   ],
+   [
+    "2026",
+    15,
     0.25
    ]
   ],
@@ -1432,6 +1453,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Doubtful",
+   "injury": "",
+   "since": null,
+   "streak": 0
+  }
  }
 }

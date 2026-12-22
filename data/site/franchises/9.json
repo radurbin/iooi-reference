@@ -134,7 +134,7 @@
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
-   "toilet_l": 0,
+   "toilet_l": 1,
    "finish": null,
    "transactions": 40,
    "trades": 6,
@@ -156,7 +156,7 @@
   "transactions": 126,
   "trades": 26,
   "toilet_w": 2,
-  "toilet_l": 3,
+  "toilet_l": 4,
   "playoff_w": 0,
   "playoff_l": 2,
   "playoff_appearances": 1,
@@ -170,14 +170,14 @@
     "player": "9509",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 59,
-    "pts": 1116.8,
+    "g": 66,
+    "gs": 60,
+    "pts": 1130.6,
     "best": 38.2,
     "wins": 23,
-    "paa": 271.27,
-    "vor": 555.5,
-    "war": 6.57
+    "paa": 269.75,
+    "vor": 559.66,
+    "war": 6.61
    },
    {
     "player": "8144",
@@ -206,30 +206,30 @@
     "war": 2.34
    },
    {
-    "player": "7523",
-    "pos": "QB",
-    "years": "2025-2026",
-    "g": 31,
-    "gs": 26,
-    "pts": 502.4,
-    "best": 44.3,
-    "wins": 11,
-    "paa": 67.63,
-    "vor": 185.98,
-    "war": 2.2
-   },
-   {
     "player": "11632",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 48,
-    "gs": 30,
-    "pts": 482.3,
+    "g": 49,
+    "gs": 31,
+    "pts": 503.7,
     "best": 39.2,
     "wins": 14,
-    "paa": 70.37,
-    "vor": 139.08,
-    "war": 1.64
+    "paa": 78.19,
+    "vor": 149.04,
+    "war": 1.76
+   },
+   {
+    "player": "7523",
+    "pos": "QB",
+    "years": "2025-2026",
+    "g": 32,
+    "gs": 27,
+    "pts": 502.4,
+    "best": 44.3,
+    "wins": 11,
+    "paa": 51.04,
+    "vor": 173.12,
+    "war": 2.05
    },
    {
     "player": "8136",
@@ -248,14 +248,14 @@
     "player": "10236",
     "pos": "TE",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 42,
-    "pts": 344.8,
+    "g": 66,
+    "gs": 43,
+    "pts": 346.4,
     "best": 22.5,
     "wins": 16,
-    "paa": -99.71,
-    "vor": -60.41,
-    "war": -0.71
+    "paa": -107.27,
+    "vor": -70.22,
+    "war": -0.83
    },
    {
     "player": "11584",
@@ -349,6 +349,19 @@
     "war": 0.06
    },
    {
+    "player": "11620",
+    "pos": "WR",
+    "years": "2025-2026",
+    "g": 28,
+    "gs": 15,
+    "pts": 148.3,
+    "best": 29.9,
+    "wins": 4,
+    "paa": -53.9,
+    "vor": -15.74,
+    "war": -0.19
+   },
+   {
     "player": "4034",
     "pos": "RB",
     "years": "2023",
@@ -360,19 +373,6 @@
     "paa": 73.09,
     "vor": 84.52,
     "war": 1.0
-   },
-   {
-    "player": "11620",
-    "pos": "WR",
-    "years": "2025-2026",
-    "g": 27,
-    "gs": 14,
-    "pts": 133.1,
-    "best": 29.9,
-    "wins": 4,
-    "paa": -55.52,
-    "vor": -19.5,
-    "war": -0.23
    },
    {
     "player": "5119",
@@ -391,14 +391,14 @@
     "player": "11646",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 33,
-    "gs": 13,
-    "pts": 124.0,
+    "g": 34,
+    "gs": 14,
+    "pts": 128.8,
     "best": 28.2,
     "wins": 3,
-    "paa": -53.27,
-    "vor": -23.04,
-    "war": -0.27
+    "paa": -62.05,
+    "vor": -29.68,
+    "war": -0.35
    },
    {
     "player": "8134",
@@ -423,7 +423,7 @@
     "best": 21.7,
     "wins": 7,
     "paa": 14.68,
-    "vor": 29.17,
+    "vor": 28.86,
     "war": 0.34
    },
    {
@@ -511,14 +511,14 @@
      "player": "7523",
      "pos": "QB",
      "years": "2025-2026",
-     "g": 31,
-     "gs": 26,
+     "g": 32,
+     "gs": 27,
      "pts": 502.4,
      "best": 44.3,
      "wins": 11,
-     "paa": 67.63,
-     "vor": 185.98,
-     "war": 2.2
+     "paa": 51.04,
+     "vor": 173.12,
+     "war": 2.05
     },
     {
      "player": "4943",
@@ -539,14 +539,14 @@
      "player": "9509",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 59,
-     "pts": 1116.8,
+     "g": 66,
+     "gs": 60,
+     "pts": 1130.6,
      "best": 38.2,
      "wins": 23,
-     "paa": 271.27,
-     "vor": 555.5,
-     "war": 6.57
+     "paa": 269.75,
+     "vor": 559.66,
+     "war": 6.61
     },
     {
      "player": "8136",
@@ -593,14 +593,14 @@
      "player": "11632",
      "pos": "WR",
      "years": "2024-2026",
-     "g": 48,
-     "gs": 30,
-     "pts": 482.3,
+     "g": 49,
+     "gs": 31,
+     "pts": 503.7,
      "best": 39.2,
      "wins": 14,
-     "paa": 70.37,
-     "vor": 139.08,
-     "war": 1.64
+     "paa": 78.19,
+     "vor": 149.04,
+     "war": 1.76
     },
     {
      "player": "9502",
@@ -621,14 +621,14 @@
      "player": "10236",
      "pos": "TE",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 42,
-     "pts": 344.8,
+     "g": 66,
+     "gs": 43,
+     "pts": 346.4,
      "best": 22.5,
      "wins": 16,
-     "paa": -99.71,
-     "vor": -60.41,
-     "war": -0.71
+     "paa": -107.27,
+     "vor": -70.22,
+     "war": -0.83
     },
     {
      "player": "10859",
@@ -640,7 +640,7 @@
      "best": 21.7,
      "wins": 7,
      "paa": 14.68,
-     "vor": 29.17,
+     "vor": 28.86,
      "war": 0.34
     },
     {
@@ -759,8 +759,8 @@
    "signings": 14,
    "adds": 19,
    "releases": 24,
-   "gs": 63,
-   "pts": 536.7
+   "gs": 64,
+   "pts": 541.5
   },
   {
    "season": "2025",
@@ -1269,7 +1269,7 @@
    "list": "Career Points",
    "scope": 9,
    "rank": 1,
-   "value": "1116.80",
+   "value": "1130.60",
    "href": "franchise.html?id=9#all-time-leaders",
    "player": "9509",
    "franchise": 9
@@ -1278,7 +1278,7 @@
    "list": "Career Starts",
    "scope": 9,
    "rank": 1,
-   "value": "59",
+   "value": "60",
    "href": "franchise.html?id=9#all-time-leaders",
    "player": "9509",
    "franchise": 9
@@ -1287,7 +1287,7 @@
    "list": "Career WAR",
    "scope": 9,
    "rank": 1,
-   "value": "6.56",
+   "value": "6.61",
    "href": "franchise.html?id=9#all-time-leaders",
    "player": "9509",
    "franchise": 9
@@ -1385,9 +1385,9 @@
    {
     "season": "2026",
     "team": "Clandestine Ball Busters",
-    "games": 27,
-    "players": 9,
-    "lost": 9.05,
+    "games": 31,
+    "players": 10,
+    "lost": 16.28,
     "rank": 12,
     "games_rank": 11,
     "of": 12,
@@ -1395,8 +1395,8 @@
      "player": "10232",
      "name": "Michael Wilson",
      "pos": "WR",
-     "missed": 2,
-     "lost": 4.34
+     "missed": 3,
+     "lost": 6.51
     },
     "w": 4,
     "l": 10
@@ -1492,7 +1492,7 @@
     "name": "Dalton Kincaid",
     "pos": "TE",
     "missed": 10,
-    "lost": 9.55,
+    "lost": 9.24,
     "injuries": [
      "Knee",
      "Hamstring",
@@ -1584,6 +1584,23 @@
     ]
    },
    {
+    "player": "13287",
+    "name": "Jeremiyah Love",
+    "pos": "RB",
+    "missed": 8,
+    "lost": 4.24,
+    "injuries": [
+     "Ankle"
+    ],
+    "kinds": [
+     "IR",
+     "Out"
+    ],
+    "seasons": [
+     "2026"
+    ]
+   },
+   {
     "player": "9508",
     "name": "Tyjae Spears",
     "pos": "RB",
@@ -1637,19 +1654,22 @@
     ]
    },
    {
-    "player": "13287",
-    "name": "Jeremiyah Love",
-    "pos": "RB",
+    "player": "10232",
+    "name": "Michael Wilson",
+    "pos": "WR",
     "missed": 7,
-    "lost": 3.71,
+    "lost": 6.51,
     "injuries": [
-     "Ankle"
+     "Shoulder",
+     "Neck"
     ],
     "kinds": [
      "IR",
-     "Out"
+     "Out",
+     "Questionable"
     ],
     "seasons": [
+     "2023",
      "2026"
     ]
    },
@@ -1669,33 +1689,15 @@
     "seasons": [
      "2026"
     ]
-   },
-   {
-    "player": "11646",
-    "name": "Jalen Coker",
-    "pos": "WR",
-    "missed": 7,
-    "lost": 0.0,
-    "injuries": [
-     "Quadricep"
-    ],
-    "kinds": [
-     "IR",
-     "Questionable"
-    ],
-    "seasons": [
-     "2025",
-     "2026"
-    ]
    }
   ],
   "total": {
    "franchise": 9,
    "name": "Clandestine Ball Busters",
-   "games": 205,
-   "lost": 283.28,
+   "games": 209,
+   "lost": 290.51,
    "seasons": 4,
-   "per_season": 70.82,
+   "per_season": 72.63,
    "worst": "2025"
   }
  }

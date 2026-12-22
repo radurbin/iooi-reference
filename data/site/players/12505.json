@@ -42,7 +42,7 @@
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "nfl": "KC",
-   "g": 14,
+   "g": 15,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 23.3,
@@ -55,7 +55,7 @@
   }
  ],
  "totals": {
-  "g": 31,
+  "g": 32,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 23.3,
@@ -589,6 +589,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-5-7",
+   "kind": "winners",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -603,8 +619,8 @@
    "stat": "Bench Points",
    "value": 23.3,
    "digits": 2,
-   "rank": 396,
-   "of": 518
+   "rank": 397,
+   "of": 523
   }
  ],
  "similar": [],
@@ -658,19 +674,20 @@
    {
     "season": "2026",
     "nfl": "KC",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Ankle"
     ],
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
     ],
-    "rostered": 2,
+    "rostered": 3,
     "games": [
      {
       "week": 13,
@@ -681,6 +698,13 @@
      },
      {
       "week": 14,
+      "kind": "IR",
+      "injury": "Ankle",
+      "franchise": 7,
+      "team": "the dart side 🛸💍"
+     },
+     {
+      "week": 15,
       "kind": "IR",
       "injury": "Ankle",
       "franchise": 7,
@@ -718,12 +742,13 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 14,
+    "to": 15,
     "weeks": [
      13,
-     14
+     14,
+     15
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "KC",
     "injury": "Ankle",
     "kinds": [
@@ -735,7 +760,7 @@
       "team": "the dart side 🛸💍"
      }
     ],
-    "rostered": 2,
+    "rostered": 3,
     "lost": 0.0
    }
   ],
@@ -743,7 +768,7 @@
    "status": "IR",
    "injury": "Ankle",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

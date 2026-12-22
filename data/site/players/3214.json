@@ -91,8 +91,8 @@
    "best": 5.6,
    "wins": 0,
    "paa": -3.07,
-   "vor": -2.71,
-   "war": -0.03
+   "vor": -3.02,
+   "war": -0.04
   },
   {
    "season": "2026",
@@ -107,37 +107,37 @@
    "best": 8.8,
    "wins": 1,
    "paa": -3.2,
-   "vor": 0.68,
-   "war": 0.01
+   "vor": 0.06,
+   "war": 0.0
   },
   {
    "season": "2026",
    "franchise": 6,
    "team": "got that DAWG",
    "nfl": "NE",
-   "g": 1,
+   "g": 2,
    "gs": 1,
    "pts": 7.3,
-   "bench_pts": 0.0,
+   "bench_pts": 15.0,
    "ppg": 7.3,
    "best": 7.3,
    "wins": 1,
    "paa": -3.22,
-   "vor": -1.01,
-   "war": -0.01
+   "vor": -1.32,
+   "war": -0.02
   }
  ],
  "totals": {
-  "g": 63,
+  "g": 64,
   "gs": 13,
   "pts": 111.2,
-  "bench_pts": 407.8,
+  "bench_pts": 422.8,
   "ppg": 8.55,
   "best": 14.5,
   "wins": 10,
   "paa": -32.71,
-  "vor": -6.74,
-  "war": -0.08
+  "vor": -7.98,
+  "war": -0.09
  },
  "nfl": [
   {
@@ -164,9 +164,9 @@
   {
    "season": "2026",
    "team": "NE",
-   "g": 13,
-   "pts": 116.2,
-   "rank": 14
+   "g": 14,
+   "pts": 131.2,
+   "rank": 10
   }
  ],
  "history": [
@@ -1085,8 +1085,8 @@
    "proj": 9.4,
    "won": false,
    "paa": -3.07,
-   "vor": -2.71,
-   "war": -0.03202890246169464
+   "vor": -3.02,
+   "war": -0.035692725252515795
   },
   {
    "season": "2026",
@@ -1104,8 +1104,8 @@
    "proj": 10.23,
    "won": false,
    "paa": -4.09,
-   "vor": 0.19,
-   "war": 0.002245568807277484
+   "vor": -0.12,
+   "war": -0.001418253983543674
   },
   {
    "season": "2026",
@@ -1267,8 +1267,8 @@
    "proj": 10.2,
    "won": true,
    "paa": 0.89,
-   "vor": 0.49,
-   "war": 0.005791203766136669
+   "vor": 0.18,
+   "war": 0.002127380975315511
   },
   {
    "season": "2026",
@@ -1286,19 +1286,35 @@
    "proj": 8.89,
    "won": true,
    "paa": -3.22,
-   "vor": -1.01,
-   "war": -0.011936971028159257
+   "vor": -1.32,
+   "war": -0.015600793818980415
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-2-6",
+   "kind": "winners",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "opp": 2,
+   "opp_team": "Storm FC",
+   "slot": null,
+   "started": false,
+   "pts": 15.0,
+   "proj": 5.91,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "7002",
    "name": "Juwan Johnson",
-   "score": 876,
+   "score": 875,
    "gs": 10,
    "pts": 73.3,
    "ppg": 7.33,
-   "war": -0.19
+   "war": -0.2
   },
   {
    "player": "1339",
@@ -1307,7 +1323,16 @@
    "gs": 9,
    "pts": 66.3,
    "ppg": 7.37,
-   "war": -0.2
+   "war": -0.21
+  },
+  {
+   "player": "12517",
+   "name": "Colston Loveland",
+   "score": 841,
+   "gs": 14,
+   "pts": 142.8,
+   "ppg": 10.2,
+   "war": 0.24
   },
   {
    "player": "12493",
@@ -1319,22 +1344,13 @@
    "war": -0.17
   },
   {
-   "player": "12517",
-   "name": "Colston Loveland",
-   "score": 838,
-   "gs": 14,
-   "pts": 142.8,
-   "ppg": 10.2,
-   "war": 0.28
-  },
-  {
-   "player": "7600",
-   "name": "Pat Freiermuth",
-   "score": 782,
-   "gs": 23,
-   "pts": 211.5,
-   "ppg": 9.2,
-   "war": -0.07
+   "player": "5001",
+   "name": "Dalton Schultz",
+   "score": 771,
+   "gs": 20,
+   "pts": 204.5,
+   "ppg": 10.22,
+   "war": 0.27
   }
  ],
  "status": {
@@ -1350,7 +1366,7 @@
    "value": 111.2,
    "digits": 2,
    "rank": 228,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -1358,26 +1374,26 @@
    "stat": "Games Started",
    "value": 13,
    "digits": 0,
-   "rank": 202,
-   "of": 430
+   "rank": 204,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.08,
+   "value": -0.09,
    "digits": 2,
-   "rank": 268,
-   "of": 430
+   "rank": 272,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -6.7,
+   "value": -8.0,
    "digits": 1,
-   "rank": 271,
-   "of": 430
+   "rank": 279,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1385,8 +1401,8 @@
    "stat": "PAA",
    "value": -32.7,
    "digits": 1,
-   "rank": 328,
-   "of": 430
+   "rank": 329,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1394,8 +1410,8 @@
    "stat": "Best Game",
    "value": 14.5,
    "digits": 2,
-   "rank": 293,
-   "of": 430
+   "rank": 296,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1404,16 +1420,16 @@
    "value": 8.55,
    "digits": 2,
    "rank": 201,
-   "of": 259
+   "of": 260
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 407.8,
+   "value": 422.8,
    "digits": 2,
    "rank": 2,
-   "of": 518
+   "of": 523
   },
   {
    "group": "Career",
@@ -1422,7 +1438,7 @@
    "value": 111.2,
    "digits": 2,
    "rank": 25,
-   "of": 52
+   "of": 53
   },
   {
    "group": "Career",
@@ -1431,16 +1447,16 @@
    "value": 13,
    "digits": 0,
    "rank": 22,
-   "of": 52
+   "of": 53
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.08,
+   "value": -0.09,
    "digits": 2,
    "rank": 29,
-   "of": 52
+   "of": 53
   },
   {
    "group": "Franchise",
@@ -1466,7 +1482,7 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.03,
+   "value": -0.04,
    "digits": 2,
    "rank": 42,
    "of": 84,
@@ -1489,7 +1505,7 @@
    "value": 38.6,
    "digits": 2,
    "rank": 32,
-   "of": 40,
+   "of": 41,
    "franchise": 6
   },
   {
@@ -1499,17 +1515,17 @@
    "value": 4,
    "digits": 0,
    "rank": 31,
-   "of": 40,
+   "of": 41,
    "franchise": 6
   },
   {
    "group": "Franchise",
    "scope": "got that DAWG",
    "stat": "WAR",
-   "value": 0.0,
+   "value": -0.01,
    "digits": 2,
-   "rank": 29,
-   "of": 40,
+   "rank": 30,
+   "of": 41,
    "franchise": 6
   },
   {
@@ -1519,7 +1535,7 @@
    "value": 38.6,
    "digits": 2,
    "rank": 6,
-   "of": 6,
+   "of": 7,
    "franchise": 6
   },
   {
@@ -1528,7 +1544,7 @@
    "stat": "Points",
    "value": 67.0,
    "digits": 2,
-   "rank": 26,
+   "rank": 27,
    "of": 58,
    "franchise": 7
   },
@@ -1538,7 +1554,7 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 24,
+   "rank": 25,
    "of": 58,
    "franchise": 7
   },
@@ -1546,9 +1562,9 @@
    "group": "Franchise",
    "scope": "the dart side 🛸💍",
    "stat": "WAR",
-   "value": -0.04,
+   "value": -0.05,
    "digits": 2,
-   "rank": 38,
+   "rank": 39,
    "of": 58,
    "franchise": 7
   },
@@ -1628,8 +1644,8 @@
    "stat": "Points",
    "value": 30.2,
    "digits": 2,
-   "rank": 168,
-   "of": 262,
+   "rank": 170,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -1639,7 +1655,7 @@
    "value": 30.2,
    "digits": 2,
    "rank": 19,
-   "of": 32,
+   "of": 33,
    "season": "2026"
   },
   {
@@ -1648,8 +1664,8 @@
    "stat": "Points, 2025",
    "value": 49.7,
    "digits": 2,
-   "rank": 595,
-   "of": 1039,
+   "rank": 597,
+   "of": 1042,
    "season": "2025"
   },
   {
@@ -1658,8 +1674,8 @@
    "stat": "Points, 2026",
    "value": 30.2,
    "digits": 2,
-   "rank": 702,
-   "of": 1039,
+   "rank": 704,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -1668,8 +1684,8 @@
    "stat": "Points, 2024",
    "value": 17.4,
    "digits": 2,
-   "rank": 795,
-   "of": 1039,
+   "rank": 798,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1678,15 +1694,15 @@
    "stat": "Points, 2023",
    "value": 13.9,
    "digits": 2,
-   "rank": 835,
-   "of": 1039,
+   "rank": 838,
+   "of": 1042,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 7.25,
   "rank": 170,
-  "of": 430,
+  "of": 432,
   "war": 0.0,
   "starts": 3.25,
   "black_ink": 0.0,
@@ -2010,6 +2026,11 @@
    [
     "2026",
     14,
+    7.25
+   ],
+   [
+    "2026",
+    15,
     7.25
    ]
   ],

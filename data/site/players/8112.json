@@ -104,29 +104,29 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "ATL",
-   "g": 14,
-   "gs": 13,
+   "g": 15,
+   "gs": 14,
    "pts": 214.65,
    "bench_pts": 0.0,
-   "ppg": 16.51,
+   "ppg": 15.33,
    "best": 29.9,
-   "wins": 9,
-   "paa": 33.58,
-   "vor": 65.93,
-   "war": 0.78
+   "wins": 10,
+   "paa": 20.0,
+   "vor": 54.49,
+   "war": 0.64
   }
  ],
  "totals": {
-  "g": 65,
-  "gs": 52,
+  "g": 66,
+  "gs": 53,
   "pts": 735.75,
   "bench_pts": 45.18,
-  "ppg": 14.15,
+  "ppg": 13.88,
   "best": 38.8,
-  "wins": 29,
-  "paa": 29.44,
-  "vor": 137.88,
-  "war": 1.63
+  "wins": 30,
+  "paa": 15.86,
+  "vor": 126.44,
+  "war": 1.49
  },
  "nfl": [
   {
@@ -1423,13 +1423,32 @@
    "paa": 10.47,
    "vor": 15.16,
    "war": 0.1791727532543508
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-5-7",
+   "kind": "winners",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": "WR",
+   "started": true,
+   "pts": 0.0,
+   "proj": 18.05,
+   "won": true,
+   "paa": -13.58,
+   "vor": -11.44,
+   "war": -0.1352068797644969
   }
  ],
  "similar": [
   {
    "player": "7525",
    "name": "DeVonta Smith",
-   "score": 887,
+   "score": 873,
    "gs": 47,
    "pts": 668.4,
    "ppg": 14.22,
@@ -1438,38 +1457,38 @@
   {
    "player": "8144",
    "name": "Chris Olave",
-   "score": 846,
-   "gs": 45,
-   "pts": 670.4,
-   "ppg": 14.9,
-   "war": 1.8
+   "score": 830,
+   "gs": 46,
+   "pts": 689.8,
+   "ppg": 15.0,
+   "war": 1.89
+  },
+  {
+   "player": "8137",
+   "name": "George Pickens",
+   "score": 803,
+   "gs": 46,
+   "pts": 704.1,
+   "ppg": 15.31,
+   "war": 2.11
   },
   {
    "player": "2133",
    "name": "Davante Adams",
-   "score": 836,
+   "score": 802,
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
    "war": 2.08
   },
   {
-   "player": "8137",
-   "name": "George Pickens",
-   "score": 823,
-   "gs": 45,
-   "pts": 690.1,
-   "ppg": 15.34,
-   "war": 2.08
-  },
-  {
-   "player": "2216",
-   "name": "Mike Evans",
-   "score": 809,
+   "player": "4983",
+   "name": "DJ Moore",
+   "score": 794,
    "gs": 44,
-   "pts": 681.7,
-   "ppg": 15.49,
-   "war": 1.96
+   "pts": 611.98,
+   "ppg": 13.91,
+   "war": 1.18
   }
  ],
  "status": {
@@ -1484,44 +1503,44 @@
    "stat": "Points",
    "value": 735.75,
    "digits": 2,
-   "rank": 33,
-   "of": 430
+   "rank": 36,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 52,
+   "value": 53,
    "digits": 0,
-   "rank": 18,
-   "of": 430
+   "rank": 12,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.63,
+   "value": 1.49,
    "digits": 2,
-   "rank": 61,
-   "of": 430
+   "rank": 63,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 137.9,
+   "value": 126.4,
    "digits": 1,
-   "rank": 61,
-   "of": 430
+   "rank": 63,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 29.4,
+   "value": 15.9,
    "digits": 1,
-   "rank": 69,
-   "of": 430
+   "rank": 78,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1530,16 +1549,16 @@
    "value": 38.8,
    "digits": 2,
    "rank": 40,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.15,
+   "value": 13.88,
    "digits": 2,
-   "rank": 82,
-   "of": 259
+   "rank": 88,
+   "of": 260
   },
   {
    "group": "Career",
@@ -1547,8 +1566,8 @@
    "stat": "Bench Points",
    "value": 45.18,
    "digits": 2,
-   "rank": 326,
-   "of": 518
+   "rank": 327,
+   "of": 523
   },
   {
    "group": "Career",
@@ -1557,25 +1576,25 @@
    "value": 735.75,
    "digits": 2,
    "rank": 8,
-   "of": 131
+   "of": 132
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 52,
+   "value": 53,
    "digits": 0,
-   "rank": 4,
-   "of": 131
+   "rank": 3,
+   "of": 132
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 1.63,
+   "value": 1.49,
    "digits": 2,
    "rank": 17,
-   "of": 131
+   "of": 132
   },
   {
    "group": "Franchise",
@@ -1624,7 +1643,7 @@
    "value": 516.0,
    "digits": 2,
    "rank": 3,
-   "of": 77,
+   "of": 79,
    "franchise": 2
   },
   {
@@ -1634,7 +1653,7 @@
    "value": 37,
    "digits": 0,
    "rank": 1,
-   "of": 77,
+   "of": 79,
    "franchise": 2
   },
   {
@@ -1644,7 +1663,7 @@
    "value": 1.08,
    "digits": 2,
    "rank": 7,
-   "of": 77,
+   "of": 79,
    "franchise": 2
   },
   {
@@ -1654,7 +1673,7 @@
    "value": 516.0,
    "digits": 2,
    "rank": 1,
-   "of": 20,
+   "of": 21,
    "franchise": 2
   },
   {
@@ -1683,7 +1702,7 @@
    "stat": "WAR",
    "value": -0.15,
    "digits": 2,
-   "rank": 50,
+   "rank": 51,
    "of": 58,
    "franchise": 7
   },
@@ -1711,9 +1730,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Games Started",
-   "value": 13,
+   "value": 14,
    "digits": 0,
-   "rank": 16,
+   "rank": 15,
    "of": 66,
    "franchise": 5
   },
@@ -1721,9 +1740,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.78,
+   "value": 0.64,
    "digits": 2,
-   "rank": 9,
+   "rank": 11,
    "of": 66,
    "franchise": 5
   },
@@ -1803,8 +1822,8 @@
    "stat": "Points",
    "value": 214.65,
    "digits": 2,
-   "rank": 29,
-   "of": 262,
+   "rank": 32,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -1813,8 +1832,8 @@
    "stat": "Points",
    "value": 214.65,
    "digits": 2,
-   "rank": 7,
-   "of": 69,
+   "rank": 9,
+   "of": 70,
    "season": "2026"
   },
   {
@@ -1823,8 +1842,8 @@
    "stat": "Points, 2024",
    "value": 222.5,
    "digits": 2,
-   "rank": 109,
-   "of": 1039,
+   "rank": 113,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1833,8 +1852,8 @@
    "stat": "Points, 2026",
    "value": 214.65,
    "digits": 2,
-   "rank": 123,
-   "of": 1039,
+   "rank": 126,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -1843,8 +1862,8 @@
    "stat": "Points, 2025",
    "value": 187.1,
    "digits": 2,
-   "rank": 182,
-   "of": 1039,
+   "rank": 184,
+   "of": 1042,
    "season": "2025"
   },
   {
@@ -1853,17 +1872,17 @@
    "stat": "Points, 2023",
    "value": 111.5,
    "digits": 2,
-   "rank": 352,
-   "of": 1039,
+   "rank": 355,
+   "of": 1042,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 29.3,
-  "rank": 59,
-  "of": 430,
-  "war": 16.3,
-  "starts": 13.0,
+  "score": 28.15,
+  "rank": 64,
+  "of": 432,
+  "war": 14.9,
+  "starts": 13.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2191,6 +2210,11 @@
     "2026",
     14,
     29.3
+   ],
+   [
+    "2026",
+    15,
+    28.15
    ]
   ],
   "benchmark": 100

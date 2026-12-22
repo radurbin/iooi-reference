@@ -11,12 +11,29 @@
  "height": "76",
  "weight": "247",
  "drafted": null,
- "career": [],
+ "career": [
+  {
+   "season": "2026",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "nfl": "CAR",
+   "g": 1,
+   "gs": 0,
+   "pts": 0.0,
+   "bench_pts": 17.0,
+   "ppg": null,
+   "best": null,
+   "wins": 0,
+   "paa": 0.0,
+   "vor": 0.0,
+   "war": 0.0
+  }
+ ],
  "totals": {
-  "g": 0,
+  "g": 1,
   "gs": 0,
   "pts": 0.0,
-  "bench_pts": 0.0,
+  "bench_pts": 17.0,
   "ppg": null,
   "best": null,
   "wins": 0,
@@ -51,7 +68,7 @@
    "team": "CAR",
    "g": 14,
    "pts": 120.7,
-   "rank": 12
+   "rank": 13
   }
  ],
  "history": [
@@ -66,13 +83,40 @@
   }
  ],
  "nicknames": [],
- "log": [],
+ "log": [
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-8-9",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": null,
+   "started": false,
+   "pts": 17.0,
+   "proj": 10.5,
+   "won": true
+  }
+ ],
  "status": {
   "code": "rostered",
   "franchise": 8
  },
  "split_draft": null,
- "ranks": [],
+ "ranks": [
+  {
+   "group": "Career",
+   "scope": "League",
+   "stat": "Bench Points",
+   "value": 17.0,
+   "digits": 2,
+   "rank": 419,
+   "of": 523
+  }
+ ],
  "similar": [],
  "hof": null,
  "black_ink": null,

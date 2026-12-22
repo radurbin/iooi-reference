@@ -40,7 +40,7 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "NYG",
-   "g": 14,
+   "g": 15,
    "gs": 11,
    "pts": 132.3,
    "bench_pts": 0.0,
@@ -53,7 +53,7 @@
   }
  ],
  "totals": {
-  "g": 31,
+  "g": 32,
   "gs": 17,
   "pts": 243.2,
   "bench_pts": 16.8,
@@ -638,6 +638,19 @@
    "paa": -6.53,
    "vor": -2.34,
    "war": -0.02765595267910164
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": null,
+   "kind": "idle",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "started": false,
+   "pts": 21.0,
+   "proj": null,
+   "won": null
   }
  ],
  "similar": [
@@ -651,40 +664,40 @@
    "war": 0.97
   },
   {
-   "player": "7021",
-   "name": "Rico Dowdle",
-   "score": 914,
-   "gs": 21,
-   "pts": 284.95,
-   "ppg": 13.57,
-   "war": 1.14
-  },
-  {
    "player": "2749",
    "name": "Raheem Mostert",
-   "score": 897,
+   "score": 898,
    "gs": 15,
    "pts": 238.3,
    "ppg": 15.89,
    "war": 0.97
   },
   {
+   "player": "7021",
+   "name": "Rico Dowdle",
+   "score": 893,
+   "gs": 22,
+   "pts": 292.95,
+   "ppg": 13.32,
+   "war": 1.12
+  },
+  {
    "player": "12490",
    "name": "Bhayshul Tuten",
-   "score": 883,
+   "score": 884,
    "gs": 16,
    "pts": 203.0,
    "ppg": 12.69,
    "war": 0.61
   },
   {
-   "player": "8205",
-   "name": "Isiah Pacheco",
-   "score": 868,
-   "gs": 15,
-   "pts": 189.5,
-   "ppg": 12.63,
-   "war": 0.5
+   "player": "9753",
+   "name": "Zach Charbonnet",
+   "score": 876,
+   "gs": 11,
+   "pts": 158.65,
+   "ppg": 14.42,
+   "war": 0.63
   }
  ],
  "status": {
@@ -700,7 +713,7 @@
    "value": 243.2,
    "digits": 2,
    "rank": 139,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -708,8 +721,8 @@
    "stat": "Games Started",
    "value": 17,
    "digits": 0,
-   "rank": 175,
-   "of": 430
+   "rank": 176,
+   "of": 432
   },
   {
    "group": "Career",
@@ -717,8 +730,8 @@
    "stat": "WAR",
    "value": 1.01,
    "digits": 2,
-   "rank": 80,
-   "of": 430
+   "rank": 81,
+   "of": 432
   },
   {
    "group": "Career",
@@ -726,8 +739,8 @@
    "stat": "VOR",
    "value": 85.6,
    "digits": 1,
-   "rank": 80,
-   "of": 430
+   "rank": 81,
+   "of": 432
   },
   {
    "group": "Career",
@@ -735,8 +748,8 @@
    "stat": "PAA",
    "value": -24.7,
    "digits": 1,
-   "rank": 299,
-   "of": 430
+   "rank": 301,
+   "of": 432
   },
   {
    "group": "Career",
@@ -745,7 +758,7 @@
    "value": 31.0,
    "digits": 2,
    "rank": 99,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -753,8 +766,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 14.31,
    "digits": 2,
-   "rank": 76,
-   "of": 259
+   "rank": 77,
+   "of": 260
   },
   {
    "group": "Career",
@@ -762,8 +775,8 @@
    "stat": "Bench Points",
    "value": 16.8,
    "digits": 2,
-   "rank": 417,
-   "of": 518
+   "rank": 422,
+   "of": 523
   },
   {
    "group": "Career",
@@ -858,8 +871,8 @@
    "stat": "Points",
    "value": 132.3,
    "digits": 2,
-   "rank": 63,
-   "of": 262,
+   "rank": 65,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -868,8 +881,8 @@
    "stat": "Points",
    "value": 132.3,
    "digits": 2,
-   "rank": 19,
-   "of": 62,
+   "rank": 20,
+   "of": 63,
    "season": "2026"
   },
   {
@@ -878,8 +891,8 @@
    "stat": "Points, 2026",
    "value": 132.3,
    "digits": 2,
-   "rank": 292,
-   "of": 1039,
+   "rank": 294,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -888,15 +901,15 @@
    "stat": "Points, 2025",
    "value": 110.9,
    "digits": 2,
-   "rank": 353,
-   "of": 1039,
+   "rank": 356,
+   "of": 1042,
    "season": "2025"
   }
  ],
  "hof": {
   "score": 14.35,
   "rank": 103,
-  "of": 430,
+  "of": 432,
   "war": 10.1,
   "starts": 4.25,
   "black_ink": 0.0,
@@ -1055,6 +1068,11 @@
    [
     "2026",
     14,
+    14.35
+   ],
+   [
+    "2026",
+    15,
     14.35
    ]
   ],

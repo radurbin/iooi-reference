@@ -80,29 +80,29 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "DET",
-   "g": 14,
-   "gs": 12,
-   "pts": 378.9,
+   "g": 15,
+   "gs": 13,
+   "pts": 411.7,
    "bench_pts": 0.0,
-   "ppg": 31.58,
+   "ppg": 31.67,
    "best": 50.3,
-   "wins": 9,
-   "paa": 182.98,
-   "vor": 263.22,
-   "war": 3.11
+   "wins": 10,
+   "paa": 200.46,
+   "vor": 286.38,
+   "war": 3.38
   }
  ],
  "totals": {
-  "g": 65,
-  "gs": 56,
-  "pts": 1222.3,
+  "g": 66,
+  "gs": 57,
+  "pts": 1255.1,
   "bench_pts": 0.0,
-  "ppg": 21.83,
+  "ppg": 22.02,
   "best": 55.4,
-  "wins": 39,
-  "paa": 414.24,
-  "vor": 693.79,
-  "war": 8.2
+  "wins": 40,
+  "paa": 431.72,
+  "vor": 716.95,
+  "war": 8.47
  },
  "nfl": [
   {
@@ -1406,40 +1406,59 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-5-7",
+   "kind": "winners",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 7,
+   "opp_team": "the dart side 🛸💍",
+   "slot": "RB",
+   "started": true,
+   "pts": 32.8,
+   "proj": 23.78,
+   "won": true,
+   "paa": 17.48,
+   "vor": 23.16,
+   "war": 0.2737230188239291
   }
  ],
  "similar": [
   {
    "player": "4034",
    "name": "Christian McCaffrey",
-   "score": 840,
-   "gs": 49,
-   "pts": 1132.35,
-   "ppg": 23.11,
-   "war": 7.84
+   "score": 841,
+   "gs": 50,
+   "pts": 1162.05,
+   "ppg": 23.24,
+   "war": 8.07
   },
   {
    "player": "9509",
    "name": "Bijan Robinson",
-   "score": 715,
-   "gs": 59,
-   "pts": 1116.8,
-   "ppg": 18.93,
-   "war": 6.57
+   "score": 684,
+   "gs": 60,
+   "pts": 1130.6,
+   "ppg": 18.84,
+   "war": 6.61
   },
   {
    "player": "3198",
    "name": "Derrick Henry",
-   "score": 488,
-   "gs": 61,
-   "pts": 1021.94,
-   "ppg": 16.75,
-   "war": 5.23
+   "score": 464,
+   "gs": 62,
+   "pts": 1036.34,
+   "ppg": 16.72,
+   "war": 5.29
   },
   {
    "player": "8138",
    "name": "James Cook III",
-   "score": 477,
+   "score": 442,
    "gs": 53,
    "pts": 931.5,
    "ppg": 17.58,
@@ -1448,7 +1467,7 @@
   {
    "player": "8150",
    "name": "Kyren Williams",
-   "score": 401,
+   "score": 366,
    "gs": 50,
    "pts": 862.9,
    "ppg": 17.26,
@@ -1465,46 +1484,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 1222.3,
+   "value": 1255.1,
    "digits": 2,
    "rank": 2,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 56,
+   "value": 57,
    "digits": 0,
-   "rank": 6,
-   "of": 430
+   "rank": 5,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 8.2,
+   "value": 8.47,
    "digits": 2,
    "rank": 1,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 693.8,
+   "value": 717.0,
    "digits": 1,
    "rank": 1,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 414.2,
+   "value": 431.7,
    "digits": 1,
    "rank": 2,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -1513,22 +1532,22 @@
    "value": 55.4,
    "digits": 2,
    "rank": 1,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 21.83,
+   "value": 22.02,
    "digits": 2,
    "rank": 3,
-   "of": 259
+   "of": 260
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 1222.3,
+   "value": 1255.1,
    "digits": 2,
    "rank": 1,
    "of": 100
@@ -1537,7 +1556,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 56,
+   "value": 57,
    "digits": 0,
    "rank": 3,
    "of": 100
@@ -1546,7 +1565,7 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 8.2,
+   "value": 8.47,
    "digits": 2,
    "rank": 1,
    "of": 100
@@ -1555,7 +1574,7 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Points",
-   "value": 1222.3,
+   "value": 1255.1,
    "digits": 2,
    "rank": 1,
    "of": 66,
@@ -1565,7 +1584,7 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Games Started",
-   "value": 56,
+   "value": 57,
    "digits": 0,
    "rank": 2,
    "of": 66,
@@ -1575,7 +1594,7 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 8.2,
+   "value": 8.47,
    "digits": 2,
    "rank": 1,
    "of": 66,
@@ -1585,7 +1604,7 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "Points, RBs",
-   "value": 1222.3,
+   "value": 1255.1,
    "digits": 2,
    "rank": 1,
    "of": 15,
@@ -1655,30 +1674,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 378.9,
+   "value": 411.7,
    "digits": 2,
    "rank": 1,
-   "of": 262,
+   "of": 265,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 378.9,
+   "value": 411.7,
    "digits": 2,
    "rank": 1,
-   "of": 62,
+   "of": 63,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 378.9,
+   "value": 411.7,
    "digits": 2,
-   "rank": 4,
-   "of": 1039,
+   "rank": 1,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -1687,8 +1706,8 @@
    "stat": "Points, 2025",
    "value": 346.6,
    "digits": 2,
-   "rank": 11,
-   "of": 1039,
+   "rank": 12,
+   "of": 1042,
    "season": "2025"
   },
   {
@@ -1697,8 +1716,8 @@
    "stat": "Points, 2024",
    "value": 288.5,
    "digits": 2,
-   "rank": 37,
-   "of": 1039,
+   "rank": 41,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1707,17 +1726,17 @@
    "stat": "Points, 2023",
    "value": 208.3,
    "digits": 2,
-   "rank": 135,
-   "of": 1039,
+   "rank": 141,
+   "of": 1042,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 112.0,
+  "score": 114.95,
   "rank": 3,
-  "of": 430,
-  "war": 82.0,
-  "starts": 14.0,
+  "of": 432,
+  "war": 84.7,
+  "starts": 14.25,
   "black_ink": 1.0,
   "awards": 15.0,
   "history": [
@@ -2045,6 +2064,11 @@
     "2026",
     14,
     112.0
+   ],
+   [
+    "2026",
+    15,
+    114.95
    ]
   ],
   "benchmark": 100
@@ -2095,15 +2119,39 @@
    "list": "Career VOR",
    "scope": "league",
    "rank": 1,
-   "value": "693.79",
+   "value": "716.95",
    "href": "leaders.html",
    "player": "9221"
+  },
+  {
+   "list": "Single-Season Points",
+   "scope": "league",
+   "rank": 1,
+   "value": "411.70",
+   "href": "leaders.html",
+   "player": "9221",
+   "season": "2026",
+   "franchises": [
+    5
+   ]
   },
   {
    "list": "Single-Season VOR",
    "scope": "league",
    "rank": 1,
-   "value": "263.22",
+   "value": "286.38",
+   "href": "leaders.html",
+   "player": "9221",
+   "season": "2026",
+   "franchises": [
+    5
+   ]
+  },
+  {
+   "list": "Single-Season PAA",
+   "scope": "league",
+   "rank": 1,
+   "value": "200.46",
    "href": "leaders.html",
    "player": "9221",
    "season": "2026",
@@ -2131,7 +2179,7 @@
    "list": "Most Points by a Player in a Season",
    "scope": 5,
    "rank": 1,
-   "value": "378.90",
+   "value": "411.70",
    "href": "franchise.html?id=5#franchise-records",
    "player": "9221",
    "season": "2026",
@@ -2142,7 +2190,7 @@
    "list": "Career Points",
    "scope": 5,
    "rank": 1,
-   "value": "1222.30",
+   "value": "1255.10",
    "href": "franchise.html?id=5#all-time-leaders",
    "player": "9221",
    "franchise": 5
@@ -2151,7 +2199,7 @@
    "list": "Career WAR",
    "scope": 5,
    "rank": 1,
-   "value": "8.20",
+   "value": "8.47",
    "href": "franchise.html?id=5#all-time-leaders",
    "player": "9221",
    "franchise": 5

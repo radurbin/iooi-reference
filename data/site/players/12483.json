@@ -40,7 +40,7 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "LV",
-   "g": 14,
+   "g": 15,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 53.7,
@@ -53,7 +53,7 @@
   }
  ],
  "totals": {
-  "g": 31,
+  "g": 32,
   "gs": 0,
   "pts": 0.0,
   "bench_pts": 96.1,
@@ -590,6 +590,22 @@
    "pts": 7.4,
    "proj": 6.06,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-4-11",
+   "kind": "toilet",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -604,8 +620,8 @@
    "stat": "Bench Points",
    "value": 96.1,
    "digits": 2,
-   "rank": 191,
-   "of": 518
+   "rank": 194,
+   "of": 523
   }
  ],
  "similar": [],
@@ -658,7 +674,7 @@
      "IR",
      "Questionable"
     ],
-    "rostered": 4,
+    "rostered": 5,
     "games": [
      {
       "week": 4,
@@ -692,8 +708,8 @@
       "week": 15,
       "kind": "Questionable",
       "injury": "Concussion",
-      "franchise": null,
-      "team": null
+      "franchise": 11,
+      "team": "BubbaNASTIES"
      }
     ]
    }
@@ -759,8 +775,13 @@
     "kinds": [
      "Questionable"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 11,
+      "team": "BubbaNASTIES"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

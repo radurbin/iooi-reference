@@ -72,29 +72,29 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "JAX",
-   "g": 14,
-   "gs": 13,
+   "g": 15,
+   "gs": 14,
    "pts": 230.08,
    "bench_pts": 0.0,
-   "ppg": 17.7,
+   "ppg": 16.43,
    "best": 27.64,
    "wins": 4,
-   "paa": 12.67,
-   "vor": 62.9,
-   "war": 0.74
+   "paa": -3.92,
+   "vor": 50.04,
+   "war": 0.59
   }
  ],
  "totals": {
-  "g": 65,
-  "gs": 43,
+  "g": 66,
+  "gs": 44,
   "pts": 768.36,
   "bench_pts": 130.36,
-  "ppg": 17.87,
+  "ppg": 17.46,
   "best": 44.3,
   "wins": 20,
-  "paa": 51.28,
-  "vor": 224.38,
-  "war": 2.65
+  "paa": 34.69,
+  "vor": 211.52,
+  "war": 2.5
  },
  "nfl": [
   {
@@ -1321,13 +1321,32 @@
    "paa": -6.1,
    "vor": -1.46,
    "war": -0.017255423466448032
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-8-9",
+   "kind": "toilet",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": "QB",
+   "started": true,
+   "pts": 0.0,
+   "proj": null,
+   "won": false,
+   "paa": -16.59,
+   "vor": -12.86,
+   "war": -0.15198955190309707
   }
  ],
  "similar": [
   {
    "player": "11560",
    "name": "Caleb Williams",
-   "score": 895,
+   "score": 913,
    "gs": 41,
    "pts": 690.2,
    "ppg": 16.83,
@@ -1336,38 +1355,38 @@
   {
    "player": "9758",
    "name": "C.J. Stroud",
-   "score": 870,
-   "gs": 45,
-   "pts": 751.1,
-   "ppg": 16.69,
-   "war": 1.93
-  },
-  {
-   "player": "6770",
-   "name": "Joe Burrow",
-   "score": 827,
-   "gs": 42,
-   "pts": 831.12,
-   "ppg": 19.79,
-   "war": 3.46
+   "score": 892,
+   "gs": 46,
+   "pts": 760.3,
+   "ppg": 16.53,
+   "war": 1.89
   },
   {
    "player": "11566",
    "name": "Jayden Daniels",
-   "score": 812,
-   "gs": 37,
-   "pts": 617.08,
-   "ppg": 16.68,
-   "war": 1.97
+   "score": 839,
+   "gs": 38,
+   "pts": 631.46,
+   "ppg": 16.62,
+   "war": 1.98
   },
   {
-   "player": "6804",
-   "name": "Jordan Love",
-   "score": 806,
+   "player": "4892",
+   "name": "Baker Mayfield",
+   "score": 831,
+   "gs": 51,
+   "pts": 815.88,
+   "ppg": 16.0,
+   "war": 1.86
+  },
+  {
+   "player": "6797",
+   "name": "Justin Herbert",
+   "score": 828,
    "gs": 53,
-   "pts": 920.54,
-   "ppg": 17.37,
-   "war": 2.82
+   "pts": 867.44,
+   "ppg": 16.37,
+   "war": 2.23
   }
  ],
  "status": {
@@ -1392,44 +1411,44 @@
    "stat": "Points",
    "value": 768.36,
    "digits": 2,
-   "rank": 28,
-   "of": 430
+   "rank": 29,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 43,
+   "value": 44,
    "digits": 0,
-   "rank": 50,
-   "of": 430
+   "rank": 49,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.65,
+   "value": 2.5,
    "digits": 2,
-   "rank": 34,
-   "of": 430
+   "rank": 37,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 224.4,
+   "value": 211.5,
    "digits": 1,
-   "rank": 34,
-   "of": 430
+   "rank": 37,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 51.3,
+   "value": 34.7,
    "digits": 1,
-   "rank": 52,
-   "of": 430
+   "rank": 64,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1438,16 +1457,16 @@
    "value": 44.3,
    "digits": 2,
    "rank": 16,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 17.87,
+   "value": 17.46,
    "digits": 2,
-   "rank": 24,
-   "of": 259
+   "rank": 27,
+   "of": 260
   },
   {
    "group": "Career",
@@ -1455,8 +1474,8 @@
    "stat": "Bench Points",
    "value": 130.36,
    "digits": 2,
-   "rank": 133,
-   "of": 518
+   "rank": 135,
+   "of": 523
   },
   {
    "group": "Career",
@@ -1471,7 +1490,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 43,
+   "value": 44,
    "digits": 0,
    "rank": 13,
    "of": 70
@@ -1480,7 +1499,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 2.65,
+   "value": 2.5,
    "digits": 2,
    "rank": 10,
    "of": 70
@@ -1531,28 +1550,28 @@
    "stat": "Points",
    "value": 502.4,
    "digits": 2,
-   "rank": 4,
-   "of": 68,
+   "rank": 5,
+   "of": 70,
    "franchise": 9
   },
   {
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Games Started",
-   "value": 26,
+   "value": 27,
    "digits": 0,
    "rank": 6,
-   "of": 68,
+   "of": 70,
    "franchise": 9
   },
   {
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": 2.19,
+   "value": 2.04,
    "digits": 2,
    "rank": 3,
-   "of": 68,
+   "of": 70,
    "franchise": 9
   },
   {
@@ -1562,7 +1581,7 @@
    "value": 502.4,
    "digits": 2,
    "rank": 2,
-   "of": 11,
+   "of": 12,
    "franchise": 9
   },
   {
@@ -1631,8 +1650,8 @@
    "stat": "Points",
    "value": 230.08,
    "digits": 2,
-   "rank": 23,
-   "of": 262,
+   "rank": 26,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -1651,8 +1670,8 @@
    "stat": "Points, 2025",
    "value": 272.32,
    "digits": 2,
-   "rank": 54,
-   "of": 1039,
+   "rank": 55,
+   "of": 1042,
    "season": "2025"
   },
   {
@@ -1661,8 +1680,8 @@
    "stat": "Points, 2026",
    "value": 230.08,
    "digits": 2,
-   "rank": 99,
-   "of": 1039,
+   "rank": 102,
+   "of": 1042,
    "season": "2026"
   },
   {
@@ -1671,8 +1690,8 @@
    "stat": "Points, 2024",
    "value": 144.96,
    "digits": 2,
-   "rank": 260,
-   "of": 1039,
+   "rank": 261,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1681,17 +1700,17 @@
    "stat": "Points, 2023",
    "value": 121.0,
    "digits": 2,
-   "rank": 326,
-   "of": 1039,
+   "rank": 328,
+   "of": 1042,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 37.25,
-  "rank": 38,
-  "of": 430,
-  "war": 26.5,
-  "starts": 10.75,
+  "score": 36.0,
+  "rank": 44,
+  "of": 432,
+  "war": 25.0,
+  "starts": 11.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2019,6 +2038,11 @@
     "2026",
     14,
     37.25
+   ],
+   [
+    "2026",
+    15,
+    36.0
    ]
   ],
   "benchmark": 100
@@ -2123,7 +2147,7 @@
     "season": "2026",
     "nfl": "JAX",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 4.84,
     "injuries": [
      "Concussion"
     ],
@@ -2133,14 +2157,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 15,
       "kind": "Out",
       "injury": "Concussion",
-      "franchise": null,
-      "team": null
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
      }
     ]
    }
@@ -2230,9 +2254,14 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
+     }
+    ],
+    "rostered": 1,
+    "lost": 4.84
    }
   ],
   "now": {

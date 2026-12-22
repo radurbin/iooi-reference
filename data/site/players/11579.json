@@ -58,10 +58,10 @@
    "franchise": 2,
    "team": "Storm FC",
    "nfl": "CLE/NO",
-   "g": 5,
+   "g": 6,
    "gs": 0,
    "pts": 0.0,
-   "bench_pts": 22.2,
+   "bench_pts": 44.0,
    "ppg": null,
    "best": null,
    "wins": 0,
@@ -71,10 +71,10 @@
   }
  ],
  "totals": {
-  "g": 24,
+  "g": 25,
   "gs": 1,
   "pts": 5.5,
-  "bench_pts": 79.4,
+  "bench_pts": 101.2,
   "ppg": 5.5,
   "best": 5.5,
   "wins": 1,
@@ -536,6 +536,22 @@
    "pts": 2.7,
    "proj": 9.85,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-2-6",
+   "kind": "winners",
+   "franchise": 2,
+   "team": "Storm FC",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": null,
+   "started": false,
+   "pts": 21.8,
+   "proj": 6.79,
+   "won": false
   }
  ],
  "status": {
@@ -550,8 +566,8 @@
    "stat": "Points",
    "value": 5.5,
    "digits": 2,
-   "rank": 384,
-   "of": 430
+   "rank": 386,
+   "of": 432
   },
   {
    "group": "Career",
@@ -559,8 +575,8 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 369,
-   "of": 430
+   "rank": 371,
+   "of": 432
   },
   {
    "group": "Career",
@@ -568,8 +584,8 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 238,
-   "of": 430
+   "rank": 239,
+   "of": 432
   },
   {
    "group": "Career",
@@ -578,7 +594,7 @@
    "value": -3.7,
    "digits": 1,
    "rank": 242,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -586,8 +602,8 @@
    "stat": "PAA",
    "value": -9.6,
    "digits": 1,
-   "rank": 206,
-   "of": 430
+   "rank": 208,
+   "of": 432
   },
   {
    "group": "Career",
@@ -595,17 +611,17 @@
    "stat": "Best Game",
    "value": 5.5,
    "digits": 2,
-   "rank": 380,
-   "of": 430
+   "rank": 382,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 79.4,
+   "value": 101.2,
    "digits": 2,
-   "rank": 231,
-   "of": 518
+   "rank": 186,
+   "of": 523
   },
   {
    "group": "Career",
@@ -622,7 +638,7 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 88,
+   "rank": 89,
    "of": 100
   },
   {
@@ -631,7 +647,7 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 68,
+   "rank": 69,
    "of": 100
   },
   {
@@ -700,16 +716,16 @@
    "stat": "Points, 2024",
    "value": 5.5,
    "digits": 2,
-   "rank": 946,
-   "of": 1039,
+   "rank": 949,
+   "of": 1042,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.25,
-  "rank": 378,
-  "of": 430,
+  "rank": 382,
+  "of": 432,
   "war": 0.0,
   "starts": 0.25,
   "black_ink": 0.0,
@@ -953,6 +969,11 @@
    [
     "2026",
     14,
+    0.25
+   ],
+   [
+    "2026",
+    15,
     0.25
    ]
   ],

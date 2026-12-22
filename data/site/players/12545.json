@@ -40,7 +40,7 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "NO",
-   "g": 14,
+   "g": 15,
    "gs": 5,
    "pts": 69.58,
    "bench_pts": 119.74,
@@ -53,7 +53,7 @@
   }
  ],
  "totals": {
-  "g": 31,
+  "g": 32,
   "gs": 5,
   "pts": 69.58,
   "bench_pts": 257.44,
@@ -605,6 +605,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-4-11",
+   "kind": "toilet",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "status": {
@@ -620,7 +636,7 @@
    "value": 69.58,
    "digits": 2,
    "rank": 251,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -628,8 +644,8 @@
    "stat": "Games Started",
    "value": 5,
    "digits": 0,
-   "rank": 283,
-   "of": 430
+   "rank": 284,
+   "of": 432
   },
   {
    "group": "Career",
@@ -637,8 +653,8 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 194,
-   "of": 430
+   "rank": 197,
+   "of": 432
   },
   {
    "group": "Career",
@@ -646,8 +662,8 @@
    "stat": "VOR",
    "value": 5.3,
    "digits": 1,
-   "rank": 197,
-   "of": 430
+   "rank": 200,
+   "of": 432
   },
   {
    "group": "Career",
@@ -656,7 +672,7 @@
    "value": -13.5,
    "digits": 1,
    "rank": 252,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -664,8 +680,8 @@
    "stat": "Best Game",
    "value": 23.9,
    "digits": 2,
-   "rank": 189,
-   "of": 430
+   "rank": 190,
+   "of": 432
   },
   {
    "group": "Career",
@@ -673,8 +689,8 @@
    "stat": "Bench Points",
    "value": 257.44,
    "digits": 2,
-   "rank": 29,
-   "of": 518
+   "rank": 30,
+   "of": 523
   },
   {
    "group": "Career",
@@ -700,7 +716,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 39,
+   "rank": 40,
    "of": 70
   },
   {
@@ -710,7 +726,7 @@
    "value": 69.58,
    "digits": 2,
    "rank": 21,
-   "of": 45,
+   "of": 46,
    "franchise": 11
   },
   {
@@ -719,8 +735,8 @@
    "stat": "Games Started",
    "value": 5,
    "digits": 0,
-   "rank": 24,
-   "of": 45,
+   "rank": 25,
+   "of": 46,
    "franchise": 11
   },
   {
@@ -730,7 +746,7 @@
    "value": 0.06,
    "digits": 2,
    "rank": 15,
-   "of": 45,
+   "of": 46,
    "franchise": 11
   },
   {
@@ -749,8 +765,8 @@
    "stat": "Points",
    "value": 69.58,
    "digits": 2,
-   "rank": 116,
-   "of": 262,
+   "rank": 119,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -759,7 +775,7 @@
    "stat": "Points",
    "value": 69.58,
    "digits": 2,
-   "rank": 26,
+   "rank": 27,
    "of": 45,
    "season": "2026"
   },
@@ -769,16 +785,16 @@
    "stat": "Points, 2026",
    "value": 69.58,
    "digits": 2,
-   "rank": 499,
-   "of": 1039,
+   "rank": 502,
+   "of": 1042,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.85,
-  "rank": 277,
-  "of": 430,
+  "rank": 279,
+  "of": 432,
   "war": 0.6,
   "starts": 1.25,
   "black_ink": 0.0,
@@ -938,6 +954,11 @@
     "2026",
     14,
     1.85
+   ],
+   [
+    "2026",
+    15,
+    1.85
    ]
   ],
   "benchmark": 100
@@ -950,7 +971,7 @@
     "season": "2026",
     "nfl": "NO",
     "missed": 3,
-    "lost": 8.7,
+    "lost": 13.05,
     "injuries": [
      "Shoulder"
     ],
@@ -962,7 +983,7 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 2,
+    "rostered": 3,
     "games": [
      {
       "week": 13,
@@ -982,8 +1003,8 @@
       "week": 15,
       "kind": "Out",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 11,
+      "team": "BubbaNASTIES"
      }
     ]
    }
@@ -1010,8 +1031,8 @@
       "team": "BubbaNASTIES"
      }
     ],
-    "rostered": 2,
-    "lost": 8.7
+    "rostered": 3,
+    "lost": 13.05
    }
   ],
   "now": {

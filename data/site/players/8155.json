@@ -88,29 +88,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "NYJ",
-   "g": 9,
-   "gs": 4,
-   "pts": 50.75,
+   "g": 10,
+   "gs": 5,
+   "pts": 57.95,
    "bench_pts": 13.2,
-   "ppg": 12.69,
+   "ppg": 11.59,
    "best": 21.0,
-   "wins": 1,
-   "paa": -15.88,
-   "vor": 12.19,
-   "war": 0.14
+   "wins": 2,
+   "paa": -24.0,
+   "vor": 9.75,
+   "war": 0.12
   }
  ],
  "totals": {
-  "g": 65,
-  "gs": 50,
-  "pts": 718.71,
+  "g": 66,
+  "gs": 51,
+  "pts": 725.91,
   "bench_pts": 23.1,
-  "ppg": 14.37,
+  "ppg": 14.23,
   "best": 43.1,
-  "wins": 29,
-  "paa": 4.6,
-  "vor": 245.6,
-  "war": 2.9
+  "wins": 30,
+  "paa": -3.52,
+  "vor": 243.16,
+  "war": 2.87
  },
  "nfl": [
   {
@@ -1387,13 +1387,32 @@
    "paa": -4.13,
    "vor": 0.06,
    "war": 0.000709126991771837
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-8-9",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "SUPER_FLEX",
+   "started": true,
+   "pts": 7.2,
+   "proj": 13.24,
+   "won": true,
+   "paa": -8.12,
+   "vor": -2.44,
+   "war": -0.02883783099872137
   }
  ],
  "similar": [
   {
    "player": "6790",
    "name": "D'Andre Swift",
-   "score": 925,
+   "score": 943,
    "gs": 54,
    "pts": 766.2,
    "ppg": 14.19,
@@ -1402,7 +1421,7 @@
   {
    "player": "7588",
    "name": "Javonte Williams",
-   "score": 920,
+   "score": 911,
    "gs": 47,
    "pts": 665.8,
    "ppg": 14.17,
@@ -1411,29 +1430,29 @@
   {
    "player": "5850",
    "name": "Josh Jacobs",
-   "score": 916,
-   "gs": 47,
-   "pts": 718.0,
-   "ppg": 15.28,
-   "war": 3.24
-  },
-  {
-   "player": "8151",
-   "name": "Kenneth Walker III",
-   "score": 864,
-   "gs": 47,
-   "pts": 747.85,
-   "ppg": 15.91,
-   "war": 3.57
+   "score": 897,
+   "gs": 48,
+   "pts": 737.7,
+   "ppg": 15.37,
+   "war": 3.36
   },
   {
    "player": "5967",
    "name": "Tony Pollard",
-   "score": 846,
+   "score": 843,
    "gs": 46,
    "pts": 620.2,
    "ppg": 13.48,
    "war": 2.06
+  },
+  {
+   "player": "8151",
+   "name": "Kenneth Walker III",
+   "score": 828,
+   "gs": 48,
+   "pts": 775.15,
+   "ppg": 16.15,
+   "war": 3.78
   }
  ],
  "status": {
@@ -1446,46 +1465,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 718.71,
+   "value": 725.91,
    "digits": 2,
-   "rank": 35,
-   "of": 430
+   "rank": 37,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 50,
+   "value": 51,
    "digits": 0,
-   "rank": 24,
-   "of": 430
+   "rank": 22,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.9,
+   "value": 2.87,
    "digits": 2,
-   "rank": 30,
-   "of": 430
+   "rank": 32,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 245.6,
+   "value": 243.2,
    "digits": 1,
-   "rank": 30,
-   "of": 430
+   "rank": 32,
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 4.6,
+   "value": -3.5,
    "digits": 1,
-   "rank": 111,
-   "of": 430
+   "rank": 153,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1494,16 +1513,16 @@
    "value": 43.1,
    "digits": 2,
    "rank": 21,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.37,
+   "value": 14.23,
    "digits": 2,
-   "rank": 74,
-   "of": 259
+   "rank": 79,
+   "of": 260
   },
   {
    "group": "Career",
@@ -1511,23 +1530,23 @@
    "stat": "Bench Points",
    "value": 23.1,
    "digits": 2,
-   "rank": 397,
-   "of": 518
+   "rank": 398,
+   "of": 523
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 718.71,
+   "value": 725.91,
    "digits": 2,
-   "rank": 11,
+   "rank": 13,
    "of": 100
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 50,
+   "value": 51,
    "digits": 0,
    "rank": 8,
    "of": 100
@@ -1536,9 +1555,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 2.9,
+   "value": 2.87,
    "digits": 2,
-   "rank": 14,
+   "rank": 15,
    "of": 100
   },
   {
@@ -1585,7 +1604,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points",
-   "value": 484.35,
+   "value": 491.55,
    "digits": 2,
    "rank": 8,
    "of": 71,
@@ -1595,7 +1614,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 32,
+   "value": 33,
    "digits": 0,
    "rank": 4,
    "of": 71,
@@ -1605,7 +1624,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 2.0,
+   "value": 1.98,
    "digits": 2,
    "rank": 8,
    "of": 71,
@@ -1615,7 +1634,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points, RBs",
-   "value": 484.35,
+   "value": 491.55,
    "digits": 2,
    "rank": 4,
    "of": 13,
@@ -1725,20 +1744,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 98.35,
+   "value": 105.55,
    "digits": 2,
-   "rank": 87,
-   "of": 262,
+   "rank": 84,
+   "of": 265,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 98.35,
+   "value": 105.55,
    "digits": 2,
-   "rank": 26,
-   "of": 62,
+   "rank": 25,
+   "of": 63,
    "season": "2026"
   },
   {
@@ -1747,8 +1766,8 @@
    "stat": "Points, 2023",
    "value": 224.0,
    "digits": 2,
-   "rank": 105,
-   "of": 1039,
+   "rank": 109,
+   "of": 1042,
    "season": "2023"
   },
   {
@@ -1757,8 +1776,8 @@
    "stat": "Points, 2024",
    "value": 209.6,
    "digits": 2,
-   "rank": 131,
-   "of": 1039,
+   "rank": 138,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1767,27 +1786,27 @@
    "stat": "Points, 2025",
    "value": 186.76,
    "digits": 2,
-   "rank": 184,
-   "of": 1039,
+   "rank": 186,
+   "of": 1042,
    "season": "2025"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 98.35,
+   "value": 105.55,
    "digits": 2,
-   "rank": 391,
-   "of": 1039,
+   "rank": 373,
+   "of": 1042,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 41.5,
-  "rank": 33,
-  "of": 430,
-  "war": 29.0,
-  "starts": 12.5,
+  "score": 41.45,
+  "rank": 34,
+  "of": 432,
+  "war": 28.7,
+  "starts": 12.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2115,6 +2134,11 @@
     "2026",
     14,
     41.5
+   ],
+   [
+    "2026",
+    15,
+    41.45
    ]
   ],
   "benchmark": 100

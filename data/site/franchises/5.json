@@ -149,7 +149,7 @@
    "all_play_w": 99,
    "all_play_l": 55,
    "expected_w": 9.0,
-   "playoff_w": 0,
+   "playoff_w": 1,
    "playoff_l": 0,
    "toilet_w": 0,
    "toilet_l": 0,
@@ -175,7 +175,7 @@
   "trades": 20,
   "toilet_w": 0,
   "toilet_l": 0,
-  "playoff_w": 4,
+  "playoff_w": 5,
   "playoff_l": 3,
   "playoff_appearances": 4,
   "championships": [
@@ -192,33 +192,33 @@
     "player": "9221",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 56,
-    "pts": 1222.3,
+    "g": 66,
+    "gs": 57,
+    "pts": 1255.1,
     "best": 55.4,
-    "wins": 39,
-    "paa": 414.24,
-    "vor": 693.79,
-    "war": 8.2
+    "wins": 40,
+    "paa": 431.72,
+    "vor": 716.95,
+    "war": 8.47
    },
    {
     "player": "7547",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 65,
-    "gs": 58,
-    "pts": 1109.03,
+    "g": 66,
+    "gs": 59,
+    "pts": 1115.43,
     "best": 41.4,
-    "wins": 41,
-    "paa": 315.98,
-    "vor": 442.31,
-    "war": 5.23
+    "wins": 42,
+    "paa": 308.8,
+    "vor": 437.27,
+    "war": 5.17
    },
    {
     "player": "6904",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 65,
+    "g": 66,
     "gs": 50,
     "pts": 1004.6,
     "best": 35.14,
@@ -231,7 +231,7 @@
     "player": "9226",
     "pos": "RB",
     "years": "2023-2026",
-    "g": 56,
+    "g": 57,
     "gs": 35,
     "pts": 624.7,
     "best": 40.5,
@@ -244,7 +244,7 @@
     "player": "11533",
     "pos": "K",
     "years": "2023-2026",
-    "g": 57,
+    "g": 58,
     "gs": 51,
     "pts": 536.7,
     "best": 24.0,
@@ -257,14 +257,14 @@
     "player": "11563",
     "pos": "QB",
     "years": "2024-2026",
-    "g": 48,
-    "gs": 29,
-    "pts": 484.36,
+    "g": 49,
+    "gs": 30,
+    "pts": 505.8,
     "best": 39.96,
-    "wins": 18,
-    "paa": -11.1,
-    "vor": 132.78,
-    "war": 1.57
+    "wins": 19,
+    "paa": -6.25,
+    "vor": 141.36,
+    "war": 1.67
    },
    {
     "player": "9758",
@@ -283,14 +283,14 @@
     "player": "12526",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 31,
-    "gs": 27,
-    "pts": 372.2,
+    "g": 32,
+    "gs": 28,
+    "pts": 406.3,
     "best": 45.2,
-    "wins": 17,
-    "paa": 11.36,
-    "vor": 75.08,
-    "war": 0.89
+    "wins": 18,
+    "paa": 31.88,
+    "vor": 97.74,
+    "war": 1.16
    },
    {
     "player": "8146",
@@ -322,14 +322,14 @@
     "player": "8112",
     "pos": "WR",
     "years": "2026",
-    "g": 14,
-    "gs": 13,
+    "g": 15,
+    "gs": 14,
     "pts": 214.65,
     "best": 29.9,
-    "wins": 9,
-    "paa": 33.58,
-    "vor": 65.93,
-    "war": 0.78
+    "wins": 10,
+    "paa": 20.0,
+    "vor": 54.49,
+    "war": 0.64
    },
    {
     "player": "2449",
@@ -345,6 +345,19 @@
     "war": 1.0
    },
    {
+    "player": "SEA",
+    "pos": "DEF",
+    "years": "2025-2026",
+    "g": 21,
+    "gs": 17,
+    "pts": 179.0,
+    "best": 28.0,
+    "wins": 12,
+    "paa": 44.97,
+    "vor": 53.07,
+    "war": 0.63
+   },
+   {
     "player": "9997",
     "pos": "WR",
     "years": "2023-2024",
@@ -356,19 +369,6 @@
     "paa": -29.27,
     "vor": -3.3,
     "war": -0.04
-   },
-   {
-    "player": "SEA",
-    "pos": "DEF",
-    "years": "2025-2026",
-    "g": 20,
-    "gs": 16,
-    "pts": 167.0,
-    "best": 28.0,
-    "wins": 11,
-    "paa": 44.37,
-    "vor": 48.64,
-    "war": 0.57
    },
    {
     "player": "8205",
@@ -387,7 +387,7 @@
     "player": "8126",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 61,
+    "g": 62,
     "gs": 12,
     "pts": 158.8,
     "best": 32.1,
@@ -413,14 +413,14 @@
     "player": "12517",
     "pos": "TE",
     "years": "2025-2026",
-    "g": 31,
+    "g": 32,
     "gs": 14,
     "pts": 142.8,
     "best": 21.4,
     "wins": 8,
     "paa": 0.39,
-    "vor": 23.54,
-    "war": 0.28
+    "vor": 20.44,
+    "war": 0.24
    },
    {
     "player": "4663",
@@ -439,7 +439,7 @@
     "player": "12529",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 31,
+    "g": 32,
     "gs": 12,
     "pts": 136.4,
     "best": 32.3,
@@ -475,6 +475,19 @@
     "war": 0.1
    },
    {
+    "player": "6813",
+    "pos": "RB",
+    "years": "2026",
+    "g": 4,
+    "gs": 3,
+    "pts": 72.3,
+    "best": 35.0,
+    "wins": 3,
+    "paa": 23.32,
+    "vor": 43.38,
+    "war": 0.51
+   },
+   {
     "player": "MIA",
     "pos": "DEF",
     "years": "2023",
@@ -488,23 +501,10 @@
     "war": 0.32
    },
    {
-    "player": "6813",
-    "pos": "RB",
-    "years": "2026",
-    "g": 3,
-    "gs": 2,
-    "pts": 61.6,
-    "best": 35.0,
-    "wins": 2,
-    "paa": 27.94,
-    "vor": 42.32,
-    "war": 0.5
-   },
-   {
     "player": "11628",
     "pos": "WR",
     "years": "2024-2026",
-    "g": 48,
+    "g": 49,
     "gs": 7,
     "pts": 59.9,
     "best": 17.4,
@@ -520,7 +520,7 @@
      "player": "6904",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 65,
+     "g": 66,
      "gs": 50,
      "pts": 1004.6,
      "best": 35.14,
@@ -533,14 +533,14 @@
      "player": "11563",
      "pos": "QB",
      "years": "2024-2026",
-     "g": 48,
-     "gs": 29,
-     "pts": 484.36,
+     "g": 49,
+     "gs": 30,
+     "pts": 505.8,
      "best": 39.96,
-     "wins": 18,
-     "paa": -11.1,
-     "vor": 132.78,
-     "war": 1.57
+     "wins": 19,
+     "paa": -6.25,
+     "vor": 141.36,
+     "war": 1.67
     },
     {
      "player": "9758",
@@ -561,20 +561,20 @@
      "player": "9221",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 56,
-     "pts": 1222.3,
+     "g": 66,
+     "gs": 57,
+     "pts": 1255.1,
      "best": 55.4,
-     "wins": 39,
-     "paa": 414.24,
-     "vor": 693.79,
-     "war": 8.2
+     "wins": 40,
+     "paa": 431.72,
+     "vor": 716.95,
+     "war": 8.47
     },
     {
      "player": "9226",
      "pos": "RB",
      "years": "2023-2026",
-     "g": 56,
+     "g": 57,
      "gs": 35,
      "pts": 624.7,
      "best": 40.5,
@@ -602,27 +602,27 @@
      "player": "7547",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 65,
-     "gs": 58,
-     "pts": 1109.03,
+     "g": 66,
+     "gs": 59,
+     "pts": 1115.43,
      "best": 41.4,
-     "wins": 41,
-     "paa": 315.98,
-     "vor": 442.31,
-     "war": 5.23
+     "wins": 42,
+     "paa": 308.8,
+     "vor": 437.27,
+     "war": 5.17
     },
     {
      "player": "12526",
      "pos": "WR",
      "years": "2025-2026",
-     "g": 31,
-     "gs": 27,
-     "pts": 372.2,
+     "g": 32,
+     "gs": 28,
+     "pts": 406.3,
      "best": 45.2,
-     "wins": 17,
-     "paa": 11.36,
-     "vor": 75.08,
-     "war": 0.89
+     "wins": 18,
+     "paa": 31.88,
+     "vor": 97.74,
+     "war": 1.16
     },
     {
      "player": "8146",
@@ -669,14 +669,14 @@
      "player": "12517",
      "pos": "TE",
      "years": "2025-2026",
-     "g": 31,
+     "g": 32,
      "gs": 14,
      "pts": 142.8,
      "best": 21.4,
      "wins": 8,
      "paa": 0.39,
-     "vor": 23.54,
-     "war": 0.28
+     "vor": 20.44,
+     "war": 0.24
     }
    ],
    "K": [
@@ -684,7 +684,7 @@
      "player": "11533",
      "pos": "K",
      "years": "2023-2026",
-     "g": 57,
+     "g": 58,
      "gs": 51,
      "pts": 536.7,
      "best": 24.0,
@@ -707,17 +707,17 @@
      "war": 0.1
     },
     {
-     "player": "11792",
+     "player": "12185",
      "pos": "K",
-     "years": "2025",
-     "g": 4,
-     "gs": 1,
-     "pts": 9.0,
-     "best": 9.0,
-     "wins": 1,
-     "paa": 1.75,
-     "vor": 0.88,
-     "war": 0.01
+     "years": "2026",
+     "g": 2,
+     "gs": 2,
+     "pts": 9.6,
+     "best": 7.6,
+     "wins": 2,
+     "paa": -7.44,
+     "vor": -9.26,
+     "war": -0.11
     }
    ],
    "DEF": [
@@ -725,14 +725,14 @@
      "player": "SEA",
      "pos": "DEF",
      "years": "2025-2026",
-     "g": 20,
-     "gs": 16,
-     "pts": 167.0,
+     "g": 21,
+     "gs": 17,
+     "pts": 179.0,
      "best": 28.0,
-     "wins": 11,
-     "paa": 44.37,
-     "vor": 48.64,
-     "war": 0.57
+     "wins": 12,
+     "paa": 44.97,
+     "vor": 53.07,
+     "war": 0.63
     },
     {
      "player": "PIT",
@@ -791,8 +791,8 @@
    "signings": 16,
    "adds": 26,
    "releases": 31,
-   "gs": 36,
-   "pts": 331.55
+   "gs": 37,
+   "pts": 343.55
   },
   {
    "season": "2026",
@@ -801,8 +801,8 @@
    "signings": 19,
    "adds": 25,
    "releases": 28,
-   "gs": 18,
-   "pts": 202.2
+   "gs": 20,
+   "pts": 206.1
   }
  ],
  "best_games": [
@@ -1038,6 +1038,28 @@
    "team": "your gibbs small"
   },
   {
+   "player": "12526",
+   "name": "Tetairoa McMillan",
+   "pos": "WR",
+   "pts": 34.1,
+   "game": "2026-15-5-7",
+   "season": "2026",
+   "week": 15,
+   "franchise": 5,
+   "team": "St. Brown VS Board💍"
+  },
+  {
+   "player": "9221",
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "pts": 32.8,
+   "game": "2026-15-5-7",
+   "season": "2026",
+   "week": 15,
+   "franchise": 5,
+   "team": "St. Brown VS Board💍"
+  },
+  {
    "player": "9226",
    "name": "De'Von Achane",
    "pos": "RB",
@@ -1056,28 +1078,6 @@
    "game": "2025-11-5-6",
    "season": "2025",
    "week": 11,
-   "franchise": 5,
-   "team": "St. Brown v. Board"
-  },
-  {
-   "player": "9226",
-   "name": "De'Von Achane",
-   "pos": "RB",
-   "pts": 32.1,
-   "game": "2024-09-5-7",
-   "season": "2024",
-   "week": 9,
-   "franchise": 5,
-   "team": "i’m Stroud of you"
-  },
-  {
-   "player": "8126",
-   "name": "Wan'Dale Robinson",
-   "pos": "WR",
-   "pts": 32.1,
-   "game": "2025-12-3-5",
-   "season": "2025",
-   "week": 12,
    "franchise": 5,
    "team": "St. Brown v. Board"
   }
@@ -1267,7 +1267,7 @@
    "list": "Most Points by a Player in a Season",
    "scope": 5,
    "rank": 1,
-   "value": "378.90",
+   "value": "411.70",
    "href": "franchise.html?id=5#franchise-records",
    "player": "9221",
    "season": "2026",
@@ -1278,7 +1278,7 @@
    "list": "Career Points",
    "scope": 5,
    "rank": 1,
-   "value": "1222.30",
+   "value": "1255.10",
    "href": "franchise.html?id=5#all-time-leaders",
    "player": "9221",
    "franchise": 5
@@ -1287,7 +1287,7 @@
    "list": "Career Starts",
    "scope": 5,
    "rank": 1,
-   "value": "58",
+   "value": "59",
    "href": "franchise.html?id=5#all-time-leaders",
    "player": "7547",
    "franchise": 5
@@ -1296,7 +1296,7 @@
    "list": "Career WAR",
    "scope": 5,
    "rank": 1,
-   "value": "8.20",
+   "value": "8.47",
    "href": "franchise.html?id=5#all-time-leaders",
    "player": "9221",
    "franchise": 5
@@ -1405,9 +1405,9 @@
    {
     "season": "2026",
     "team": "St. Brown VS Board💍",
-    "games": 53,
+    "games": 58,
     "players": 14,
-    "lost": 148.36,
+    "lost": 160.42,
     "rank": 2,
     "games_rank": 1,
     "of": 12,
@@ -1415,8 +1415,8 @@
      "player": "9226",
      "name": "De'Von Achane",
      "pos": "RB",
-     "missed": 10,
-     "lost": 90.6
+     "missed": 11,
+     "lost": 99.66
     },
     "w": 10,
     "l": 4
@@ -1427,8 +1427,8 @@
     "player": "9226",
     "name": "De'Von Achane",
     "pos": "RB",
-    "missed": 11,
-    "lost": 97.78,
+    "missed": 12,
+    "lost": 106.84,
     "injuries": [
      "Knee - ACL",
      "Knee"
@@ -1465,8 +1465,8 @@
     "player": "6904",
     "name": "Jalen Hurts",
     "pos": "QB",
-    "missed": 9,
-    "lost": 37.61,
+    "missed": 10,
+    "lost": 41.21,
     "injuries": [
      "Calf",
      "Concussion"
@@ -1477,6 +1477,25 @@
     ],
     "seasons": [
      "2024",
+     "2026"
+    ]
+   },
+   {
+    "player": "12529",
+    "name": "TreVeyon Henderson",
+    "pos": "RB",
+    "missed": 8,
+    "lost": 0.0,
+    "injuries": [
+     "Illness",
+     "Ankle"
+    ],
+    "kinds": [
+     "IR",
+     "Out",
+     "Questionable"
+    ],
+    "seasons": [
      "2026"
     ]
    },
@@ -1497,25 +1516,6 @@
     ],
     "seasons": [
      "2025"
-    ]
-   },
-   {
-    "player": "12529",
-    "name": "TreVeyon Henderson",
-    "pos": "RB",
-    "missed": 7,
-    "lost": 0.0,
-    "injuries": [
-     "Illness",
-     "Ankle"
-    ],
-    "kinds": [
-     "IR",
-     "Out",
-     "Questionable"
-    ],
-    "seasons": [
-     "2026"
     ]
    },
    {
@@ -1609,6 +1609,41 @@
     ]
    },
    {
+    "player": "8126",
+    "name": "Wan'Dale Robinson",
+    "pos": "WR",
+    "missed": 5,
+    "lost": 0.0,
+    "injuries": [
+     "Ankle"
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "seasons": [
+     "2026"
+    ]
+   },
+   {
+    "player": "12517",
+    "name": "Colston Loveland",
+    "pos": "TE",
+    "missed": 4,
+    "lost": 0.39,
+    "injuries": [
+     "Knee",
+     "Hip"
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "seasons": [
+     "2025",
+     "2026"
+    ]
+   },
+   {
     "player": "10444",
     "name": "Cedric Tillman",
     "pos": "WR",
@@ -1622,22 +1657,6 @@
     ],
     "seasons": [
      "2025"
-    ]
-   },
-   {
-    "player": "8126",
-    "name": "Wan'Dale Robinson",
-    "pos": "WR",
-    "missed": 4,
-    "lost": 0.0,
-    "injuries": [
-     "Ankle"
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "seasons": [
-     "2026"
     ]
    },
    {
@@ -1674,34 +1693,15 @@
     "seasons": [
      "2026"
     ]
-   },
-   {
-    "player": "12517",
-    "name": "Colston Loveland",
-    "pos": "TE",
-    "missed": 3,
-    "lost": 0.99,
-    "injuries": [
-     "Knee",
-     "Hip"
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "seasons": [
-     "2025",
-     "2026"
-    ]
    }
   ],
   "total": {
    "franchise": 5,
    "name": "St. Brown VS Board💍",
-   "games": 113,
-   "lost": 252.51,
+   "games": 118,
+   "lost": 264.57,
    "seasons": 4,
-   "per_season": 63.13,
+   "per_season": 66.14,
    "worst": "2026"
   }
  }

@@ -24,7 +24,7 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "TEN",
-   "g": 14,
+   "g": 15,
    "gs": 11,
    "pts": 164.4,
    "bench_pts": 5.7,
@@ -37,7 +37,7 @@
   }
  ],
  "totals": {
-  "g": 14,
+  "g": 15,
   "gs": 11,
   "pts": 164.4,
   "bench_pts": 5.7,
@@ -328,9 +328,31 @@
    "paa": 7.07,
    "vor": 11.76,
    "war": 0.13898889038728005
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": null,
+   "kind": "idle",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "started": false,
+   "pts": 5.1,
+   "proj": null,
+   "won": null
   }
  ],
  "similar": [
+  {
+   "player": "12519",
+   "name": "Luther Burden III",
+   "score": 948,
+   "gs": 12,
+   "pts": 171.6,
+   "ppg": 14.3,
+   "war": 0.41
+  },
   {
    "player": "10232",
    "name": "Michael Wilson",
@@ -359,15 +381,6 @@
    "war": 0.37
   },
   {
-   "player": "12519",
-   "name": "Luther Burden III",
-   "score": 902,
-   "gs": 11,
-   "pts": 150.4,
-   "ppg": 13.67,
-   "war": 0.29
-  },
-  {
    "player": "5947",
    "name": "Jakobi Meyers",
    "score": 876,
@@ -389,8 +402,8 @@
    "stat": "Points",
    "value": 164.4,
    "digits": 2,
-   "rank": 186,
-   "of": 430
+   "rank": 187,
+   "of": 432
   },
   {
    "group": "Career",
@@ -398,8 +411,8 @@
    "stat": "Games Started",
    "value": 11,
    "digits": 0,
-   "rank": 220,
-   "of": 430
+   "rank": 222,
+   "of": 432
   },
   {
    "group": "Career",
@@ -407,8 +420,8 @@
    "stat": "WAR",
    "value": 0.46,
    "digits": 2,
-   "rank": 128,
-   "of": 430
+   "rank": 127,
+   "of": 432
   },
   {
    "group": "Career",
@@ -416,8 +429,8 @@
    "stat": "VOR",
    "value": 38.6,
    "digits": 1,
-   "rank": 130,
-   "of": 430
+   "rank": 129,
+   "of": 432
   },
   {
    "group": "Career",
@@ -425,8 +438,8 @@
    "stat": "PAA",
    "value": 12.3,
    "digits": 1,
-   "rank": 87,
-   "of": 430
+   "rank": 88,
+   "of": 432
   },
   {
    "group": "Career",
@@ -435,7 +448,7 @@
    "value": 30.7,
    "digits": 2,
    "rank": 106,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -443,8 +456,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 14.95,
    "digits": 2,
-   "rank": 66,
-   "of": 259
+   "rank": 67,
+   "of": 260
   },
   {
    "group": "Career",
@@ -452,8 +465,8 @@
    "stat": "Bench Points",
    "value": 5.7,
    "digits": 2,
-   "rank": 478,
-   "of": 518
+   "rank": 482,
+   "of": 523
   },
   {
    "group": "Career",
@@ -461,8 +474,8 @@
    "stat": "Points",
    "value": 164.4,
    "digits": 2,
-   "rank": 57,
-   "of": 131
+   "rank": 58,
+   "of": 132
   },
   {
    "group": "Career",
@@ -470,8 +483,8 @@
    "stat": "Games Started",
    "value": 11,
    "digits": 0,
-   "rank": 63,
-   "of": 131
+   "rank": 65,
+   "of": 132
   },
   {
    "group": "Career",
@@ -479,8 +492,8 @@
    "stat": "WAR",
    "value": 0.46,
    "digits": 2,
-   "rank": 35,
-   "of": 131
+   "rank": 34,
+   "of": 132
   },
   {
    "group": "Franchise",
@@ -528,8 +541,8 @@
    "stat": "Points",
    "value": 164.4,
    "digits": 2,
-   "rank": 50,
-   "of": 262,
+   "rank": 52,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -538,8 +551,8 @@
    "stat": "Points",
    "value": 164.4,
    "digits": 2,
-   "rank": 17,
-   "of": 69,
+   "rank": 18,
+   "of": 70,
    "season": "2026"
   },
   {
@@ -548,15 +561,15 @@
    "stat": "Points, 2026",
    "value": 164.4,
    "digits": 2,
-   "rank": 221,
-   "of": 1039,
+   "rank": 223,
+   "of": 1042,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 7.35,
   "rank": 169,
-  "of": 430,
+  "of": 432,
   "war": 4.6,
   "starts": 2.75,
   "black_ink": 0.0,
@@ -630,6 +643,11 @@
    [
     "2026",
     14,
+    7.35
+   ],
+   [
+    "2026",
+    15,
     7.35
    ]
   ],

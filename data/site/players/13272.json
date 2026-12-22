@@ -24,10 +24,10 @@
    "franchise": 7,
    "team": "the dart side 🛸💍",
    "nfl": "ARI",
-   "g": 14,
+   "g": 15,
    "gs": 2,
    "pts": 0.52,
-   "bench_pts": 0.0,
+   "bench_pts": 12.64,
    "ppg": 0.26,
    "best": 0.52,
    "wins": 0,
@@ -37,10 +37,10 @@
   }
  ],
  "totals": {
-  "g": 14,
+  "g": 15,
   "gs": 2,
   "pts": 0.52,
-  "bench_pts": 0.0,
+  "bench_pts": 12.64,
   "ppg": 0.26,
   "best": 0.52,
   "wins": 0,
@@ -301,6 +301,22 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": "2026-15-5-7",
+   "kind": "winners",
+   "franchise": 7,
+   "team": "the dart side 🛸💍",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": null,
+   "started": false,
+   "pts": 12.64,
+   "proj": null,
+   "won": false
   }
  ],
  "status": {
@@ -315,8 +331,8 @@
    "stat": "Points",
    "value": 0.52,
    "digits": 2,
-   "rank": 422,
-   "of": 430
+   "rank": 424,
+   "of": 432
   },
   {
    "group": "Career",
@@ -325,7 +341,7 @@
    "value": 2,
    "digits": 0,
    "rank": 337,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -333,8 +349,8 @@
    "stat": "WAR",
    "value": -0.3,
    "digits": 2,
-   "rank": 383,
-   "of": 430
+   "rank": 385,
+   "of": 432
   },
   {
    "group": "Career",
@@ -342,8 +358,8 @@
    "stat": "VOR",
    "value": -25.2,
    "digits": 1,
-   "rank": 386,
-   "of": 430
+   "rank": 389,
+   "of": 432
   },
   {
    "group": "Career",
@@ -351,8 +367,8 @@
    "stat": "PAA",
    "value": -33.8,
    "digits": 1,
-   "rank": 335,
-   "of": 430
+   "rank": 336,
+   "of": 432
   },
   {
    "group": "Career",
@@ -360,8 +376,17 @@
    "stat": "Best Game",
    "value": 0.52,
    "digits": 2,
-   "rank": 421,
-   "of": 430
+   "rank": 423,
+   "of": 432
+  },
+  {
+   "group": "Career",
+   "scope": "League",
+   "stat": "Bench Points",
+   "value": 12.64,
+   "digits": 2,
+   "rank": 437,
+   "of": 523
   },
   {
    "group": "Career",
@@ -406,7 +431,7 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 38,
+   "rank": 39,
    "of": 58,
    "franchise": 7
   },
@@ -416,7 +441,7 @@
    "stat": "WAR",
    "value": -0.3,
    "digits": 2,
-   "rank": 55,
+   "rank": 54,
    "of": 58,
    "franchise": 7
   },
@@ -436,8 +461,8 @@
    "stat": "Points",
    "value": 0.52,
    "digits": 2,
-   "rank": 254,
-   "of": 262,
+   "rank": 257,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -456,16 +481,16 @@
    "stat": "Points, 2026",
    "value": 0.52,
    "digits": 2,
-   "rank": 1020,
-   "of": 1039,
+   "rank": 1023,
+   "of": 1042,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.5,
-  "rank": 349,
-  "of": 430,
+  "rank": 353,
+  "of": 432,
   "war": 0.0,
   "starts": 0.5,
   "black_ink": 0.0,
@@ -539,6 +564,11 @@
    [
     "2026",
     14,
+    0.5
+   ],
+   [
+    "2026",
+    15,
     0.5
    ]
   ],

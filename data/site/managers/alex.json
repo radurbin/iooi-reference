@@ -71,7 +71,7 @@
    "pf": 1983.52,
    "pa": 1863.58,
    "playoff_w": 0,
-   "playoff_l": 0,
+   "playoff_l": 1,
    "pct": 0.643,
    "transactions": 41,
    "trades": 8,
@@ -86,7 +86,7 @@
   "pf": 7024.57,
   "pa": 7045.18,
   "playoff_w": 1,
-  "playoff_l": 1,
+  "playoff_l": 2,
   "pct": 0.5,
   "transactions": 180,
   "trades": 32
@@ -101,26 +101,26 @@
     "name": "Jayden Daniels",
     "pos": "QB",
     "years": "2024-2026",
-    "g": 45,
-    "gs": 34,
-    "pts": 547.42,
+    "g": 46,
+    "gs": 35,
+    "pts": 561.8,
     "best": 34.42,
     "wins": 17,
-    "vor": 133.28,
-    "war": 1.58
+    "vor": 134.8,
+    "war": 1.59
    },
    {
     "player": "4046",
     "name": "Patrick Mahomes",
     "pos": "QB",
     "years": "2023-2024, 2026",
-    "g": 35,
-    "gs": 30,
-    "pts": 526.12,
+    "g": 36,
+    "gs": 31,
+    "pts": 532.88,
     "best": 33.86,
     "wins": 16,
-    "vor": 121.66,
-    "war": 1.44
+    "vor": 115.56,
+    "war": 1.37
    },
    {
     "player": "8112",
@@ -192,13 +192,26 @@
     "name": "Christian Watson",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 62,
-    "gs": 27,
-    "pts": 335.0,
+    "g": 63,
+    "gs": 28,
+    "pts": 352.6,
     "best": 32.7,
     "wins": 13,
-    "vor": 21.88,
-    "war": 0.26
+    "vor": 28.04,
+    "war": 0.33
+   },
+   {
+    "player": "8151",
+    "name": "Kenneth Walker III",
+    "pos": "RB",
+    "years": "2026",
+    "g": 15,
+    "gs": 11,
+    "pts": 273.0,
+    "best": 38.1,
+    "wins": 6,
+    "vor": 166.96,
+    "war": 1.97
    },
    {
     "player": "1945",
@@ -218,26 +231,13 @@
     "name": "Omarion Hampton",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 31,
+    "g": 32,
     "gs": 18,
     "pts": 245.9,
     "best": 27.5,
     "wins": 8,
     "vor": 81.83,
     "war": 0.97
-   },
-   {
-    "player": "8151",
-    "name": "Kenneth Walker III",
-    "pos": "RB",
-    "years": "2026",
-    "g": 14,
-    "gs": 10,
-    "pts": 245.7,
-    "best": 38.1,
-    "wins": 6,
-    "vor": 149.3,
-    "war": 1.76
    },
    {
     "player": "1166",
@@ -275,15 +275,28 @@
     "pts": 205.5,
     "best": 23.9,
     "wins": 7,
-    "vor": 45.7,
-    "war": 0.54
+    "vor": 44.46,
+    "war": 0.53
+   },
+   {
+    "player": "KC",
+    "name": "Kansas City Chiefs",
+    "pos": "DEF",
+    "years": "2023-2026",
+    "g": 37,
+    "gs": 28,
+    "pts": 192.0,
+    "best": 16.0,
+    "wins": 9,
+    "vor": -2.7,
+    "war": -0.03
    },
    {
     "player": "4983",
     "name": "DJ Moore",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 31,
+    "g": 32,
     "gs": 17,
     "pts": 189.68,
     "best": 23.1,
@@ -292,24 +305,11 @@
     "war": 0.04
    },
    {
-    "player": "KC",
-    "name": "Kansas City Chiefs",
-    "pos": "DEF",
-    "years": "2023-2026",
-    "g": 36,
-    "gs": 27,
-    "pts": 184.0,
-    "best": 16.0,
-    "wins": 9,
-    "vor": -3.13,
-    "war": -0.04
-   },
-   {
     "player": "11584",
     "name": "Bucky Irving",
     "pos": "RB",
     "years": "2026",
-    "g": 12,
+    "g": 13,
     "gs": 8,
     "pts": 176.7,
     "best": 31.2,
@@ -374,7 +374,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "years": "2026",
-    "g": 14,
+    "g": 15,
     "gs": 8,
     "pts": 140.1,
     "best": 43.0,
@@ -429,26 +429,26 @@
      "name": "Jayden Daniels",
      "pos": "QB",
      "years": "2024-2026",
-     "g": 45,
-     "gs": 34,
-     "pts": 547.42,
+     "g": 46,
+     "gs": 35,
+     "pts": 561.8,
      "best": 34.42,
      "wins": 17,
-     "vor": 133.28,
-     "war": 1.58
+     "vor": 134.8,
+     "war": 1.59
     },
     {
      "player": "4046",
      "name": "Patrick Mahomes",
      "pos": "QB",
      "years": "2023-2024, 2026",
-     "g": 35,
-     "gs": 30,
-     "pts": 526.12,
+     "g": 36,
+     "gs": 31,
+     "pts": 532.88,
      "best": 33.86,
      "wins": 16,
-     "vor": 121.66,
-     "war": 1.44
+     "vor": 115.56,
+     "war": 1.37
     },
     {
      "player": "1166",
@@ -492,17 +492,17 @@
      "war": 1.72
     },
     {
-     "player": "12507",
-     "name": "Omarion Hampton",
+     "player": "8151",
+     "name": "Kenneth Walker III",
      "pos": "RB",
-     "years": "2025-2026",
-     "g": 31,
-     "gs": 18,
-     "pts": 245.9,
-     "best": 27.5,
-     "wins": 8,
-     "vor": 81.83,
-     "war": 0.97
+     "years": "2026",
+     "g": 15,
+     "gs": 11,
+     "pts": 273.0,
+     "best": 38.1,
+     "wins": 6,
+     "vor": 166.96,
+     "war": 1.97
     }
    ],
    "WR": [
@@ -537,13 +537,13 @@
      "name": "Christian Watson",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 62,
-     "gs": 27,
-     "pts": 335.0,
+     "g": 63,
+     "gs": 28,
+     "pts": 352.6,
      "best": 32.7,
      "wins": 13,
-     "vor": 21.88,
-     "war": 0.26
+     "vor": 28.04,
+     "war": 0.33
     }
    ],
    "TE": [
@@ -570,21 +570,21 @@
      "pts": 205.5,
      "best": 23.9,
      "wins": 7,
-     "vor": 45.7,
-     "war": 0.54
+     "vor": 44.46,
+     "war": 0.53
     },
     {
      "player": "7600",
      "name": "Pat Freiermuth",
      "pos": "TE",
      "years": "2026",
-     "g": 13,
-     "gs": 9,
-     "pts": 91.7,
+     "g": 14,
+     "gs": 10,
+     "pts": 101.4,
      "best": 21.6,
      "wins": 6,
-     "vor": 16.91,
-     "war": 0.2
+     "vor": 15.2,
+     "war": 0.18
     }
    ],
    "K": [
@@ -634,13 +634,13 @@
      "name": "Kansas City Chiefs",
      "pos": "DEF",
      "years": "2023-2026",
-     "g": 36,
-     "gs": 27,
-     "pts": 184.0,
+     "g": 37,
+     "gs": 28,
+     "pts": 192.0,
      "best": 16.0,
      "wins": 9,
-     "vor": -3.13,
-     "war": -0.04
+     "vor": -2.7,
+     "war": -0.03
     },
     {
      "player": "LAR",
@@ -678,13 +678,13 @@
    "name": "Jayden Daniels",
    "pos": "QB",
    "years": "2024-2026",
-   "g": 45,
-   "gs": 34,
-   "pts": 547.42,
+   "g": 46,
+   "gs": 35,
+   "pts": 561.8,
    "best": 34.42,
    "wins": 17,
-   "vor": 133.28,
-   "war": 1.58
+   "vor": 134.8,
+   "war": 1.59
   },
   {
    "slot": "RB",
@@ -762,13 +762,13 @@
    "name": "Christian Watson",
    "pos": "WR",
    "years": "2023-2026",
-   "g": 62,
-   "gs": 27,
-   "pts": 335.0,
+   "g": 63,
+   "gs": 28,
+   "pts": 352.6,
    "best": 32.7,
    "wins": 13,
-   "vor": 21.88,
-   "war": 0.26
+   "vor": 28.04,
+   "war": 0.33
   },
   {
    "slot": "SUPER_FLEX",
@@ -776,13 +776,13 @@
    "name": "Patrick Mahomes",
    "pos": "QB",
    "years": "2023-2024, 2026",
-   "g": 35,
-   "gs": 30,
-   "pts": 526.12,
+   "g": 36,
+   "gs": 31,
+   "pts": 532.88,
    "best": 33.86,
    "wins": 16,
-   "vor": 121.66,
-   "war": 1.44
+   "vor": 115.56,
+   "war": 1.37
   },
   {
    "slot": "K",
@@ -804,13 +804,13 @@
    "name": "Kansas City Chiefs",
    "pos": "DEF",
    "years": "2023-2026",
-   "g": 36,
-   "gs": 27,
-   "pts": 184.0,
+   "g": 37,
+   "gs": 28,
+   "pts": 192.0,
    "best": 16.0,
    "wins": 9,
-   "vor": -3.13,
-   "war": -0.04
+   "vor": -2.7,
+   "war": -0.03
   }
  ],
  "best_games": [
@@ -1263,9 +1263,9 @@
    "season": "2026",
    "franchise": 2,
    "team": "Storm FC",
-   "games": 53,
-   "players": 14,
-   "lost": 96.15,
+   "games": 55,
+   "players": 15,
+   "lost": 107.5,
    "rank": 4,
    "of": 12
   }
@@ -1427,7 +1427,7 @@
    "player": "12487",
    "name": "Terrance Ferguson",
    "pos": "TE",
-   "missed": 10,
+   "missed": 11,
    "lost": 0.0,
    "injuries": [
     "Ankle"

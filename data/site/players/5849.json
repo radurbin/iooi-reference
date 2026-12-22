@@ -72,7 +72,7 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "MIN",
-   "g": 14,
+   "g": 15,
    "gs": 6,
    "pts": 76.48,
    "bench_pts": 0.0,
@@ -85,7 +85,7 @@
   }
  ],
  "totals": {
-  "g": 65,
+  "g": 66,
   "gs": 27,
   "pts": 407.58,
   "bench_pts": 115.24,
@@ -1252,13 +1252,26 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "date": "2026-12-17",
+   "game": null,
+   "kind": "idle",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": null
   }
  ],
  "similar": [
   {
    "player": "9228",
    "name": "Bryce Young",
-   "score": 923,
+   "score": 924,
    "gs": 24,
    "pts": 357.86,
    "ppg": 14.91,
@@ -1267,7 +1280,7 @@
   {
    "player": "1234",
    "name": "Russell Wilson",
-   "score": 911,
+   "score": 912,
    "gs": 23,
    "pts": 365.04,
    "ppg": 15.87,
@@ -1276,7 +1289,7 @@
   {
    "player": "7591",
    "name": "Justin Fields",
-   "score": 884,
+   "score": 885,
    "gs": 24,
    "pts": 401.96,
    "ppg": 16.75,
@@ -1285,7 +1298,7 @@
   {
    "player": "5870",
    "name": "Daniel Jones",
-   "score": 870,
+   "score": 872,
    "gs": 22,
    "pts": 314.82,
    "ppg": 14.31,
@@ -1294,7 +1307,7 @@
   {
    "player": "4943",
    "name": "Sam Darnold",
-   "score": 856,
+   "score": 858,
    "gs": 24,
    "pts": 407.12,
    "ppg": 16.96,
@@ -1313,8 +1326,8 @@
    "stat": "Points",
    "value": 407.58,
    "digits": 2,
-   "rank": 80,
-   "of": 430
+   "rank": 81,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1322,8 +1335,8 @@
    "stat": "Games Started",
    "value": 27,
    "digits": 0,
-   "rank": 108,
-   "of": 430
+   "rank": 111,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1332,7 +1345,7 @@
    "value": 0.93,
    "digits": 2,
    "rank": 85,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -1340,8 +1353,8 @@
    "stat": "VOR",
    "value": 78.5,
    "digits": 1,
-   "rank": 86,
-   "of": 430
+   "rank": 88,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1349,8 +1362,8 @@
    "stat": "PAA",
    "value": -59.8,
    "digits": 1,
-   "rank": 385,
-   "of": 430
+   "rank": 386,
+   "of": 432
   },
   {
    "group": "Career",
@@ -1359,7 +1372,7 @@
    "value": 28.74,
    "digits": 2,
    "rank": 126,
-   "of": 430
+   "of": 432
   },
   {
    "group": "Career",
@@ -1368,7 +1381,7 @@
    "value": 15.1,
    "digits": 2,
    "rank": 63,
-   "of": 259
+   "of": 260
   },
   {
    "group": "Career",
@@ -1376,8 +1389,8 @@
    "stat": "Bench Points",
    "value": 115.24,
    "digits": 2,
-   "rank": 157,
-   "of": 518
+   "rank": 159,
+   "of": 523
   },
   {
    "group": "Career",
@@ -1492,8 +1505,8 @@
    "stat": "Points",
    "value": 76.48,
    "digits": 2,
-   "rank": 111,
-   "of": 262,
+   "rank": 115,
+   "of": 265,
    "season": "2026"
   },
   {
@@ -1502,7 +1515,7 @@
    "stat": "Points",
    "value": 76.48,
    "digits": 2,
-   "rank": 24,
+   "rank": 25,
    "of": 45,
    "season": "2026"
   },
@@ -1512,8 +1525,8 @@
    "stat": "Points, 2024",
    "value": 253.32,
    "digits": 2,
-   "rank": 72,
-   "of": 1039,
+   "rank": 76,
+   "of": 1042,
    "season": "2024"
   },
   {
@@ -1522,8 +1535,8 @@
    "stat": "Points, 2025",
    "value": 77.78,
    "digits": 2,
-   "rank": 459,
-   "of": 1039,
+   "rank": 464,
+   "of": 1042,
    "season": "2025"
   },
   {
@@ -1532,15 +1545,15 @@
    "stat": "Points, 2026",
    "value": 76.48,
    "digits": 2,
-   "rank": 467,
-   "of": 1039,
+   "rank": 471,
+   "of": 1042,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 16.05,
   "rank": 97,
-  "of": 430,
+  "of": 432,
   "war": 9.3,
   "starts": 6.75,
   "black_ink": 0.0,
@@ -1869,6 +1882,11 @@
    [
     "2026",
     14,
+    16.05
+   ],
+   [
+    "2026",
+    15,
     16.05
    ]
   ],

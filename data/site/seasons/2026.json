@@ -603,7 +603,7 @@
  },
  "season": "2026",
  "status": "post_season",
- "weeks_played": 14,
+ "weeks_played": 15,
  "champion": null,
  "runner_up": null,
  "ultimate_loser": null,
@@ -675,7 +675,7 @@
    "all_play_w": 99,
    "all_play_l": 55,
    "expected_w": 9.0,
-   "playoff_w": 0,
+   "playoff_w": 1,
    "playoff_l": 0,
    "toilet_w": 0,
    "toilet_l": 0,
@@ -703,7 +703,7 @@
    "all_play_l": 60,
    "expected_w": 8.55,
    "playoff_w": 0,
-   "playoff_l": 0,
+   "playoff_l": 1,
    "toilet_w": 0,
    "toilet_l": 0,
    "finish": null,
@@ -729,7 +729,7 @@
    "all_play_w": 95,
    "all_play_l": 59,
    "expected_w": 8.64,
-   "playoff_w": 0,
+   "playoff_w": 1,
    "playoff_l": 0,
    "toilet_w": 0,
    "toilet_l": 0,
@@ -757,7 +757,7 @@
    "all_play_l": 69,
    "expected_w": 7.73,
    "playoff_w": 0,
-   "playoff_l": 0,
+   "playoff_l": 1,
    "toilet_w": 0,
    "toilet_l": 0,
    "finish": null,
@@ -785,7 +785,7 @@
    "expected_w": 7.27,
    "playoff_w": 0,
    "playoff_l": 0,
-   "toilet_w": 0,
+   "toilet_w": 1,
    "toilet_l": 0,
    "finish": null,
    "transactions": 10,
@@ -812,7 +812,7 @@
    "expected_w": 6.73,
    "playoff_w": 0,
    "playoff_l": 0,
-   "toilet_w": 0,
+   "toilet_w": 1,
    "toilet_l": 0,
    "finish": null,
    "transactions": 45,
@@ -840,7 +840,7 @@
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
-   "toilet_l": 0,
+   "toilet_l": 1,
    "finish": null,
    "transactions": 40,
    "trades": 6,
@@ -867,7 +867,7 @@
    "playoff_w": 0,
    "playoff_l": 0,
    "toilet_w": 0,
-   "toilet_l": 0,
+   "toilet_l": 1,
    "finish": null,
    "transactions": 32,
    "trades": 3,
@@ -2445,6 +2445,78 @@
      "points": 87.44
     }
    ]
+  },
+  {
+   "id": "2026-15-2-6",
+   "week": 15,
+   "date": "2026-12-17",
+   "kind": "winners",
+   "label": "First Round",
+   "winner": 6,
+   "teams": [
+    {
+     "franchise": 2,
+     "points": 150.04
+    },
+    {
+     "franchise": 6,
+     "points": 160.48
+    }
+   ]
+  },
+  {
+   "id": "2026-15-4-11",
+   "week": 15,
+   "date": "2026-12-17",
+   "kind": "toilet",
+   "label": "Toilet Bowl First Round",
+   "winner": 11,
+   "teams": [
+    {
+     "franchise": 4,
+     "points": 79.5
+    },
+    {
+     "franchise": 11,
+     "points": 143.48
+    }
+   ]
+  },
+  {
+   "id": "2026-15-5-7",
+   "week": 15,
+   "date": "2026-12-17",
+   "kind": "winners",
+   "label": "First Round",
+   "winner": 5,
+   "teams": [
+    {
+     "franchise": 5,
+     "points": 149.7
+    },
+    {
+     "franchise": 7,
+     "points": 131.88
+    }
+   ]
+  },
+  {
+   "id": "2026-15-8-9",
+   "week": 15,
+   "date": "2026-12-17",
+   "kind": "toilet",
+   "label": "Toilet Bowl First Round",
+   "winner": 8,
+   "teams": [
+    {
+     "franchise": 8,
+     "points": 119.12
+    },
+    {
+     "franchise": 9,
+     "points": 83.48
+    }
+   ]
   }
  ],
  "leaders": [
@@ -2456,11 +2528,22 @@
     {
      "player": "9221",
      "name": "Jahmyr Gibbs",
-     "value": 378.9,
+     "value": 411.7,
      "teams": [
       {
        "franchise": 5,
        "team": "St. Brown VS Board💍"
+      }
+     ]
+    },
+    {
+     "player": "7594",
+     "name": "Chuba Hubbard",
+     "value": 358.4,
+     "teams": [
+      {
+       "franchise": 6,
+       "team": "got that DAWG"
       }
      ]
     },
@@ -2476,13 +2559,13 @@
      ]
     },
     {
-     "player": "7594",
-     "name": "Chuba Hubbard",
-     "value": 330.5,
+     "player": "4034",
+     "name": "Christian McCaffrey",
+     "value": 331.5,
      "teams": [
       {
-       "franchise": 6,
-       "team": "got that DAWG"
+       "franchise": 8,
+       "team": "BBL KIZZY"
       }
      ]
     },
@@ -2496,17 +2579,6 @@
        "team": "Mojo Dojo Casa Team 💍"
       }
      ]
-    },
-    {
-     "player": "4034",
-     "name": "Christian McCaffrey",
-     "value": 301.8,
-     "teams": [
-      {
-       "franchise": 8,
-       "team": "BBL KIZZY"
-      }
-     ]
     }
    ]
   },
@@ -2518,7 +2590,7 @@
     {
      "player": "9221",
      "name": "Jahmyr Gibbs",
-     "value": 31.57,
+     "value": 31.67,
      "teams": [
       {
        "franchise": 5,
@@ -2540,7 +2612,7 @@
     {
      "player": "7594",
      "name": "Chuba Hubbard",
-     "value": 25.42,
+     "value": 25.6,
      "teams": [
       {
        "franchise": 6,
@@ -2562,7 +2634,7 @@
     {
      "player": "8151",
      "name": "Kenneth Walker III",
-     "value": 24.57,
+     "value": 24.82,
      "teams": [
       {
        "franchise": 2,
@@ -2580,7 +2652,7 @@
     {
      "player": "9221",
      "name": "Jahmyr Gibbs",
-     "value": 3.11,
+     "value": 3.38,
      "teams": [
       {
        "franchise": 5,
@@ -2591,11 +2663,22 @@
     {
      "player": "7594",
      "name": "Chuba Hubbard",
-     "value": 2.42,
+     "value": 2.64,
      "teams": [
       {
        "franchise": 6,
        "team": "got that DAWG"
+      }
+     ]
+    },
+    {
+     "player": "4034",
+     "name": "Christian McCaffrey",
+     "value": 2.32,
+     "teams": [
+      {
+       "franchise": 8,
+       "team": "BBL KIZZY"
       }
      ]
     },
@@ -2611,24 +2694,13 @@
      ]
     },
     {
-     "player": "4034",
-     "name": "Christian McCaffrey",
-     "value": 2.09,
+     "player": "8151",
+     "name": "Kenneth Walker III",
+     "value": 1.97,
      "teams": [
       {
-       "franchise": 8,
-       "team": "BBL KIZZY"
-      }
-     ]
-    },
-    {
-     "player": "9509",
-     "name": "Bijan Robinson",
-     "value": 1.79,
-     "teams": [
-      {
-       "franchise": 9,
-       "team": "Clandestine Ball Busters"
+       "franchise": 2,
+       "team": "Storm FC"
       }
      ]
     }
@@ -2642,7 +2714,7 @@
     {
      "player": "9221",
      "name": "Jahmyr Gibbs",
-     "value": 183.0,
+     "value": 200.5,
      "teams": [
       {
        "franchise": 5,
@@ -2664,7 +2736,7 @@
     {
      "player": "7594",
      "name": "Chuba Hubbard",
-     "value": 122.8,
+     "value": 135.4,
      "teams": [
       {
        "franchise": 6,
@@ -2690,7 +2762,7 @@
     {
      "player": "4034",
      "name": "Christian McCaffrey",
-     "value": 95.3,
+     "value": 109.7,
      "teams": [
       {
        "franchise": 8,
@@ -2706,42 +2778,9 @@
    "digits": 0,
    "rows": [
     {
-     "player": "12506",
-     "name": "Harold Fannin Jr.",
-     "value": 14,
-     "teams": [
-      {
-       "franchise": 10,
-       "team": "Maddison Beer’s Boys"
-      }
-     ]
-    },
-    {
-     "player": "7526",
-     "name": "Jaylen Waddle",
-     "value": 14,
-     "teams": [
-      {
-       "franchise": 10,
-       "team": "Maddison Beer’s Boys"
-      }
-     ]
-    },
-    {
-     "player": "9488",
-     "name": "Jaxon Smith-Njigba",
-     "value": 13,
-     "teams": [
-      {
-       "franchise": 3,
-       "team": "Kolkata Kommies"
-      }
-     ]
-    },
-    {
      "player": "7594",
      "name": "Chuba Hubbard",
-     "value": 13,
+     "value": 14,
      "teams": [
       {
        "franchise": 6,
@@ -2750,13 +2789,46 @@
      ]
     },
     {
-     "player": "4984",
-     "name": "Josh Allen",
-     "value": 13,
+     "player": "4034",
+     "name": "Christian McCaffrey",
+     "value": 14,
      "teams": [
       {
-       "franchise": 1,
-       "team": "Mojo Dojo Casa Team 💍"
+       "franchise": 8,
+       "team": "BBL KIZZY"
+      }
+     ]
+    },
+    {
+     "player": "3294",
+     "name": "Dak Prescott",
+     "value": 14,
+     "teams": [
+      {
+       "franchise": 7,
+       "team": "the dart side 🛸💍"
+      }
+     ]
+    },
+    {
+     "player": "9509",
+     "name": "Bijan Robinson",
+     "value": 14,
+     "teams": [
+      {
+       "franchise": 9,
+       "team": "Clandestine Ball Busters"
+      }
+     ]
+    },
+    {
+     "player": "9758",
+     "name": "C.J. Stroud",
+     "value": 14,
+     "teams": [
+      {
+       "franchise": 4,
+       "team": "Im Stroud Of You"
       }
      ]
     }
@@ -2846,9 +2918,20 @@
      ]
     },
     {
+     "player": "3294",
+     "name": "Dak Prescott",
+     "value": 303.76,
+     "teams": [
+      {
+       "franchise": 7,
+       "team": "the dart side 🛸💍"
+      }
+     ]
+    },
+    {
      "player": "8183",
      "name": "Brock Purdy",
-     "value": 279.36,
+     "value": 302.14,
      "teams": [
       {
        "franchise": 11,
@@ -2859,7 +2942,7 @@
     {
      "player": "6770",
      "name": "Joe Burrow",
-     "value": 276.34,
+     "value": 292.62,
      "teams": [
       {
        "franchise": 6,
@@ -2868,20 +2951,9 @@
      ]
     },
     {
-     "player": "3294",
-     "name": "Dak Prescott",
-     "value": 275.02,
-     "teams": [
-      {
-       "franchise": 7,
-       "team": "the dart side 🛸💍"
-      }
-     ]
-    },
-    {
      "player": "9758",
      "name": "C.J. Stroud",
-     "value": 261.36,
+     "value": 270.56,
      "teams": [
       {
        "franchise": 4,
@@ -2899,7 +2971,7 @@
     {
      "player": "9221",
      "name": "Jahmyr Gibbs",
-     "value": 378.9,
+     "value": 411.7,
      "teams": [
       {
        "franchise": 5,
@@ -2910,7 +2982,7 @@
     {
      "player": "7594",
      "name": "Chuba Hubbard",
-     "value": 330.5,
+     "value": 358.4,
      "teams": [
       {
        "franchise": 6,
@@ -2921,7 +2993,7 @@
     {
      "player": "4034",
      "name": "Christian McCaffrey",
-     "value": 301.8,
+     "value": 331.5,
      "teams": [
       {
        "franchise": 8,
@@ -2932,7 +3004,7 @@
     {
      "player": "9509",
      "name": "Bijan Robinson",
-     "value": 277.1,
+     "value": 290.9,
      "teams": [
       {
        "franchise": 9,
@@ -2987,11 +3059,22 @@
     {
      "player": "7547",
      "name": "Amon-Ra St. Brown",
-     "value": 258.7,
+     "value": 265.1,
      "teams": [
       {
        "franchise": 5,
        "team": "St. Brown VS Board💍"
+      }
+     ]
+    },
+    {
+     "player": "8167",
+     "name": "Christian Watson",
+     "value": 256.3,
+     "teams": [
+      {
+       "franchise": 2,
+       "team": "Storm FC"
       }
      ]
     },
@@ -3003,17 +3086,6 @@
       {
        "franchise": 3,
        "team": "Kolkata Kommies"
-      }
-     ]
-    },
-    {
-     "player": "8167",
-     "name": "Christian Watson",
-     "value": 238.7,
-     "teams": [
-      {
-       "franchise": 2,
-       "team": "Storm FC"
       }
      ]
     }
@@ -3038,7 +3110,7 @@
     {
      "player": "4217",
      "name": "George Kittle",
-     "value": 182.2,
+     "value": 196.0,
      "teams": [
       {
        "franchise": 8,
@@ -3049,7 +3121,7 @@
     {
      "player": "11604",
      "name": "Brock Bowers",
-     "value": 158.4,
+     "value": 178.4,
      "teams": [
       {
        "franchise": 7,
@@ -3071,7 +3143,7 @@
     {
      "player": "8131",
      "name": "Isaiah Likely",
-     "value": 133.2,
+     "value": 137.2,
      "teams": [
       {
        "franchise": 11,
@@ -3089,7 +3161,7 @@
     {
      "player": "11786",
      "name": "Cam Little",
-     "value": 145.6,
+     "value": 158.5,
      "teams": [
       {
        "franchise": 6,
@@ -3111,7 +3183,7 @@
     {
      "player": "3451",
      "name": "Ka'imi Fairbairn",
-     "value": 110.7,
+     "value": 117.6,
      "teams": [
       {
        "franchise": 10,
@@ -3120,6 +3192,21 @@
       {
        "franchise": 7,
        "team": "the dart side 🛸💍"
+      }
+     ]
+    },
+    {
+     "player": "2747",
+     "name": "Jason Myers",
+     "value": 115.1,
+     "teams": [
+      {
+       "franchise": 8,
+       "team": "BBL KIZZY"
+      },
+      {
+       "franchise": 2,
+       "team": "Storm FC"
       }
      ]
     },
@@ -3135,17 +3222,6 @@
       {
        "franchise": 1,
        "team": "Mojo Dojo Casa Team 💍"
-      }
-     ]
-    },
-    {
-     "player": "11539",
-     "name": "Jake Bates",
-     "value": 105.7,
-     "teams": [
-      {
-       "franchise": 12,
-       "team": "Team Win One Game"
       }
      ]
     }
@@ -3178,11 +3254,22 @@
     {
      "player": "SEA",
      "name": "Seattle Seahawks",
-     "value": 115.0,
+     "value": 127.0,
      "teams": [
       {
        "franchise": 5,
        "team": "St. Brown VS Board💍"
+      }
+     ]
+    },
+    {
+     "player": "DET",
+     "name": "Detroit Lions",
+     "value": 98.0,
+     "teams": [
+      {
+       "franchise": 11,
+       "team": "BubbaNASTIES"
       }
      ]
     },
@@ -3202,28 +3289,25 @@
      ]
     },
     {
-     "player": "JAX",
-     "name": "Jacksonville Jaguars",
-     "value": 82.0,
+     "player": "KC",
+     "name": "Kansas City Chiefs",
+     "value": 84.0,
      "teams": [
+      {
+       "franchise": 2,
+       "team": "Storm FC"
+      },
+      {
+       "franchise": 3,
+       "team": "Kolkata Kommies"
+      },
       {
        "franchise": 1,
        "team": "Mojo Dojo Casa Team 💍"
       },
       {
-       "franchise": 3,
-       "team": "Kolkata Kommies"
-      }
-     ]
-    },
-    {
-     "player": "DET",
-     "name": "Detroit Lions",
-     "value": 79.0,
-     "teams": [
-      {
-       "franchise": 11,
-       "team": "BubbaNASTIES"
+       "franchise": 7,
+       "team": "the dart side 🛸💍"
       }
      ]
     }
@@ -3242,18 +3326,18 @@
     "w": 6,
     "l": 8,
     "finish": null,
-    "games": 46,
+    "games": 50,
     "players": 13,
-    "lost": 162.32,
+    "lost": 182.05,
     "worst": {
-     "player": "12508",
-     "name": "Jaxson Dart",
-     "pos": "QB",
-     "missed": 11,
-     "lost": 41.69
+     "player": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "missed": 4,
+     "lost": 55.56
     },
     "rank": 1,
-    "games_rank": 4,
+    "games_rank": 5,
     "of": 12
    },
    {
@@ -3266,15 +3350,15 @@
     "w": 10,
     "l": 4,
     "finish": null,
-    "games": 53,
+    "games": 58,
     "players": 14,
-    "lost": 148.36,
+    "lost": 160.42,
     "worst": {
      "player": "9226",
      "name": "De'Von Achane",
      "pos": "RB",
-     "missed": 10,
-     "lost": 90.6
+     "missed": 11,
+     "lost": 99.66
     },
     "rank": 2,
     "games_rank": 1,
@@ -3290,9 +3374,9 @@
     "w": 6,
     "l": 8,
     "finish": null,
-    "games": 52,
+    "games": 56,
     "players": 16,
-    "lost": 103.65,
+    "lost": 110.07,
     "worst": {
      "player": "9753",
      "name": "Zach Charbonnet",
@@ -3301,7 +3385,7 @@
      "lost": 29.82
     },
     "rank": 3,
-    "games_rank": 3,
+    "games_rank": 2,
     "of": 12
    },
    {
@@ -3314,18 +3398,18 @@
     "w": 9,
     "l": 5,
     "finish": null,
-    "games": 53,
-    "players": 14,
-    "lost": 96.15,
+    "games": 55,
+    "players": 15,
+    "lost": 107.5,
     "worst": {
      "player": "8151",
      "name": "Kenneth Walker III",
      "pos": "RB",
      "missed": 3,
-     "lost": 44.79
+     "lost": 45.54
     },
     "rank": 4,
-    "games_rank": 1,
+    "games_rank": 3,
     "of": 12
    },
    {
@@ -3339,15 +3423,15 @@
     "w": 12,
     "l": 2,
     "finish": null,
-    "games": 42,
+    "games": 44,
     "players": 13,
-    "lost": 65.77,
+    "lost": 71.27,
     "worst": {
      "player": "2133",
      "name": "Davante Adams",
      "pos": "WR",
-     "missed": 7,
-     "lost": 40.67
+     "missed": 8,
+     "lost": 46.48
     },
     "rank": 5,
     "games_rank": 9,
@@ -3363,15 +3447,15 @@
     "w": 8,
     "l": 6,
     "finish": null,
-    "games": 16,
+    "games": 18,
     "players": 7,
-    "lost": 45.93,
+    "lost": 50.28,
     "worst": {
-     "player": "7543",
-     "name": "Travis Etienne Jr.",
-     "pos": "RB",
-     "missed": 5,
-     "lost": 13.0
+     "player": "12545",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "missed": 3,
+     "lost": 13.05
     },
     "rank": 6,
     "games_rank": 12,
@@ -3387,7 +3471,7 @@
     "w": 4,
     "l": 10,
     "finish": null,
-    "games": 45,
+    "games": 48,
     "players": 11,
     "lost": 43.26,
     "worst": {
@@ -3398,7 +3482,7 @@
      "lost": 21.65
     },
     "rank": 7,
-    "games_rank": 6,
+    "games_rank": 7,
     "of": 12
    },
    {
@@ -3411,8 +3495,8 @@
     "w": 3,
     "l": 11,
     "finish": null,
-    "games": 32,
-    "players": 13,
+    "games": 34,
+    "players": 14,
     "lost": 37.59,
     "worst": {
      "player": "11560",
@@ -3435,15 +3519,15 @@
     "w": 4,
     "l": 10,
     "finish": null,
-    "games": 43,
+    "games": 45,
     "players": 15,
-    "lost": 30.86,
+    "lost": 34.3,
     "worst": {
      "player": "4017",
      "name": "Deshaun Watson",
      "pos": "QB",
-     "missed": 3,
-     "lost": 10.32
+     "missed": 4,
+     "lost": 13.76
     },
     "rank": 9,
     "games_rank": 8,
@@ -3459,18 +3543,18 @@
     "w": 10,
     "l": 4,
     "finish": null,
-    "games": 45,
-    "players": 12,
-    "lost": 26.1,
+    "games": 52,
+    "players": 13,
+    "lost": 31.47,
     "worst": {
      "player": "4881",
      "name": "Lamar Jackson",
      "pos": "QB",
-     "missed": 7,
-     "lost": 23.38
+     "missed": 8,
+     "lost": 26.72
     },
     "rank": 10,
-    "games_rank": 6,
+    "games_rank": 4,
     "of": 12
    },
    {
@@ -3483,9 +3567,9 @@
     "w": 8,
     "l": 6,
     "finish": null,
-    "games": 46,
+    "games": 49,
     "players": 11,
-    "lost": 23.42,
+    "lost": 22.7,
     "worst": {
      "player": "4943",
      "name": "Sam Darnold",
@@ -3494,7 +3578,7 @@
      "lost": 5.79
     },
     "rank": 11,
-    "games_rank": 4,
+    "games_rank": 6,
     "of": 12
    },
    {
@@ -3508,15 +3592,15 @@
     "w": 4,
     "l": 10,
     "finish": null,
-    "games": 27,
-    "players": 9,
-    "lost": 9.05,
+    "games": 31,
+    "players": 10,
+    "lost": 16.28,
     "worst": {
      "player": "10232",
      "name": "Michael Wilson",
      "pos": "WR",
-     "missed": 2,
-     "lost": 4.34
+     "missed": 3,
+     "lost": 6.51
     },
     "rank": 12,
     "games_rank": 11,
@@ -3529,7 +3613,7 @@
     "name": "Jayden Higgins",
     "pos": "WR",
     "season": "2026",
-    "missed": 13,
+    "missed": 14,
     "lost": 0.0,
     "injuries": [
      "Knee - ACL"
@@ -3547,7 +3631,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3564,7 +3649,7 @@
     "name": "De'Zhaun Stribling",
     "pos": "WR",
     "season": "2026",
-    "missed": 12,
+    "missed": 13,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -3581,7 +3666,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3598,7 +3684,7 @@
     "name": "Isiah Pacheco",
     "pos": "RB",
     "season": "2026",
-    "missed": 12,
+    "missed": 13,
     "lost": 0.0,
     "injuries": [
      "Ankle",
@@ -3616,10 +3702,12 @@
      10,
      11,
      12,
-     13
+     13,
+     15
     ],
     "kinds": [
-     "IR"
+     "IR",
+     "Out"
     ],
     "teams": [
      {
@@ -3633,7 +3721,7 @@
     "name": "Ricky Pearsall",
     "pos": "WR",
     "season": "2026",
-    "missed": 12,
+    "missed": 13,
     "lost": 0.0,
     "injuries": [
      "Knee - PCL"
@@ -3650,7 +3738,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3671,8 +3760,8 @@
     "name": "Jaxson Dart",
     "pos": "QB",
     "season": "2026",
-    "missed": 11,
-    "lost": 41.69,
+    "missed": 12,
+    "lost": 45.48,
     "injuries": [
      "Knee - Meniscus",
      "Knee"
@@ -3688,7 +3777,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3705,7 +3795,7 @@
     "name": "Alec Pierce",
     "pos": "WR",
     "season": "2026",
-    "missed": 11,
+    "missed": 12,
     "lost": 0.0,
     "injuries": [
      "Heel"
@@ -3721,7 +3811,8 @@
      10,
      11,
      12,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3738,7 +3829,7 @@
     "name": "Jayden Reed",
     "pos": "WR",
     "season": "2026",
-    "missed": 11,
+    "missed": 12,
     "lost": 0.0,
     "injuries": [
      "Neck"
@@ -3754,7 +3845,8 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR",
@@ -3776,8 +3868,8 @@
     "name": "De'Von Achane",
     "pos": "RB",
     "season": "2026",
-    "missed": 10,
-    "lost": 90.6,
+    "missed": 11,
+    "lost": 99.66,
     "injuries": [
      "Knee - ACL"
     ],
@@ -3791,7 +3883,8 @@
      11,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3804,43 +3897,11 @@
     ]
    },
    {
-    "player": "13302",
-    "name": "Adam Randall",
-    "pos": "RB",
-    "season": "2026",
-    "missed": 10,
-    "lost": 0.0,
-    "injuries": [
-     "Neck"
-    ],
-    "weeks": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "teams": [
-     {
-      "franchise": 4,
-      "team": "Im Stroud Of You"
-     }
-    ]
-   },
-   {
     "player": "12487",
     "name": "Terrance Ferguson",
     "pos": "TE",
     "season": "2026",
-    "missed": 10,
+    "missed": 11,
     "lost": 0.0,
     "injuries": [
      "Ankle"
@@ -3855,7 +3916,8 @@
      10,
      12,
      13,
-     14
+     14,
+     15
     ],
     "kinds": [
      "IR"
@@ -3864,6 +3926,41 @@
      {
       "franchise": 2,
       "team": "Storm FC"
+     }
+    ]
+   },
+   {
+    "player": "5859",
+    "name": "A.J. Brown",
+    "pos": "WR",
+    "season": "2026",
+    "missed": 10,
+    "lost": 0.0,
+    "injuries": [
+     "Hamstring",
+     "Ankle"
+    ],
+    "weeks": [
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     12,
+     13,
+     14,
+     15
+    ],
+    "kinds": [
+     "IR",
+     "Out",
+     "Questionable"
+    ],
+    "teams": [
+     {
+      "franchise": 6,
+      "team": "got that DAWG"
      }
     ]
    }
