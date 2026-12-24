@@ -581,7 +581,7 @@
     "missed": 7,
     "lost": 0.0,
     "injuries": [
-     "Hamstring"
+     "Knee"
     ],
     "weeks": [
      1,
@@ -600,49 +600,49 @@
      {
       "week": 1,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      },
      {
       "week": 2,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      },
      {
       "week": 3,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      },
      {
       "week": 4,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      },
      {
       "week": 5,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      },
      {
       "week": 6,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      },
      {
       "week": 7,
       "kind": "IR",
-      "injury": "Hamstring",
+      "injury": "Knee",
       "franchise": 2,
       "team": "Storm FC"
      }
@@ -665,7 +665,7 @@
     ],
     "missed": 7,
     "nfl": "NO",
-    "injury": "Hamstring",
+    "injury": "Knee",
     "kinds": [
      "IR"
     ],
@@ -679,6 +679,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Knee",
+   "since": null,
+   "streak": 0
+  }
  }
 }
