@@ -48,8 +48,8 @@
    "best": 19.9,
    "wins": 4,
    "paa": -14.42,
-   "vor": 24.46,
-   "war": 0.29
+   "vor": -1.52,
+   "war": -0.02
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 19.9,
   "wins": 7,
   "paa": -141.19,
-  "vor": -41.02,
-  "war": -0.48
+  "vor": -67.0,
+  "war": -0.79
  },
  "nfl": [
   {
@@ -479,8 +479,8 @@
    "proj": 14.65,
    "won": true,
    "paa": 2.23,
-   "vor": 10.16,
-   "war": 0.12007883727336441
+   "vor": 5.83,
+   "war": 0.06890350603383016
   },
   {
    "season": "2026",
@@ -514,8 +514,8 @@
    "proj": 16.32,
    "won": true,
    "paa": -4.53,
-   "vor": -0.64,
-   "war": -0.0075640212455662615
+   "vor": -4.97,
+   "war": -0.058739352485100496
   },
   {
    "season": "2026",
@@ -533,8 +533,8 @@
    "proj": 14.63,
    "won": true,
    "paa": -1.29,
-   "vor": 7.86,
-   "war": 0.09289563592211066
+   "vor": 3.53,
+   "war": 0.04172030468257641
   },
   {
    "season": "2026",
@@ -552,8 +552,8 @@
    "proj": 12.89,
    "won": false,
    "paa": -4.38,
-   "vor": 0.16,
-   "war": 0.0018910053113915654
+   "vor": -4.17,
+   "war": -0.04928432592814267
   },
   {
    "season": "2026",
@@ -571,8 +571,8 @@
    "proj": 14.45,
    "won": true,
    "paa": 0.07,
-   "vor": 10.26,
-   "war": 0.12126071559298413
+   "vor": 5.93,
+   "war": 0.07008538435344988
   },
   {
    "season": "2026",
@@ -590,8 +590,8 @@
    "proj": 11.11,
    "won": false,
    "paa": -6.52,
-   "vor": -3.34,
-   "war": -0.03947473587529893
+   "vor": -7.67,
+   "war": -0.09065006711483316
   },
   {
    "season": "2026",
@@ -627,47 +627,47 @@
   {
    "player": "8154",
    "name": "Brian Robinson Jr.",
-   "score": 931,
+   "score": 917,
    "gs": 14,
    "pts": 90.1,
    "ppg": 6.44,
    "war": -0.42
   },
   {
-   "player": "6130",
-   "name": "Devin Singletary",
-   "score": 883,
-   "gs": 17,
-   "pts": 143.9,
-   "ppg": 8.46,
-   "war": -0.25
-  },
-  {
    "player": "6151",
    "name": "Miles Sanders",
-   "score": 879,
+   "score": 893,
    "gs": 16,
    "pts": 82.5,
    "ppg": 5.16,
    "war": -1.03
   },
   {
+   "player": "6130",
+   "name": "Devin Singletary",
+   "score": 878,
+   "gs": 17,
+   "pts": 143.9,
+   "ppg": 8.46,
+   "war": -0.45
+  },
+  {
    "player": "12469",
    "name": "Dylan Sampson",
-   "score": 847,
+   "score": 835,
    "gs": 9,
    "pts": 62.25,
    "ppg": 6.92,
-   "war": -0.19
+   "war": -0.24
   },
   {
    "player": "9511",
    "name": "Keaton Mitchell",
-   "score": 828,
+   "score": 817,
    "gs": 8,
    "pts": 58.5,
    "ppg": 7.31,
-   "war": -0.2
+   "war": -0.25
   }
  ],
  "status": {
@@ -698,18 +698,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.48,
+   "value": -0.79,
    "digits": 2,
-   "rank": 410,
+   "rank": 425,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -41.0,
+   "value": -67.0,
    "digits": 1,
-   "rank": 410,
+   "rank": 425,
    "of": 432
   },
   {
@@ -770,9 +770,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.48,
+   "value": -0.79,
    "digits": 2,
-   "rank": 97,
+   "rank": 98,
    "of": 100
   },
   {
@@ -799,9 +799,9 @@
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 0.29,
+   "value": -0.02,
    "digits": 2,
-   "rank": 18,
+   "rank": 43,
    "of": 71,
    "franchise": 3
   },
@@ -918,7 +918,7 @@
  ],
  "hof": {
   "score": 4.5,
-  "rank": 215,
+  "rank": 208,
   "of": 432,
   "war": 0.0,
   "starts": 4.5,
@@ -1096,7 +1096,7 @@
     "season": "2026",
     "nfl": "MIA",
     "missed": 2,
-    "lost": 4.68,
+    "lost": 0.0,
     "injuries": [
      "Ankle"
     ],
@@ -1150,7 +1150,7 @@
      }
     ],
     "rostered": 2,
-    "lost": 4.68
+    "lost": 0.0
    }
   ],
   "now": {

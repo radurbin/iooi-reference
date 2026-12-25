@@ -89,8 +89,8 @@
    "best": 8.0,
    "wins": 1,
    "paa": -46.23,
-   "vor": -18.45,
-   "war": -0.22
+   "vor": -40.1,
+   "war": -0.47
   }
  ],
  "totals": {
@@ -102,8 +102,8 @@
   "best": 33.9,
   "wins": 7,
   "paa": -22.38,
-  "vor": 95.12,
-  "war": 1.12
+  "vor": 73.47,
+  "war": 0.87
  },
  "nfl": [
   {
@@ -974,8 +974,8 @@
    "proj": 10.38,
    "won": false,
    "paa": -6.28,
-   "vor": -1.74,
-   "war": -0.020564682761383273
+   "vor": -6.07,
+   "war": -0.07174001400091752
   },
   {
    "season": "2026",
@@ -993,8 +993,8 @@
    "proj": 8.86,
    "won": true,
    "paa": -12.33,
-   "vor": -2.14,
-   "war": -0.02529219603986219
+   "vor": -6.47,
+   "war": -0.07646752727939642
   },
   {
    "season": "2026",
@@ -1012,8 +1012,8 @@
    "proj": 10.04,
    "won": false,
    "paa": -12.32,
-   "vor": -9.14,
-   "war": -0.10802367841324317
+   "vor": -13.47,
+   "war": -0.15919900965277742
   },
   {
    "season": "2026",
@@ -1031,8 +1031,8 @@
    "proj": 9.06,
    "won": false,
    "paa": -7.98,
-   "vor": -3.79,
-   "war": -0.0447931883135877
+   "vor": -8.12,
+   "war": -0.09596851955312194
   },
   {
    "season": "2026",
@@ -1050,29 +1050,11 @@
    "proj": 10.12,
    "won": false,
    "paa": -7.32,
-   "vor": -1.64,
-   "war": -0.019382804441763542
+   "vor": -5.97,
+   "war": -0.07055813568129778
   }
  ],
  "similar": [
-  {
-   "player": "12507",
-   "name": "Omarion Hampton",
-   "score": 922,
-   "gs": 18,
-   "pts": 245.9,
-   "ppg": 13.66,
-   "war": 0.97
-  },
-  {
-   "player": "12512",
-   "name": "Quinshon Judkins",
-   "score": 917,
-   "gs": 21,
-   "pts": 257.4,
-   "ppg": 12.26,
-   "war": 0.79
-  },
   {
    "player": "8228",
    "name": "Jaylen Warren",
@@ -1080,25 +1062,43 @@
    "gs": 26,
    "pts": 355.9,
    "ppg": 13.69,
-   "war": 1.37
+   "war": 0.65
   },
   {
-   "player": "12481",
-   "name": "Cam Skattebo",
-   "score": 893,
-   "gs": 17,
-   "pts": 243.2,
-   "ppg": 14.31,
-   "war": 1.01
+   "player": "12507",
+   "name": "Omarion Hampton",
+   "score": 911,
+   "gs": 18,
+   "pts": 245.9,
+   "ppg": 13.66,
+   "war": 0.51
   },
   {
    "player": "6806",
    "name": "J.K. Dobbins",
-   "score": 891,
+   "score": 897,
    "gs": 23,
    "pts": 270.7,
    "ppg": 11.77,
-   "war": 0.72
+   "war": 0.62
+  },
+  {
+   "player": "12512",
+   "name": "Quinshon Judkins",
+   "score": 893,
+   "gs": 21,
+   "pts": 257.4,
+   "ppg": 12.26,
+   "war": 0.27
+  },
+  {
+   "player": "12481",
+   "name": "Cam Skattebo",
+   "score": 880,
+   "gs": 17,
+   "pts": 243.2,
+   "ppg": 14.31,
+   "war": 0.45
   }
  ],
  "status": {
@@ -1129,18 +1129,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.12,
+   "value": 0.87,
    "digits": 2,
-   "rank": 75,
+   "rank": 86,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 95.1,
+   "value": 73.5,
    "digits": 1,
-   "rank": 75,
+   "rank": 86,
    "of": 432
   },
   {
@@ -1201,9 +1201,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.12,
+   "value": 0.87,
    "digits": 2,
-   "rank": 28,
+   "rank": 27,
    "of": 100
   },
   {
@@ -1230,9 +1230,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.22,
+   "value": -0.47,
    "digits": 2,
-   "rank": 72,
+   "rank": 82,
    "of": 84,
    "franchise": 4
   },
@@ -1378,10 +1378,10 @@
   }
  ],
  "hof": {
-  "score": 16.7,
-  "rank": 90,
+  "score": 14.2,
+  "rank": 101,
   "of": 432,
-  "war": 11.2,
+  "war": 8.7,
   "starts": 5.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1609,27 +1609,27 @@
    [
     "2026",
     11,
-    17.7
+    17.2
    ],
    [
     "2026",
     12,
-    17.75
-   ],
-   [
-    "2026",
-    13,
-    16.9
-   ],
-   [
-    "2026",
-    14,
     16.65
    ],
    [
     "2026",
+    13,
+    15.3
+   ],
+   [
+    "2026",
+    14,
+    14.65
+   ],
+   [
+    "2026",
     15,
-    16.7
+    14.2
    ]
   ],
   "benchmark": 100

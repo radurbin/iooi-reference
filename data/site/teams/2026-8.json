@@ -328,8 +328,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 109.73,
-   "vor": 196.54,
-   "war": 2.32
+   "vor": 135.92,
+   "war": 1.61
   },
   {
    "player": "6801",
@@ -418,8 +418,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 9.83,
-   "vor": 41.76,
-   "war": 0.49
+   "vor": 15.78,
+   "war": 0.19
   },
   {
    "player": "11565",
@@ -478,8 +478,8 @@
    "bench_pts": 18.4,
    "wins": 2,
    "paa": -14.13,
-   "vor": 18.9,
-   "war": 0.22
+   "vor": -2.75,
+   "war": -0.03
   },
   {
    "player": "9753",
@@ -493,8 +493,8 @@
    "bench_pts": 34.1,
    "wins": 3,
    "paa": 4.53,
-   "vor": 24.64,
-   "war": 0.29
+   "vor": 7.32,
+   "war": 0.09
   },
   {
    "player": "DEN",
@@ -508,8 +508,8 @@
    "bench_pts": 12.0,
    "wins": 4,
    "paa": 4.36,
-   "vor": 5.01,
-   "war": 0.06
+   "vor": 8.51,
+   "war": 0.1
   },
   {
    "player": "8155",
@@ -523,8 +523,8 @@
    "bench_pts": 13.2,
    "wins": 2,
    "paa": -24.0,
-   "vor": 9.75,
-   "war": 0.12
+   "vor": -11.9,
+   "war": -0.14
   },
   {
    "player": "12518",
@@ -553,8 +553,8 @@
    "bench_pts": -2.0,
    "wins": 1,
    "paa": 15.94,
-   "vor": 14.29,
-   "war": 0.17
+   "vor": 15.79,
+   "war": 0.19
   },
   {
    "player": "13294",
@@ -643,8 +643,8 @@
    "bench_pts": 11.1,
    "wins": 0,
    "paa": -5.7,
-   "vor": -1.94,
-   "war": -0.02
+   "vor": -6.27,
+   "war": -0.07
   },
   {
    "player": "9511",
@@ -658,8 +658,8 @@
    "bench_pts": 34.1,
    "wins": 1,
    "paa": -8.95,
-   "vor": -3.14,
-   "war": -0.04
+   "vor": -7.47,
+   "war": -0.09
   },
   {
    "player": "6650",
@@ -1018,8 +1018,8 @@
    "bench_pts": 11.0,
    "wins": 0,
    "paa": -21.18,
-   "vor": -21.14,
-   "war": -0.25
+   "vor": -20.14,
+   "war": -0.24
   }
  ],
  "depth": [
@@ -1290,7 +1290,7 @@
    "pts_team": 36.5,
    "starts_league": 3,
    "pts_league": 36.5,
-   "nfl_pts": 121.4
+   "nfl_pts": 128.8
   },
   {
    "round": 3,
@@ -2772,18 +2772,6 @@
    ]
   },
   {
-   "list": "Single-Season VOR",
-   "scope": "league",
-   "rank": 8,
-   "value": "196.54",
-   "href": "leaders.html",
-   "player": "4034",
-   "season": "2026",
-   "franchises": [
-    8
-   ]
-  },
-  {
    "list": "Fewest Wins",
    "scope": 8,
    "rank": 1,
@@ -2829,36 +2817,11 @@
  "injuries": {
   "games": 56,
   "players": 16,
-  "lost": 110.07,
-  "rank": 3,
+  "lost": 53.06,
+  "rank": 4,
   "games_rank": 2,
   "of": 12,
   "rows": [
-   {
-    "player": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "missed": 7,
-    "lost": 29.82,
-    "injuries": [
-     "Knee",
-     "Concussion"
-    ],
-    "weeks": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7
-    ],
-    "kinds": [
-     "Out",
-     "PUP"
-    ],
-    "gs": 4
-   },
    {
     "player": "11564",
     "name": "Drake Maye",
@@ -2880,25 +2843,6 @@
     "gs": 9
    },
    {
-    "player": "5850",
-    "name": "Josh Jacobs",
-    "pos": "RB",
-    "missed": 2,
-    "lost": 13.92,
-    "injuries": [
-     "Finger"
-    ],
-    "weeks": [
-     10,
-     12
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "gs": 6
-   },
-   {
     "player": "6801",
     "name": "Tee Higgins",
     "pos": "WR",
@@ -2917,31 +2861,30 @@
     "gs": 12
    },
    {
-    "player": "8155",
-    "name": "Breece Hall",
+    "player": "5850",
+    "name": "Josh Jacobs",
     "pos": "RB",
-    "missed": 3,
-    "lost": 10.65,
+    "missed": 2,
+    "lost": 5.26,
     "injuries": [
-     "Quadricep"
+     "Finger"
     ],
     "weeks": [
-     6,
-     7,
-     8
+     10,
+     12
     ],
     "kinds": [
      "Out",
      "Questionable"
     ],
-    "gs": 5
+    "gs": 6
    },
    {
     "player": "7569",
     "name": "Nico Collins",
     "pos": "WR",
     "missed": 2,
-    "lost": 6.4,
+    "lost": 4.82,
     "injuries": [
      "Hamstring"
     ],
@@ -2953,31 +2896,6 @@
      "Out"
     ],
     "gs": 12
-   },
-   {
-    "player": "5892",
-    "name": "David Montgomery",
-    "pos": "RB",
-    "missed": 6,
-    "lost": 6.3,
-    "injuries": [
-     "Groin",
-     "Foot"
-    ],
-    "weeks": [
-     6,
-     7,
-     9,
-     10,
-     14,
-     15
-    ],
-    "kinds": [
-     "IR",
-     "Out",
-     "Questionable"
-    ],
-    "gs": 5
    },
    {
     "player": "12518",
@@ -3048,6 +2966,76 @@
      "IR"
     ],
     "gs": 0
+   },
+   {
+    "player": "9753",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "missed": 7,
+    "lost": 0.0,
+    "injuries": [
+     "Knee",
+     "Concussion"
+    ],
+    "weeks": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "kinds": [
+     "Out",
+     "PUP"
+    ],
+    "gs": 4
+   },
+   {
+    "player": "5892",
+    "name": "David Montgomery",
+    "pos": "RB",
+    "missed": 6,
+    "lost": 0.0,
+    "injuries": [
+     "Groin",
+     "Foot"
+    ],
+    "weeks": [
+     6,
+     7,
+     9,
+     10,
+     14,
+     15
+    ],
+    "kinds": [
+     "IR",
+     "Out",
+     "Questionable"
+    ],
+    "gs": 5
+   },
+   {
+    "player": "8155",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "missed": 3,
+    "lost": 0.0,
+    "injuries": [
+     "Quadricep"
+    ],
+    "weeks": [
+     6,
+     7,
+     8
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 5
    },
    {
     "player": "12540",

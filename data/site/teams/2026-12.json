@@ -341,8 +341,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": -47.8,
-   "vor": 26.26,
-   "war": 0.31
+   "vor": -21.37,
+   "war": -0.25
   },
   {
    "player": "11539",
@@ -371,8 +371,8 @@
    "bench_pts": 51.4,
    "wins": 4,
    "paa": -5.18,
-   "vor": 37.82,
-   "war": 0.45
+   "vor": 7.51,
+   "war": 0.09
   },
   {
    "player": "2449",
@@ -461,8 +461,8 @@
    "bench_pts": 3.0,
    "wins": 2,
    "paa": -63.1,
-   "vor": -21.52,
-   "war": -0.25
+   "vor": -56.16,
+   "war": -0.66
   },
   {
    "player": "7553",
@@ -491,8 +491,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -1.95,
-   "vor": 18.68,
-   "war": 0.22
+   "vor": 5.69,
+   "war": 0.07
   },
   {
    "player": "BAL",
@@ -506,8 +506,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": -4.07,
-   "vor": -11.99,
-   "war": -0.14
+   "vor": -8.49,
+   "war": -0.1
   },
   {
    "player": "13301",
@@ -536,8 +536,8 @@
    "bench_pts": 12.6,
    "wins": 0,
    "paa": -21.1,
-   "vor": -2.36,
-   "war": -0.03
+   "vor": -19.68,
+   "war": -0.23
   },
   {
    "player": "2020",
@@ -581,7 +581,7 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": 12.55,
-   "vor": 12.43,
+   "vor": 12.93,
    "war": 0.15
   },
   {
@@ -626,8 +626,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": 9.27,
-   "vor": 9.43,
-   "war": 0.11
+   "vor": 9.93,
+   "war": 0.12
   },
   {
    "player": "6011",
@@ -656,8 +656,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -13.9,
-   "vor": -9.14,
-   "war": -0.11
+   "vor": -8.14,
+   "war": -0.1
   },
   {
    "player": "10222",
@@ -686,7 +686,7 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": -5.73,
-   "vor": -3.57,
+   "vor": -3.07,
    "war": -0.04
   },
   {
@@ -716,8 +716,8 @@
    "bench_pts": 15.55,
    "wins": 0,
    "paa": -15.6,
-   "vor": -8.54,
-   "war": -0.1
+   "vor": -12.87,
+   "war": -0.15
   },
   {
    "player": "13278",
@@ -971,8 +971,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -18.22,
-   "vor": -17.14,
-   "war": -0.2
+   "vor": -16.14,
+   "war": -0.19
   }
  ],
  "depth": [
@@ -2588,8 +2588,8 @@
  "injuries": {
   "games": 45,
   "players": 15,
-  "lost": 34.3,
-  "rank": 9,
+  "lost": 20.94,
+  "rank": 11,
   "games_rank": 8,
   "of": 12,
   "rows": [
@@ -2616,24 +2616,6 @@
     "gs": 5
    },
    {
-    "player": "8155",
-    "name": "Breece Hall",
-    "pos": "RB",
-    "missed": 2,
-    "lost": 7.1,
-    "injuries": [
-     "Quadricep"
-    ],
-    "weeks": [
-     4,
-     5
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 3
-   },
-   {
     "player": "13279",
     "name": "Carnell Tate",
     "pos": "WR",
@@ -2647,26 +2629,6 @@
      10
     ],
     "kinds": [
-     "Out"
-    ],
-    "gs": 11
-   },
-   {
-    "player": "12481",
-    "name": "Cam Skattebo",
-    "pos": "RB",
-    "missed": 2,
-    "lost": 6.26,
-    "injuries": [
-     "Hamstring",
-     "Calf"
-    ],
-    "weeks": [
-     9,
-     13
-    ],
-    "kinds": [
-     "Doubtful",
      "Out"
     ],
     "gs": 11
@@ -2794,6 +2756,44 @@
      "Out"
     ],
     "gs": 4
+   },
+   {
+    "player": "8155",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 0.0,
+    "injuries": [
+     "Quadricep"
+    ],
+    "weeks": [
+     4,
+     5
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 3
+   },
+   {
+    "player": "12481",
+    "name": "Cam Skattebo",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 0.0,
+    "injuries": [
+     "Hamstring",
+     "Calf"
+    ],
+    "weeks": [
+     9,
+     13
+    ],
+    "kinds": [
+     "Doubtful",
+     "Out"
+    ],
+    "gs": 11
    },
    {
     "player": "13477",

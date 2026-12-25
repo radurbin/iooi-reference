@@ -343,8 +343,8 @@
    "bench_pts": 0.0,
    "wins": 5,
    "paa": -18.64,
-   "vor": 71.34,
-   "war": 0.84
+   "vor": 10.72,
+   "war": 0.13
   },
   {
    "player": "6813",
@@ -358,8 +358,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 14.73,
-   "vor": 85.36,
-   "war": 1.01
+   "vor": 37.73,
+   "war": 0.45
   },
   {
    "player": "11604",
@@ -403,8 +403,8 @@
    "bench_pts": 25.6,
    "wins": 4,
    "paa": 39.39,
-   "vor": 78.12,
-   "war": 0.92
+   "vor": 47.81,
+   "war": 0.57
   },
   {
    "player": "12512",
@@ -418,8 +418,8 @@
    "bench_pts": 23.3,
    "wins": 5,
    "paa": -45.34,
-   "vor": 22.5,
-   "war": 0.27
+   "vor": -20.8,
+   "war": -0.25
   },
   {
    "player": "11635",
@@ -538,8 +538,8 @@
    "bench_pts": 82.0,
    "wins": 1,
    "paa": 21.25,
-   "vor": 23.86,
-   "war": 0.28
+   "vor": 24.86,
+   "war": 0.29
   },
   {
    "player": "12508",
@@ -583,8 +583,8 @@
    "bench_pts": -1.0,
    "wins": 1,
    "paa": 2.16,
-   "vor": 7.86,
-   "war": 0.09
+   "vor": 8.86,
+   "war": 0.1
   },
   {
    "player": "IND",
@@ -598,8 +598,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 4.54,
-   "vor": 6.86,
-   "war": 0.08
+   "vor": 7.86,
+   "war": 0.09
   },
   {
    "player": "11603",
@@ -643,8 +643,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": 5.6,
-   "vor": 8.43,
-   "war": 0.1
+   "vor": 8.93,
+   "war": 0.11
   },
   {
    "player": "NYJ",
@@ -658,8 +658,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": 8.55,
-   "vor": 8.43,
-   "war": 0.1
+   "vor": 8.93,
+   "war": 0.11
   },
   {
    "player": "CHI",
@@ -673,8 +673,8 @@
    "bench_pts": 1.0,
    "wins": 1,
    "paa": -0.03,
-   "vor": -1.14,
-   "war": -0.01
+   "vor": -0.14,
+   "war": -0.0
   },
   {
    "player": "NO",
@@ -688,8 +688,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": -2.75,
-   "vor": -3.14,
-   "war": -0.04
+   "vor": -2.14,
+   "war": -0.03
   },
   {
    "player": "4147",
@@ -703,8 +703,8 @@
    "bench_pts": 11.7,
    "wins": 1,
    "paa": -16.55,
-   "vor": -9.18,
-   "war": -0.11
+   "vor": -17.84,
+   "war": -0.21
   },
   {
    "player": "10955",
@@ -733,8 +733,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": 4.18,
-   "vor": -0.57,
-   "war": -0.01
+   "vor": -0.07,
+   "war": -0.0
   },
   {
    "player": "LAR",
@@ -748,7 +748,7 @@
    "bench_pts": 1.0,
    "wins": 0,
    "paa": -3.58,
-   "vor": -4.57,
+   "vor": -4.07,
    "war": -0.05
   },
   {
@@ -988,7 +988,7 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -6.42,
-   "vor": -8.57,
+   "vor": -8.07,
    "war": -0.1
   }
  ],
@@ -2666,7 +2666,7 @@
  "injuries": {
   "games": 50,
   "players": 13,
-  "lost": 182.05,
+  "lost": 154.86,
   "rank": 1,
   "games_rank": 5,
   "of": 12,
@@ -2752,7 +2752,7 @@
     "name": "Jonah Coleman",
     "pos": "RB",
     "missed": 4,
-    "lost": 29.92,
+    "lost": 12.6,
     "injuries": [
      "Ankle"
     ],
@@ -2766,27 +2766,6 @@
      "IR"
     ],
     "gs": 7
-   },
-   {
-    "player": "12512",
-    "name": "Quinshon Judkins",
-    "pos": "RB",
-    "missed": 3,
-    "lost": 9.87,
-    "injuries": [
-     "Concussion",
-     "Ankle"
-    ],
-    "weeks": [
-     6,
-     14,
-     15
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "gs": 10
    },
    {
     "player": "10232",
@@ -2872,6 +2851,27 @@
      "IR"
     ],
     "gs": 0
+   },
+   {
+    "player": "12512",
+    "name": "Quinshon Judkins",
+    "pos": "RB",
+    "missed": 3,
+    "lost": 0.0,
+    "injuries": [
+     "Concussion",
+     "Ankle"
+    ],
+    "weeks": [
+     6,
+     14,
+     15
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 10
    },
    {
     "player": "11635",

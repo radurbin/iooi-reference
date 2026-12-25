@@ -100,7 +100,7 @@
    "team": "PHI",
    "g": 10,
    "pts": 36.1,
-   "rank": 75
+   "rank": 76
   }
  ],
  "history": [
@@ -632,19 +632,22 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 4,
+    "missed": 5,
     "lost": 0.0,
     "injuries": [
-     "Foot"
+     "Foot",
+     "Abdomen"
     ],
     "weeks": [
      6,
      7,
      8,
-     9
+     9,
+     16
     ],
     "kinds": [
-     "IR"
+     "IR",
+     "Out"
     ],
     "rostered": 0,
     "games": [
@@ -673,6 +676,13 @@
       "week": 9,
       "kind": "IR",
       "injury": "Foot",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
+      "kind": "Out",
+      "injury": "Abdomen",
       "franchise": null,
       "team": null
      }
@@ -740,6 +750,23 @@
     "injury": "Foot",
     "kinds": [
      "IR"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 16,
+    "to": 16,
+    "weeks": [
+     16
+    ],
+    "missed": 1,
+    "nfl": "PHI",
+    "injury": "Abdomen",
+    "kinds": [
+     "Out"
     ],
     "teams": [],
     "rostered": 0,

@@ -343,8 +343,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": 10.63,
-   "vor": 101.32,
-   "war": 1.2
+   "vor": 40.7,
+   "war": 0.48
   },
   {
    "player": "6790",
@@ -358,8 +358,8 @@
    "bench_pts": 17.4,
    "wins": 6,
    "paa": 26.77,
-   "vor": 101.62,
-   "war": 1.2
+   "vor": 49.66,
+   "war": 0.59
   },
   {
    "player": "6794",
@@ -448,8 +448,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": -34.12,
-   "vor": 23.44,
-   "war": 0.28
+   "vor": -15.53,
+   "war": -0.18
   },
   {
    "player": "DET",
@@ -463,8 +463,8 @@
    "bench_pts": 8.0,
    "wins": 8,
    "paa": -10.1,
-   "vor": -0.41,
-   "war": -0.0
+   "vor": 6.09,
+   "war": 0.07
   },
   {
    "player": "12545",
@@ -553,8 +553,8 @@
    "bench_pts": 21.0,
    "wins": 1,
    "paa": 0.6,
-   "vor": -5.14,
-   "war": -0.06
+   "vor": -4.14,
+   "war": -0.05
   },
   {
    "player": "11637",
@@ -583,8 +583,8 @@
    "bench_pts": 16.1,
    "wins": 1,
    "paa": -12.72,
-   "vor": -7.04,
-   "war": -0.08
+   "vor": -11.37,
+   "war": -0.13
   },
   {
    "player": "12483",
@@ -1479,7 +1479,7 @@
  "injuries": {
   "games": 18,
   "players": 7,
-  "lost": 50.28,
+  "lost": 32.95,
   "rank": 6,
   "games_rank": 12,
   "of": 12,
@@ -1504,27 +1504,6 @@
     "gs": 5
    },
    {
-    "player": "7543",
-    "name": "Travis Etienne Jr.",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 13.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     4,
-     5,
-     6,
-     7,
-     9
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 9
-   },
-   {
     "player": "8183",
     "name": "Brock Purdy",
     "pos": "QB",
@@ -1542,23 +1521,6 @@
     "gs": 13
    },
    {
-    "player": "6790",
-    "name": "D'Andre Swift",
-    "pos": "RB",
-    "missed": 1,
-    "lost": 8.41,
-    "injuries": [
-     "Knee"
-    ],
-    "weeks": [
-     14
-    ],
-    "kinds": [
-     "Questionable"
-    ],
-    "gs": 12
-   },
-   {
     "player": "6794",
     "name": "Justin Jefferson",
     "pos": "WR",
@@ -1572,6 +1534,23 @@
     ],
     "kinds": [
      "Out"
+    ],
+    "gs": 12
+   },
+   {
+    "player": "6790",
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "missed": 1,
+    "lost": 4.08,
+    "injuries": [
+     "Knee"
+    ],
+    "weeks": [
+     14
+    ],
+    "kinds": [
+     "Questionable"
     ],
     "gs": 12
    },
@@ -1597,6 +1576,27 @@
      "Questionable"
     ],
     "gs": 0
+   },
+   {
+    "player": "7543",
+    "name": "Travis Etienne Jr.",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 0.0,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 9
    },
    {
     "player": "8676",

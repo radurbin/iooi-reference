@@ -204,7 +204,7 @@
    "stat": "WAR",
    "value": -0.11,
    "digits": 2,
-   "rank": 293,
+   "rank": 288,
    "of": 432
   },
   {
@@ -213,7 +213,7 @@
    "stat": "VOR",
    "value": -9.5,
    "digits": 1,
-   "rank": 302,
+   "rank": 296,
    "of": 432
   },
   {
@@ -460,13 +460,14 @@
    {
     "season": "2026",
     "nfl": "PHI",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
-     15
+     15,
+     16
     ],
     "kinds": [
      "Out"
@@ -475,6 +476,13 @@
     "games": [
      {
       "week": 15,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
       "kind": "Out",
       "injury": "Knee",
       "franchise": null,
@@ -507,11 +515,12 @@
    {
     "season": "2026",
     "from": 15,
-    "to": 15,
+    "to": 16,
     "weeks": [
-     15
+     15,
+     16
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "PHI",
     "injury": "Knee",
     "kinds": [

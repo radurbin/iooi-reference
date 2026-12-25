@@ -388,8 +388,8 @@
    "bench_pts": 6.6,
    "wins": 3,
    "paa": 9.98,
-   "vor": 57.22,
-   "war": 0.68
+   "vor": 26.91,
+   "war": 0.32
   },
   {
    "player": "12534",
@@ -403,8 +403,8 @@
    "bench_pts": 21.4,
    "wins": 2,
    "paa": -34.25,
-   "vor": 17.54,
-   "war": 0.21
+   "vor": -21.43,
+   "war": -0.25
   },
   {
    "player": "5001",
@@ -433,8 +433,8 @@
    "bench_pts": 11.1,
    "wins": 1,
    "paa": -50.33,
-   "vor": 0.78,
-   "war": 0.01
+   "vor": -33.86,
+   "war": -0.4
   },
   {
    "player": "5872",
@@ -508,8 +508,8 @@
    "bench_pts": 46.6,
    "wins": 2,
    "paa": -38.59,
-   "vor": -6.8,
-   "war": -0.08
+   "vor": -28.45,
+   "war": -0.34
   },
   {
    "player": "2505",
@@ -553,8 +553,8 @@
    "bench_pts": 5.9,
    "wins": 1,
    "paa": -46.23,
-   "vor": -18.45,
-   "war": -0.22
+   "vor": -40.1,
+   "war": -0.47
   },
   {
    "player": "CLE",
@@ -568,8 +568,8 @@
    "bench_pts": 0.0,
    "wins": 1,
    "paa": 1.08,
-   "vor": 3.86,
-   "war": 0.05
+   "vor": 4.86,
+   "war": 0.06
   },
   {
    "player": "4037",
@@ -613,8 +613,8 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": -3.4,
-   "vor": -9.14,
-   "war": -0.11
+   "vor": -8.14,
+   "war": -0.1
   },
   {
    "player": "3214",
@@ -643,8 +643,8 @@
    "bench_pts": 88.6,
    "wins": 0,
    "paa": -23.43,
-   "vor": -13.88,
-   "war": -0.16
+   "vor": -22.54,
+   "war": -0.27
   },
   {
    "player": "MIA",
@@ -658,8 +658,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -12.67,
-   "vor": -14.14,
-   "war": -0.17
+   "vor": -13.14,
+   "war": -0.16
   },
   {
    "player": "8142",
@@ -853,8 +853,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -4.08,
-   "vor": -7.57,
-   "war": -0.09
+   "vor": -7.07,
+   "war": -0.08
   }
  ],
  "depth": [
@@ -2141,33 +2141,11 @@
  "injuries": {
   "games": 48,
   "players": 11,
-  "lost": 43.26,
-  "rank": 7,
+  "lost": 21.61,
+  "rank": 9,
   "games_rank": 7,
   "of": 12,
   "rows": [
-   {
-    "player": "12534",
-    "name": "Kyle Monangai",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 21.65,
-    "injuries": [
-     "Thumb"
-    ],
-    "weeks": [
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "gs": 9
-   },
    {
     "player": "9487",
     "name": "Parker Washington",
@@ -2278,6 +2256,28 @@
      "IR"
     ],
     "gs": 0
+   },
+   {
+    "player": "12534",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 0.0,
+    "injuries": [
+     "Thumb"
+    ],
+    "weeks": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 9
    },
    {
     "player": "8408",
