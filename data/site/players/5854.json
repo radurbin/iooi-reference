@@ -303,7 +303,7 @@
    "stat": "WAR",
    "value": 0.14,
    "digits": 2,
-   "rank": 172,
+   "rank": 180,
    "of": 432
   },
   {
@@ -312,7 +312,7 @@
    "stat": "VOR",
    "value": 12.1,
    "digits": 1,
-   "rank": 172,
+   "rank": 180,
    "of": 432
   },
   {
@@ -395,7 +395,7 @@
    "stat": "WAR",
    "value": 0.1,
    "digits": 2,
-   "rank": 16,
+   "rank": 18,
    "of": 52,
    "franchise": 12
   },
@@ -435,7 +435,7 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 29,
+   "rank": 32,
    "of": 66,
    "franchise": 5
   },
@@ -725,7 +725,7 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Elbow"
@@ -735,7 +735,8 @@
      8,
      13,
      14,
-     15
+     15,
+     16
     ],
     "kinds": [
      "IR",
@@ -773,6 +774,13 @@
      },
      {
       "week": 15,
+      "kind": "IR",
+      "injury": "Elbow",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
       "kind": "IR",
       "injury": "Elbow",
       "franchise": null,
@@ -842,13 +850,14 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 15,
+    "to": 16,
     "weeks": [
      13,
      14,
-     15
+     15,
+     16
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "SEA",
     "injury": "Elbow",
     "kinds": [

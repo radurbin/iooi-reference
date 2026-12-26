@@ -343,8 +343,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": 10.63,
-   "vor": 40.7,
-   "war": 0.48
+   "vor": 100.76,
+   "war": 1.19
   },
   {
    "player": "6790",
@@ -358,8 +358,8 @@
    "bench_pts": 17.4,
    "wins": 6,
    "paa": 26.77,
-   "vor": 49.66,
-   "war": 0.59
+   "vor": 101.14,
+   "war": 1.2
   },
   {
    "player": "6794",
@@ -373,8 +373,8 @@
    "bench_pts": 8.4,
    "wins": 8,
    "paa": 43.93,
-   "vor": 73.82,
-   "war": 0.87
+   "vor": 82.46,
+   "war": 0.97
   },
   {
    "player": "12519",
@@ -388,8 +388,8 @@
    "bench_pts": 24.8,
    "wins": 6,
    "paa": 3.79,
-   "vor": 34.32,
-   "war": 0.41
+   "vor": 42.96,
+   "war": 0.51
   },
   {
    "player": "421",
@@ -448,8 +448,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": -34.12,
-   "vor": -15.53,
-   "war": -0.18
+   "vor": 23.08,
+   "war": 0.27
   },
   {
    "player": "DET",
@@ -493,8 +493,8 @@
    "bench_pts": 59.45,
    "wins": 4,
    "paa": -26.38,
-   "vor": -12.68,
-   "war": -0.15
+   "vor": -7.64,
+   "war": -0.09
   },
   {
    "player": "7042",
@@ -508,8 +508,8 @@
    "bench_pts": 0.0,
    "wins": 5,
    "paa": 2.66,
-   "vor": 0.02,
-   "war": 0.0
+   "vor": -0.46,
+   "war": -0.01
   },
   {
    "player": "4195",
@@ -523,7 +523,7 @@
    "bench_pts": 45.6,
    "wins": 4,
    "paa": -36.46,
-   "vor": -37.67,
+   "vor": -38.39,
    "war": -0.45
   },
   {
@@ -538,8 +538,8 @@
    "bench_pts": 144.8,
    "wins": 1,
    "paa": -11.0,
-   "vor": -5.32,
-   "war": -0.06
+   "vor": -3.16,
+   "war": -0.04
   },
   {
    "player": "SF",
@@ -568,7 +568,7 @@
    "bench_pts": 83.3,
    "wins": 0,
    "paa": -7.09,
-   "vor": -3.74,
+   "vor": -3.02,
    "war": -0.04
   },
   {
@@ -583,8 +583,8 @@
    "bench_pts": 16.1,
    "wins": 1,
    "paa": -12.72,
-   "vor": -11.37,
-   "war": -0.13
+   "vor": -7.08,
+   "war": -0.08
   },
   {
    "player": "12483",
@@ -1479,7 +1479,7 @@
  "injuries": {
   "games": 18,
   "players": 7,
-  "lost": 32.95,
+  "lost": 51.18,
   "rank": 6,
   "games_rank": 12,
   "of": 12,
@@ -1504,6 +1504,27 @@
     "gs": 5
    },
    {
+    "player": "7543",
+    "name": "Travis Etienne Jr.",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 12.8,
+    "injuries": [
+     "Hamstring"
+    ],
+    "weeks": [
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "gs": 9
+   },
+   {
     "player": "8183",
     "name": "Brock Purdy",
     "pos": "QB",
@@ -1521,28 +1542,11 @@
     "gs": 13
    },
    {
-    "player": "6794",
-    "name": "Justin Jefferson",
-    "pos": "WR",
-    "missed": 1,
-    "lost": 5.44,
-    "injuries": [
-     "Ankle"
-    ],
-    "weeks": [
-     4
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 12
-   },
-   {
     "player": "6790",
     "name": "D'Andre Swift",
     "pos": "RB",
     "missed": 1,
-    "lost": 4.08,
+    "lost": 8.79,
     "injuries": [
      "Knee"
     ],
@@ -1551,6 +1555,23 @@
     ],
     "kinds": [
      "Questionable"
+    ],
+    "gs": 12
+   },
+   {
+    "player": "6794",
+    "name": "Justin Jefferson",
+    "pos": "WR",
+    "missed": 1,
+    "lost": 6.16,
+    "injuries": [
+     "Ankle"
+    ],
+    "weeks": [
+     4
+    ],
+    "kinds": [
+     "Out"
     ],
     "gs": 12
    },
@@ -1576,27 +1597,6 @@
      "Questionable"
     ],
     "gs": 0
-   },
-   {
-    "player": "7543",
-    "name": "Travis Etienne Jr.",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 0.0,
-    "injuries": [
-     "Hamstring"
-    ],
-    "weeks": [
-     4,
-     5,
-     6,
-     7,
-     9
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "gs": 9
    },
    {
     "player": "8676",

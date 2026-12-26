@@ -1138,7 +1138,7 @@
    "stat": "WAR",
    "value": 0.58,
    "digits": 2,
-   "rank": 103,
+   "rank": 109,
    "of": 432
   },
   {
@@ -1147,7 +1147,7 @@
    "stat": "VOR",
    "value": 48.7,
    "digits": 1,
-   "rank": 105,
+   "rank": 113,
    "of": 432
   },
   {
@@ -1239,7 +1239,7 @@
    "stat": "WAR",
    "value": -0.04,
    "digits": 2,
-   "rank": 41,
+   "rank": 43,
    "of": 84,
    "franchise": 4
   },
@@ -1279,7 +1279,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 33,
+   "rank": 34,
    "of": 71,
    "franchise": 3
   },
@@ -1496,7 +1496,7 @@
  ],
  "hof": {
   "score": 11.8,
-  "rank": 117,
+  "rank": 120,
   "of": 432,
   "war": 5.8,
   "starts": 6.0,
@@ -1864,13 +1864,14 @@
    {
     "season": "2026",
     "nfl": "GB",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Knee - MCL"
     ],
     "weeks": [
-     15
+     15,
+     16
     ],
     "kinds": [
      "IR"
@@ -1883,6 +1884,13 @@
       "injury": "Knee - MCL",
       "franchise": 3,
       "team": "Kolkata Kommies"
+     },
+     {
+      "week": 16,
+      "kind": "IR",
+      "injury": "Knee - MCL",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1920,11 +1928,12 @@
    {
     "season": "2026",
     "from": 15,
-    "to": 15,
+    "to": 16,
     "weeks": [
-     15
+     15,
+     16
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "GB",
     "injury": "Knee - MCL",
     "kinds": [
@@ -1944,7 +1953,7 @@
    "status": "IR",
    "injury": "Knee - MCL",
    "since": null,
-   "streak": 1
+   "streak": 2
   }
  }
 }

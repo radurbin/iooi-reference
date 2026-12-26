@@ -73,8 +73,8 @@
    "best": 16.5,
    "wins": 2,
    "paa": -38.59,
-   "vor": -28.45,
-   "war": -0.34
+   "vor": -7.0,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -86,8 +86,8 @@
   "best": 31.4,
   "wins": 4,
   "paa": -53.67,
-  "vor": -0.65,
-  "war": -0.01
+  "vor": 20.8,
+  "war": 0.25
  },
  "nfl": [
   {
@@ -618,8 +618,8 @@
    "proj": 9.52,
    "won": true,
    "paa": -9.8,
-   "vor": -10.37,
-   "war": -0.12256078174456582
+   "vor": -6.08,
+   "war": -0.07185820183287948
   },
   {
    "season": "2026",
@@ -637,8 +637,8 @@
    "proj": 7.75,
    "won": true,
    "paa": -7.37,
-   "vor": -3.77,
-   "war": -0.04455681264966376
+   "vor": 0.52,
+   "war": 0.0061457672620225876
   },
   {
    "season": "2026",
@@ -656,8 +656,8 @@
    "proj": 7.71,
    "won": false,
    "paa": -0.2,
-   "vor": 2.53,
-   "war": 0.029901521486379125
+   "vor": 6.82,
+   "war": 0.08060410139806548
   },
   {
    "season": "2026",
@@ -675,8 +675,8 @@
    "proj": 7.72,
    "won": false,
    "paa": -2.43,
-   "vor": -2.87,
-   "war": -0.033919907773086205
+   "vor": 1.42,
+   "war": 0.01678267213860014
   },
   {
    "season": "2026",
@@ -694,8 +694,8 @@
    "proj": null,
    "won": false,
    "paa": -18.79,
-   "vor": -13.97,
-   "war": -0.16510840125087606
+   "vor": -9.68,
+   "war": -0.1144058213391897
   },
   {
    "season": "2026",
@@ -782,43 +782,43 @@
   {
    "player": "8132",
    "name": "Tyler Allgeier",
-   "score": 987,
+   "score": 991,
    "gs": 14,
    "pts": 150.15,
    "ppg": 10.72,
-   "war": -0.09
+   "war": 0.21
   },
   {
-   "player": "5987",
-   "name": "Alexander Mattison",
-   "score": 964,
-   "gs": 12,
-   "pts": 126.6,
-   "ppg": 10.55,
-   "war": 0.01
+   "player": "8408",
+   "name": "Jordan Mason",
+   "score": 962,
+   "gs": 16,
+   "pts": 172.7,
+   "ppg": 10.79,
+   "war": 0.27
   },
   {
    "player": "6845",
    "name": "Zack Moss",
-   "score": 964,
+   "score": 956,
    "gs": 14,
    "pts": 140.5,
    "ppg": 10.04,
    "war": 0.04
   },
   {
-   "player": "8408",
-   "name": "Jordan Mason",
-   "score": 959,
-   "gs": 16,
-   "pts": 172.7,
-   "ppg": 10.79,
-   "war": -0.13
+   "player": "5987",
+   "name": "Alexander Mattison",
+   "score": 954,
+   "gs": 12,
+   "pts": 126.6,
+   "ppg": 10.55,
+   "war": 0.01
   },
   {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 953,
+   "score": 943,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
@@ -853,18 +853,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.01,
+   "value": 0.25,
    "digits": 2,
-   "rank": 220,
+   "rank": 158,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -0.7,
+   "value": 20.8,
    "digits": 1,
-   "rank": 222,
+   "rank": 158,
    "of": 432
   },
   {
@@ -925,9 +925,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.01,
+   "value": 0.25,
    "digits": 2,
-   "rank": 56,
+   "rank": 49,
    "of": 100
   },
   {
@@ -954,9 +954,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": 0.05,
+   "value": 0.31,
    "digits": 2,
-   "rank": 28,
+   "rank": 16,
    "of": 84,
    "franchise": 4
   },
@@ -996,7 +996,7 @@
    "stat": "WAR",
    "value": -0.06,
    "digits": 2,
-   "rank": 39,
+   "rank": 42,
    "of": 70,
    "franchise": 9
   },
@@ -1102,10 +1102,10 @@
   }
  ],
  "hof": {
-  "score": 3.5,
-  "rank": 219,
+  "score": 6.0,
+  "rank": 195,
   "of": 432,
-  "war": 0.0,
+  "war": 2.5,
   "starts": 3.5,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1388,52 +1388,52 @@
    [
     "2026",
     6,
-    4.6
+    5.1
    ],
    [
     "2026",
     7,
-    4.35
+    5.35
    ],
    [
     "2026",
     8,
-    4.9
+    6.4
    ],
    [
     "2026",
     9,
-    4.85
+    6.85
    ],
    [
     "2026",
     10,
-    3.5
+    6.0
    ],
    [
     "2026",
     11,
-    3.5
+    6.0
    ],
    [
     "2026",
     12,
-    3.5
+    6.0
    ],
    [
     "2026",
     13,
-    3.5
+    6.0
    ],
    [
     "2026",
     14,
-    3.5
+    6.0
    ],
    [
     "2026",
     15,
-    3.5
+    6.0
    ]
   ],
   "benchmark": 100

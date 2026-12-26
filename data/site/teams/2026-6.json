@@ -328,8 +328,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": 135.38,
-   "vor": 162.82,
-   "war": 1.92
+   "vor": 222.88,
+   "war": 2.63
   },
   {
    "player": "6770",
@@ -373,8 +373,8 @@
    "bench_pts": 0.0,
    "wins": 7,
    "paa": 26.16,
-   "vor": 55.48,
-   "war": 0.66
+   "vor": 64.84,
+   "war": 0.77
   },
   {
    "player": "9997",
@@ -388,8 +388,8 @@
    "bench_pts": 25.9,
    "wins": 8,
    "paa": 31.42,
-   "vor": 57.26,
-   "war": 0.68
+   "vor": 65.18,
+   "war": 0.77
   },
   {
    "player": "9224",
@@ -403,8 +403,8 @@
    "bench_pts": 22.7,
    "wins": 8,
    "paa": -29.74,
-   "vor": -0.11,
-   "war": -0.0
+   "vor": 55.66,
+   "war": 0.66
   },
   {
    "player": "11786",
@@ -418,8 +418,8 @@
    "bench_pts": 0.0,
    "wins": 8,
    "paa": 30.47,
-   "vor": 26.48,
-   "war": 0.31
+   "vor": 25.36,
+   "war": 0.3
   },
   {
    "player": "2216",
@@ -433,8 +433,8 @@
    "bench_pts": 16.9,
    "wins": 4,
    "paa": -11.83,
-   "vor": 14.3,
-   "war": 0.17
+   "vor": 21.5,
+   "war": 0.25
   },
   {
    "player": "8148",
@@ -448,8 +448,8 @@
    "bench_pts": 97.8,
    "wins": 6,
    "paa": 4.28,
-   "vor": 20.72,
-   "war": 0.24
+   "vor": 25.76,
+   "war": 0.3
   },
   {
    "player": "HOU",
@@ -493,8 +493,8 @@
    "bench_pts": 109.5,
    "wins": 3,
    "paa": -8.23,
-   "vor": -5.65,
-   "war": -0.07
+   "vor": 15.8,
+   "war": 0.19
   },
   {
    "player": "4943",
@@ -553,8 +553,8 @@
    "bench_pts": 10.4,
    "wins": 2,
    "paa": -13.88,
-   "vor": -9.48,
-   "war": -0.11
+   "vor": -8.04,
+   "war": -0.1
   },
   {
    "player": "PHI",
@@ -583,8 +583,8 @@
    "bench_pts": 9.1,
    "wins": 0,
    "paa": -2.4,
-   "vor": -2.97,
-   "war": -0.04
+   "vor": 1.32,
+   "war": 0.02
   },
   {
    "player": "6083",
@@ -598,7 +598,7 @@
    "bench_pts": 46.5,
    "wins": 1,
    "paa": -0.97,
-   "vor": -0.83,
+   "vor": -0.91,
    "war": -0.01
   },
   {
@@ -1693,6 +1693,18 @@
    ]
   },
   {
+   "list": "Single-Season VOR",
+   "scope": "league",
+   "rank": 3,
+   "value": "222.88",
+   "href": "leaders.html",
+   "player": "7594",
+   "season": "2026",
+   "franchises": [
+    6
+   ]
+  },
+  {
    "list": "Single-Season PAA",
    "scope": "league",
    "rank": 10,
@@ -1819,38 +1831,17 @@
  "injuries": {
   "games": 49,
   "players": 11,
-  "lost": 21.6,
-  "rank": 10,
+  "lost": 24.36,
+  "rank": 11,
   "games_rank": 6,
   "of": 12,
   "rows": [
-   {
-    "player": "4943",
-    "name": "Sam Darnold",
-    "pos": "QB",
-    "missed": 3,
-    "lost": 5.79,
-    "injuries": [
-     "Glute",
-     "Quadricep",
-     "Ribs"
-    ],
-    "weeks": [
-     2,
-     9,
-     10
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 3
-   },
    {
     "player": "2216",
     "name": "Mike Evans",
     "pos": "WR",
     "missed": 3,
-    "lost": 5.4,
+    "lost": 7.56,
     "injuries": [
      "Ribs",
      "Achilles"
@@ -1870,7 +1861,7 @@
     "name": "Zay Flowers",
     "pos": "WR",
     "missed": 1,
-    "lost": 4.64,
+    "lost": 5.36,
     "injuries": [
      "Hamstring"
     ],
@@ -1887,7 +1878,7 @@
     "name": "George Pickens",
     "pos": "WR",
     "missed": 1,
-    "lost": 4.27,
+    "lost": 4.99,
     "injuries": [
      "Hamstring"
     ],
@@ -1898,6 +1889,27 @@
      "Questionable"
     ],
     "gs": 13
+   },
+   {
+    "player": "4943",
+    "name": "Sam Darnold",
+    "pos": "QB",
+    "missed": 3,
+    "lost": 4.95,
+    "injuries": [
+     "Glute",
+     "Quadricep",
+     "Ribs"
+    ],
+    "weeks": [
+     2,
+     9,
+     10
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 3
    },
    {
     "player": "5022",

@@ -80,8 +80,8 @@
    "best": 28.8,
    "wins": 3,
    "paa": 4.53,
-   "vor": 7.32,
-   "war": 0.09
+   "vor": 24.48,
+   "war": 0.29
   }
  ],
  "totals": {
@@ -93,8 +93,8 @@
   "best": 28.8,
   "wins": 6,
   "paa": 5.48,
-  "vor": 36.26,
-  "war": 0.43
+  "vor": 53.42,
+  "war": 0.63
  },
  "nfl": [
   {
@@ -1118,8 +1118,8 @@
    "proj": 8.77,
    "won": true,
    "paa": -10.2,
-   "vor": -7.47,
-   "war": -0.08828631047559371
+   "vor": -3.18,
+   "war": -0.03758373056390736
   },
   {
    "season": "2026",
@@ -1201,8 +1201,8 @@
    "proj": 18.03,
    "won": false,
    "paa": 15.98,
-   "vor": 14.83,
-   "war": 0.1752725547996057
+   "vor": 19.12,
+   "war": 0.22597513471129207
   },
   {
    "season": "2026",
@@ -1220,8 +1220,8 @@
    "proj": 17.54,
    "won": true,
    "paa": 4.87,
-   "vor": 4.73,
-   "war": 0.05590284451801315
+   "vor": 9.02,
+   "war": 0.10660542442969949
   },
   {
    "season": "2026",
@@ -1239,24 +1239,33 @@
    "proj": 16.43,
    "won": true,
    "paa": -6.12,
-   "vor": -4.77,
-   "war": -0.056375595845861035
+   "vor": -0.48,
+   "war": -0.005673015934174696
   }
  ],
  "similar": [
   {
+   "player": "11586",
+   "name": "Blake Corum",
+   "score": 890,
+   "gs": 13,
+   "pts": 165.6,
+   "ppg": 12.74,
+   "war": 0.48
+  },
+  {
    "player": "12481",
    "name": "Cam Skattebo",
-   "score": 885,
+   "score": 876,
    "gs": 17,
    "pts": 243.2,
    "ppg": 14.31,
-   "war": 0.45
+   "war": 1.01
   },
   {
    "player": "8143",
    "name": "Jerome Ford",
-   "score": 878,
+   "score": 873,
    "gs": 12,
    "pts": 149.7,
    "ppg": 12.47,
@@ -1265,29 +1274,20 @@
   {
    "player": "8205",
    "name": "Isiah Pacheco",
-   "score": 871,
+   "score": 870,
    "gs": 15,
    "pts": 189.5,
    "ppg": 12.63,
    "war": 0.5
   },
   {
-   "player": "11586",
-   "name": "Blake Corum",
-   "score": 870,
-   "gs": 13,
-   "pts": 165.6,
-   "ppg": 12.74,
-   "war": -0.13
-  },
-  {
-   "player": "12507",
-   "name": "Omarion Hampton",
-   "score": 862,
-   "gs": 18,
-   "pts": 245.9,
-   "ppg": 13.66,
-   "war": 0.51
+   "player": "2749",
+   "name": "Raheem Mostert",
+   "score": 867,
+   "gs": 15,
+   "pts": 238.3,
+   "ppg": 15.89,
+   "war": 0.97
   }
  ],
  "status": {
@@ -1318,18 +1318,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.43,
+   "value": 0.63,
    "digits": 2,
-   "rank": 125,
+   "rank": 106,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 36.3,
+   "value": 53.4,
    "digits": 1,
-   "rank": 125,
+   "rank": 106,
    "of": 432
   },
   {
@@ -1390,9 +1390,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.43,
+   "value": 0.63,
    "digits": 2,
-   "rank": 38,
+   "rank": 36,
    "of": 100
   },
   {
@@ -1419,9 +1419,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 0.1,
+   "value": 0.3,
    "digits": 2,
-   "rank": 26,
+   "rank": 18,
    "of": 71,
    "franchise": 8
   },
@@ -1461,7 +1461,7 @@
    "stat": "WAR",
    "value": 0.34,
    "digits": 2,
-   "rank": 17,
+   "rank": 18,
    "of": 79,
    "franchise": 2
   },
@@ -1597,10 +1597,10 @@
   }
  ],
  "hof": {
-  "score": 7.05,
-  "rank": 169,
+  "score": 9.05,
+  "rank": 150,
   "of": 432,
-  "war": 4.3,
+  "war": 6.3,
   "starts": 2.75,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -1898,42 +1898,42 @@
    [
     "2026",
     8,
-    4.5
+    5.0
    ],
    [
     "2026",
     9,
-    4.5
+    5.0
    ],
    [
     "2026",
     10,
-    4.5
+    5.0
    ],
    [
     "2026",
     11,
-    4.5
+    5.0
    ],
    [
     "2026",
     12,
-    4.5
+    5.0
    ],
    [
     "2026",
     13,
-    6.55
+    7.55
    ],
    [
     "2026",
     14,
-    7.3
+    8.9
    ],
    [
     "2026",
     15,
-    7.05
+    9.05
    ]
   ],
   "benchmark": 100
@@ -1995,11 +1995,11 @@
    {
     "season": "2026",
     "nfl": "SEA",
-    "missed": 7,
-    "lost": 0.0,
+    "missed": 8,
+    "lost": 29.54,
     "injuries": [
-     "Knee",
-     "Concussion"
+     "Concussion",
+     "Knee"
     ],
     "weeks": [
      1,
@@ -2008,7 +2008,8 @@
      4,
      5,
      6,
-     7
+     7,
+     16
     ],
     "kinds": [
      "Out",
@@ -2064,6 +2065,13 @@
       "injury": "Knee",
       "franchise": 8,
       "team": "BBL KIZZY"
+     },
+     {
+      "week": 16,
+      "kind": "Out",
+      "injury": "Concussion",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2140,6 +2148,23 @@
      }
     ],
     "rostered": 7,
+    "lost": 29.54
+   },
+   {
+    "season": "2026",
+    "from": 16,
+    "to": 16,
+    "weeks": [
+     16
+    ],
+    "missed": 1,
+    "nfl": "SEA",
+    "injury": "Concussion",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
     "lost": 0.0
    }
   ],
@@ -2147,7 +2172,7 @@
    "status": "Out",
    "injury": "Concussion",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

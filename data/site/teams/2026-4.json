@@ -343,8 +343,8 @@
    "bench_pts": 25.9,
    "wins": 3,
    "paa": 48.24,
-   "vor": 78.72,
-   "war": 0.93
+   "vor": 87.36,
+   "war": 1.03
   },
   {
    "player": "9487",
@@ -358,8 +358,8 @@
    "bench_pts": 8.3,
    "wins": 3,
    "paa": 6.94,
-   "vor": 31.96,
-   "war": 0.38
+   "vor": 39.88,
+   "war": 0.47
   },
   {
    "player": "6797",
@@ -388,8 +388,8 @@
    "bench_pts": 6.6,
    "wins": 3,
    "paa": 9.98,
-   "vor": 26.91,
-   "war": 0.32
+   "vor": 56.94,
+   "war": 0.67
   },
   {
    "player": "12534",
@@ -403,8 +403,8 @@
    "bench_pts": 21.4,
    "wins": 2,
    "paa": -34.25,
-   "vor": -21.43,
-   "war": -0.25
+   "vor": 17.18,
+   "war": 0.2
   },
   {
    "player": "5001",
@@ -433,8 +433,8 @@
    "bench_pts": 11.1,
    "wins": 1,
    "paa": -50.33,
-   "vor": -33.86,
-   "war": -0.4
+   "vor": 0.46,
+   "war": 0.01
   },
   {
    "player": "5872",
@@ -448,8 +448,8 @@
    "bench_pts": 71.9,
    "wins": 1,
    "paa": -18.61,
-   "vor": -3.84,
-   "war": -0.05
+   "vor": 0.48,
+   "war": 0.01
   },
   {
    "player": "9229",
@@ -478,8 +478,8 @@
    "bench_pts": 5.0,
    "wins": 1,
    "paa": 10.63,
-   "vor": 9.95,
-   "war": 0.12
+   "vor": 9.55,
+   "war": 0.11
   },
   {
    "player": "10213",
@@ -493,8 +493,8 @@
    "bench_pts": 102.3,
    "wins": 2,
    "paa": -32.73,
-   "vor": -18.34,
-   "war": -0.22
+   "vor": -14.02,
+   "war": -0.17
   },
   {
    "player": "7567",
@@ -508,8 +508,8 @@
    "bench_pts": 46.6,
    "wins": 2,
    "paa": -38.59,
-   "vor": -28.45,
-   "war": -0.34
+   "vor": -7.0,
+   "war": -0.08
   },
   {
    "player": "2505",
@@ -538,8 +538,8 @@
    "bench_pts": 109.8,
    "wins": 2,
    "paa": -9.11,
-   "vor": -3.82,
-   "war": -0.05
+   "vor": -1.66,
+   "war": -0.02
   },
   {
    "player": "7021",
@@ -553,8 +553,8 @@
    "bench_pts": 5.9,
    "wins": 1,
    "paa": -46.23,
-   "vor": -40.1,
-   "war": -0.47
+   "vor": -18.65,
+   "war": -0.22
   },
   {
    "player": "CLE",
@@ -583,8 +583,8 @@
    "bench_pts": 63.3,
    "wins": 1,
    "paa": -25.32,
-   "vor": -19.22,
-   "war": -0.23
+   "vor": -17.06,
+   "war": -0.2
   },
   {
    "player": "650",
@@ -598,7 +598,7 @@
    "bench_pts": 0.0,
    "wins": 2,
    "paa": -5.55,
-   "vor": -6.56,
+   "vor": -6.72,
    "war": -0.08
   },
   {
@@ -643,8 +643,8 @@
    "bench_pts": 88.6,
    "wins": 0,
    "paa": -23.43,
-   "vor": -22.54,
-   "war": -0.27
+   "vor": -13.96,
+   "war": -0.16
   },
   {
    "player": "MIA",
@@ -2141,17 +2141,39 @@
  "injuries": {
   "games": 48,
   "players": 11,
-  "lost": 21.61,
-  "rank": 9,
+  "lost": 46.5,
+  "rank": 7,
   "games_rank": 7,
   "of": 12,
   "rows": [
+   {
+    "player": "12534",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 19.25,
+    "injuries": [
+     "Thumb"
+    ],
+    "weeks": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 9
+   },
    {
     "player": "9487",
     "name": "Parker Washington",
     "pos": "WR",
     "missed": 3,
-    "lost": 10.98,
+    "lost": 13.14,
     "injuries": [
      "Shoulder"
     ],
@@ -2170,7 +2192,7 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "missed": 4,
-    "lost": 8.92,
+    "lost": 11.8,
     "injuries": [
      "Hamstring",
      "Shoulder"
@@ -2208,7 +2230,7 @@
     "name": "Alec Pierce",
     "pos": "WR",
     "missed": 12,
-    "lost": 0.0,
+    "lost": 0.6,
     "injuries": [
      "Heel"
     ],
@@ -2256,28 +2278,6 @@
      "IR"
     ],
     "gs": 0
-   },
-   {
-    "player": "12534",
-    "name": "Kyle Monangai",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 0.0,
-    "injuries": [
-     "Thumb"
-    ],
-    "weeks": [
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "gs": 9
    },
    {
     "player": "8408",
