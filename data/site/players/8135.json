@@ -656,7 +656,7 @@
    "stat": "WAR",
    "value": -0.09,
    "digits": 2,
-   "rank": 70,
+   "rank": 69,
    "of": 79,
    "franchise": 1
   },
@@ -1289,13 +1289,15 @@
    {
     "season": "2026",
     "nfl": "WAS",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
-     "Foot"
+     "Foot",
+     "Quadricep"
     ],
     "weeks": [
-     9
+     9,
+     16
     ],
     "kinds": [
      "Out"
@@ -1308,6 +1310,13 @@
       "injury": "Foot",
       "franchise": 9,
       "team": "Clandestine Ball Busters"
+     },
+     {
+      "week": 16,
+      "kind": "Out",
+      "injury": "Quadricep",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1451,13 +1460,30 @@
     ],
     "rostered": 1,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 16,
+    "to": 16,
+    "weeks": [
+     16
+    ],
+    "missed": 1,
+    "nfl": "WAS",
+    "injury": "Quadricep",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Quadriceps",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

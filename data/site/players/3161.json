@@ -334,7 +334,7 @@
    "stat": "VOR",
    "value": 3.1,
    "digits": 1,
-   "rank": 210,
+   "rank": 209,
    "of": 432
   },
   {
@@ -721,13 +721,14 @@
    {
     "season": "2026",
     "nfl": "MIN",
-    "missed": 1,
+    "missed": 2,
     "lost": 0.0,
     "injuries": [
      "Back"
     ],
     "weeks": [
-     15
+     15,
+     16
     ],
     "kinds": [
      "Inactive"
@@ -736,6 +737,13 @@
     "games": [
      {
       "week": 15,
+      "kind": "Inactive",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
       "kind": "Inactive",
       "injury": "Back",
       "franchise": null,
@@ -773,11 +781,12 @@
    {
     "season": "2026",
     "from": 15,
-    "to": 15,
+    "to": 16,
     "weeks": [
-     15
+     15,
+     16
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "MIN",
     "injury": "Back",
     "kinds": [

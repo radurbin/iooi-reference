@@ -326,14 +326,16 @@
    {
     "season": "2026",
     "nfl": "CIN",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
-     "Knee"
+     "Knee",
+     "Ribs"
     ],
     "weeks": [
      4,
-     5
+     5,
+     16
     ],
     "kinds": [
      "Out",
@@ -354,6 +356,13 @@
       "injury": "Knee",
       "franchise": 12,
       "team": "Team Win One Game"
+     },
+     {
+      "week": 16,
+      "kind": "Questionable",
+      "injury": "Ribs",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -382,13 +391,30 @@
     ],
     "rostered": 2,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 16,
+    "to": 16,
+    "weeks": [
+     16
+    ],
+    "missed": 1,
+    "nfl": "CIN",
+    "injury": "Ribs",
+    "kinds": [
+     "Questionable"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
-   "status": "Questionable",
+   "status": "Out",
    "injury": "Ribs",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }
