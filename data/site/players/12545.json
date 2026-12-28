@@ -48,8 +48,8 @@
    "best": 23.9,
    "wins": 2,
    "paa": -13.52,
-   "vor": 5.28,
-   "war": 0.06
+   "vor": -6.47,
+   "war": -0.08
   }
  ],
  "totals": {
@@ -61,8 +61,8 @@
   "best": 23.9,
   "wins": 2,
   "paa": -13.52,
-  "vor": 5.28,
-  "war": 0.06
+  "vor": -6.47,
+  "war": -0.08
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "NO",
    "g": 11,
    "pts": 189.32,
-   "rank": 19
+   "rank": 20
   }
  ],
  "history": [
@@ -415,8 +415,8 @@
    "proj": 18.39,
    "won": true,
    "paa": 6.58,
-   "vor": 11.04,
-   "war": 0.130479366486018
+   "vor": 8.69,
+   "war": 0.10270522597495439
   },
   {
    "season": "2026",
@@ -434,8 +434,8 @@
    "proj": 17.25,
    "won": false,
    "paa": 0.92,
-   "vor": 3.28,
-   "war": 0.038765608883527085
+   "vor": 0.93,
+   "war": 0.010991468372463474
   },
   {
    "season": "2026",
@@ -453,8 +453,8 @@
    "proj": 15.07,
    "won": false,
    "paa": -18.45,
-   "vor": -11.52,
-   "war": -0.1361523824201927
+   "vor": -13.87,
+   "war": -0.1639265229312563
   },
   {
    "season": "2026",
@@ -552,8 +552,8 @@
    "proj": 15.63,
    "won": true,
    "paa": -2.05,
-   "vor": 1.72,
-   "war": 0.020328307097459326
+   "vor": -0.63,
+   "war": -0.007445833413604289
   },
   {
    "season": "2026",
@@ -571,8 +571,8 @@
    "proj": 16.12,
    "won": false,
    "paa": -0.52,
-   "vor": 0.76,
-   "war": 0.008982275229109936
+   "vor": -1.59,
+   "war": -0.01879186528195368
   },
   {
    "season": "2026",
@@ -651,18 +651,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.06,
+   "value": -0.08,
    "digits": 2,
-   "rank": 197,
+   "rank": 268,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 5.3,
+   "value": -6.5,
    "digits": 1,
-   "rank": 200,
+   "rank": 268,
    "of": 432
   },
   {
@@ -714,9 +714,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.06,
+   "value": -0.08,
    "digits": 2,
-   "rank": 40,
+   "rank": 49,
    "of": 70
   },
   {
@@ -743,9 +743,9 @@
    "group": "Franchise",
    "scope": "BubbaNASTIES",
    "stat": "WAR",
-   "value": 0.06,
+   "value": -0.08,
    "digits": 2,
-   "rank": 15,
+   "rank": 29,
    "of": 46,
    "franchise": 11
   },
@@ -792,10 +792,10 @@
  ],
  "similar": [],
  "hof": {
-  "score": 1.85,
-  "rank": 278,
+  "score": 1.25,
+  "rank": 301,
   "of": 432,
-  "war": 0.6,
+  "war": 0.0,
   "starts": 1.25,
   "black_ink": 0.0,
   "awards": 0.0,
@@ -898,67 +898,67 @@
    [
     "2026",
     3,
-    1.55
+    1.25
    ],
    [
     "2026",
     4,
-    2.2
+    1.6
    ],
    [
     "2026",
     5,
-    1.05
+    0.75
    ],
    [
     "2026",
     6,
-    1.05
+    0.75
    ],
    [
     "2026",
     7,
-    1.05
+    0.75
    ],
    [
     "2026",
     8,
-    1.05
+    0.75
    ],
    [
     "2026",
     9,
-    1.05
+    0.75
    ],
    [
     "2026",
     10,
-    1.05
+    0.75
    ],
    [
     "2026",
     11,
-    1.5
+    1.0
    ],
    [
     "2026",
     12,
-    1.85
+    1.25
    ],
    [
     "2026",
     13,
-    1.85
+    1.25
    ],
    [
     "2026",
     14,
-    1.85
+    1.25
    ],
    [
     "2026",
     15,
-    1.85
+    1.25
    ]
   ],
   "benchmark": 100
@@ -970,15 +970,16 @@
    {
     "season": "2026",
     "nfl": "NO",
-    "missed": 3,
-    "lost": 13.05,
+    "missed": 4,
+    "lost": 6.0,
     "injuries": [
      "Shoulder"
     ],
     "weeks": [
      13,
      14,
-     15
+     15,
+     16
     ],
     "kinds": [
      "Out"
@@ -1005,6 +1006,13 @@
       "injury": "Shoulder",
       "franchise": 11,
       "team": "BubbaNASTIES"
+     },
+     {
+      "week": 16,
+      "kind": "Out",
+      "injury": "Shoulder",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1013,13 +1021,14 @@
    {
     "season": "2026",
     "from": 13,
-    "to": 15,
+    "to": 16,
     "weeks": [
      13,
      14,
-     15
+     15,
+     16
     ],
-    "missed": 3,
+    "missed": 4,
     "nfl": "NO",
     "injury": "Shoulder",
     "kinds": [
@@ -1032,14 +1041,14 @@
      }
     ],
     "rostered": 3,
-    "lost": 13.05
+    "lost": 6.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Shoulder - AC Joint",
    "since": null,
-   "streak": 3
+   "streak": 4
   }
  }
 }

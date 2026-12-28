@@ -57,8 +57,8 @@
    "best": 7.14,
    "wins": 1,
    "paa": -26.9,
-   "vor": -18.58,
-   "war": -0.22
+   "vor": -23.28,
+   "war": -0.28
   }
  ],
  "totals": {
@@ -70,8 +70,8 @@
   "best": 27.1,
   "wins": 9,
   "paa": -36.85,
-  "vor": -13.0,
-  "war": -0.15
+  "vor": -17.7,
+  "war": -0.21
  },
  "nfl": [
   {
@@ -100,7 +100,7 @@
    "team": "ARI",
    "g": 2,
    "pts": 26.66,
-   "rank": 50
+   "rank": 51
   }
  ],
  "history": [
@@ -615,8 +615,8 @@
    "proj": 10.72,
    "won": false,
    "paa": -9.25,
-   "vor": -5.72,
-   "war": -0.06760343988224846
+   "vor": -8.07,
+   "war": -0.09537758039331208
   },
   {
    "season": "2026",
@@ -634,8 +634,8 @@
    "proj": null,
    "won": true,
    "paa": -17.65,
-   "vor": -12.86,
-   "war": -0.15198955190309707
+   "vor": -15.21,
+   "war": -0.17976369241416068
   },
   {
    "season": "2026",
@@ -658,25 +658,25 @@
   {
    "player": "4017",
    "name": "Deshaun Watson",
-   "score": 977,
+   "score": 975,
    "gs": 14,
    "pts": 180.28,
    "ppg": 12.88,
-   "war": -0.14
+   "war": -0.27
   },
   {
    "player": "11559",
    "name": "Michael Penix Jr.",
-   "score": 945,
+   "score": 951,
    "gs": 11,
    "pts": 142.98,
    "ppg": 13.0,
-   "war": 0.12
+   "war": -0.02
   },
   {
    "player": "4179",
    "name": "Joshua Dobbs",
-   "score": 918,
+   "score": 920,
    "gs": 9,
    "pts": 109.08,
    "ppg": 12.12,
@@ -685,7 +685,7 @@
   {
    "player": "2028",
    "name": "Derek Carr",
-   "score": 885,
+   "score": 883,
    "gs": 14,
    "pts": 201.28,
    "ppg": 14.38,
@@ -694,11 +694,11 @@
   {
    "player": "11565",
    "name": "J.J. McCarthy",
-   "score": 848,
+   "score": 847,
    "gs": 8,
    "pts": 86.14,
    "ppg": 10.77,
-   "war": -0.17
+   "war": -0.33
   }
  ],
  "status": {
@@ -728,18 +728,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.21,
    "digits": 2,
-   "rank": 332,
+   "rank": 356,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -13.0,
+   "value": -17.7,
    "digits": 1,
-   "rank": 337,
+   "rank": 358,
    "of": 432
   },
   {
@@ -800,9 +800,9 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": -0.15,
+   "value": -0.21,
    "digits": 2,
-   "rank": 60,
+   "rank": 59,
    "of": 70
   },
   {
@@ -829,7 +829,7 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.22,
+   "value": -0.28,
    "digits": 2,
    "rank": 40,
    "of": 52,
@@ -1382,7 +1382,7 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 5,
+    "missed": 6,
     "lost": 0.0,
     "injuries": [
      "Elbow"
@@ -1392,7 +1392,8 @@
      11,
      12,
      13,
-     15
+     15,
+     16
     ],
     "kinds": [
      "IR"
@@ -1429,6 +1430,13 @@
      },
      {
       "week": 15,
+      "kind": "IR",
+      "injury": "Elbow",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
       "kind": "IR",
       "injury": "Elbow",
       "franchise": null,
@@ -1484,15 +1492,16 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 15,
+    "to": 16,
     "weeks": [
      10,
      11,
      12,
      13,
-     15
+     15,
+     16
     ],
-    "missed": 5,
+    "missed": 6,
     "nfl": "ARI",
     "injury": "Elbow",
     "kinds": [

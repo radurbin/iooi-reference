@@ -1092,45 +1092,45 @@
  ],
  "similar": [
   {
-   "player": "8228",
-   "name": "Jaylen Warren",
-   "score": 910,
-   "gs": 26,
-   "pts": 355.9,
-   "ppg": 13.69,
-   "war": 1.35
-  },
-  {
    "player": "12527",
    "name": "Ashton Jeanty",
-   "score": 910,
+   "score": 923,
    "gs": 25,
    "pts": 400.1,
    "ppg": 16.0,
-   "war": 2.02
+   "war": 1.79
+  },
+  {
+   "player": "8228",
+   "name": "Jaylen Warren",
+   "score": 895,
+   "gs": 26,
+   "pts": 355.9,
+   "ppg": 13.69,
+   "war": 1.07
   },
   {
    "player": "7611",
    "name": "Rhamondre Stevenson",
-   "score": 870,
+   "score": 866,
    "gs": 30,
    "pts": 412.2,
    "ppg": 13.74,
-   "war": 1.38
+   "war": 1.25
   },
   {
    "player": "7021",
    "name": "Rico Dowdle",
-   "score": 869,
+   "score": 862,
    "gs": 22,
    "pts": 292.95,
    "ppg": 13.32,
-   "war": 1.12
+   "war": 1.02
   },
   {
    "player": "4018",
    "name": "Joe Mixon",
-   "score": 848,
+   "score": 847,
    "gs": 28,
    "pts": 460.3,
    "ppg": 16.44,
@@ -1166,7 +1166,7 @@
    "stat": "WAR",
    "value": 1.55,
    "digits": 2,
-   "rank": 63,
+   "rank": 62,
    "of": 432
   },
   {
@@ -1175,7 +1175,7 @@
    "stat": "VOR",
    "value": 131.1,
    "digits": 1,
-   "rank": 64,
+   "rank": 62,
    "of": 432
   },
   {
@@ -1891,8 +1891,8 @@
    {
     "season": "2026",
     "nfl": "ARI",
-    "missed": 14,
-    "lost": 1.32,
+    "missed": 15,
+    "lost": 0.0,
     "injuries": [
      "Foot"
     ],
@@ -1910,7 +1910,8 @@
      11,
      12,
      13,
-     15
+     15,
+     16
     ],
     "kinds": [
      "IR"
@@ -2014,6 +2015,13 @@
       "injury": "Foot",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 16,
+      "kind": "IR",
+      "injury": "Foot",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -2085,7 +2093,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 15,
+    "to": 16,
     "weeks": [
      1,
      2,
@@ -2100,9 +2108,10 @@
      11,
      12,
      13,
-     15
+     15,
+     16
     ],
-    "missed": 14,
+    "missed": 15,
     "nfl": "ARI",
     "injury": "Foot",
     "kinds": [
@@ -2115,7 +2124,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 1.32
+    "lost": 0.0
    }
   ],
   "now": null

@@ -96,8 +96,8 @@
    "best": 9.2,
    "wins": 1,
    "paa": 0.53,
-   "vor": 0.58,
-   "war": 0.01
+   "vor": 0.33,
+   "war": 0.0
   }
  ],
  "totals": {
@@ -109,7 +109,7 @@
   "best": 9.2,
   "wins": 2,
   "paa": -12.61,
-  "vor": -16.84,
+  "vor": -17.09,
   "war": -0.2
  },
  "nfl": [
@@ -139,7 +139,7 @@
    "team": "LV",
    "g": 14,
    "pts": 116.4,
-   "rank": 14
+   "rank": 16
   }
  ],
  "history": [
@@ -508,8 +508,8 @@
    "proj": 8.52,
    "won": true,
    "paa": 0.53,
-   "vor": 0.58,
-   "war": 0.006854894253794424
+   "vor": 0.33,
+   "war": 0.0039001984547451037
   },
   {
    "season": "2026",
@@ -763,16 +763,16 @@
    "stat": "WAR",
    "value": -0.2,
    "digits": 2,
-   "rank": 357,
+   "rank": 351,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -16.8,
+   "value": -17.1,
    "digits": 1,
-   "rank": 357,
+   "rank": 353,
    "of": 432
   },
   {
@@ -853,9 +853,9 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "WAR",
-   "value": 0.01,
+   "value": 0.0,
    "digits": 2,
-   "rank": 34,
+   "rank": 36,
    "of": 75,
    "franchise": 10
   },
@@ -1430,6 +1430,31 @@
       "team": null
      }
     ]
+   },
+   {
+    "season": "2026",
+    "nfl": "LV",
+    "missed": 1,
+    "lost": 0.0,
+    "injuries": [
+     "Knee"
+    ],
+    "weeks": [
+     16
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "rostered": 0,
+    "games": [
+     {
+      "week": 16,
+      "kind": "Out",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     }
+    ]
    }
   ],
   "stints": [
@@ -1487,13 +1512,30 @@
     "teams": [],
     "rostered": 0,
     "lost": 0.0
+   },
+   {
+    "season": "2026",
+    "from": 16,
+    "to": 16,
+    "weeks": [
+     16
+    ],
+    "missed": 1,
+    "nfl": "LV",
+    "injury": "Knee",
+    "kinds": [
+     "Out"
+    ],
+    "teams": [],
+    "rostered": 0,
+    "lost": 0.0
    }
   ],
   "now": {
    "status": "Out",
    "injury": "Knee",
    "since": null,
-   "streak": 0
+   "streak": 1
   }
  }
 }

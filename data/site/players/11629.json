@@ -68,7 +68,7 @@
    "team": "BAL",
    "g": 12,
    "pts": 37.1,
-   "rank": 121
+   "rank": 123
   }
  ],
  "history": [
@@ -429,15 +429,16 @@
    {
     "season": "2026",
     "nfl": "BAL",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
-     "Groin",
-     "Knee"
+     "Knee",
+     "Groin"
     ],
     "weeks": [
      1,
-     15
+     15,
+     16
     ],
     "kinds": [
      "IR",
@@ -454,6 +455,13 @@
      },
      {
       "week": 15,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
       "kind": "IR",
       "injury": "Knee",
       "franchise": null,
@@ -519,11 +527,12 @@
    {
     "season": "2026",
     "from": 15,
-    "to": 15,
+    "to": 16,
     "weeks": [
-     15
+     15,
+     16
     ],
-    "missed": 1,
+    "missed": 2,
     "nfl": "BAL",
     "injury": "Knee",
     "kinds": [

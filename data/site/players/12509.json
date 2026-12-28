@@ -48,7 +48,7 @@
    "best": 3.6,
    "wins": 0,
    "paa": -11.19,
-   "vor": -7.12,
+   "vor": -6.69,
    "war": -0.08
   }
  ],
@@ -61,8 +61,8 @@
   "best": 9.4,
   "wins": 2,
   "paa": -67.07,
-  "vor": -55.72,
-  "war": -0.66
+  "vor": -55.29,
+  "war": -0.65
  },
  "nfl": [
   {
@@ -77,7 +77,7 @@
    "team": "LAC",
    "g": 11,
    "pts": 80.2,
-   "rank": 74
+   "rank": 77
   }
  ],
  "history": [
@@ -489,8 +489,8 @@
    "proj": 9.8,
    "won": false,
    "paa": -11.19,
-   "vor": -7.12,
-   "war": -0.08414973635692466
+   "vor": -6.69,
+   "war": -0.07906765958255983
   },
   {
    "season": "2026",
@@ -654,7 +654,7 @@
   {
    "player": "5038",
    "name": "Michael Gallup",
-   "score": 881,
+   "score": 880,
    "gs": 10,
    "pts": 51.2,
    "ppg": 5.12,
@@ -694,7 +694,7 @@
    "gs": 14,
    "pts": 116.2,
    "ppg": 8.3,
-   "war": -0.44
+   "war": -0.42
   }
  ],
  "status": {
@@ -725,18 +725,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.66,
+   "value": -0.65,
    "digits": 2,
-   "rank": 422,
+   "rank": 421,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -55.7,
+   "value": -55.3,
    "digits": 1,
-   "rank": 422,
+   "rank": 421,
    "of": 432
   },
   {
@@ -797,7 +797,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.66,
+   "value": -0.65,
    "digits": 2,
    "rank": 130,
    "of": 132
@@ -868,7 +868,7 @@
    "stat": "WAR",
    "value": -0.08,
    "digits": 2,
-   "rank": 50,
+   "rank": 51,
    "of": 75,
    "franchise": 10
   },
@@ -945,7 +945,7 @@
  ],
  "hof": {
   "score": 2.0,
-  "rank": 264,
+  "rank": 262,
   "of": 432,
   "war": 0.0,
   "starts": 2.0,
@@ -1122,7 +1122,7 @@
    {
     "season": "2026",
     "nfl": "LAC",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Back",
@@ -1131,7 +1131,8 @@
     "weeks": [
      6,
      14,
-     15
+     15,
+     16
     ],
     "kinds": [
      "Out",
@@ -1159,6 +1160,13 @@
       "injury": "Back",
       "franchise": 10,
       "team": "Maddison Beer’s Boys"
+     },
+     {
+      "week": 16,
+      "kind": "Out",
+      "injury": "Back",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1189,15 +1197,17 @@
    {
     "season": "2026",
     "from": 14,
-    "to": 15,
+    "to": 16,
     "weeks": [
      14,
-     15
+     15,
+     16
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "LAC",
     "injury": "Back",
     "kinds": [
+     "Out",
      "Questionable"
     ],
     "teams": [
@@ -1214,7 +1224,7 @@
    "status": "Out",
    "injury": "Back",
    "since": null,
-   "streak": 2
+   "streak": 3
   }
  }
 }

@@ -68,8 +68,8 @@
    "best": 9.7,
    "wins": 2,
    "paa": -24.09,
-   "vor": -14.76,
-   "war": -0.17
+   "vor": -13.47,
+   "war": -0.16
   }
  ],
  "totals": {
@@ -81,8 +81,8 @@
   "best": 32.5,
   "wins": 8,
   "paa": -81.27,
-  "vor": -18.06,
-  "war": -0.21
+  "vor": -16.77,
+  "war": -0.2
  },
  "nfl": [
   {
@@ -102,9 +102,9 @@
   {
    "season": "2026",
    "team": "JAX",
-   "g": 14,
-   "pts": 53.6,
-   "rank": 96
+   "g": 15,
+   "pts": 57.1,
+   "rank": 95
   }
  ],
  "history": [
@@ -777,8 +777,8 @@
    "proj": 9.08,
    "won": false,
    "paa": -11.82,
-   "vor": -8.92,
-   "war": -0.10542354611007977
+   "vor": -8.49,
+   "war": -0.10034146933571494
   },
   {
    "season": "2026",
@@ -796,8 +796,8 @@
    "proj": 7.74,
    "won": true,
    "paa": -4.95,
-   "vor": -1.02,
-   "war": -0.01205515886012123
+   "vor": -0.59,
+   "war": -0.006973082085756397
   },
   {
    "season": "2026",
@@ -895,8 +895,8 @@
    "proj": 4.49,
    "won": true,
    "paa": -7.32,
-   "vor": -4.82,
-   "war": -0.05696653500567091
+   "vor": -4.39,
+   "war": -0.05188445823130607
   },
   {
    "season": "2026",
@@ -984,7 +984,7 @@
    "gs": 27,
    "pts": 277.2,
    "ppg": 10.27,
-   "war": -0.24
+   "war": -0.21
   },
   {
    "player": "8134",
@@ -993,12 +993,12 @@
    "gs": 27,
    "pts": 284.5,
    "ppg": 10.54,
-   "war": -0.17
+   "war": -0.15
   },
   {
    "player": "1426",
    "name": "DeAndre Hopkins",
-   "score": 955,
+   "score": 954,
    "gs": 25,
    "pts": 267.1,
    "ppg": 10.68,
@@ -1011,7 +1011,7 @@
    "gs": 25,
    "pts": 274.8,
    "ppg": 10.99,
-   "war": -0.07
+   "war": -0.05
   },
   {
    "player": "4950",
@@ -1051,18 +1051,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.2,
    "digits": 2,
-   "rank": 362,
+   "rank": 351,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -18.1,
+   "value": -16.8,
    "digits": 1,
-   "rank": 366,
+   "rank": 352,
    "of": 432
   },
   {
@@ -1123,7 +1123,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.2,
    "digits": 2,
    "rank": 106,
    "of": 132
@@ -1152,9 +1152,9 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.2,
    "digits": 2,
-   "rank": 39,
+   "rank": 38,
    "of": 52,
    "franchise": 12
   },
@@ -1261,7 +1261,7 @@
  ],
  "hof": {
   "score": 8.5,
-  "rank": 155,
+  "rank": 153,
   "of": 432,
   "war": 0.0,
   "starts": 6.5,
@@ -1590,6 +1590,11 @@
     "lost": 0.0
    }
   ],
-  "now": null
+  "now": {
+   "status": "Questionable",
+   "injury": "Hamstring",
+   "since": null,
+   "streak": 0
+  }
  }
 }

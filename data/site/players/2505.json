@@ -64,8 +64,8 @@
    "best": 23.0,
    "wins": 0,
    "paa": -2.69,
-   "vor": 2.22,
-   "war": 0.03
+   "vor": 1.22,
+   "war": 0.01
   }
  ],
  "totals": {
@@ -77,8 +77,8 @@
   "best": 23.0,
   "wins": 8,
   "paa": -70.47,
-  "vor": -51.22,
-  "war": -0.61
+  "vor": -52.22,
+  "war": -0.62
  },
  "nfl": [
   {
@@ -100,7 +100,7 @@
    "team": "CAR",
    "g": 12,
    "pts": 103.0,
-   "rank": 21
+   "rank": 22
   }
  ],
  "history": [
@@ -862,8 +862,8 @@
    "proj": 7.66,
    "won": false,
    "paa": -10.75,
-   "vor": -6.52,
-   "war": -0.07705846643920629
+   "vor": -6.77,
+   "war": -0.08001316223825561
   },
   {
    "season": "2026",
@@ -881,8 +881,8 @@
    "proj": 6.54,
    "won": false,
    "paa": 11.41,
-   "vor": 14.38,
-   "war": 0.16995410236131694
+   "vor": 14.13,
+   "war": 0.16699940656226764
   },
   {
    "season": "2026",
@@ -900,8 +900,8 @@
    "proj": 8.92,
    "won": false,
    "paa": -3.12,
-   "vor": -4.22,
-   "war": -0.049875265087952536
+   "vor": -4.47,
+   "war": -0.052829960887001856
   },
   {
    "season": "2026",
@@ -919,15 +919,15 @@
    "proj": 8.78,
    "won": false,
    "paa": -0.23,
-   "vor": -1.42,
-   "war": -0.01678267213860014
+   "vor": -1.67,
+   "war": -0.019737367937649464
   }
  ],
  "similar": [
   {
    "player": "6826",
    "name": "Cole Kmet",
-   "score": 963,
+   "score": 965,
    "gs": 22,
    "pts": 161.0,
    "ppg": 7.32,
@@ -936,20 +936,20 @@
   {
    "player": "7600",
    "name": "Pat Freiermuth",
-   "score": 805,
+   "score": 807,
    "gs": 24,
    "pts": 221.2,
    "ppg": 9.22,
-   "war": -0.09
+   "war": -0.12
   },
   {
    "player": "3214",
    "name": "Hunter Henry",
-   "score": 764,
+   "score": 765,
    "gs": 13,
    "pts": 111.2,
    "ppg": 8.55,
-   "war": -0.09
+   "war": -0.11
   },
   {
    "player": "7002",
@@ -958,12 +958,12 @@
    "gs": 10,
    "pts": 73.3,
    "ppg": 7.33,
-   "war": -0.2
+   "war": -0.21
   },
   {
    "player": "1339",
    "name": "Zach Ertz",
-   "score": 715,
+   "score": 714,
    "gs": 9,
    "pts": 66.3,
    "ppg": 7.37,
@@ -997,18 +997,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.61,
+   "value": -0.62,
    "digits": 2,
-   "rank": 416,
+   "rank": 419,
    "of": 432
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -51.2,
+   "value": -52.2,
    "digits": 1,
-   "rank": 416,
+   "rank": 419,
    "of": 432
   },
   {
@@ -1069,7 +1069,7 @@
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.61,
+   "value": -0.62,
    "digits": 2,
    "rank": 49,
    "of": 53
@@ -1098,9 +1098,9 @@
    "group": "Franchise",
    "scope": "Im Stroud Of You",
    "stat": "WAR",
-   "value": -0.26,
+   "value": -0.28,
    "digits": 2,
-   "rank": 78,
+   "rank": 79,
    "of": 84,
    "franchise": 4
   },
@@ -1247,7 +1247,7 @@
  ],
  "hof": {
   "score": 5.75,
-  "rank": 198,
+  "rank": 191,
   "of": 432,
   "war": 0.0,
   "starts": 5.75,
@@ -1725,14 +1725,15 @@
    {
     "season": "2026",
     "nfl": "CAR",
-    "missed": 2,
+    "missed": 3,
     "lost": 0.0,
     "injuries": [
      "Knee"
     ],
     "weeks": [
      14,
-     15
+     15,
+     16
     ],
     "kinds": [
      "Doubtful",
@@ -1749,6 +1750,13 @@
      },
      {
       "week": 15,
+      "kind": "Doubtful",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 16,
       "kind": "Doubtful",
       "injury": "Knee",
       "franchise": null,
@@ -1836,12 +1844,13 @@
    {
     "season": "2026",
     "from": 14,
-    "to": 15,
+    "to": 16,
     "weeks": [
      14,
-     15
+     15,
+     16
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "CAR",
     "injury": "Knee",
     "kinds": [
