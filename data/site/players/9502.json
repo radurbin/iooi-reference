@@ -120,7 +120,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "HOU",
-   "g": 10,
+   "g": 11,
    "gs": 0,
    "pts": 0.0,
    "bench_pts": 73.3,
@@ -133,7 +133,7 @@
   }
  ],
  "totals": {
-  "g": 66,
+  "g": 67,
   "gs": 19,
   "pts": 232.3,
   "bench_pts": 139.9,
@@ -1315,6 +1315,22 @@
    "pts": 11.8,
    "proj": 6.63,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-8-11",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
@@ -1330,7 +1346,7 @@
   {
    "player": "2309",
    "name": "Amari Cooper",
-   "score": 932,
+   "score": 931,
    "gs": 19,
    "pts": 217.2,
    "ppg": 11.43,
@@ -1339,7 +1355,7 @@
   {
    "player": "4037",
    "name": "Chris Godwin Jr.",
-   "score": 891,
+   "score": 890,
    "gs": 19,
    "pts": 256.4,
    "ppg": 13.49,
@@ -1348,7 +1364,7 @@
   {
    "player": "4950",
    "name": "Christian Kirk",
-   "score": 876,
+   "score": 875,
    "gs": 20,
    "pts": 215.66,
    "ppg": 10.78,
@@ -1357,7 +1373,7 @@
   {
    "player": "9487",
    "name": "Parker Washington",
-   "score": 860,
+   "score": 862,
    "gs": 13,
    "pts": 165.4,
    "ppg": 12.72,
@@ -1376,8 +1392,8 @@
    "stat": "Points",
    "value": 232.3,
    "digits": 2,
-   "rank": 145,
-   "of": 432
+   "rank": 148,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1385,8 +1401,8 @@
    "stat": "Games Started",
    "value": 19,
    "digits": 0,
-   "rank": 161,
-   "of": 432
+   "rank": 164,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1394,8 +1410,8 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 195,
-   "of": 432
+   "rank": 193,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1404,7 +1420,7 @@
    "value": 4.8,
    "digits": 1,
    "rank": 200,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1412,8 +1428,8 @@
    "stat": "PAA",
    "value": -21.2,
    "digits": 1,
-   "rank": 288,
-   "of": 432
+   "rank": 289,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1421,8 +1437,8 @@
    "stat": "Best Game",
    "value": 29.6,
    "digits": 2,
-   "rank": 117,
-   "of": 432
+   "rank": 118,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1430,8 +1446,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 12.23,
    "digits": 2,
-   "rank": 126,
-   "of": 260
+   "rank": 127,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1439,8 +1455,8 @@
    "stat": "Bench Points",
    "value": 139.9,
    "digits": 2,
-   "rank": 122,
-   "of": 523
+   "rank": 123,
+   "of": 527
   },
   {
    "group": "Career",
@@ -1448,7 +1464,7 @@
    "stat": "Points",
    "value": 232.3,
    "digits": 2,
-   "rank": 44,
+   "rank": 45,
    "of": 132
   },
   {
@@ -1555,8 +1571,8 @@
    "stat": "Points, 2024",
    "value": 119.4,
    "digits": 2,
-   "rank": 332,
-   "of": 1042,
+   "rank": 338,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1565,15 +1581,15 @@
    "stat": "Points, 2023",
    "value": 112.9,
    "digits": 2,
-   "rank": 353,
-   "of": 1042,
+   "rank": 361,
+   "of": 1046,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 5.35,
   "rank": 199,
-  "of": 432,
+  "of": 434,
   "war": 0.6,
   "starts": 4.75,
   "black_ink": 0.0,
@@ -1908,6 +1924,11 @@
     "2026",
     15,
     5.35
+   ],
+   [
+    "2026",
+    16,
+    5.35
    ]
   ],
   "benchmark": 100
@@ -2177,7 +2198,7 @@
      "IR",
      "Questionable"
     ],
-    "rostered": 6,
+    "rostered": 7,
     "games": [
      {
       "week": 1,
@@ -2225,8 +2246,8 @@
       "week": 16,
       "kind": "Questionable",
       "injury": "Abdomen",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -2408,8 +2429,13 @@
     "kinds": [
      "Questionable"
     ],
-    "teams": [],
-    "rostered": 0,
+    "teams": [
+     {
+      "franchise": 8,
+      "team": "BBL KIZZY"
+     }
+    ],
+    "rostered": 1,
     "lost": 0.0
    }
   ],

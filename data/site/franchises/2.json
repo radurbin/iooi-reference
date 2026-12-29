@@ -115,10 +115,10 @@
    "all_play_l": 60,
    "expected_w": 8.55,
    "playoff_w": 0,
-   "playoff_l": 1,
+   "playoff_l": 2,
    "toilet_w": 0,
    "toilet_l": 0,
-   "finish": null,
+   "finish": 6,
    "transactions": 42,
    "trades": 8,
    "seed": 4,
@@ -126,7 +126,7 @@
    "luck": 0.45,
    "ppg": 141.68,
    "pct": 0.643,
-   "result": null
+   "result": "6th"
   }
  ],
  "totals": {
@@ -141,7 +141,7 @@
   "toilet_w": 2,
   "toilet_l": 3,
   "playoff_w": 1,
-  "playoff_l": 2,
+  "playoff_l": 3,
   "playoff_appearances": 2,
   "championships": [],
   "runner_up": [],
@@ -153,27 +153,27 @@
     "player": "11566",
     "pos": "QB",
     "years": "2024-2026",
-    "g": 46,
-    "gs": 35,
-    "pts": 561.8,
+    "g": 47,
+    "gs": 36,
+    "pts": 575.62,
     "best": 34.42,
     "wins": 17,
-    "paa": -32.11,
-    "vor": 106.6,
-    "war": 1.26
+    "paa": -31.69,
+    "vor": 105.21,
+    "war": 1.24
    },
    {
     "player": "4046",
     "pos": "QB",
     "years": "2023-2024, 2026",
-    "g": 36,
-    "gs": 31,
-    "pts": 532.88,
+    "g": 37,
+    "gs": 32,
+    "pts": 547.22,
     "best": 33.86,
     "wins": 16,
-    "paa": 22.98,
-    "vor": 110.86,
-    "war": 1.31
+    "paa": 23.92,
+    "vor": 109.99,
+    "war": 1.3
    },
    {
     "player": "8112",
@@ -228,6 +228,19 @@
     "war": -0.1
    },
    {
+    "player": "8167",
+    "pos": "WR",
+    "years": "2023-2026",
+    "g": 64,
+    "gs": 29,
+    "pts": 362.66,
+    "best": 32.7,
+    "wins": 13,
+    "paa": -25.32,
+    "vor": 43.91,
+    "war": 0.52
+   },
+   {
     "player": "10859",
     "pos": "TE",
     "years": "2023-2024",
@@ -241,30 +254,30 @@
     "war": 0.67
    },
    {
-    "player": "8167",
-    "pos": "WR",
-    "years": "2023-2026",
-    "g": 63,
-    "gs": 28,
-    "pts": 352.6,
-    "best": 32.7,
-    "wins": 13,
-    "paa": -22.55,
-    "vor": 44.14,
-    "war": 0.52
-   },
-   {
     "player": "8151",
     "pos": "RB",
     "years": "2026",
-    "g": 15,
-    "gs": 11,
-    "pts": 273.0,
+    "g": 16,
+    "gs": 12,
+    "pts": 292.1,
     "best": 38.1,
     "wins": 6,
-    "paa": 102.78,
-    "vor": 147.38,
-    "war": 1.74
+    "paa": 109.56,
+    "vor": 155.06,
+    "war": 1.83
+   },
+   {
+    "player": "12507",
+    "pos": "RB",
+    "years": "2025-2026",
+    "g": 33,
+    "gs": 19,
+    "pts": 259.0,
+    "best": 27.5,
+    "wins": 8,
+    "paa": -31.69,
+    "vor": 67.49,
+    "war": 0.8
    },
    {
     "player": "1945",
@@ -276,21 +289,8 @@
     "best": 24.0,
     "wins": 12,
     "paa": 36.09,
-    "vor": 56.78,
-    "war": 0.67
-   },
-   {
-    "player": "12507",
-    "pos": "RB",
-    "years": "2025-2026",
-    "g": 32,
-    "gs": 18,
-    "pts": 245.9,
-    "best": 27.5,
-    "wins": 8,
-    "paa": -32.47,
-    "vor": 65.81,
-    "war": 0.78
+    "vor": 56.18,
+    "war": 0.66
    },
    {
     "player": "1166",
@@ -341,14 +341,14 @@
     "best": 16.0,
     "wins": 9,
     "paa": -19.96,
-    "vor": -2.1,
-    "war": -0.02
+    "vor": -3.3,
+    "war": -0.04
    },
    {
     "player": "4983",
     "pos": "WR",
     "years": "2025-2026",
-    "g": 32,
+    "g": 33,
     "gs": 17,
     "pts": 189.68,
     "best": 23.1,
@@ -361,7 +361,7 @@
     "player": "11584",
     "pos": "RB",
     "years": "2024, 2026",
-    "g": 13,
+    "g": 14,
     "gs": 8,
     "pts": 176.7,
     "best": 31.2,
@@ -397,6 +397,19 @@
     "war": 0.26
    },
    {
+    "player": "7525",
+    "pos": "WR",
+    "years": "2026",
+    "g": 16,
+    "gs": 9,
+    "pts": 147.5,
+    "best": 43.0,
+    "wins": 5,
+    "paa": 23.47,
+    "vor": 54.89,
+    "war": 0.65
+   },
+   {
     "player": "8259",
     "pos": "K",
     "years": "2023-2024",
@@ -421,19 +434,6 @@
     "paa": -1.09,
     "vor": 26.92,
     "war": 0.32
-   },
-   {
-    "player": "7525",
-    "pos": "WR",
-    "years": "2026",
-    "g": 15,
-    "gs": 8,
-    "pts": 140.1,
-    "best": 43.0,
-    "wins": 5,
-    "paa": 28.9,
-    "vor": 57.78,
-    "war": 0.68
    },
    {
     "player": "12533",
@@ -481,27 +481,27 @@
      "player": "11566",
      "pos": "QB",
      "years": "2024-2026",
-     "g": 46,
-     "gs": 35,
-     "pts": 561.8,
+     "g": 47,
+     "gs": 36,
+     "pts": 575.62,
      "best": 34.42,
      "wins": 17,
-     "paa": -32.11,
-     "vor": 106.6,
-     "war": 1.26
+     "paa": -31.69,
+     "vor": 105.21,
+     "war": 1.24
     },
     {
      "player": "4046",
      "pos": "QB",
      "years": "2023-2024, 2026",
-     "g": 36,
-     "gs": 31,
-     "pts": 532.88,
+     "g": 37,
+     "gs": 32,
+     "pts": 547.22,
      "best": 33.86,
      "wins": 16,
-     "paa": 22.98,
-     "vor": 110.86,
-     "war": 1.31
+     "paa": 23.92,
+     "vor": 109.99,
+     "war": 1.3
     },
     {
      "player": "1166",
@@ -548,14 +548,14 @@
      "player": "8151",
      "pos": "RB",
      "years": "2026",
-     "g": 15,
-     "gs": 11,
-     "pts": 273.0,
+     "g": 16,
+     "gs": 12,
+     "pts": 292.1,
      "best": 38.1,
      "wins": 6,
-     "paa": 102.78,
-     "vor": 147.38,
-     "war": 1.74
+     "paa": 109.56,
+     "vor": 155.06,
+     "war": 1.83
     }
    ],
    "WR": [
@@ -589,13 +589,13 @@
      "player": "8167",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 63,
-     "gs": 28,
-     "pts": 352.6,
+     "g": 64,
+     "gs": 29,
+     "pts": 362.66,
      "best": 32.7,
      "wins": 13,
-     "paa": -22.55,
-     "vor": 44.14,
+     "paa": -25.32,
+     "vor": 43.91,
      "war": 0.52
     }
    ],
@@ -630,7 +630,7 @@
      "player": "7600",
      "pos": "TE",
      "years": "2026",
-     "g": 14,
+     "g": 15,
      "gs": 10,
      "pts": 101.4,
      "best": 21.6,
@@ -651,8 +651,8 @@
      "best": 24.0,
      "wins": 12,
      "paa": 36.09,
-     "vor": 56.78,
-     "war": 0.67
+     "vor": 56.18,
+     "war": 0.66
     },
     {
      "player": "8259",
@@ -668,17 +668,17 @@
      "war": -0.07
     },
     {
-     "player": "12711",
+     "player": "2747",
      "pos": "K",
-     "years": "2025",
-     "g": 6,
-     "gs": 6,
-     "pts": 46.0,
-     "best": 12.0,
-     "wins": 3,
-     "paa": -1.18,
-     "vor": -2.72,
-     "war": -0.03
+     "years": "2024, 2026",
+     "g": 5,
+     "gs": 5,
+     "pts": 49.3,
+     "best": 15.9,
+     "wins": 1,
+     "paa": 8.65,
+     "vor": 4.69,
+     "war": 0.06
     }
    ],
    "DEF": [
@@ -692,8 +692,21 @@
      "best": 16.0,
      "wins": 9,
      "paa": -19.96,
-     "vor": -2.1,
-     "war": -0.02
+     "vor": -3.3,
+     "war": -0.04
+    },
+    {
+     "player": "TB",
+     "pos": "DEF",
+     "years": "2024, 2026",
+     "g": 6,
+     "gs": 5,
+     "pts": 50.0,
+     "best": 17.0,
+     "wins": 3,
+     "paa": 10.7,
+     "vor": 15.61,
+     "war": 0.18
     },
     {
      "player": "LAR",
@@ -705,21 +718,8 @@
      "best": 17.0,
      "wins": 4,
      "paa": 14.43,
-     "vor": 16.49,
+     "vor": 16.09,
      "war": 0.19
-    },
-    {
-     "player": "BAL",
-     "pos": "DEF",
-     "years": "2023, 2025",
-     "g": 11,
-     "gs": 3,
-     "pts": 40.0,
-     "best": 15.0,
-     "wins": 2,
-     "paa": 15.33,
-     "vor": 18.5,
-     "war": 0.22
     }
    ]
   }
@@ -762,8 +762,8 @@
    "signings": 25,
    "adds": 29,
    "releases": 31,
-   "gs": 54,
-   "pts": 611.02
+   "gs": 58,
+   "pts": 667.62
   }
  ],
  "best_games": [
@@ -1241,7 +1241,7 @@
    "list": "Most Points by a Player in a Season",
    "scope": 2,
    "rank": 1,
-   "value": "273.00",
+   "value": "292.10",
    "href": "franchise.html?id=2#franchise-records",
    "player": "8151",
    "season": "2026",
@@ -1252,7 +1252,7 @@
    "list": "Career Points",
    "scope": 2,
    "rank": 1,
-   "value": "561.80",
+   "value": "575.62",
    "href": "franchise.html?id=2#all-time-leaders",
    "player": "11566",
    "franchise": 2
@@ -1368,9 +1368,9 @@
    {
     "season": "2026",
     "team": "Storm FC",
-    "games": 55,
-    "players": 15,
-    "lost": 106.29,
+    "games": 58,
+    "players": 16,
+    "lost": 115.73,
     "rank": 3,
     "games_rank": 3,
     "of": 12,
@@ -1446,6 +1446,22 @@
     ]
    },
    {
+    "player": "12487",
+    "name": "Terrance Ferguson",
+    "pos": "TE",
+    "missed": 12,
+    "lost": 0.0,
+    "injuries": [
+     "Ankle"
+    ],
+    "kinds": [
+     "IR"
+    ],
+    "seasons": [
+     "2026"
+    ]
+   },
+   {
     "player": "11566",
     "name": "Jayden Daniels",
     "pos": "QB",
@@ -1481,22 +1497,6 @@
     "seasons": [
      "2023",
      "2024"
-    ]
-   },
-   {
-    "player": "12487",
-    "name": "Terrance Ferguson",
-    "pos": "TE",
-    "missed": 11,
-    "lost": 0.0,
-    "injuries": [
-     "Ankle"
-    ],
-    "kinds": [
-     "IR"
-    ],
-    "seasons": [
-     "2026"
     ]
    },
    {
@@ -1670,10 +1670,10 @@
   "total": {
    "franchise": 2,
    "name": "Storm FC",
-   "games": 215,
-   "lost": 358.95,
+   "games": 218,
+   "lost": 368.39,
    "seasons": 4,
-   "per_season": 89.74,
+   "per_season": 92.1,
    "worst": "2025"
   }
  }

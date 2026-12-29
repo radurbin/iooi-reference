@@ -78,29 +78,29 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "ATL",
-   "g": 15,
-   "gs": 14,
+   "g": 16,
+   "gs": 15,
    "pts": 290.9,
    "bench_pts": 0.0,
-   "ppg": 20.78,
+   "ppg": 19.39,
    "best": 38.2,
    "wins": 4,
-   "paa": 66.61,
-   "vor": 131.02,
-   "war": 1.55
+   "paa": 54.29,
+   "vor": 119.6,
+   "war": 1.41
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 60,
+  "g": 67,
+  "gs": 61,
   "pts": 1130.6,
   "bench_pts": 0.0,
-  "ppg": 18.84,
+  "ppg": 18.53,
   "best": 38.2,
   "wins": 23,
-  "paa": 269.75,
-  "vor": 534.74,
-  "war": 6.32
+  "paa": 257.43,
+  "vor": 523.32,
+  "war": 6.19
  },
  "nfl": [
   {
@@ -1388,53 +1388,72 @@
    "paa": -1.52,
    "vor": 2.38,
    "war": 0.028128704006949532
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-9-10",
+   "kind": "toilet",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": "RB",
+   "started": true,
+   "pts": 0.0,
+   "proj": null,
+   "won": false,
+   "paa": -12.32,
+   "vor": -11.42,
+   "war": -0.13497050410057299
   }
  ],
  "similar": [
   {
    "player": "3198",
    "name": "Derrick Henry",
-   "score": 776,
-   "gs": 62,
-   "pts": 1036.34,
-   "ppg": 16.72,
-   "war": 5.0
+   "score": 781,
+   "gs": 63,
+   "pts": 1038.44,
+   "ppg": 16.48,
+   "war": 4.89
   },
   {
    "player": "8138",
    "name": "James Cook III",
-   "score": 719,
-   "gs": 53,
-   "pts": 931.5,
-   "ppg": 17.58,
-   "war": 4.78
-  },
-  {
-   "player": "9221",
-   "name": "Jahmyr Gibbs",
-   "score": 677,
-   "gs": 57,
-   "pts": 1255.1,
-   "ppg": 22.02,
-   "war": 8.2
-  },
-  {
-   "player": "4034",
-   "name": "Christian McCaffrey",
-   "score": 638,
-   "gs": 50,
-   "pts": 1162.05,
-   "ppg": 23.24,
-   "war": 7.78
+   "score": 745,
+   "gs": 54,
+   "pts": 946.7,
+   "ppg": 17.53,
+   "war": 4.82
   },
   {
    "player": "8150",
    "name": "Kyren Williams",
-   "score": 632,
+   "score": 642,
    "gs": 50,
    "pts": 862.9,
    "ppg": 17.26,
    "war": 4.4
+  },
+  {
+   "player": "4034",
+   "name": "Christian McCaffrey",
+   "score": 629,
+   "gs": 51,
+   "pts": 1172.75,
+   "ppg": 23.0,
+   "war": 7.77
+  },
+  {
+   "player": "9221",
+   "name": "Jahmyr Gibbs",
+   "score": 629,
+   "gs": 58,
+   "pts": 1282.0,
+   "ppg": 22.1,
+   "war": 8.38
   }
  ],
  "status": {
@@ -1449,44 +1468,44 @@
    "stat": "Points",
    "value": 1130.6,
    "digits": 2,
-   "rank": 4,
-   "of": 432
+   "rank": 5,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 60,
+   "value": 61,
    "digits": 0,
    "rank": 3,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 6.32,
+   "value": 6.19,
    "digits": 2,
    "rank": 4,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 534.7,
+   "value": 523.3,
    "digits": 1,
    "rank": 4,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 269.8,
+   "value": 257.4,
    "digits": 1,
    "rank": 10,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1495,16 +1514,16 @@
    "value": 38.2,
    "digits": 2,
    "rank": 44,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 18.84,
+   "value": 18.53,
    "digits": 2,
-   "rank": 17,
-   "of": 260
+   "rank": 19,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1513,25 +1532,25 @@
    "value": 1130.6,
    "digits": 2,
    "rank": 3,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 60,
+   "value": 61,
    "digits": 0,
    "rank": 2,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 6.32,
+   "value": 6.19,
    "digits": 2,
    "rank": 3,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Franchise",
@@ -1547,7 +1566,7 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Games Started",
-   "value": 60,
+   "value": 61,
    "digits": 0,
    "rank": 1,
    "of": 70,
@@ -1557,7 +1576,7 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": 6.32,
+   "value": 6.18,
    "digits": 2,
    "rank": 1,
    "of": 70,
@@ -1639,8 +1658,8 @@
    "stat": "Points",
    "value": 290.9,
    "digits": 2,
-   "rank": 10,
-   "of": 265,
+   "rank": 11,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1649,8 +1668,8 @@
    "stat": "Points",
    "value": 290.9,
    "digits": 2,
-   "rank": 4,
-   "of": 63,
+   "rank": 5,
+   "of": 64,
    "season": "2026"
   },
   {
@@ -1659,8 +1678,8 @@
    "stat": "Points, 2025",
    "value": 323.6,
    "digits": 2,
-   "rank": 19,
-   "of": 1042,
+   "rank": 21,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1669,8 +1688,8 @@
    "stat": "Points, 2024",
    "value": 295.9,
    "digits": 2,
-   "rank": 36,
-   "of": 1042,
+   "rank": 38,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1679,8 +1698,8 @@
    "stat": "Points, 2026",
    "value": 290.9,
    "digits": 2,
-   "rank": 40,
-   "of": 1042,
+   "rank": 41,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1689,17 +1708,17 @@
    "stat": "Points, 2023",
    "value": 220.2,
    "digits": 2,
-   "rank": 119,
-   "of": 1042,
+   "rank": 125,
+   "of": 1046,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 90.2,
+  "score": 89.15,
   "rank": 5,
-  "of": 432,
-  "war": 63.2,
-  "starts": 15.0,
+  "of": 434,
+  "war": 61.9,
+  "starts": 15.25,
   "black_ink": 0.0,
   "awards": 12.0,
   "history": [
@@ -2032,6 +2051,11 @@
     "2026",
     15,
     90.2
+   ],
+   [
+    "2026",
+    16,
+    89.15
    ]
   ],
   "benchmark": 100
@@ -2062,7 +2086,7 @@
    "list": "Career Starts",
    "scope": 9,
    "rank": 1,
-   "value": "60",
+   "value": "61",
    "href": "franchise.html?id=9#all-time-leaders",
    "player": "9509",
    "franchise": 9
@@ -2071,7 +2095,7 @@
    "list": "Career WAR",
    "scope": 9,
    "rank": 1,
-   "value": "6.32",
+   "value": "6.18",
    "href": "franchise.html?id=9#all-time-leaders",
    "player": "9509",
    "franchise": 9
@@ -2083,7 +2107,7 @@
     "season": "2026",
     "nfl": "ATL",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 9.36,
     "injuries": [
      "Knee"
     ],
@@ -2093,14 +2117,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 16,
       "kind": "Out",
       "injury": "Knee",
-      "franchise": null,
-      "team": null
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
      }
     ]
    }
@@ -2119,9 +2143,14 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 9,
+      "team": "Clandestine Ball Busters"
+     }
+    ],
+    "rostered": 1,
+    "lost": 9.36
    }
   ],
   "now": {

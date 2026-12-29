@@ -72,29 +72,29 @@
    "franchise": 3,
    "team": "Kolkata Kommies",
    "nfl": "DAL",
-   "g": 15,
-   "gs": 13,
-   "pts": 255.4,
+   "g": 16,
+   "gs": 14,
+   "pts": 262.4,
    "bench_pts": 0.0,
-   "ppg": 19.65,
+   "ppg": 18.74,
    "best": 36.2,
    "wins": 9,
-   "paa": 46.08,
-   "vor": 106.94,
-   "war": 1.26
+   "paa": 40.76,
+   "vor": 102.52,
+   "war": 1.21
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 47,
-  "pts": 665.8,
+  "g": 67,
+  "gs": 48,
+  "pts": 672.8,
   "bench_pts": 124.0,
-  "ppg": 14.17,
+  "ppg": 14.02,
   "best": 36.2,
   "wins": 21,
-  "paa": -2.1,
-  "vor": 190.44,
-  "war": 2.25
+  "paa": -7.42,
+  "vor": 186.02,
+  "war": 2.2
  },
  "nfl": [
   {
@@ -1337,35 +1337,54 @@
    "pts": 11.3,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-3-5",
+   "kind": "winners",
+   "franchise": 3,
+   "team": "Kolkata Kommies",
+   "opp": 5,
+   "opp_team": "St. Brown VS Board💍",
+   "slot": "RB",
+   "started": true,
+   "pts": 7.0,
+   "proj": 16.72,
+   "won": false,
+   "paa": -5.32,
+   "vor": -4.42,
+   "war": -0.05223902172719199
   }
  ],
  "similar": [
   {
    "player": "5967",
    "name": "Tony Pollard",
-   "score": 922,
-   "gs": 46,
-   "pts": 620.2,
-   "ppg": 13.48,
-   "war": 1.83
+   "score": 954,
+   "gs": 47,
+   "pts": 642.6,
+   "ppg": 13.67,
+   "war": 1.96
   },
   {
    "player": "7543",
    "name": "Travis Etienne Jr.",
-   "score": 906,
-   "gs": 42,
-   "pts": 602.2,
-   "ppg": 14.34,
-   "war": 2.29
+   "score": 908,
+   "gs": 43,
+   "pts": 610.3,
+   "ppg": 14.19,
+   "war": 2.25
   },
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 903,
-   "gs": 51,
-   "pts": 725.91,
-   "ppg": 14.23,
-   "war": 2.71
+   "score": 900,
+   "gs": 52,
+   "pts": 736.01,
+   "ppg": 14.15,
+   "war": 2.69
   },
   {
    "player": "5892",
@@ -1379,7 +1398,7 @@
   {
    "player": "6790",
    "name": "D'Andre Swift",
-   "score": 854,
+   "score": 867,
    "gs": 54,
    "pts": 766.2,
    "ppg": 14.19,
@@ -1396,46 +1415,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 665.8,
+   "value": 672.8,
    "digits": 2,
    "rank": 46,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
    "rank": 35,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 2.25,
+   "value": 2.2,
    "digits": 2,
    "rank": 40,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 190.4,
+   "value": 186.0,
    "digits": 1,
-   "rank": 40,
-   "of": 432
+   "rank": 41,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -2.1,
+   "value": -7.4,
    "digits": 1,
-   "rank": 142,
-   "of": 432
+   "rank": 187,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1444,16 +1463,16 @@
    "value": 36.2,
    "digits": 2,
    "rank": 57,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.17,
+   "value": 14.02,
    "digits": 2,
-   "rank": 82,
-   "of": 260
+   "rank": 81,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1461,71 +1480,71 @@
    "stat": "Bench Points",
    "value": 124.0,
    "digits": 2,
-   "rank": 149,
-   "of": 523
+   "rank": 155,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 665.8,
+   "value": 672.8,
    "digits": 2,
    "rank": 15,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
    "rank": 13,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 2.25,
+   "value": 2.2,
    "digits": 2,
    "rank": 18,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Points",
-   "value": 442.9,
+   "value": 449.9,
    "digits": 2,
    "rank": 3,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Games Started",
-   "value": 26,
+   "value": 27,
    "digits": 0,
    "rank": 5,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "WAR",
-   "value": 2.16,
+   "value": 2.11,
    "digits": 2,
    "rank": 3,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
    "group": "Franchise",
    "scope": "Kolkata Kommies",
    "stat": "Points, RBs",
-   "value": 442.9,
+   "value": 449.9,
    "digits": 2,
    "rank": 1,
    "of": 15,
@@ -1635,30 +1654,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 255.4,
+   "value": 262.4,
    "digits": 2,
-   "rank": 19,
-   "of": 265,
+   "rank": 20,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 255.4,
+   "value": 262.4,
    "digits": 2,
    "rank": 9,
-   "of": 63,
+   "of": 64,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 255.4,
+   "value": 262.4,
    "digits": 2,
-   "rank": 73,
-   "of": 1042,
+   "rank": 70,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1667,8 +1686,8 @@
    "stat": "Points, 2025",
    "value": 187.5,
    "digits": 2,
-   "rank": 182,
-   "of": 1042,
+   "rank": 185,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1677,8 +1696,8 @@
    "stat": "Points, 2023",
    "value": 158.7,
    "digits": 2,
-   "rank": 236,
-   "of": 1042,
+   "rank": 240,
+   "of": 1046,
    "season": "2023"
   },
   {
@@ -1687,17 +1706,17 @@
    "stat": "Points, 2024",
    "value": 64.2,
    "digits": 2,
-   "rank": 524,
-   "of": 1042,
+   "rank": 527,
+   "of": 1046,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 34.25,
-  "rank": 42,
-  "of": 432,
-  "war": 22.5,
-  "starts": 11.75,
+  "score": 34.0,
+  "rank": 43,
+  "of": 434,
+  "war": 22.0,
+  "starts": 12.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2030,6 +2049,11 @@
     "2026",
     15,
     34.25
+   ],
+   [
+    "2026",
+    16,
+    34.0
    ]
   ],
   "benchmark": 100

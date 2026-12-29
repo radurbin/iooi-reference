@@ -70,13 +70,13 @@
    "t": 0,
    "pf": 1971.17,
    "pa": 1910.61,
-   "playoff_w": 0,
+   "playoff_w": 1,
    "playoff_l": 1,
    "pct": 0.429,
    "transactions": 42,
    "trades": 3,
    "partial_season": false,
-   "result": null
+   "result": "5th"
   }
  ],
  "totals": {
@@ -85,7 +85,7 @@
   "t": 0,
   "pf": 7484.41,
   "pa": 7200.02,
-  "playoff_w": 2,
+  "playoff_w": 3,
   "playoff_l": 3,
   "pct": 0.5,
   "transactions": 108,
@@ -105,20 +105,20 @@
     "name": "Dak Prescott",
     "pos": "QB",
     "years": "2023-2026",
-    "g": 66,
-    "gs": 49,
-    "pts": 982.02,
+    "g": 67,
+    "gs": 50,
+    "pts": 1002.0,
     "best": 37.86,
-    "wins": 27,
-    "vor": 317.6,
-    "war": 3.75
+    "wins": 28,
+    "vor": 322.37,
+    "war": 3.81
    },
    {
     "player": "9493",
     "name": "Puka Nacua",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 65,
+    "g": 66,
     "gs": 43,
     "pts": 893.6,
     "best": 46.5,
@@ -131,13 +131,13 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "years": "2024-2026",
-    "g": 49,
-    "gs": 36,
-    "pts": 557.2,
+    "g": 50,
+    "gs": 37,
+    "pts": 576.3,
     "best": 43.3,
-    "wins": 13,
-    "vor": 219.63,
-    "war": 2.6
+    "wins": 14,
+    "vor": 229.86,
+    "war": 2.72
    },
    {
     "player": "6813",
@@ -153,6 +153,19 @@
     "war": 3.33
    },
    {
+    "player": "11635",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "years": "2024-2026",
+    "g": 50,
+    "gs": 38,
+    "pts": 457.35,
+    "best": 29.4,
+    "wins": 17,
+    "vor": 46.17,
+    "war": 0.55
+   },
+   {
     "player": "3321",
     "name": "Tyreek Hill",
     "pos": "WR",
@@ -166,24 +179,11 @@
     "war": 1.94
    },
    {
-    "player": "11635",
-    "name": "Ladd McConkey",
-    "pos": "WR",
-    "years": "2024-2026",
-    "g": 49,
-    "gs": 37,
-    "pts": 447.15,
-    "best": 29.4,
-    "wins": 16,
-    "vor": 46.26,
-    "war": 0.55
-   },
-   {
     "player": "6819",
     "name": "Michael Pittman Jr.",
     "pos": "WR",
     "years": "2023-2025",
-    "g": 66,
+    "g": 67,
     "gs": 33,
     "pts": 445.1,
     "best": 27.5,
@@ -209,13 +209,13 @@
     "name": "Jaylen Warren",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 32,
-    "gs": 25,
-    "pts": 349.4,
+    "g": 33,
+    "gs": 26,
+    "pts": 356.3,
     "best": 38.3,
-    "wins": 14,
-    "vor": 95.03,
-    "war": 1.12
+    "wins": 15,
+    "vor": 90.51,
+    "war": 1.07
    },
    {
     "player": "7528",
@@ -235,7 +235,7 @@
     "name": "Quinshon Judkins",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 32,
+    "g": 33,
     "gs": 21,
     "pts": 257.4,
     "best": 26.4,
@@ -287,7 +287,7 @@
     "name": "Jaxson Dart",
     "pos": "QB",
     "years": "2025-2026",
-    "g": 32,
+    "g": 33,
     "gs": 11,
     "pts": 207.7,
     "best": 28.42,
@@ -313,13 +313,13 @@
     "name": "Jonah Coleman",
     "pos": "RB",
     "years": "2026",
-    "g": 15,
-    "gs": 7,
-    "pts": 145.6,
+    "g": 16,
+    "gs": 8,
+    "pts": 154.8,
     "best": 37.3,
-    "wins": 4,
-    "vor": 65.66,
-    "war": 0.78
+    "wins": 5,
+    "vor": 63.44,
+    "war": 0.75
    },
    {
     "player": "12711",
@@ -331,8 +331,8 @@
     "pts": 136.3,
     "best": 15.2,
     "wins": 10,
-    "vor": 18.22,
-    "war": 0.22
+    "vor": 17.22,
+    "war": 0.2
    },
    {
     "player": "5987",
@@ -378,13 +378,13 @@
     "name": "Ka'imi Fairbairn",
     "pos": "K",
     "years": "2026",
-    "g": 10,
-    "gs": 9,
-    "pts": 100.6,
+    "g": 11,
+    "gs": 10,
+    "pts": 104.8,
     "best": 18.1,
-    "wins": 3,
-    "vor": 19.6,
-    "war": 0.23
+    "wins": 4,
+    "vor": 12.8,
+    "war": 0.15
    },
    {
     "player": "2505",
@@ -409,7 +409,7 @@
     "pts": 95.0,
     "best": 18.0,
     "wins": 2,
-    "vor": -11.77,
+    "vor": -12.17,
     "war": -0.14
    },
    {
@@ -417,13 +417,13 @@
     "name": "Green Bay Packers",
     "pos": "DEF",
     "years": "2023, 2026",
-    "g": 15,
+    "g": 16,
     "gs": 14,
     "pts": 93.0,
     "best": 16.0,
     "wins": 10,
-    "vor": -9.66,
-    "war": -0.11
+    "vor": -10.06,
+    "war": -0.12
    }
   ],
   "by_pos": {
@@ -433,13 +433,13 @@
      "name": "Dak Prescott",
      "pos": "QB",
      "years": "2023-2026",
-     "g": 66,
-     "gs": 49,
-     "pts": 982.02,
+     "g": 67,
+     "gs": 50,
+     "pts": 1002.0,
      "best": 37.86,
-     "wins": 27,
-     "vor": 317.6,
-     "war": 3.75
+     "wins": 28,
+     "vor": 322.37,
+     "war": 3.81
     },
     {
      "player": "1234",
@@ -459,7 +459,7 @@
      "name": "Jaxson Dart",
      "pos": "QB",
      "years": "2025-2026",
-     "g": 32,
+     "g": 33,
      "gs": 11,
      "pts": 207.7,
      "best": 28.42,
@@ -487,13 +487,13 @@
      "name": "Jaylen Warren",
      "pos": "RB",
      "years": "2025-2026",
-     "g": 32,
-     "gs": 25,
-     "pts": 349.4,
+     "g": 33,
+     "gs": 26,
+     "pts": 356.3,
      "best": 38.3,
-     "wins": 14,
-     "vor": 95.03,
-     "war": 1.12
+     "wins": 15,
+     "vor": 90.51,
+     "war": 1.07
     },
     {
      "player": "7528",
@@ -515,13 +515,26 @@
      "name": "Puka Nacua",
      "pos": "WR",
      "years": "2023-2026",
-     "g": 65,
+     "g": 66,
      "gs": 43,
      "pts": 893.6,
      "best": 46.5,
      "wins": 22,
      "vor": 406.22,
      "war": 4.8
+    },
+    {
+     "player": "11635",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "years": "2024-2026",
+     "g": 50,
+     "gs": 38,
+     "pts": 457.35,
+     "best": 29.4,
+     "wins": 17,
+     "vor": 46.17,
+     "war": 0.55
     },
     {
      "player": "3321",
@@ -535,19 +548,6 @@
      "wins": 10,
      "vor": 164.55,
      "war": 1.94
-    },
-    {
-     "player": "11635",
-     "name": "Ladd McConkey",
-     "pos": "WR",
-     "years": "2024-2026",
-     "g": 49,
-     "gs": 37,
-     "pts": 447.15,
-     "best": 29.4,
-     "wins": 16,
-     "vor": 46.26,
-     "war": 0.55
     }
    ],
    "TE": [
@@ -556,13 +556,13 @@
      "name": "Brock Bowers",
      "pos": "TE",
      "years": "2024-2026",
-     "g": 49,
-     "gs": 36,
-     "pts": 557.2,
+     "g": 50,
+     "gs": 37,
+     "pts": 576.3,
      "best": 43.3,
-     "wins": 13,
-     "vor": 219.63,
-     "war": 2.6
+     "wins": 14,
+     "vor": 229.86,
+     "war": 2.72
     },
     {
      "player": "7600",
@@ -615,21 +615,21 @@
      "pts": 136.3,
      "best": 15.2,
      "wins": 10,
-     "vor": 18.22,
-     "war": 0.22
+     "vor": 17.22,
+     "war": 0.2
     },
     {
      "player": "3451",
      "name": "Ka'imi Fairbairn",
      "pos": "K",
      "years": "2026",
-     "g": 10,
-     "gs": 9,
-     "pts": 100.6,
+     "g": 11,
+     "gs": 10,
+     "pts": 104.8,
      "best": 18.1,
-     "wins": 3,
-     "vor": 19.6,
-     "war": 0.23
+     "wins": 4,
+     "vor": 12.8,
+     "war": 0.15
     }
    ],
    "DEF": [
@@ -643,7 +643,7 @@
      "pts": 95.0,
      "best": 18.0,
      "wins": 2,
-     "vor": -11.77,
+     "vor": -12.17,
      "war": -0.14
     },
     {
@@ -651,13 +651,13 @@
      "name": "Green Bay Packers",
      "pos": "DEF",
      "years": "2023, 2026",
-     "g": 15,
+     "g": 16,
      "gs": 14,
      "pts": 93.0,
      "best": 16.0,
      "wins": 10,
-     "vor": -9.66,
-     "war": -0.11
+     "vor": -10.06,
+     "war": -0.12
     },
     {
      "player": "PIT",
@@ -669,7 +669,7 @@
      "pts": 50.0,
      "best": 20.0,
      "wins": 2,
-     "vor": 28.18,
+     "vor": 27.78,
      "war": 0.33
     }
    ]
@@ -682,13 +682,13 @@
    "name": "Dak Prescott",
    "pos": "QB",
    "years": "2023-2026",
-   "g": 66,
-   "gs": 49,
-   "pts": 982.02,
+   "g": 67,
+   "gs": 50,
+   "pts": 1002.0,
    "best": 37.86,
-   "wins": 27,
-   "vor": 317.6,
-   "war": 3.75
+   "wins": 28,
+   "vor": 322.37,
+   "war": 3.81
   },
   {
    "slot": "RB",
@@ -710,13 +710,13 @@
    "name": "Jaylen Warren",
    "pos": "RB",
    "years": "2025-2026",
-   "g": 32,
-   "gs": 25,
-   "pts": 349.4,
+   "g": 33,
+   "gs": 26,
+   "pts": 356.3,
    "best": 38.3,
-   "wins": 14,
-   "vor": 95.03,
-   "war": 1.12
+   "wins": 15,
+   "vor": 90.51,
+   "war": 1.07
   },
   {
    "slot": "WR",
@@ -724,7 +724,7 @@
    "name": "Puka Nacua",
    "pos": "WR",
    "years": "2023-2026",
-   "g": 65,
+   "g": 66,
    "gs": 43,
    "pts": 893.6,
    "best": 46.5,
@@ -734,6 +734,34 @@
   },
   {
    "slot": "WR",
+   "player": "11635",
+   "name": "Ladd McConkey",
+   "pos": "WR",
+   "years": "2024-2026",
+   "g": 50,
+   "gs": 38,
+   "pts": 457.35,
+   "best": 29.4,
+   "wins": 17,
+   "vor": 46.17,
+   "war": 0.55
+  },
+  {
+   "slot": "TE",
+   "player": "11604",
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "years": "2024-2026",
+   "g": 50,
+   "gs": 37,
+   "pts": 576.3,
+   "best": 43.3,
+   "wins": 14,
+   "vor": 229.86,
+   "war": 2.72
+  },
+  {
+   "slot": "FLEX",
    "player": "3321",
    "name": "Tyreek Hill",
    "pos": "WR",
@@ -747,40 +775,12 @@
    "war": 1.94
   },
   {
-   "slot": "TE",
-   "player": "11604",
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "years": "2024-2026",
-   "g": 49,
-   "gs": 36,
-   "pts": 557.2,
-   "best": 43.3,
-   "wins": 13,
-   "vor": 219.63,
-   "war": 2.6
-  },
-  {
-   "slot": "FLEX",
-   "player": "11635",
-   "name": "Ladd McConkey",
-   "pos": "WR",
-   "years": "2024-2026",
-   "g": 49,
-   "gs": 37,
-   "pts": 447.15,
-   "best": 29.4,
-   "wins": 16,
-   "vor": 46.26,
-   "war": 0.55
-  },
-  {
    "slot": "SUPER_FLEX",
    "player": "6819",
    "name": "Michael Pittman Jr.",
    "pos": "WR",
    "years": "2023-2025",
-   "g": 66,
+   "g": 67,
    "gs": 33,
    "pts": 445.1,
    "best": 27.5,
@@ -813,7 +813,7 @@
    "pts": 95.0,
    "best": 18.0,
    "wins": 2,
-   "vor": -11.77,
+   "vor": -12.17,
    "war": -0.14
   }
  ],
@@ -1006,6 +1006,17 @@
    "team": "the dart side 🛸"
   },
   {
+   "player": "4147",
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "pts": 33.6,
+   "game": "2026-16-2-7",
+   "season": "2026",
+   "week": 16,
+   "franchise": 7,
+   "team": "the dart side 🛸💍"
+  },
+  {
    "player": "10232",
    "name": "Michael Wilson",
    "pos": "WR",
@@ -1081,17 +1092,6 @@
    "week": 5,
    "franchise": 7,
    "team": "the dart side 🛸"
-  },
-  {
-   "player": "6813",
-   "name": "Jonathan Taylor",
-   "pos": "RB",
-   "pts": 31.6,
-   "game": "2026-02-7-9",
-   "season": "2026",
-   "week": 2,
-   "franchise": 7,
-   "team": "the dart side 🛸💍"
   }
  ],
  "records_held": [
@@ -1265,9 +1265,9 @@
    "season": "2026",
    "franchise": 7,
    "team": "the dart side 🛸💍",
-   "games": 50,
+   "games": 53,
    "players": 13,
-   "lost": 143.92,
+   "lost": 160.4,
    "rank": 1,
    "of": 12
   }
@@ -1345,8 +1345,8 @@
    "player": "12508",
    "name": "Jaxson Dart",
    "pos": "QB",
-   "missed": 14,
-   "lost": 28.34,
+   "missed": 15,
+   "lost": 29.78,
    "injuries": [
     "Knee - Meniscus",
     "Knee",
@@ -1377,13 +1377,13 @@
    "player": "9493",
    "name": "Puka Nacua",
    "pos": "WR",
-   "missed": 10,
-   "lost": 108.23,
+   "missed": 11,
+   "lost": 123.27,
    "injuries": [
     "Knee",
     "Hip",
-    "Ankle",
-    "Knee - MCL"
+    "Knee - MCL",
+    "Ankle"
    ],
    "kinds": [
     "Doubtful",
@@ -1512,6 +1512,38 @@
    ]
   },
   {
+   "player": "12505",
+   "name": "Jalen Royals",
+   "pos": "WR",
+   "missed": 7,
+   "lost": 0.0,
+   "injuries": [
+    "Ankle",
+    "Knee"
+   ],
+   "kinds": [
+    "IR",
+    "Out",
+    "Questionable"
+   ],
+   "seasons": [
+    "2025",
+    "2026"
+   ],
+   "teams": [
+    {
+     "season": "2025",
+     "franchise": 7,
+     "team": "brock bow to me 😤"
+    },
+    {
+     "season": "2026",
+     "franchise": 7,
+     "team": "the dart side 🛸💍"
+    }
+   ]
+  },
+  {
    "player": "5185",
    "name": "Allen Lazard",
    "pos": "WR",
@@ -1561,38 +1593,6 @@
     "2026"
    ],
    "teams": [
-    {
-     "season": "2026",
-     "franchise": 7,
-     "team": "the dart side 🛸💍"
-    }
-   ]
-  },
-  {
-   "player": "12505",
-   "name": "Jalen Royals",
-   "pos": "WR",
-   "missed": 6,
-   "lost": 0.0,
-   "injuries": [
-    "Knee",
-    "Ankle"
-   ],
-   "kinds": [
-    "IR",
-    "Out",
-    "Questionable"
-   ],
-   "seasons": [
-    "2025",
-    "2026"
-   ],
-   "teams": [
-    {
-     "season": "2025",
-     "franchise": 7,
-     "team": "brock bow to me 😤"
-    },
     {
      "season": "2026",
      "franchise": 7,

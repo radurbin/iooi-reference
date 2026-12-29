@@ -72,29 +72,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "TB",
-   "g": 15,
-   "gs": 10,
-   "pts": 137.18,
+   "g": 16,
+   "gs": 11,
+   "pts": 151.56,
    "bench_pts": 0.0,
-   "ppg": 13.72,
+   "ppg": 13.78,
    "best": 28.24,
    "wins": 2,
-   "paa": -29.91,
-   "vor": -14.92,
-   "war": -0.18
+   "paa": -28.93,
+   "vor": -15.75,
+   "war": -0.19
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 51,
-  "pts": 815.88,
+  "g": 67,
+  "gs": 52,
+  "pts": 830.26,
   "bench_pts": 109.26,
-  "ppg": 16.0,
+  "ppg": 15.97,
   "best": 28.24,
   "wins": 14,
-  "paa": -33.61,
-  "vor": 134.06,
-  "war": 1.58
+  "paa": -32.63,
+  "vor": 133.23,
+  "war": 1.57
  },
  "nfl": [
   {
@@ -1373,53 +1373,72 @@
    "pts": 4.28,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-4-12",
+   "kind": "toilet",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": "QB",
+   "started": true,
+   "pts": 14.38,
+   "proj": 15.06,
+   "won": false,
+   "paa": 0.98,
+   "vor": -0.83,
+   "war": -0.009809590052843745
   }
  ],
  "similar": [
   {
-   "player": "6797",
-   "name": "Justin Herbert",
-   "score": 924,
-   "gs": 53,
-   "pts": 867.44,
-   "ppg": 16.37,
-   "war": 1.95
-  },
-  {
    "player": "421",
    "name": "Matthew Stafford",
-   "score": 923,
+   "score": 940,
    "gs": 55,
    "pts": 873.86,
    "ppg": 15.89,
    "war": 1.75
   },
   {
+   "player": "6797",
+   "name": "Justin Herbert",
+   "score": 932,
+   "gs": 53,
+   "pts": 867.44,
+   "ppg": 16.37,
+   "war": 1.95
+  },
+  {
    "player": "9758",
    "name": "C.J. Stroud",
-   "score": 908,
-   "gs": 46,
-   "pts": 760.3,
-   "ppg": 16.53,
-   "war": 1.5
+   "score": 910,
+   "gs": 47,
+   "pts": 774.86,
+   "ppg": 16.49,
+   "war": 1.49
   },
   {
    "player": "7523",
    "name": "Trevor Lawrence",
-   "score": 836,
-   "gs": 44,
-   "pts": 768.36,
-   "ppg": 17.46,
-   "war": 2.11
+   "score": 839,
+   "gs": 45,
+   "pts": 782.4,
+   "ppg": 17.39,
+   "war": 2.1
   },
   {
    "player": "11560",
    "name": "Caleb Williams",
-   "score": 808,
-   "gs": 41,
-   "pts": 690.2,
-   "ppg": 16.83,
-   "war": 1.98
+   "score": 814,
+   "gs": 42,
+   "pts": 698.1,
+   "ppg": 16.62,
+   "war": 1.9
   }
  ],
  "status": {
@@ -1432,46 +1451,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 815.88,
+   "value": 830.26,
    "digits": 2,
    "rank": 26,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 51,
+   "value": 52,
    "digits": 0,
-   "rank": 22,
-   "of": 432
+   "rank": 21,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.58,
+   "value": 1.57,
    "digits": 2,
-   "rank": 61,
-   "of": 432
+   "rank": 60,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 134.1,
+   "value": 133.2,
    "digits": 1,
-   "rank": 61,
-   "of": 432
+   "rank": 60,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -33.6,
+   "value": -32.6,
    "digits": 1,
-   "rank": 335,
-   "of": 432
+   "rank": 332,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1479,17 +1498,17 @@
    "stat": "Best Game",
    "value": 28.24,
    "digits": 2,
-   "rank": 131,
-   "of": 432
+   "rank": 132,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 16.0,
+   "value": 15.97,
    "digits": 2,
    "rank": 49,
-   "of": 260
+   "of": 263
   },
   {
    "group": "Career",
@@ -1497,14 +1516,14 @@
    "stat": "Bench Points",
    "value": 109.26,
    "digits": 2,
-   "rank": 169,
-   "of": 523
+   "rank": 177,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 815.88,
+   "value": 830.26,
    "digits": 2,
    "rank": 12,
    "of": 70
@@ -1513,7 +1532,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 51,
+   "value": 52,
    "digits": 0,
    "rank": 7,
    "of": 70
@@ -1522,7 +1541,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 1.58,
+   "value": 1.57,
    "digits": 2,
    "rank": 16,
    "of": 70
@@ -1531,37 +1550,37 @@
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points",
-   "value": 815.88,
+   "value": 830.26,
    "digits": 2,
    "rank": 1,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Games Started",
-   "value": 51,
+   "value": 52,
    "digits": 0,
    "rank": 1,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 1.59,
+   "value": 1.58,
    "digits": 2,
    "rank": 2,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points, QBs",
-   "value": 815.88,
+   "value": 830.26,
    "digits": 2,
    "rank": 1,
    "of": 6,
@@ -1631,20 +1650,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 137.18,
+   "value": 151.56,
    "digits": 2,
-   "rank": 63,
-   "of": 265,
+   "rank": 61,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 137.18,
+   "value": 151.56,
    "digits": 2,
-   "rank": 17,
-   "of": 45,
+   "rank": 16,
+   "of": 46,
    "season": "2026"
   },
   {
@@ -1653,8 +1672,8 @@
    "stat": "Points, 2025",
    "value": 239.52,
    "digits": 2,
-   "rank": 91,
-   "of": 1042,
+   "rank": 95,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1663,8 +1682,8 @@
    "stat": "Points, 2023",
    "value": 238.84,
    "digits": 2,
-   "rank": 92,
-   "of": 1042,
+   "rank": 96,
+   "of": 1046,
    "season": "2023"
   },
   {
@@ -1673,27 +1692,27 @@
    "stat": "Points, 2024",
    "value": 200.34,
    "digits": 2,
-   "rank": 157,
-   "of": 1042,
+   "rank": 161,
+   "of": 1046,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 137.18,
+   "value": 151.56,
    "digits": 2,
-   "rank": 283,
-   "of": 1042,
+   "rank": 257,
+   "of": 1046,
    "season": "2026"
   }
  ],
  "hof": {
-  "score": 28.55,
-  "rank": 62,
-  "of": 432,
-  "war": 15.8,
-  "starts": 12.75,
+  "score": 28.7,
+  "rank": 63,
+  "of": 434,
+  "war": 15.7,
+  "starts": 13.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2026,6 +2045,11 @@
     "2026",
     15,
     28.55
+   ],
+   [
+    "2026",
+    16,
+    28.7
    ]
   ],
   "benchmark": 100
@@ -2036,7 +2060,7 @@
    "list": "Career Points",
    "scope": 12,
    "rank": 1,
-   "value": "815.88",
+   "value": "830.26",
    "href": "franchise.html?id=12#all-time-leaders",
    "player": "4892",
    "franchise": 12
@@ -2045,7 +2069,7 @@
    "list": "Career Starts",
    "scope": 12,
    "rank": 1,
-   "value": "51",
+   "value": "52",
    "href": "franchise.html?id=12#all-time-leaders",
    "player": "4892",
    "franchise": 12

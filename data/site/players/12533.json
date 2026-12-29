@@ -49,10 +49,10 @@
    "franchise": 11,
    "team": "BubbaNASTIES",
    "nfl": "WAS",
-   "g": 2,
+   "g": 3,
    "gs": 1,
    "pts": 2.6,
-   "bench_pts": 16.1,
+   "bench_pts": 39.6,
    "ppg": 2.6,
    "best": 2.6,
    "wins": 1,
@@ -62,10 +62,10 @@
   }
  ],
  "totals": {
-  "g": 32,
+  "g": 33,
   "gs": 20,
   "pts": 189.9,
-  "bench_pts": 65.0,
+  "bench_pts": 88.5,
   "ppg": 9.5,
   "best": 27.0,
   "wins": 10,
@@ -725,31 +725,47 @@
    "paa": -12.72,
    "vor": -8.82,
    "war": -0.10424166779046004
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-8-11",
+   "kind": "toilet",
+   "franchise": 11,
+   "team": "BubbaNASTIES",
+   "opp": 8,
+   "opp_team": "BBL KIZZY",
+   "slot": null,
+   "started": false,
+   "pts": 23.5,
+   "proj": 9.74,
+   "won": true
   }
  ],
  "similar": [
   {
+   "player": "8408",
+   "name": "Jordan Mason",
+   "score": 912,
+   "gs": 17,
+   "pts": 182.2,
+   "ppg": 10.72,
+   "war": 0.08
+  },
+  {
    "player": "6130",
    "name": "Devin Singletary",
-   "score": 901,
+   "score": 902,
    "gs": 17,
    "pts": 143.9,
    "ppg": 8.46,
    "war": -0.33
   },
   {
-   "player": "8408",
-   "name": "Jordan Mason",
-   "score": 897,
-   "gs": 16,
-   "pts": 172.7,
-   "ppg": 10.79,
-   "war": 0.11
-  },
-  {
    "player": "6845",
    "name": "Zack Moss",
-   "score": 893,
+   "score": 895,
    "gs": 14,
    "pts": 140.5,
    "ppg": 10.04,
@@ -758,7 +774,7 @@
   {
    "player": "7567",
    "name": "Kenny Gainwell",
-   "score": 879,
+   "score": 880,
    "gs": 14,
    "pts": 148.5,
    "ppg": 10.61,
@@ -767,7 +783,7 @@
   {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 877,
+   "score": 879,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
@@ -786,8 +802,8 @@
    "stat": "Points",
    "value": 189.9,
    "digits": 2,
-   "rank": 168,
-   "of": 432
+   "rank": 169,
+   "of": 434
   },
   {
    "group": "Career",
@@ -795,8 +811,8 @@
    "stat": "Games Started",
    "value": 20,
    "digits": 0,
-   "rank": 151,
-   "of": 432
+   "rank": 153,
+   "of": 434
   },
   {
    "group": "Career",
@@ -805,7 +821,7 @@
    "value": 0.05,
    "digits": 2,
    "rank": 201,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -814,7 +830,7 @@
    "value": 4.0,
    "digits": 1,
    "rank": 203,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -822,8 +838,8 @@
    "stat": "PAA",
    "value": -103.7,
    "digits": 1,
-   "rank": 423,
-   "of": 432
+   "rank": 426,
+   "of": 434
   },
   {
    "group": "Career",
@@ -831,8 +847,8 @@
    "stat": "Best Game",
    "value": 27.0,
    "digits": 2,
-   "rank": 143,
-   "of": 432
+   "rank": 144,
+   "of": 434
   },
   {
    "group": "Career",
@@ -840,17 +856,17 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 9.5,
    "digits": 2,
-   "rank": 176,
-   "of": 260
+   "rank": 178,
+   "of": 263
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 65.0,
+   "value": 88.5,
    "digits": 2,
-   "rank": 271,
-   "of": 523
+   "rank": 222,
+   "of": 527
   },
   {
    "group": "Career",
@@ -859,7 +875,7 @@
    "value": 189.9,
    "digits": 2,
    "rank": 40,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
@@ -868,7 +884,7 @@
    "value": 20,
    "digits": 0,
    "rank": 34,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
@@ -877,7 +893,7 @@
    "value": 0.05,
    "digits": 2,
    "rank": 57,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Franchise",
@@ -926,7 +942,7 @@
    "value": 132.2,
    "digits": 2,
    "rank": 23,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -936,7 +952,7 @@
    "value": 15,
    "digits": 0,
    "rank": 15,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -945,8 +961,8 @@
    "stat": "WAR",
    "value": 0.04,
    "digits": 2,
-   "rank": 38,
-   "of": 79,
+   "rank": 39,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -966,7 +982,7 @@
    "value": 55.1,
    "digits": 2,
    "rank": 27,
-   "of": 66,
+   "of": 67,
    "franchise": 5
   },
   {
@@ -976,7 +992,7 @@
    "value": 4,
    "digits": 0,
    "rank": 28,
-   "of": 66,
+   "of": 67,
    "franchise": 5
   },
   {
@@ -986,7 +1002,7 @@
    "value": 0.11,
    "digits": 2,
    "rank": 25,
-   "of": 66,
+   "of": 67,
    "franchise": 5
   },
   {
@@ -1025,8 +1041,8 @@
    "stat": "Points",
    "value": 57.7,
    "digits": 2,
-   "rank": 134,
-   "of": 265,
+   "rank": 137,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1035,8 +1051,8 @@
    "stat": "Points",
    "value": 57.7,
    "digits": 2,
-   "rank": 38,
-   "of": 63,
+   "rank": 39,
+   "of": 64,
    "season": "2026"
   },
   {
@@ -1045,8 +1061,8 @@
    "stat": "Points, 2025",
    "value": 132.2,
    "digits": 2,
-   "rank": 296,
-   "of": 1042,
+   "rank": 299,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1055,15 +1071,15 @@
    "stat": "Points, 2026",
    "value": 57.7,
    "digits": 2,
-   "rank": 560,
-   "of": 1042,
+   "rank": 563,
+   "of": 1046,
    "season": "2026"
   }
  ],
  "hof": {
   "score": 5.5,
-  "rank": 196,
-  "of": 432,
+  "rank": 195,
+  "of": 434,
   "war": 0.5,
   "starts": 5.0,
   "black_ink": 0.0,
@@ -1227,6 +1243,11 @@
    [
     "2026",
     15,
+    5.5
+   ],
+   [
+    "2026",
+    16,
     5.5
    ]
   ],

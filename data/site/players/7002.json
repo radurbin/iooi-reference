@@ -59,19 +59,35 @@
    "paa": 3.99,
    "vor": 4.99,
    "war": 0.06
+  },
+  {
+   "season": "2026",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "nfl": "NO",
+   "g": 1,
+   "gs": 1,
+   "pts": 11.2,
+   "bench_pts": 0.0,
+   "ppg": 11.2,
+   "best": 11.2,
+   "wins": 1,
+   "paa": 1.51,
+   "vor": 2.33,
+   "war": 0.03
   }
  ],
  "totals": {
-  "g": 31,
-  "gs": 10,
-  "pts": 73.3,
+  "g": 32,
+  "gs": 11,
+  "pts": 84.5,
   "bench_pts": 176.3,
-  "ppg": 7.33,
+  "ppg": 7.68,
   "best": 26.8,
-  "wins": 4,
-  "paa": -29.17,
-  "vor": -17.59,
-  "war": -0.21
+  "wins": 5,
+  "paa": -27.66,
+  "vor": -15.26,
+  "war": -0.18
  },
  "nfl": [
   {
@@ -683,13 +699,32 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-3-5",
+   "kind": "winners",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": "TE",
+   "started": true,
+   "pts": 11.2,
+   "proj": 8.2,
+   "won": true,
+   "paa": 1.51,
+   "vor": 2.33,
+   "war": 0.02753776484713967
   }
  ],
  "similar": [
   {
    "player": "1339",
    "name": "Zach Ertz",
-   "score": 981,
+   "score": 953,
    "gs": 9,
    "pts": 66.3,
    "ppg": 7.37,
@@ -698,7 +733,7 @@
   {
    "player": "12493",
    "name": "Oronde Gadsden",
-   "score": 957,
+   "score": 927,
    "gs": 8,
    "pts": 57.15,
    "ppg": 7.14,
@@ -707,29 +742,29 @@
   {
    "player": "3214",
    "name": "Hunter Henry",
-   "score": 876,
-   "gs": 13,
-   "pts": 111.2,
-   "ppg": 8.55,
-   "war": -0.11
+   "score": 925,
+   "gs": 14,
+   "pts": 114.9,
+   "ppg": 8.21,
+   "war": -0.17
+  },
+  {
+   "player": "12517",
+   "name": "Colston Loveland",
+   "score": 768,
+   "gs": 14,
+   "pts": 142.8,
+   "ppg": 10.2,
+   "war": 0.21
   },
   {
    "player": "6826",
    "name": "Cole Kmet",
-   "score": 741,
+   "score": 759,
    "gs": 22,
    "pts": 161.0,
    "ppg": 7.32,
    "war": -0.74
-  },
-  {
-   "player": "2505",
-   "name": "Darren Waller",
-   "score": 732,
-   "gs": 23,
-   "pts": 171.1,
-   "ppg": 7.44,
-   "war": -0.62
   }
  ],
  "status": {
@@ -742,46 +777,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 73.3,
+   "value": 84.5,
    "digits": 2,
-   "rank": 247,
-   "of": 432
+   "rank": 238,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 10,
+   "value": 11,
    "digits": 0,
-   "rank": 235,
-   "of": 432
+   "rank": 225,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.18,
    "digits": 2,
-   "rank": 356,
-   "of": 432
+   "rank": 347,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -17.6,
+   "value": -15.3,
    "digits": 1,
-   "rank": 357,
-   "of": 432
+   "rank": 350,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -29.2,
+   "value": -27.7,
    "digits": 1,
-   "rank": 318,
-   "of": 432
+   "rank": 314,
+   "of": 434
   },
   {
    "group": "Career",
@@ -789,17 +824,17 @@
    "stat": "Best Game",
    "value": 26.8,
    "digits": 2,
-   "rank": 148,
-   "of": 432
+   "rank": 149,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 7.33,
+   "value": 7.68,
    "digits": 2,
-   "rank": 225,
-   "of": 260
+   "rank": 219,
+   "of": 263
   },
   {
    "group": "Career",
@@ -807,35 +842,35 @@
    "stat": "Bench Points",
    "value": 176.3,
    "digits": 2,
-   "rank": 77,
-   "of": 523
+   "rank": 80,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 73.3,
+   "value": 84.5,
    "digits": 2,
    "rank": 26,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 10,
+   "value": 11,
    "digits": 0,
-   "rank": 25,
-   "of": 53
+   "rank": 24,
+   "of": 54
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": -0.21,
+   "value": -0.18,
    "digits": 2,
-   "rank": 40,
-   "of": 53
+   "rank": 39,
+   "of": 54
   },
   {
    "group": "Franchise",
@@ -863,7 +898,7 @@
    "stat": "WAR",
    "value": -0.06,
    "digits": 2,
-   "rank": 48,
+   "rank": 47,
    "of": 84,
    "franchise": 4
   },
@@ -884,7 +919,7 @@
    "value": 68.5,
    "digits": 2,
    "rank": 28,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -894,7 +929,7 @@
    "value": 9,
    "digits": 0,
    "rank": 24,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -903,8 +938,8 @@
    "stat": "WAR",
    "value": -0.14,
    "digits": 2,
-   "rank": 60,
-   "of": 71,
+   "rank": 63,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -914,8 +949,48 @@
    "value": 68.5,
    "digits": 2,
    "rank": 3,
-   "of": 4,
+   "of": 5,
    "franchise": 3
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Points",
+   "value": 11.2,
+   "digits": 2,
+   "rank": 49,
+   "of": 67,
+   "franchise": 5
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Games Started",
+   "value": 1,
+   "digits": 0,
+   "rank": 46,
+   "of": 67,
+   "franchise": 5
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "WAR",
+   "value": 0.03,
+   "digits": 2,
+   "rank": 32,
+   "of": 67,
+   "franchise": 5
+  },
+  {
+   "group": "Franchise",
+   "scope": "St. Brown VS Board💍",
+   "stat": "Points, TEs",
+   "value": 11.2,
+   "digits": 2,
+   "rank": 6,
+   "of": 9,
+   "franchise": 5
   },
   {
    "group": "Season",
@@ -961,20 +1036,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 31.6,
+   "value": 42.8,
    "digits": 2,
-   "rank": 166,
-   "of": 265,
+   "rank": 154,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 31.6,
+   "value": 42.8,
    "digits": 2,
-   "rank": 18,
-   "of": 33,
+   "rank": 16,
+   "of": 34,
+   "season": "2026"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 42.8,
+   "digits": 2,
+   "rank": 637,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -983,19 +1068,9 @@
    "stat": "Points, 2025",
    "value": 36.9,
    "digits": 2,
-   "rank": 670,
-   "of": 1042,
+   "rank": 676,
+   "of": 1046,
    "season": "2025"
-  },
-  {
-   "group": "Season",
-   "scope": "All single seasons",
-   "stat": "Points, 2026",
-   "value": 31.6,
-   "digits": 2,
-   "rank": 695,
-   "of": 1042,
-   "season": "2026"
   },
   {
    "group": "Season",
@@ -1003,17 +1078,17 @@
    "stat": "Points, 2024",
    "value": 4.8,
    "digits": 2,
-   "rank": 962,
-   "of": 1042,
+   "rank": 966,
+   "of": 1046,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 2.5,
-  "rank": 248,
-  "of": 432,
+  "score": 2.75,
+  "rank": 241,
+  "of": 434,
   "war": 0.0,
-  "starts": 2.5,
+  "starts": 2.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1231,6 +1306,11 @@
     "2026",
     15,
     2.5
+   ],
+   [
+    "2026",
+    16,
+    2.75
    ]
   ],
   "benchmark": 100

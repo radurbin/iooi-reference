@@ -79,28 +79,28 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "ARI",
-   "g": 15,
-   "gs": 13,
-   "pts": 221.5,
+   "g": 16,
+   "gs": 14,
+   "pts": 230.2,
    "bench_pts": 0.0,
-   "ppg": 17.04,
+   "ppg": 16.44,
    "best": 27.1,
    "wins": 11,
-   "paa": 84.66,
-   "vor": 106.19,
-   "war": 1.26
+   "paa": 83.67,
+   "vor": 106.02,
+   "war": 1.25
   }
  ],
  "totals": {
-  "g": 59,
-  "gs": 47,
-  "pts": 797.0,
+  "g": 60,
+  "gs": 48,
+  "pts": 805.7,
   "bench_pts": 73.1,
-  "ppg": 16.96,
+  "ppg": 16.79,
   "best": 37.4,
   "wins": 34,
-  "paa": 294.76,
-  "vor": 355.31,
+  "paa": 293.77,
+  "vor": 355.14,
   "war": 4.2
  },
  "nfl": [
@@ -1244,44 +1244,63 @@
    "pts": 14.6,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-1-6",
+   "kind": "winners",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 8.7,
+   "proj": 16.19,
+   "won": false,
+   "paa": -0.99,
+   "vor": -0.17,
+   "war": -0.0020091931433535385
   }
  ],
  "similar": [
   {
    "player": "4217",
    "name": "George Kittle",
-   "score": 703,
-   "gs": 50,
-   "pts": 747.4,
-   "ppg": 14.95,
-   "war": 3.13
+   "score": 697,
+   "gs": 51,
+   "pts": 752.1,
+   "ppg": 14.75,
+   "war": 3.08
   },
   {
    "player": "11604",
    "name": "Brock Bowers",
-   "score": 493,
-   "gs": 36,
-   "pts": 557.2,
-   "ppg": 15.48,
-   "war": 2.6
+   "score": 529,
+   "gs": 37,
+   "pts": 576.3,
+   "ppg": 15.58,
+   "war": 2.72
   },
   {
    "player": "1466",
    "name": "Travis Kelce",
-   "score": 330,
-   "gs": 57,
-   "pts": 705.15,
-   "ppg": 12.37,
-   "war": 1.84
+   "score": 358,
+   "gs": 58,
+   "pts": 718.65,
+   "ppg": 12.39,
+   "war": 1.89
   },
   {
    "player": "10859",
    "name": "Sam LaPorta",
-   "score": 145,
-   "gs": 48,
-   "pts": 558.8,
-   "ppg": 11.64,
-   "war": 1.1
+   "score": 150,
+   "gs": 49,
+   "pts": 564.3,
+   "ppg": 11.52,
+   "war": 1.06
   },
   {
    "player": "4033",
@@ -1303,19 +1322,19 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 797.0,
+   "value": 805.7,
    "digits": 2,
    "rank": 27,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
    "rank": 35,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1324,25 +1343,25 @@
    "value": 4.2,
    "digits": 2,
    "rank": 13,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 355.3,
+   "value": 355.1,
    "digits": 1,
    "rank": 13,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 294.8,
+   "value": 293.8,
    "digits": 1,
    "rank": 9,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1351,16 +1370,16 @@
    "value": 37.4,
    "digits": 2,
    "rank": 48,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 16.96,
+   "value": 16.79,
    "digits": 2,
-   "rank": 31,
-   "of": 260
+   "rank": 33,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1368,26 +1387,26 @@
    "stat": "Bench Points",
    "value": 73.1,
    "digits": 2,
-   "rank": 251,
-   "of": 523
+   "rank": 259,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 797.0,
+   "value": 805.7,
    "digits": 2,
    "rank": 1,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
    "rank": 4,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Career",
@@ -1396,13 +1415,13 @@
    "value": 4.2,
    "digits": 2,
    "rank": 1,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 797.0,
+   "value": 805.7,
    "digits": 2,
    "rank": 2,
    "of": 79,
@@ -1412,7 +1431,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 47,
+   "value": 48,
    "digits": 0,
    "rank": 2,
    "of": 79,
@@ -1422,7 +1441,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 4.2,
+   "value": 4.19,
    "digits": 2,
    "rank": 2,
    "of": 79,
@@ -1432,7 +1451,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, TEs",
-   "value": 797.0,
+   "value": 805.7,
    "digits": 2,
    "rank": 1,
    "of": 3,
@@ -1502,20 +1521,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 221.5,
+   "value": 230.2,
    "digits": 2,
-   "rank": 29,
-   "of": 265,
+   "rank": 32,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 221.5,
+   "value": 230.2,
    "digits": 2,
    "rank": 1,
-   "of": 33,
+   "of": 34,
    "season": "2026"
   },
   {
@@ -1524,8 +1543,8 @@
    "stat": "Points, 2025",
    "value": 302.4,
    "digits": 2,
-   "rank": 32,
-   "of": 1042,
+   "rank": 35,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1534,18 +1553,18 @@
    "stat": "Points, 2024",
    "value": 230.3,
    "digits": 2,
-   "rank": 101,
-   "of": 1042,
+   "rank": 107,
+   "of": 1046,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 221.5,
+   "value": 230.2,
    "digits": 2,
-   "rank": 118,
-   "of": 1042,
+   "rank": 108,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1554,17 +1573,17 @@
    "stat": "Points, 2023",
    "value": 42.8,
    "digits": 2,
-   "rank": 630,
-   "of": 1042,
+   "rank": 637,
+   "of": 1046,
    "season": "2023"
   }
  ],
  "hof": {
-  "score": 71.75,
+  "score": 72.0,
   "rank": 8,
-  "of": 432,
+  "of": 434,
   "war": 42.0,
-  "starts": 11.75,
+  "starts": 12.0,
   "black_ink": 2.0,
   "awards": 16.0,
   "history": [
@@ -1897,6 +1916,11 @@
     "2026",
     15,
     71.75
+   ],
+   [
+    "2026",
+    16,
+    72.0
    ]
   ],
   "benchmark": 100

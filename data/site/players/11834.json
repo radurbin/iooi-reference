@@ -49,10 +49,10 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "NO",
-   "g": 15,
+   "g": 16,
    "gs": 3,
    "pts": 30.5,
-   "bench_pts": 109.8,
+   "bench_pts": 113.4,
    "ppg": 10.17,
    "best": 16.4,
    "wins": 2,
@@ -62,10 +62,10 @@
   }
  ],
  "totals": {
-  "g": 49,
+  "g": 50,
   "gs": 3,
   "pts": 30.5,
-  "bench_pts": 257.2,
+  "bench_pts": 260.8,
   "ppg": 10.17,
   "best": 16.4,
   "wins": 2,
@@ -898,6 +898,22 @@
    "pts": 1.5,
    "proj": 9.1,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-4-12",
+   "kind": "toilet",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 3.6,
+   "proj": 8.38,
+   "won": true
   }
  ],
  "status": {
@@ -912,8 +928,8 @@
    "stat": "Points",
    "value": 30.5,
    "digits": 2,
-   "rank": 304,
-   "of": 432
+   "rank": 307,
+   "of": 434
   },
   {
    "group": "Career",
@@ -921,8 +937,8 @@
    "stat": "Games Started",
    "value": 3,
    "digits": 0,
-   "rank": 312,
-   "of": 432
+   "rank": 313,
+   "of": 434
   },
   {
    "group": "Career",
@@ -930,8 +946,8 @@
    "stat": "WAR",
    "value": -0.0,
    "digits": 2,
-   "rank": 221,
-   "of": 432
+   "rank": 220,
+   "of": 434
   },
   {
    "group": "Career",
@@ -940,7 +956,7 @@
    "value": -0.4,
    "digits": 1,
    "rank": 223,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -948,8 +964,8 @@
    "stat": "PAA",
    "value": -9.1,
    "digits": 1,
-   "rank": 204,
-   "of": 432
+   "rank": 207,
+   "of": 434
   },
   {
    "group": "Career",
@@ -957,17 +973,17 @@
    "stat": "Best Game",
    "value": 16.4,
    "digits": 2,
-   "rank": 278,
-   "of": 432
+   "rank": 279,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 257.2,
+   "value": 260.8,
    "digits": 2,
-   "rank": 31,
-   "of": 523
+   "rank": 29,
+   "of": 527
   },
   {
    "group": "Career",
@@ -993,7 +1009,7 @@
    "stat": "WAR",
    "value": -0.0,
    "digits": 2,
-   "rank": 55,
+   "rank": 54,
    "of": 132
   },
   {
@@ -1002,7 +1018,7 @@
    "stat": "Points",
    "value": 30.5,
    "digits": 2,
-   "rank": 42,
+   "rank": 43,
    "of": 84,
    "franchise": 4
   },
@@ -1042,8 +1058,8 @@
    "stat": "Points",
    "value": 30.5,
    "digits": 2,
-   "rank": 169,
-   "of": 265,
+   "rank": 177,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1052,8 +1068,8 @@
    "stat": "Points",
    "value": 30.5,
    "digits": 2,
-   "rank": 43,
-   "of": 70,
+   "rank": 45,
+   "of": 71,
    "season": "2026"
   },
   {
@@ -1062,8 +1078,8 @@
    "stat": "Points, 2026",
    "value": 30.5,
    "digits": 2,
-   "rank": 703,
-   "of": 1042,
+   "rank": 711,
+   "of": 1046,
    "season": "2026"
   }
  ],
@@ -1071,7 +1087,7 @@
  "hof": {
   "score": 0.75,
   "rank": 331,
-  "of": 432,
+  "of": 434,
   "war": 0.0,
   "starts": 0.75,
   "black_ink": 0.0,
@@ -1320,6 +1336,11 @@
    [
     "2026",
     15,
+    0.75
+   ],
+   [
+    "2026",
+    16,
     0.75
    ]
   ],

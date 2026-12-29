@@ -104,29 +104,29 @@
    "franchise": 9,
    "team": "Clandestine Ball Busters",
    "nfl": "LV/MIN",
-   "g": 2,
-   "gs": 1,
-   "pts": 18.88,
+   "g": 3,
+   "gs": 2,
+   "pts": 32.32,
    "bench_pts": 4.74,
-   "ppg": 18.88,
+   "ppg": 16.16,
    "best": 18.88,
    "wins": 0,
-   "paa": 2.29,
-   "vor": 3.67,
-   "war": 0.04
+   "paa": 2.33,
+   "vor": 1.9,
+   "war": 0.02
   }
  ],
  "totals": {
-  "g": 53,
-  "gs": 36,
-  "pts": 561.14,
+  "g": 54,
+  "gs": 37,
+  "pts": 574.58,
   "bench_pts": 68.12,
-  "ppg": 15.59,
+  "ppg": 15.53,
   "best": 34.36,
   "wins": 21,
-  "paa": -43.72,
-  "vor": 63.37,
-  "war": 0.75
+  "paa": -43.68,
+  "vor": 61.6,
+  "war": 0.73
  },
  "nfl": [
   {
@@ -155,7 +155,7 @@
    "team": "LV/MIN",
    "g": 16,
    "pts": 266.76,
-   "rank": 8
+   "rank": 9
   }
  ],
  "history": [
@@ -1219,53 +1219,72 @@
    "paa": 2.29,
    "vor": 3.67,
    "war": 0.04337493433004403
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-9-10",
+   "kind": "toilet",
+   "franchise": 9,
+   "team": "Clandestine Ball Busters",
+   "opp": 10,
+   "opp_team": "Maddison Beer’s Boys",
+   "slot": "SUPER_FLEX",
+   "started": true,
+   "pts": 13.44,
+   "proj": 17.45,
+   "won": false,
+   "paa": 0.04,
+   "vor": -1.77,
+   "war": -0.02091924625726919
   }
  ],
  "similar": [
   {
-   "player": "1373",
-   "name": "Geno Smith",
-   "score": 853,
-   "gs": 37,
-   "pts": 507.84,
-   "ppg": 13.73,
-   "war": 0.22
-  },
-  {
    "player": "11563",
    "name": "Bo Nix",
-   "score": 851,
-   "gs": 30,
-   "pts": 505.8,
-   "ppg": 16.86,
-   "war": 1.28
+   "score": 844,
+   "gs": 31,
+   "pts": 524.34,
+   "ppg": 16.91,
+   "war": 1.32
   },
   {
    "player": "11566",
    "name": "Jayden Daniels",
-   "score": 841,
+   "score": 842,
+   "gs": 39,
+   "pts": 645.28,
+   "ppg": 16.55,
+   "war": 1.63
+  },
+  {
+   "player": "1373",
+   "name": "Geno Smith",
+   "score": 836,
    "gs": 38,
-   "pts": 631.46,
-   "ppg": 16.62,
-   "war": 1.65
+   "pts": 513.24,
+   "ppg": 13.51,
+   "war": 0.11
   },
   {
    "player": "5849",
    "name": "Kyler Murray",
-   "score": 823,
+   "score": 809,
    "gs": 27,
    "pts": 407.58,
    "ppg": 15.1,
    "war": 0.76
   },
   {
-   "player": "7591",
-   "name": "Justin Fields",
-   "score": 771,
-   "gs": 24,
-   "pts": 401.96,
-   "ppg": 16.75,
-   "war": 1.04
+   "player": "11560",
+   "name": "Caleb Williams",
+   "score": 783,
+   "gs": 42,
+   "pts": 698.1,
+   "ppg": 16.62,
+   "war": 1.9
   }
  ],
  "status": {
@@ -1288,37 +1307,37 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 561.14,
+   "value": 574.58,
    "digits": 2,
-   "rank": 57,
-   "of": 432
+   "rank": 56,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 36,
+   "value": 37,
    "digits": 0,
-   "rank": 77,
-   "of": 432
+   "rank": 74,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.75,
+   "value": 0.73,
    "digits": 2,
    "rank": 96,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 63.4,
+   "value": 61.6,
    "digits": 1,
-   "rank": 96,
-   "of": 432
+   "rank": 97,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1326,8 +1345,8 @@
    "stat": "PAA",
    "value": -43.7,
    "digits": 1,
-   "rank": 363,
-   "of": 432
+   "rank": 365,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1336,16 +1355,16 @@
    "value": 34.36,
    "digits": 2,
    "rank": 71,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 15.59,
+   "value": 15.53,
    "digits": 2,
-   "rank": 56,
-   "of": 260
+   "rank": 59,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1353,14 +1372,14 @@
    "stat": "Bench Points",
    "value": 68.12,
    "digits": 2,
-   "rank": 260,
-   "of": 523
+   "rank": 269,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All QBs",
    "stat": "Points",
-   "value": 561.14,
+   "value": 574.58,
    "digits": 2,
    "rank": 17,
    "of": 70
@@ -1369,7 +1388,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "Games Started",
-   "value": 36,
+   "value": 37,
    "digits": 0,
    "rank": 18,
    "of": 70
@@ -1378,7 +1397,7 @@
    "group": "Career",
    "scope": "All QBs",
    "stat": "WAR",
-   "value": 0.75,
+   "value": 0.73,
    "digits": 2,
    "rank": 23,
    "of": 70
@@ -1390,7 +1409,7 @@
    "value": 183.44,
    "digits": 2,
    "rank": 15,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -1400,7 +1419,7 @@
    "value": 15,
    "digits": 0,
    "rank": 14,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -1409,8 +1428,8 @@
    "stat": "WAR",
    "value": 0.02,
    "digits": 2,
-   "rank": 41,
-   "of": 71,
+   "rank": 42,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -1430,7 +1449,7 @@
    "value": 209.08,
    "digits": 2,
    "rank": 12,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1440,7 +1459,7 @@
    "value": 12,
    "digits": 0,
    "rank": 17,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1450,7 +1469,7 @@
    "value": 0.31,
    "digits": 2,
    "rank": 19,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1467,9 +1486,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Points",
-   "value": 18.88,
+   "value": 32.32,
    "digits": 2,
-   "rank": 45,
+   "rank": 39,
    "of": 70,
    "franchise": 9
   },
@@ -1477,9 +1496,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Games Started",
-   "value": 1,
+   "value": 2,
    "digits": 0,
-   "rank": 56,
+   "rank": 46,
    "of": 70,
    "franchise": 9
   },
@@ -1487,9 +1506,9 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "WAR",
-   "value": 0.04,
+   "value": 0.02,
    "digits": 2,
-   "rank": 23,
+   "rank": 30,
    "of": 70,
    "franchise": 9
   },
@@ -1497,7 +1516,7 @@
    "group": "Franchise",
    "scope": "Clandestine Ball Busters",
    "stat": "Points, QBs",
-   "value": 18.88,
+   "value": 32.32,
    "digits": 2,
    "rank": 10,
    "of": 12,
@@ -1510,7 +1529,7 @@
    "value": 149.74,
    "digits": 2,
    "rank": 20,
-   "of": 75,
+   "of": 78,
    "franchise": 10
   },
   {
@@ -1519,8 +1538,8 @@
    "stat": "Games Started",
    "value": 8,
    "digits": 0,
-   "rank": 26,
-   "of": 75,
+   "rank": 27,
+   "of": 78,
    "franchise": 10
   },
   {
@@ -1530,7 +1549,7 @@
    "value": 0.38,
    "digits": 2,
    "rank": 14,
-   "of": 75,
+   "of": 78,
    "franchise": 10
   },
   {
@@ -1540,7 +1559,7 @@
    "value": 149.74,
    "digits": 2,
    "rank": 4,
-   "of": 12,
+   "of": 13,
    "franchise": 10
   },
   {
@@ -1607,30 +1626,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 227.96,
+   "value": 241.4,
    "digits": 2,
    "rank": 27,
-   "of": 265,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 QBs",
    "stat": "Points",
-   "value": 227.96,
+   "value": 241.4,
    "digits": 2,
    "rank": 10,
-   "of": 45,
+   "of": 46,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 227.96,
+   "value": 241.4,
    "digits": 2,
-   "rank": 104,
-   "of": 1042,
+   "rank": 94,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1639,8 +1658,8 @@
    "stat": "Points, 2024",
    "value": 176.32,
    "digits": 2,
-   "rank": 203,
-   "of": 1042,
+   "rank": 208,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1649,8 +1668,8 @@
    "stat": "Points, 2023",
    "value": 149.74,
    "digits": 2,
-   "rank": 258,
-   "of": 1042,
+   "rank": 261,
+   "of": 1046,
    "season": "2023"
   },
   {
@@ -1659,17 +1678,17 @@
    "stat": "Points, 2025",
    "value": 7.12,
    "digits": 2,
-   "rank": 932,
-   "of": 1042,
+   "rank": 935,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 16.5,
-  "rank": 91,
-  "of": 432,
-  "war": 7.5,
-  "starts": 9.0,
+  "score": 16.55,
+  "rank": 90,
+  "of": 434,
+  "war": 7.3,
+  "starts": 9.25,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2002,6 +2021,11 @@
     "2026",
     15,
     16.5
+   ],
+   [
+    "2026",
+    16,
+    16.55
    ]
   ],
   "benchmark": 100

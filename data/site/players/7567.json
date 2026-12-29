@@ -65,7 +65,7 @@
    "franchise": 4,
    "team": "Im Stroud Of You",
    "nfl": "TB",
-   "g": 15,
+   "g": 16,
    "gs": 5,
    "pts": 41.4,
    "bench_pts": 46.6,
@@ -78,7 +78,7 @@
   }
  ],
  "totals": {
-  "g": 36,
+  "g": 37,
   "gs": 14,
   "pts": 148.5,
   "bench_pts": 134.0,
@@ -776,17 +776,33 @@
    "pts": 0.0,
    "proj": null,
    "won": false
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-4-12",
+   "kind": "toilet",
+   "franchise": 4,
+   "team": "Im Stroud Of You",
+   "opp": 12,
+   "opp_team": "Team Win One Game",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "8132",
    "name": "Tyler Allgeier",
-   "score": 990,
-   "gs": 14,
-   "pts": 150.15,
-   "ppg": 10.72,
-   "war": 0.09
+   "score": 963,
+   "gs": 15,
+   "pts": 166.65,
+   "ppg": 11.11,
+   "war": 0.15
   },
   {
    "player": "6845",
@@ -796,15 +812,6 @@
    "pts": 140.5,
    "ppg": 10.04,
    "war": 0.04
-  },
-  {
-   "player": "8408",
-   "name": "Jordan Mason",
-   "score": 961,
-   "gs": 16,
-   "pts": 172.7,
-   "ppg": 10.79,
-   "war": 0.11
   },
   {
    "player": "5987",
@@ -818,11 +825,20 @@
   {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 949,
+   "score": 950,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
    "war": -0.02
+  },
+  {
+   "player": "8408",
+   "name": "Jordan Mason",
+   "score": 946,
+   "gs": 17,
+   "pts": 182.2,
+   "ppg": 10.72,
+   "war": 0.08
   }
  ],
  "status": {
@@ -837,8 +853,8 @@
    "stat": "Points",
    "value": 148.5,
    "digits": 2,
-   "rank": 198,
-   "of": 432
+   "rank": 203,
+   "of": 434
   },
   {
    "group": "Career",
@@ -846,8 +862,8 @@
    "stat": "Games Started",
    "value": 14,
    "digits": 0,
-   "rank": 192,
-   "of": 432
+   "rank": 195,
+   "of": 434
   },
   {
    "group": "Career",
@@ -856,7 +872,7 @@
    "value": 0.14,
    "digits": 2,
    "rank": 174,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -864,8 +880,8 @@
    "stat": "VOR",
    "value": 12.1,
    "digits": 1,
-   "rank": 175,
-   "of": 432
+   "rank": 174,
+   "of": 434
   },
   {
    "group": "Career",
@@ -873,8 +889,8 @@
    "stat": "PAA",
    "value": -53.7,
    "digits": 1,
-   "rank": 377,
-   "of": 432
+   "rank": 379,
+   "of": 434
   },
   {
    "group": "Career",
@@ -882,8 +898,8 @@
    "stat": "Best Game",
    "value": 31.4,
    "digits": 2,
-   "rank": 97,
-   "of": 432
+   "rank": 98,
+   "of": 434
   },
   {
    "group": "Career",
@@ -891,8 +907,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 10.61,
    "digits": 2,
-   "rank": 154,
-   "of": 260
+   "rank": 157,
+   "of": 263
   },
   {
    "group": "Career",
@@ -900,8 +916,8 @@
    "stat": "Bench Points",
    "value": 134.0,
    "digits": 2,
-   "rank": 127,
-   "of": 523
+   "rank": 129,
+   "of": 527
   },
   {
    "group": "Career",
@@ -909,8 +925,8 @@
    "stat": "Points",
    "value": 148.5,
    "digits": 2,
-   "rank": 47,
-   "of": 100
+   "rank": 48,
+   "of": 101
   },
   {
    "group": "Career",
@@ -918,8 +934,8 @@
    "stat": "Games Started",
    "value": 14,
    "digits": 0,
-   "rank": 46,
-   "of": 100
+   "rank": 47,
+   "of": 101
   },
   {
    "group": "Career",
@@ -927,8 +943,8 @@
    "stat": "WAR",
    "value": 0.14,
    "digits": 2,
-   "rank": 49,
-   "of": 100
+   "rank": 51,
+   "of": 101
   },
   {
    "group": "Franchise",
@@ -986,7 +1002,7 @@
    "stat": "Games Started",
    "value": 1,
    "digits": 0,
-   "rank": 56,
+   "rank": 58,
    "of": 70,
    "franchise": 9
   },
@@ -996,7 +1012,7 @@
    "stat": "WAR",
    "value": -0.06,
    "digits": 2,
-   "rank": 40,
+   "rank": 39,
    "of": 70,
    "franchise": 9
   },
@@ -1056,8 +1072,8 @@
    "stat": "Points",
    "value": 41.4,
    "digits": 2,
-   "rank": 149,
-   "of": 265,
+   "rank": 157,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1066,8 +1082,8 @@
    "stat": "Points",
    "value": 41.4,
    "digits": 2,
-   "rank": 42,
-   "of": 63,
+   "rank": 44,
+   "of": 64,
    "season": "2026"
   },
   {
@@ -1076,8 +1092,8 @@
    "stat": "Points, 2025",
    "value": 101.3,
    "digits": 2,
-   "rank": 388,
-   "of": 1042,
+   "rank": 392,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1086,8 +1102,8 @@
    "stat": "Points, 2026",
    "value": 41.4,
    "digits": 2,
-   "rank": 641,
-   "of": 1042,
+   "rank": 649,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1096,15 +1112,15 @@
    "stat": "Points, 2023",
    "value": 5.8,
    "digits": 2,
-   "rank": 947,
-   "of": 1042,
+   "rank": 950,
+   "of": 1046,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 4.9,
-  "rank": 209,
-  "of": 432,
+  "rank": 210,
+  "of": 434,
   "war": 1.4,
   "starts": 3.5,
   "black_ink": 0.0,
@@ -1434,6 +1450,11 @@
     "2026",
     15,
     4.9
+   ],
+   [
+    "2026",
+    16,
+    4.9
    ]
   ],
   "benchmark": 100
@@ -1484,7 +1505,7 @@
     "kinds": [
      "IR"
     ],
-    "rostered": 3,
+    "rostered": 4,
     "games": [
      {
       "week": 13,
@@ -1511,8 +1532,8 @@
       "week": 16,
       "kind": "IR",
       "injury": "Shoulder",
-      "franchise": null,
-      "team": null
+      "franchise": 4,
+      "team": "Im Stroud Of You"
      }
     ]
    }
@@ -1562,7 +1583,7 @@
       "team": "Im Stroud Of You"
      }
     ],
-    "rostered": 3,
+    "rostered": 4,
     "lost": 0.0
    }
   ],

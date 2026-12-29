@@ -104,7 +104,7 @@
    "franchise": 5,
    "team": "St. Brown VS Board💍",
    "nfl": "ATL",
-   "g": 15,
+   "g": 16,
    "gs": 14,
    "pts": 214.65,
    "bench_pts": 0.0,
@@ -117,7 +117,7 @@
   }
  ],
  "totals": {
-  "g": 66,
+  "g": 67,
   "gs": 53,
   "pts": 735.75,
   "bench_pts": 45.18,
@@ -155,7 +155,7 @@
    "team": "ATL",
    "g": 14,
    "pts": 214.65,
-   "rank": 13
+   "rank": 15
   }
  ],
  "history": [
@@ -1442,53 +1442,69 @@
    "paa": -13.58,
    "vor": -10.29,
    "war": -0.12161527908887004
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-3-5",
+   "kind": "winners",
+   "franchise": 5,
+   "team": "St. Brown VS Board💍",
+   "opp": 3,
+   "opp_team": "Kolkata Kommies",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": true
   }
  ],
  "similar": [
   {
    "player": "7525",
    "name": "DeVonta Smith",
-   "score": 872,
-   "gs": 47,
-   "pts": 668.4,
-   "ppg": 14.22,
-   "war": 1.6
+   "score": 893,
+   "gs": 48,
+   "pts": 675.8,
+   "ppg": 14.08,
+   "war": 1.56
   },
   {
    "player": "8144",
    "name": "Chris Olave",
-   "score": 831,
-   "gs": 46,
-   "pts": 689.8,
-   "ppg": 15.0,
-   "war": 2.08
+   "score": 841,
+   "gs": 47,
+   "pts": 706.7,
+   "ppg": 15.04,
+   "war": 2.16
   },
   {
    "player": "2133",
    "name": "Davante Adams",
-   "score": 814,
+   "score": 815,
    "gs": 46,
    "pts": 708.7,
    "ppg": 15.41,
    "war": 2.14
   },
   {
-   "player": "8137",
-   "name": "George Pickens",
-   "score": 805,
-   "gs": 46,
-   "pts": 704.1,
-   "ppg": 15.31,
-   "war": 2.29
-  },
-  {
    "player": "2216",
    "name": "Mike Evans",
-   "score": 796,
+   "score": 798,
    "gs": 45,
    "pts": 697.3,
    "ppg": 15.5,
    "war": 2.14
+  },
+  {
+   "player": "4983",
+   "name": "DJ Moore",
+   "score": 793,
+   "gs": 44,
+   "pts": 611.98,
+   "ppg": 13.91,
+   "war": 1.27
   }
  ],
  "status": {
@@ -1503,8 +1519,8 @@
    "stat": "Points",
    "value": 735.75,
    "digits": 2,
-   "rank": 36,
-   "of": 432
+   "rank": 37,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1512,8 +1528,8 @@
    "stat": "Games Started",
    "value": 53,
    "digits": 0,
-   "rank": 12,
-   "of": 432
+   "rank": 18,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1522,7 +1538,7 @@
    "value": 1.68,
    "digits": 2,
    "rank": 57,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1531,7 +1547,7 @@
    "value": 142.5,
    "digits": 1,
    "rank": 57,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1540,7 +1556,7 @@
    "value": 15.9,
    "digits": 1,
    "rank": 78,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1549,7 +1565,7 @@
    "value": 38.8,
    "digits": 2,
    "rank": 40,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1557,8 +1573,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 13.88,
    "digits": 2,
-   "rank": 88,
-   "of": 260
+   "rank": 87,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1566,8 +1582,8 @@
    "stat": "Bench Points",
    "value": 45.18,
    "digits": 2,
-   "rank": 327,
-   "of": 523
+   "rank": 328,
+   "of": 527
   },
   {
    "group": "Career",
@@ -1584,7 +1600,7 @@
    "stat": "Games Started",
    "value": 53,
    "digits": 0,
-   "rank": 3,
+   "rank": 5,
    "of": 132
   },
   {
@@ -1643,7 +1659,7 @@
    "value": 516.0,
    "digits": 2,
    "rank": 3,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1653,7 +1669,7 @@
    "value": 37,
    "digits": 0,
    "rank": 1,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1663,7 +1679,7 @@
    "value": 1.08,
    "digits": 2,
    "rank": 6,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1723,7 +1739,7 @@
    "value": 214.65,
    "digits": 2,
    "rank": 11,
-   "of": 66,
+   "of": 67,
    "franchise": 5
   },
   {
@@ -1733,7 +1749,7 @@
    "value": 14,
    "digits": 0,
    "rank": 15,
-   "of": 66,
+   "of": 67,
    "franchise": 5
   },
   {
@@ -1743,7 +1759,7 @@
    "value": 0.83,
    "digits": 2,
    "rank": 9,
-   "of": 66,
+   "of": 67,
    "franchise": 5
   },
   {
@@ -1822,8 +1838,8 @@
    "stat": "Points",
    "value": 214.65,
    "digits": 2,
-   "rank": 32,
-   "of": 265,
+   "rank": 39,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1832,8 +1848,8 @@
    "stat": "Points",
    "value": 214.65,
    "digits": 2,
-   "rank": 9,
-   "of": 70,
+   "rank": 13,
+   "of": 71,
    "season": "2026"
   },
   {
@@ -1842,8 +1858,8 @@
    "stat": "Points, 2024",
    "value": 222.5,
    "digits": 2,
-   "rank": 113,
-   "of": 1042,
+   "rank": 121,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1852,8 +1868,8 @@
    "stat": "Points, 2026",
    "value": 214.65,
    "digits": 2,
-   "rank": 126,
-   "of": 1042,
+   "rank": 133,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1862,8 +1878,8 @@
    "stat": "Points, 2025",
    "value": 187.1,
    "digits": 2,
-   "rank": 184,
-   "of": 1042,
+   "rank": 186,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1872,15 +1888,15 @@
    "stat": "Points, 2023",
    "value": 111.5,
    "digits": 2,
-   "rank": 355,
-   "of": 1042,
+   "rank": 364,
+   "of": 1046,
    "season": "2023"
   }
  ],
  "hof": {
   "score": 30.05,
-  "rank": 55,
-  "of": 432,
+  "rank": 56,
+  "of": 434,
   "war": 16.8,
   "starts": 13.25,
   "black_ink": 0.0,
@@ -2215,6 +2231,11 @@
     "2026",
     15,
     30.05
+   ],
+   [
+    "2026",
+    16,
+    30.05
    ]
   ],
   "benchmark": 100
@@ -2321,7 +2342,7 @@
     "season": "2026",
     "nfl": "ATL",
     "missed": 1,
-    "lost": 0.0,
+    "lost": 5.04,
     "injuries": [
      "Concussion"
     ],
@@ -2331,14 +2352,14 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 0,
+    "rostered": 1,
     "games": [
      {
       "week": 16,
       "kind": "Out",
       "injury": "Concussion",
-      "franchise": null,
-      "team": null
+      "franchise": 5,
+      "team": "St. Brown VS Board💍"
      }
     ]
    }
@@ -2426,9 +2447,14 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 5,
+      "team": "St. Brown VS Board💍"
+     }
+    ],
+    "rostered": 1,
+    "lost": 5.04
    }
   ],
   "now": {

@@ -58,7 +58,7 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "NE",
-   "g": 15,
+   "g": 16,
    "gs": 9,
    "pts": 161.54,
    "bench_pts": 26.96,
@@ -71,7 +71,7 @@
   }
  ],
  "totals": {
-  "g": 49,
+  "g": 50,
   "gs": 26,
   "pts": 500.62,
   "bench_pts": 163.26,
@@ -998,6 +998,22 @@
    "pts": 0.0,
    "proj": null,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-8-11",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 0.0,
+   "proj": null,
+   "won": false
   }
  ],
  "similar": [
@@ -1014,10 +1030,10 @@
    "player": "11563",
    "name": "Bo Nix",
    "score": 807,
-   "gs": 30,
-   "pts": 505.8,
-   "ppg": 16.86,
-   "war": 1.28
+   "gs": 31,
+   "pts": 524.34,
+   "ppg": 16.91,
+   "war": 1.32
   },
   {
    "player": "7591",
@@ -1031,16 +1047,16 @@
   {
    "player": "11566",
    "name": "Jayden Daniels",
-   "score": 733,
-   "gs": 38,
-   "pts": 631.46,
-   "ppg": 16.62,
-   "war": 1.65
+   "score": 718,
+   "gs": 39,
+   "pts": 645.28,
+   "ppg": 16.55,
+   "war": 1.63
   },
   {
    "player": "1234",
    "name": "Russell Wilson",
-   "score": 698,
+   "score": 699,
    "gs": 23,
    "pts": 365.04,
    "ppg": 15.87,
@@ -1060,7 +1076,7 @@
    "value": 500.62,
    "digits": 2,
    "rank": 69,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1068,8 +1084,8 @@
    "stat": "Games Started",
    "value": 26,
    "digits": 0,
-   "rank": 118,
-   "of": 432
+   "rank": 119,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1078,7 +1094,7 @@
    "value": 1.98,
    "digits": 2,
    "rank": 48,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1087,7 +1103,7 @@
    "value": 167.1,
    "digits": 1,
    "rank": 49,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1096,7 +1112,7 @@
    "value": 54.1,
    "digits": 1,
    "rank": 50,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1105,7 +1121,7 @@
    "value": 40.16,
    "digits": 2,
    "rank": 32,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1113,8 +1129,8 @@
    "stat": "Points per Start (min. 8 GS)",
    "value": 19.25,
    "digits": 2,
-   "rank": 13,
-   "of": 260
+   "rank": 14,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1122,8 +1138,8 @@
    "stat": "Bench Points",
    "value": 163.26,
    "digits": 2,
-   "rank": 95,
-   "of": 523
+   "rank": 96,
+   "of": 527
   },
   {
    "group": "Career",
@@ -1158,7 +1174,7 @@
    "stat": "Points",
    "value": 500.62,
    "digits": 2,
-   "rank": 7,
+   "rank": 8,
    "of": 71,
    "franchise": 8
   },
@@ -1238,8 +1254,8 @@
    "stat": "Points",
    "value": 161.54,
    "digits": 2,
-   "rank": 54,
-   "of": 265,
+   "rank": 57,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1249,7 +1265,7 @@
    "value": 161.54,
    "digits": 2,
    "rank": 15,
-   "of": 45,
+   "of": 46,
    "season": "2026"
   },
   {
@@ -1258,8 +1274,8 @@
    "stat": "Points, 2025",
    "value": 315.72,
    "digits": 2,
-   "rank": 22,
-   "of": 1042,
+   "rank": 24,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -1268,8 +1284,8 @@
    "stat": "Points, 2026",
    "value": 161.54,
    "digits": 2,
-   "rank": 231,
-   "of": 1042,
+   "rank": 234,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1278,15 +1294,15 @@
    "stat": "Points, 2024",
    "value": 23.36,
    "digits": 2,
-   "rank": 748,
-   "of": 1042,
+   "rank": 753,
+   "of": 1046,
    "season": "2024"
   }
  ],
  "hof": {
   "score": 29.3,
   "rank": 60,
-  "of": 432,
+  "of": 434,
   "war": 19.8,
   "starts": 6.5,
   "black_ink": 0.0,
@@ -1536,6 +1552,11 @@
     "2026",
     15,
     29.3
+   ],
+   [
+    "2026",
+    16,
+    29.3
    ]
   ],
   "benchmark": 100
@@ -1548,7 +1569,7 @@
     "season": "2026",
     "nfl": "NE",
     "missed": 5,
-    "lost": 14.56,
+    "lost": 18.2,
     "injuries": [
      "Fibula"
     ],
@@ -1562,7 +1583,7 @@
     "kinds": [
      "Out"
     ],
-    "rostered": 4,
+    "rostered": 5,
     "games": [
      {
       "week": 12,
@@ -1596,8 +1617,8 @@
       "week": 16,
       "kind": "Out",
       "injury": "Fibula",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -1626,8 +1647,8 @@
       "team": "BBL KIZZY"
      }
     ],
-    "rostered": 4,
-    "lost": 14.56
+    "rostered": 5,
+    "lost": 18.2
    }
   ],
   "now": {

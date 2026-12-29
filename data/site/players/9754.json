@@ -88,29 +88,29 @@
    "franchise": 10,
    "team": "Maddison Beer’s Boys",
    "nfl": "LAC",
-   "g": 15,
-   "gs": 3,
-   "pts": 15.8,
+   "g": 16,
+   "gs": 4,
+   "pts": 31.2,
    "bench_pts": 70.2,
-   "ppg": 5.27,
-   "best": 7.0,
-   "wins": 1,
-   "paa": -26.16,
-   "vor": -15.07,
-   "war": -0.18
+   "ppg": 7.8,
+   "best": 15.4,
+   "wins": 2,
+   "paa": -23.59,
+   "vor": -9.96,
+   "war": -0.12
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 14,
-  "pts": 116.2,
+  "g": 67,
+  "gs": 15,
+  "pts": 131.6,
   "bench_pts": 353.9,
-  "ppg": 8.3,
+  "ppg": 8.77,
   "best": 23.8,
-  "wins": 6,
-  "paa": -71.32,
-  "vor": -35.87,
-  "war": -0.42
+  "wins": 7,
+  "paa": -68.75,
+  "vor": -30.76,
+  "war": -0.36
  },
  "nfl": [
   {
@@ -1316,22 +1316,32 @@
    "pts": 12.2,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-9-10",
+   "kind": "toilet",
+   "franchise": 10,
+   "team": "Maddison Beer’s Boys",
+   "opp": 9,
+   "opp_team": "Clandestine Ball Busters",
+   "slot": "FLEX",
+   "started": true,
+   "pts": 15.4,
+   "proj": 10.69,
+   "won": true,
+   "paa": 2.57,
+   "vor": 5.11,
+   "war": 0.06039398213256812
   }
  ],
  "similar": [
   {
-   "player": "7090",
-   "name": "Darnell Mooney",
-   "score": 952,
-   "gs": 14,
-   "pts": 107.8,
-   "ppg": 7.7,
-   "war": -0.52
-  },
-  {
    "player": "2374",
    "name": "Tyler Lockett",
-   "score": 950,
+   "score": 965,
    "gs": 15,
    "pts": 132.1,
    "ppg": 8.81,
@@ -1340,29 +1350,38 @@
   {
    "player": "11646",
    "name": "Jalen Coker",
-   "score": 932,
-   "gs": 15,
-   "pts": 135.9,
-   "ppg": 9.06,
-   "war": -0.24
+   "score": 939,
+   "gs": 16,
+   "pts": 150.7,
+   "ppg": 9.42,
+   "war": -0.19
   },
   {
-   "player": "11637",
-   "name": "Keon Coleman",
-   "score": 880,
-   "gs": 8,
-   "pts": 65.4,
-   "ppg": 8.18,
-   "war": -0.28
+   "player": "7090",
+   "name": "Darnell Mooney",
+   "score": 912,
+   "gs": 14,
+   "pts": 107.8,
+   "ppg": 7.7,
+   "war": -0.52
   },
   {
    "player": "11624",
    "name": "Xavier Worthy",
-   "score": 876,
+   "score": 899,
    "gs": 20,
    "pts": 172.6,
    "ppg": 8.63,
    "war": -0.54
+  },
+  {
+   "player": "9500",
+   "name": "Josh Downs",
+   "score": 896,
+   "gs": 20,
+   "pts": 180.7,
+   "ppg": 9.04,
+   "war": -0.52
   }
  ],
  "status": {
@@ -1375,46 +1394,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 116.2,
+   "value": 131.6,
    "digits": 2,
-   "rank": 224,
-   "of": 432
+   "rank": 214,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 14,
+   "value": 15,
    "digits": 0,
-   "rank": 192,
-   "of": 432
+   "rank": 187,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.42,
+   "value": -0.36,
    "digits": 2,
-   "rank": 403,
-   "of": 432
+   "rank": 400,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -35.9,
+   "value": -30.8,
    "digits": 1,
-   "rank": 404,
-   "of": 432
+   "rank": 400,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -71.3,
+   "value": -68.8,
    "digits": 1,
-   "rank": 404,
-   "of": 432
+   "rank": 403,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1422,17 +1441,17 @@
    "stat": "Best Game",
    "value": 23.8,
    "digits": 2,
-   "rank": 192,
-   "of": 432
+   "rank": 194,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 8.3,
+   "value": 8.77,
    "digits": 2,
-   "rank": 206,
-   "of": 260
+   "rank": 200,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1441,33 +1460,33 @@
    "value": 353.9,
    "digits": 2,
    "rank": 9,
-   "of": 523
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 116.2,
+   "value": 131.6,
    "digits": 2,
-   "rank": 65,
+   "rank": 63,
    "of": 132
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 14,
+   "value": 15,
    "digits": 0,
-   "rank": 54,
+   "rank": 52,
    "of": 132
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": -0.42,
+   "value": -0.36,
    "digits": 2,
-   "rank": 123,
+   "rank": 122,
    "of": 132
   },
   {
@@ -1477,7 +1496,7 @@
    "value": 88.0,
    "digits": 2,
    "rank": 27,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1487,7 +1506,7 @@
    "value": 10,
    "digits": 0,
    "rank": 21,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1496,8 +1515,8 @@
    "stat": "WAR",
    "value": -0.25,
    "digits": 2,
-   "rank": 75,
-   "of": 79,
+   "rank": 76,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1514,39 +1533,39 @@
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Points",
-   "value": 28.2,
+   "value": 43.6,
    "digits": 2,
-   "rank": 41,
-   "of": 75,
+   "rank": 36,
+   "of": 78,
    "franchise": 10
   },
   {
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Games Started",
-   "value": 4,
+   "value": 5,
    "digits": 0,
-   "rank": 39,
-   "of": 75,
+   "rank": 33,
+   "of": 78,
    "franchise": 10
   },
   {
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "WAR",
-   "value": -0.17,
+   "value": -0.11,
    "digits": 2,
-   "rank": 66,
-   "of": 75,
+   "rank": 58,
+   "of": 78,
    "franchise": 10
   },
   {
    "group": "Franchise",
    "scope": "Maddison Beer’s Boys",
    "stat": "Points, WRs",
-   "value": 28.2,
+   "value": 43.6,
    "digits": 2,
-   "rank": 11,
+   "rank": 10,
    "of": 18,
    "franchise": 10
   },
@@ -1614,20 +1633,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 15.8,
+   "value": 31.2,
    "digits": 2,
-   "rank": 205,
-   "of": 265,
+   "rank": 176,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 15.8,
+   "value": 31.2,
    "digits": 2,
-   "rank": 53,
-   "of": 70,
+   "rank": 44,
+   "of": 71,
    "season": "2026"
   },
   {
@@ -1636,9 +1655,19 @@
    "stat": "Points, 2025",
    "value": 71.8,
    "digits": 2,
-   "rank": 499,
-   "of": 1042,
+   "rank": 502,
+   "of": 1046,
    "season": "2025"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 31.2,
+   "digits": 2,
+   "rank": 705,
+   "of": 1046,
+   "season": "2026"
   },
   {
    "group": "Season",
@@ -1646,19 +1675,9 @@
    "stat": "Points, 2023",
    "value": 16.2,
    "digits": 2,
-   "rank": 813,
-   "of": 1042,
+   "rank": 818,
+   "of": 1046,
    "season": "2023"
-  },
-  {
-   "group": "Season",
-   "scope": "All single seasons",
-   "stat": "Points, 2026",
-   "value": 15.8,
-   "digits": 2,
-   "rank": 823,
-   "of": 1042,
-   "season": "2026"
   },
   {
    "group": "Season",
@@ -1666,17 +1685,17 @@
    "stat": "Points, 2024",
    "value": 12.4,
    "digits": 2,
-   "rank": 861,
-   "of": 1042,
+   "rank": 864,
+   "of": 1046,
    "season": "2024"
   }
  ],
  "hof": {
-  "score": 3.5,
-  "rank": 222,
-  "of": 432,
+  "score": 3.75,
+  "rank": 221,
+  "of": 434,
   "war": 0.0,
-  "starts": 3.5,
+  "starts": 3.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2009,6 +2028,11 @@
     "2026",
     15,
     3.5
+   ],
+   [
+    "2026",
+    16,
+    3.75
    ]
   ],
   "benchmark": 100

@@ -40,29 +40,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "NYG",
-   "g": 15,
-   "gs": 11,
-   "pts": 132.3,
+   "g": 16,
+   "gs": 12,
+   "pts": 137.1,
    "bench_pts": 0.0,
-   "ppg": 12.03,
+   "ppg": 11.43,
    "best": 29.0,
    "wins": 4,
-   "paa": -47.8,
-   "vor": 6.68,
-   "war": 0.08
+   "paa": -55.32,
+   "vor": 0.06,
+   "war": 0.0
   }
  ],
  "totals": {
-  "g": 32,
-  "gs": 17,
-  "pts": 243.2,
+  "g": 33,
+  "gs": 18,
+  "pts": 248.0,
   "bench_pts": 16.8,
-  "ppg": 14.31,
+  "ppg": 13.78,
   "best": 31.0,
   "wins": 5,
-  "paa": -24.68,
-  "vor": 66.04,
-  "war": 0.78
+  "paa": -32.2,
+  "vor": 59.42,
+  "war": 0.7
  },
  "nfl": [
   {
@@ -75,9 +75,9 @@
   {
    "season": "2026",
    "team": "NYG",
-   "g": 12,
-   "pts": 153.3,
-   "rank": 28
+   "g": 13,
+   "pts": 158.1,
+   "rank": 27
   }
  ],
  "history": [
@@ -651,53 +651,72 @@
    "pts": 21.0,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-4-12",
+   "kind": "toilet",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": "RB",
+   "started": true,
+   "pts": 4.8,
+   "proj": 12.07,
+   "won": false,
+   "paa": -7.52,
+   "vor": -6.62,
+   "war": -0.07824034475882602
   }
  ],
  "similar": [
   {
    "player": "12507",
    "name": "Omarion Hampton",
-   "score": 957,
-   "gs": 18,
-   "pts": 245.9,
-   "ppg": 13.66,
-   "war": 0.78
-  },
-  {
-   "player": "2749",
-   "name": "Raheem Mostert",
-   "score": 895,
-   "gs": 15,
-   "pts": 238.3,
-   "ppg": 15.89,
-   "war": 0.97
-  },
-  {
-   "player": "7021",
-   "name": "Rico Dowdle",
-   "score": 889,
-   "gs": 22,
-   "pts": 292.95,
-   "ppg": 13.32,
-   "war": 1.02
-  },
-  {
-   "player": "9753",
-   "name": "Zach Charbonnet",
-   "score": 881,
-   "gs": 11,
-   "pts": 158.65,
-   "ppg": 14.42,
-   "war": 0.55
+   "score": 977,
+   "gs": 19,
+   "pts": 259.0,
+   "ppg": 13.63,
+   "war": 0.8
   },
   {
    "player": "12490",
    "name": "Bhayshul Tuten",
-   "score": 881,
-   "gs": 16,
-   "pts": 203.0,
-   "ppg": 12.69,
-   "war": 0.34
+   "score": 917,
+   "gs": 17,
+   "pts": 216.0,
+   "ppg": 12.71,
+   "war": 0.36
+  },
+  {
+   "player": "8205",
+   "name": "Isiah Pacheco",
+   "score": 901,
+   "gs": 15,
+   "pts": 189.5,
+   "ppg": 12.63,
+   "war": 0.5
+  },
+  {
+   "player": "7021",
+   "name": "Rico Dowdle",
+   "score": 896,
+   "gs": 23,
+   "pts": 297.75,
+   "ppg": 12.95,
+   "war": 0.94
+  },
+  {
+   "player": "11586",
+   "name": "Blake Corum",
+   "score": 895,
+   "gs": 14,
+   "pts": 182.4,
+   "ppg": 13.03,
+   "war": 0.3
   }
  ],
  "status": {
@@ -710,46 +729,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 243.2,
+   "value": 248.0,
    "digits": 2,
-   "rank": 139,
-   "of": 432
+   "rank": 138,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
-   "rank": 176,
-   "of": 432
+   "rank": 172,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.78,
+   "value": 0.7,
    "digits": 2,
-   "rank": 91,
-   "of": 432
+   "rank": 101,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 66.0,
+   "value": 59.4,
    "digits": 1,
-   "rank": 91,
-   "of": 432
+   "rank": 101,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -24.7,
+   "value": -32.2,
    "digits": 1,
-   "rank": 301,
-   "of": 432
+   "rank": 329,
+   "of": 434
   },
   {
    "group": "Career",
@@ -757,17 +776,17 @@
    "stat": "Best Game",
    "value": 31.0,
    "digits": 2,
-   "rank": 99,
-   "of": 432
+   "rank": 100,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.31,
+   "value": 13.78,
    "digits": 2,
-   "rank": 77,
-   "of": 260
+   "rank": 88,
+   "of": 263
   },
   {
    "group": "Career",
@@ -775,74 +794,74 @@
    "stat": "Bench Points",
    "value": 16.8,
    "digits": 2,
-   "rank": 422,
-   "of": 523
+   "rank": 425,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 243.2,
+   "value": 248.0,
    "digits": 2,
    "rank": 35,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
-   "rank": 37,
-   "of": 100
+   "rank": 36,
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.78,
+   "value": 0.7,
    "digits": 2,
-   "rank": 31,
-   "of": 100
+   "rank": 33,
+   "of": 101
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points",
-   "value": 243.2,
+   "value": 248.0,
    "digits": 2,
-   "rank": 11,
-   "of": 52,
+   "rank": 10,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Games Started",
-   "value": 17,
+   "value": 18,
    "digits": 0,
-   "rank": 13,
-   "of": 52,
+   "rank": 12,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.78,
+   "value": 0.7,
    "digits": 2,
-   "rank": 4,
-   "of": 52,
+   "rank": 5,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points, RBs",
-   "value": 243.2,
+   "value": 248.0,
    "digits": 2,
-   "rank": 2,
-   "of": 14,
+   "rank": 1,
+   "of": 15,
    "franchise": 12
   },
   {
@@ -869,30 +888,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 132.3,
+   "value": 137.1,
    "digits": 2,
-   "rank": 65,
-   "of": 265,
+   "rank": 67,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 132.3,
+   "value": 137.1,
    "digits": 2,
-   "rank": 20,
-   "of": 63,
+   "rank": 21,
+   "of": 64,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 132.3,
+   "value": 137.1,
    "digits": 2,
-   "rank": 294,
-   "of": 1042,
+   "rank": 287,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -901,17 +920,17 @@
    "stat": "Points, 2025",
    "value": 110.9,
    "digits": 2,
-   "rank": 356,
-   "of": 1042,
+   "rank": 366,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 12.05,
-  "rank": 119,
-  "of": 432,
-  "war": 7.8,
-  "starts": 4.25,
+  "score": 11.5,
+  "rank": 124,
+  "of": 434,
+  "war": 7.0,
+  "starts": 4.5,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1074,6 +1093,11 @@
     "2026",
     15,
     12.05
+   ],
+   [
+    "2026",
+    16,
+    11.5
    ]
   ],
   "benchmark": 100
@@ -1167,7 +1191,7 @@
     "season": "2026",
     "nfl": "NYG",
     "missed": 2,
-    "lost": 2.72,
+    "lost": 1.48,
     "injuries": [
      "Hamstring",
      "Calf"
@@ -1249,7 +1273,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 1.36
+    "lost": 0.74
    },
    {
     "season": "2026",
@@ -1271,7 +1295,7 @@
      }
     ],
     "rostered": 1,
-    "lost": 1.36
+    "lost": 0.74
    }
   ],
   "now": null

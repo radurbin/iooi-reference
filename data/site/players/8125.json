@@ -479,7 +479,7 @@
    "value": 4.6,
    "digits": 2,
    "rank": 392,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -487,8 +487,8 @@
    "stat": "Games Started",
    "value": 2,
    "digits": 0,
-   "rank": 337,
-   "of": 432
+   "rank": 340,
+   "of": 434
   },
   {
    "group": "Career",
@@ -496,8 +496,8 @@
    "stat": "WAR",
    "value": -0.21,
    "digits": 2,
-   "rank": 356,
-   "of": 432
+   "rank": 362,
+   "of": 434
   },
   {
    "group": "Career",
@@ -505,8 +505,8 @@
    "stat": "VOR",
    "value": -17.7,
    "digits": 1,
-   "rank": 358,
-   "of": 432
+   "rank": 363,
+   "of": 434
   },
   {
    "group": "Career",
@@ -515,7 +515,7 @@
    "value": -26.1,
    "digits": 1,
    "rank": 308,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -524,7 +524,7 @@
    "value": 3.2,
    "digits": 2,
    "rank": 396,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -532,8 +532,8 @@
    "stat": "Bench Points",
    "value": 108.5,
    "digits": 2,
-   "rank": 172,
-   "of": 523
+   "rank": 180,
+   "of": 527
   },
   {
    "group": "Career",
@@ -559,7 +559,7 @@
    "stat": "WAR",
    "value": -0.21,
    "digits": 2,
-   "rank": 107,
+   "rank": 109,
    "of": 132
   },
   {
@@ -568,8 +568,8 @@
    "stat": "Points",
    "value": 4.6,
    "digits": 2,
-   "rank": 66,
-   "of": 75,
+   "rank": 69,
+   "of": 78,
    "franchise": 10
   },
   {
@@ -579,7 +579,7 @@
    "value": 2,
    "digits": 0,
    "rank": 46,
-   "of": 75,
+   "of": 78,
    "franchise": 10
   },
   {
@@ -588,8 +588,8 @@
    "stat": "WAR",
    "value": -0.21,
    "digits": 2,
-   "rank": 67,
-   "of": 75,
+   "rank": 70,
+   "of": 78,
    "franchise": 10
   },
   {
@@ -648,8 +648,8 @@
    "stat": "Points, 2025",
    "value": 3.2,
    "digits": 2,
-   "rank": 980,
-   "of": 1042,
+   "rank": 984,
+   "of": 1046,
    "season": "2025"
   },
   {
@@ -658,16 +658,16 @@
    "stat": "Points, 2024",
    "value": 1.4,
    "digits": 2,
-   "rank": 1014,
-   "of": 1042,
+   "rank": 1018,
+   "of": 1046,
    "season": "2024"
   }
  ],
  "similar": [],
  "hof": {
   "score": 0.5,
-  "rank": 353,
-  "of": 432,
+  "rank": 354,
+  "of": 434,
   "war": 0.0,
   "starts": 0.5,
   "black_ink": 0.0,
@@ -857,6 +857,11 @@
     "2026",
     15,
     0.5
+   ],
+   [
+    "2026",
+    16,
+    0.5
    ]
   ],
   "benchmark": 100
@@ -910,7 +915,7 @@
    {
     "season": "2026",
     "nfl": "NYG",
-    "missed": 14,
+    "missed": 15,
     "lost": 0.0,
     "injuries": [
      "Knee"
@@ -929,7 +934,8 @@
      12,
      13,
      14,
-     15
+     15,
+     16
     ],
     "kinds": [
      "IR"
@@ -1033,6 +1039,13 @@
       "injury": "Knee",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 16,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1086,7 +1099,7 @@
    {
     "season": "2026",
     "from": 1,
-    "to": 15,
+    "to": 16,
     "weeks": [
      1,
      2,
@@ -1101,9 +1114,10 @@
      12,
      13,
      14,
-     15
+     15,
+     16
     ],
-    "missed": 14,
+    "missed": 15,
     "nfl": "NYG",
     "injury": "Knee",
     "kinds": [

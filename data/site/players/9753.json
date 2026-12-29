@@ -72,29 +72,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "SEA",
-   "g": 15,
-   "gs": 4,
+   "g": 16,
+   "gs": 5,
    "pts": 63.2,
    "bench_pts": 34.1,
-   "ppg": 15.8,
+   "ppg": 12.64,
    "best": 28.8,
    "wins": 3,
-   "paa": 4.53,
-   "vor": 17.52,
-   "war": 0.21
+   "paa": -7.79,
+   "vor": 6.1,
+   "war": 0.07
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 11,
+  "g": 67,
+  "gs": 12,
   "pts": 158.65,
   "bench_pts": 355.2,
-  "ppg": 14.42,
+  "ppg": 13.22,
   "best": 28.8,
   "wins": 6,
-  "paa": 5.48,
-  "vor": 46.46,
-  "war": 0.55
+  "paa": -6.84,
+  "vor": 35.04,
+  "war": 0.41
  },
  "nfl": [
   {
@@ -1241,31 +1241,41 @@
    "paa": -6.12,
    "vor": -2.22,
    "war": -0.026237698695557973
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-8-11",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": "RB",
+   "started": true,
+   "pts": 0.0,
+   "proj": null,
+   "won": false,
+   "paa": -12.32,
+   "vor": -11.42,
+   "war": -0.13497050410057299
   }
  ],
  "similar": [
   {
    "player": "11586",
    "name": "Blake Corum",
-   "score": 885,
-   "gs": 13,
-   "pts": 165.6,
-   "ppg": 12.74,
-   "war": 0.24
-  },
-  {
-   "player": "12481",
-   "name": "Cam Skattebo",
-   "score": 881,
-   "gs": 17,
-   "pts": 243.2,
-   "ppg": 14.31,
-   "war": 0.78
+   "score": 960,
+   "gs": 14,
+   "pts": 182.4,
+   "ppg": 13.03,
+   "war": 0.3
   },
   {
    "player": "8143",
    "name": "Jerome Ford",
-   "score": 876,
+   "score": 953,
    "gs": 12,
    "pts": 149.7,
    "ppg": 12.47,
@@ -1274,20 +1284,29 @@
   {
    "player": "8205",
    "name": "Isiah Pacheco",
-   "score": 871,
+   "score": 936,
    "gs": 15,
    "pts": 189.5,
    "ppg": 12.63,
    "war": 0.5
   },
   {
-   "player": "2749",
-   "name": "Raheem Mostert",
-   "score": 863,
-   "gs": 15,
-   "pts": 238.3,
-   "ppg": 15.89,
-   "war": 0.97
+   "player": "12490",
+   "name": "Bhayshul Tuten",
+   "score": 905,
+   "gs": 17,
+   "pts": 216.0,
+   "ppg": 12.71,
+   "war": 0.36
+  },
+  {
+   "player": "4098",
+   "name": "Kareem Hunt",
+   "score": 898,
+   "gs": 16,
+   "pts": 191.3,
+   "ppg": 11.96,
+   "war": 0.49
   }
  ],
  "status": {
@@ -1302,44 +1321,44 @@
    "stat": "Points",
    "value": 158.65,
    "digits": 2,
-   "rank": 191,
-   "of": 432
+   "rank": 194,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 11,
+   "value": 12,
    "digits": 0,
-   "rank": 222,
-   "of": 432
+   "rank": 214,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 0.55,
+   "value": 0.41,
    "digits": 2,
-   "rank": 112,
-   "of": 432
+   "rank": 127,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 46.5,
+   "value": 35.0,
    "digits": 1,
-   "rank": 113,
-   "of": 432
+   "rank": 127,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 5.5,
+   "value": -6.8,
    "digits": 1,
-   "rank": 107,
-   "of": 432
+   "rank": 182,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1347,17 +1366,17 @@
    "stat": "Best Game",
    "value": 28.8,
    "digits": 2,
-   "rank": 125,
-   "of": 432
+   "rank": 126,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.42,
+   "value": 13.22,
    "digits": 2,
-   "rank": 71,
-   "of": 260
+   "rank": 105,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1366,7 +1385,7 @@
    "value": 355.2,
    "digits": 2,
    "rank": 8,
-   "of": 523
+   "of": 527
   },
   {
    "group": "Career",
@@ -1374,26 +1393,26 @@
    "stat": "Points",
    "value": 158.65,
    "digits": 2,
-   "rank": 44,
-   "of": 100
+   "rank": 45,
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 11,
+   "value": 12,
    "digits": 0,
-   "rank": 55,
-   "of": 100
+   "rank": 52,
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 0.55,
+   "value": 0.41,
    "digits": 2,
-   "rank": 36,
-   "of": 100
+   "rank": 39,
+   "of": 101
   },
   {
    "group": "Franchise",
@@ -1409,9 +1428,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 5,
+   "value": 6,
    "digits": 0,
-   "rank": 30,
+   "rank": 25,
    "of": 71,
    "franchise": 8
   },
@@ -1419,9 +1438,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 0.22,
+   "value": 0.08,
    "digits": 2,
-   "rank": 20,
+   "rank": 27,
    "of": 71,
    "franchise": 8
   },
@@ -1442,7 +1461,7 @@
    "value": 86.1,
    "digits": 2,
    "rank": 28,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1452,7 +1471,7 @@
    "value": 6,
    "digits": 0,
    "rank": 29,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1462,7 +1481,7 @@
    "value": 0.34,
    "digits": 2,
    "rank": 17,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1541,8 +1560,8 @@
    "stat": "Points",
    "value": 63.2,
    "digits": 2,
-   "rank": 126,
-   "of": 265,
+   "rank": 127,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -1551,8 +1570,8 @@
    "stat": "Points",
    "value": 63.2,
    "digits": 2,
-   "rank": 35,
-   "of": 63,
+   "rank": 36,
+   "of": 64,
    "season": "2026"
   },
   {
@@ -1561,8 +1580,8 @@
    "stat": "Points, 2026",
    "value": 63.2,
    "digits": 2,
-   "rank": 528,
-   "of": 1042,
+   "rank": 529,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1571,8 +1590,8 @@
    "stat": "Points, 2024",
    "value": 59.4,
    "digits": 2,
-   "rank": 544,
-   "of": 1042,
+   "rank": 547,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1581,8 +1600,8 @@
    "stat": "Points, 2023",
    "value": 26.7,
    "digits": 2,
-   "rank": 723,
-   "of": 1042,
+   "rank": 729,
+   "of": 1046,
    "season": "2023"
   },
   {
@@ -1591,17 +1610,17 @@
    "stat": "Points, 2025",
    "value": 9.35,
    "digits": 2,
-   "rank": 900,
-   "of": 1042,
+   "rank": 903,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 8.25,
-  "rank": 157,
-  "of": 432,
-  "war": 5.5,
-  "starts": 2.75,
+  "score": 7.1,
+  "rank": 171,
+  "of": 434,
+  "war": 4.1,
+  "starts": 3.0,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -1934,6 +1953,11 @@
     "2026",
     15,
     8.25
+   ],
+   [
+    "2026",
+    16,
+    7.1
    ]
   ],
   "benchmark": 100
@@ -1996,7 +2020,7 @@
     "season": "2026",
     "nfl": "SEA",
     "missed": 8,
-    "lost": 17.36,
+    "lost": 19.84,
     "injuries": [
      "Concussion",
      "Knee"
@@ -2015,7 +2039,7 @@
      "Out",
      "PUP"
     ],
-    "rostered": 7,
+    "rostered": 8,
     "games": [
      {
       "week": 1,
@@ -2070,8 +2094,8 @@
       "week": 16,
       "kind": "Out",
       "injury": "Concussion",
-      "franchise": null,
-      "team": null
+      "franchise": 8,
+      "team": "BBL KIZZY"
      }
     ]
    }
@@ -2163,9 +2187,14 @@
     "kinds": [
      "Out"
     ],
-    "teams": [],
-    "rostered": 0,
-    "lost": 0.0
+    "teams": [
+     {
+      "franchise": 8,
+      "team": "BBL KIZZY"
+     }
+    ],
+    "rostered": 1,
+    "lost": 2.48
    }
   ],
   "now": {

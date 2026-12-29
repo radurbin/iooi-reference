@@ -94,29 +94,29 @@
    "franchise": 12,
    "team": "Team Win One Game",
    "nfl": "DET",
-   "g": 12,
-   "gs": 10,
-   "pts": 96.1,
+   "g": 13,
+   "gs": 11,
+   "pts": 101.6,
    "bench_pts": 0.0,
-   "ppg": 9.61,
+   "ppg": 9.24,
    "best": 22.4,
    "wins": 4,
-   "paa": -6.47,
-   "vor": 7.4,
-   "war": 0.09
+   "paa": -10.66,
+   "vor": 4.03,
+   "war": 0.05
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 48,
-  "pts": 558.8,
+  "g": 67,
+  "gs": 49,
+  "pts": 564.3,
   "bench_pts": 33.0,
-  "ppg": 11.64,
+  "ppg": 11.52,
   "best": 29.0,
   "wins": 26,
-  "paa": 46.73,
-  "vor": 92.65,
-  "war": 1.1
+  "paa": 42.54,
+  "vor": 89.28,
+  "war": 1.06
  },
  "nfl": [
   {
@@ -143,9 +143,9 @@
   {
    "season": "2026",
    "team": "DET",
-   "g": 14,
-   "pts": 136.8,
-   "rank": 10
+   "g": 15,
+   "pts": 142.3,
+   "rank": 9
   }
  ],
  "history": [
@@ -1380,22 +1380,41 @@
    "pts": 6.3,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-4-12",
+   "kind": "toilet",
+   "franchise": 12,
+   "team": "Team Win One Game",
+   "opp": 4,
+   "opp_team": "Im Stroud Of You",
+   "slot": "TE",
+   "started": true,
+   "pts": 5.5,
+   "proj": 10.82,
+   "won": false,
+   "paa": -4.19,
+   "vor": -3.37,
+   "war": -0.039829299371184845
   }
  ],
  "similar": [
   {
    "player": "1466",
    "name": "Travis Kelce",
-   "score": 708,
-   "gs": 57,
-   "pts": 705.15,
-   "ppg": 12.37,
-   "war": 1.84
+   "score": 693,
+   "gs": 58,
+   "pts": 718.65,
+   "ppg": 12.39,
+   "war": 1.89
   },
   {
    "player": "5012",
    "name": "Mark Andrews",
-   "score": 621,
+   "score": 634,
    "gs": 47,
    "pts": 437.9,
    "ppg": 9.32,
@@ -1404,29 +1423,29 @@
   {
    "player": "8110",
    "name": "Jake Ferguson",
-   "score": 593,
+   "score": 592,
    "gs": 34,
    "pts": 350.0,
    "ppg": 10.29,
    "war": 0.29
   },
   {
-   "player": "11604",
-   "name": "Brock Bowers",
-   "score": 501,
-   "gs": 36,
-   "pts": 557.2,
-   "ppg": 15.48,
-   "war": 2.6
-  },
-  {
    "player": "7553",
    "name": "Kyle Pitts Sr.",
-   "score": 473,
-   "gs": 42,
-   "pts": 359.1,
-   "ppg": 8.55,
-   "war": -0.64
+   "score": 487,
+   "gs": 43,
+   "pts": 365.7,
+   "ppg": 8.5,
+   "war": -0.66
+  },
+  {
+   "player": "11604",
+   "name": "Brock Bowers",
+   "score": 477,
+   "gs": 37,
+   "pts": 576.3,
+   "ppg": 15.58,
+   "war": 2.72
   }
  ],
  "status": {
@@ -1439,46 +1458,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 558.8,
+   "value": 564.3,
    "digits": 2,
-   "rank": 58,
-   "of": 432
+   "rank": 59,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 48,
+   "value": 49,
    "digits": 0,
    "rank": 31,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.1,
+   "value": 1.06,
    "digits": 2,
-   "rank": 73,
-   "of": 432
+   "rank": 74,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 92.7,
+   "value": 89.3,
    "digits": 1,
-   "rank": 73,
-   "of": 432
+   "rank": 74,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 46.7,
+   "value": 42.5,
    "digits": 1,
-   "rank": 53,
-   "of": 432
+   "rank": 56,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1486,17 +1505,17 @@
    "stat": "Best Game",
    "value": 29.0,
    "digits": 2,
-   "rank": 123,
-   "of": 432
+   "rank": 124,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 11.64,
+   "value": 11.52,
    "digits": 2,
-   "rank": 134,
-   "of": 260
+   "rank": 137,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1505,70 +1524,70 @@
    "value": 33.0,
    "digits": 2,
    "rank": 364,
-   "of": 523
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 558.8,
-   "digits": 2,
-   "rank": 4,
-   "of": 53
-  },
-  {
-   "group": "Career",
-   "scope": "All TEs",
-   "stat": "Games Started",
-   "value": 48,
-   "digits": 0,
-   "rank": 3,
-   "of": 53
-  },
-  {
-   "group": "Career",
-   "scope": "All TEs",
-   "stat": "WAR",
-   "value": 1.1,
+   "value": 564.3,
    "digits": 2,
    "rank": 5,
-   "of": 53
+   "of": 54
+  },
+  {
+   "group": "Career",
+   "scope": "All TEs",
+   "stat": "Games Started",
+   "value": 49,
+   "digits": 0,
+   "rank": 3,
+   "of": 54
+  },
+  {
+   "group": "Career",
+   "scope": "All TEs",
+   "stat": "WAR",
+   "value": 1.06,
+   "digits": 2,
+   "rank": 5,
+   "of": 54
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points",
-   "value": 96.1,
+   "value": 101.6,
    "digits": 2,
    "rank": 18,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Games Started",
-   "value": 10,
+   "value": 11,
    "digits": 0,
-   "rank": 20,
-   "of": 52,
+   "rank": 19,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "WAR",
-   "value": 0.09,
+   "value": 0.05,
    "digits": 2,
-   "rank": 18,
-   "of": 52,
+   "rank": 20,
+   "of": 53,
    "franchise": 12
   },
   {
    "group": "Franchise",
    "scope": "Team Win One Game",
    "stat": "Points, TEs",
-   "value": 96.1,
+   "value": 101.6,
    "digits": 2,
    "rank": 2,
    "of": 4,
@@ -1580,8 +1599,8 @@
    "stat": "Points",
    "value": 352.9,
    "digits": 2,
-   "rank": 7,
-   "of": 79,
+   "rank": 8,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1591,7 +1610,7 @@
    "value": 29,
    "digits": 0,
    "rank": 5,
-   "of": 79,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1600,8 +1619,8 @@
    "stat": "WAR",
    "value": 0.67,
    "digits": 2,
-   "rank": 11,
-   "of": 79,
+   "rank": 10,
+   "of": 80,
    "franchise": 2
   },
   {
@@ -1611,7 +1630,7 @@
    "value": 352.9,
    "digits": 2,
    "rank": 1,
-   "of": 6,
+   "of": 7,
    "franchise": 2
   },
   {
@@ -1718,20 +1737,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 105.9,
+   "value": 111.4,
    "digits": 2,
-   "rank": 81,
-   "of": 265,
+   "rank": 85,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 105.9,
+   "value": 111.4,
    "digits": 2,
    "rank": 8,
-   "of": 33,
+   "of": 34,
    "season": "2026"
   },
   {
@@ -1740,8 +1759,8 @@
    "stat": "Points, 2023",
    "value": 210.0,
    "digits": 2,
-   "rank": 134,
-   "of": 1042,
+   "rank": 138,
+   "of": 1046,
    "season": "2023"
   },
   {
@@ -1750,18 +1769,18 @@
    "stat": "Points, 2024",
    "value": 142.9,
    "digits": 2,
-   "rank": 266,
-   "of": 1042,
+   "rank": 269,
+   "of": 1046,
    "season": "2024"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 105.9,
+   "value": 111.4,
    "digits": 2,
-   "rank": 370,
-   "of": 1042,
+   "rank": 365,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1770,17 +1789,17 @@
    "stat": "Points, 2025",
    "value": 100.0,
    "digits": 2,
-   "rank": 394,
-   "of": 1042,
+   "rank": 397,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 29.0,
-  "rank": 61,
-  "of": 432,
-  "war": 11.0,
-  "starts": 12.0,
+  "score": 28.85,
+  "rank": 62,
+  "of": 434,
+  "war": 10.6,
+  "starts": 12.25,
   "black_ink": 0.0,
   "awards": 6.0,
   "history": [
@@ -2113,6 +2132,11 @@
     "2026",
     15,
     29.0
+   ],
+   [
+    "2026",
+    16,
+    28.85
    ]
   ],
   "benchmark": 100

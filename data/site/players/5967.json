@@ -106,29 +106,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "TEN",
-   "g": 6,
-   "gs": 4,
-   "pts": 79.9,
+   "g": 7,
+   "gs": 5,
+   "pts": 102.3,
    "bench_pts": 16.2,
-   "ppg": 19.98,
+   "ppg": 20.46,
    "best": 26.6,
    "wins": 4,
-   "paa": 20.28,
-   "vor": 34.22,
-   "war": 0.4
+   "paa": 30.36,
+   "vor": 45.2,
+   "war": 0.53
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 46,
-  "pts": 620.2,
+  "g": 67,
+  "gs": 47,
+  "pts": 642.6,
   "bench_pts": 157.3,
-  "ppg": 13.48,
+  "ppg": 13.67,
   "best": 39.0,
   "wins": 17,
-  "paa": -38.08,
-  "vor": 154.48,
-  "war": 1.83
+  "paa": -28.0,
+  "vor": 165.46,
+  "war": 1.96
  },
  "nfl": [
   {
@@ -1427,53 +1427,72 @@
    "pts": 20.3,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-1-6",
+   "kind": "winners",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "RB",
+   "started": true,
+   "pts": 22.4,
+   "proj": 20.2,
+   "won": false,
+   "paa": 10.08,
+   "vor": 10.98,
+   "war": 0.12977023949424618
   }
  ],
  "similar": [
   {
+   "player": "7588",
+   "name": "Javonte Williams",
+   "score": 954,
+   "gs": 48,
+   "pts": 672.8,
+   "ppg": 14.02,
+   "war": 2.2
+  },
+  {
    "player": "5892",
    "name": "David Montgomery",
-   "score": 959,
+   "score": 932,
    "gs": 45,
    "pts": 586.84,
    "ppg": 13.04,
    "war": 1.83
   },
   {
-   "player": "7588",
-   "name": "Javonte Williams",
-   "score": 922,
-   "gs": 47,
-   "pts": 665.8,
-   "ppg": 14.17,
-   "war": 2.25
-  },
-  {
    "player": "7543",
    "name": "Travis Etienne Jr.",
-   "score": 899,
-   "gs": 42,
-   "pts": 602.2,
-   "ppg": 14.34,
-   "war": 2.29
-  },
-  {
-   "player": "9224",
-   "name": "Chase Brown",
-   "score": 863,
-   "gs": 39,
-   "pts": 564.6,
-   "ppg": 14.48,
-   "war": 2.1
+   "score": 918,
+   "gs": 43,
+   "pts": 610.3,
+   "ppg": 14.19,
+   "war": 2.25
   },
   {
    "player": "8155",
    "name": "Breece Hall",
-   "score": 835,
-   "gs": 51,
-   "pts": 725.91,
-   "ppg": 14.23,
-   "war": 2.71
+   "score": 857,
+   "gs": 52,
+   "pts": 736.01,
+   "ppg": 14.15,
+   "war": 2.69
+  },
+  {
+   "player": "9224",
+   "name": "Chase Brown",
+   "score": 853,
+   "gs": 39,
+   "pts": 564.6,
+   "ppg": 14.48,
+   "war": 2.1
   }
  ],
  "status": {
@@ -1486,46 +1505,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 620.2,
+   "value": 642.6,
    "digits": 2,
-   "rank": 50,
-   "of": 432
+   "rank": 49,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
-   "rank": 40,
-   "of": 432
+   "rank": 38,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 1.83,
+   "value": 1.96,
    "digits": 2,
-   "rank": 53,
-   "of": 432
+   "rank": 50,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 154.5,
+   "value": 165.5,
    "digits": 1,
-   "rank": 53,
-   "of": 432
+   "rank": 50,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": -38.1,
+   "value": -28.0,
    "digits": 1,
-   "rank": 348,
-   "of": 432
+   "rank": 318,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1534,16 +1553,16 @@
    "value": 39.0,
    "digits": 2,
    "rank": 39,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 13.48,
+   "value": 13.67,
    "digits": 2,
-   "rank": 99,
-   "of": 260
+   "rank": 92,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1551,35 +1570,35 @@
    "stat": "Bench Points",
    "value": 157.3,
    "digits": 2,
-   "rank": 102,
-   "of": 523
+   "rank": 105,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Points",
-   "value": 620.2,
+   "value": 642.6,
    "digits": 2,
    "rank": 16,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "Games Started",
-   "value": 46,
+   "value": 47,
    "digits": 0,
    "rank": 14,
-   "of": 100
+   "of": 101
   },
   {
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": 1.83,
+   "value": 1.96,
    "digits": 2,
-   "rank": 21,
-   "of": 100
+   "rank": 22,
+   "of": 101
   },
   {
    "group": "Franchise",
@@ -1625,7 +1644,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 155.0,
+   "value": 177.4,
    "digits": 2,
    "rank": 17,
    "of": 79,
@@ -1635,7 +1654,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 10,
+   "value": 11,
    "digits": 0,
    "rank": 17,
    "of": 79,
@@ -1645,9 +1664,9 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 0.54,
+   "value": 0.67,
    "digits": 2,
-   "rank": 13,
+   "rank": 10,
    "of": 79,
    "franchise": 1
   },
@@ -1655,7 +1674,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, RBs",
-   "value": 155.0,
+   "value": 177.4,
    "digits": 2,
    "rank": 5,
    "of": 17,
@@ -1765,30 +1784,30 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 204.6,
+   "value": 227.0,
    "digits": 2,
-   "rank": 39,
-   "of": 265,
+   "rank": 34,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 RBs",
    "stat": "Points",
-   "value": 204.6,
+   "value": 227.0,
    "digits": 2,
-   "rank": 14,
-   "of": 63,
+   "rank": 12,
+   "of": 64,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 204.6,
+   "value": 227.0,
    "digits": 2,
-   "rank": 148,
-   "of": 1042,
+   "rank": 112,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1797,8 +1816,8 @@
    "stat": "Points, 2023",
    "value": 188.0,
    "digits": 2,
-   "rank": 180,
-   "of": 1042,
+   "rank": 183,
+   "of": 1046,
    "season": "2023"
   },
   {
@@ -1807,8 +1826,8 @@
    "stat": "Points, 2024",
    "value": 186.0,
    "digits": 2,
-   "rank": 187,
-   "of": 1042,
+   "rank": 189,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1817,17 +1836,17 @@
    "stat": "Points, 2025",
    "value": 41.6,
    "digits": 2,
-   "rank": 639,
-   "of": 1042,
+   "rank": 647,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 29.8,
-  "rank": 57,
-  "of": 432,
-  "war": 18.3,
-  "starts": 11.5,
+  "score": 31.35,
+  "rank": 53,
+  "of": 434,
+  "war": 19.6,
+  "starts": 11.75,
   "black_ink": 0.0,
   "awards": 0.0,
   "history": [
@@ -2160,6 +2179,11 @@
     "2026",
     15,
     29.8
+   ],
+   [
+    "2026",
+    16,
+    31.35
    ]
   ],
   "benchmark": 100

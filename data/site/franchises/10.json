@@ -147,7 +147,7 @@
    "expected_w": 1.55,
    "playoff_w": 0,
    "playoff_l": 0,
-   "toilet_w": 0,
+   "toilet_w": 1,
    "toilet_l": 0,
    "finish": null,
    "transactions": 46,
@@ -169,7 +169,7 @@
   "pa": 7401.38,
   "transactions": 122,
   "trades": 9,
-  "toilet_w": 2,
+  "toilet_w": 3,
   "toilet_l": 0,
   "playoff_w": 1,
   "playoff_l": 4,
@@ -184,14 +184,14 @@
     "player": "11560",
     "pos": "QB",
     "years": "2024-2026",
-    "g": 49,
-    "gs": 41,
-    "pts": 690.2,
+    "g": 50,
+    "gs": 42,
+    "pts": 698.1,
     "best": 38.7,
-    "wins": 17,
-    "paa": -0.42,
-    "vor": 167.69,
-    "war": 1.98
+    "wins": 18,
+    "paa": -5.92,
+    "vor": 160.38,
+    "war": 1.9
    },
    {
     "player": "3163",
@@ -246,6 +246,19 @@
     "war": 0.96
    },
    {
+    "player": "7526",
+    "pos": "WR",
+    "years": "2024-2026",
+    "g": 50,
+    "gs": 32,
+    "pts": 313.2,
+    "best": 23.0,
+    "wins": 10,
+    "paa": -119.59,
+    "vor": -32.35,
+    "war": -0.38
+   },
+   {
     "player": "7569",
     "pos": "WR",
     "years": "2024-2025",
@@ -257,19 +270,6 @@
     "paa": 30.51,
     "vor": 88.0,
     "war": 1.04
-   },
-   {
-    "player": "7526",
-    "pos": "WR",
-    "years": "2024-2026",
-    "g": 49,
-    "gs": 31,
-    "pts": 303.3,
-    "best": 23.0,
-    "wins": 9,
-    "paa": -116.66,
-    "vor": -31.96,
-    "war": -0.38
    },
    {
     "player": "5859",
@@ -288,7 +288,7 @@
     "player": "8121",
     "pos": "WR",
     "years": "2023-2026",
-    "g": 66,
+    "g": 67,
     "gs": 25,
     "pts": 274.8,
     "best": 29.8,
@@ -314,27 +314,27 @@
     "player": "12506",
     "pos": "TE",
     "years": "2025-2026",
-    "g": 32,
-    "gs": 20,
-    "pts": 230.55,
+    "g": 33,
+    "gs": 21,
+    "pts": 241.45,
     "best": 24.1,
-    "wins": 8,
-    "paa": 20.22,
-    "vor": 52.13,
-    "war": 0.62
+    "wins": 9,
+    "paa": 21.43,
+    "vor": 54.16,
+    "war": 0.64
    },
    {
     "player": "12490",
     "pos": "RB",
     "years": "2025-2026",
-    "g": 32,
-    "gs": 16,
-    "pts": 203.0,
+    "g": 33,
+    "gs": 17,
+    "pts": 216.0,
     "best": 31.5,
-    "wins": 6,
-    "paa": -41.35,
-    "vor": 28.77,
-    "war": 0.34
+    "wins": 7,
+    "paa": -40.67,
+    "vor": 30.35,
+    "war": 0.36
    },
    {
     "player": "7591",
@@ -361,6 +361,19 @@
     "paa": -31.96,
     "vor": 41.1,
     "war": 0.49
+   },
+   {
+    "player": "11586",
+    "pos": "RB",
+    "years": "2024-2026",
+    "g": 38,
+    "gs": 14,
+    "pts": 182.4,
+    "best": 31.7,
+    "wins": 3,
+    "paa": -35.17,
+    "vor": 25.35,
+    "war": 0.3
    },
    {
     "player": "5022",
@@ -400,19 +413,6 @@
     "paa": 16.12,
     "vor": 34.85,
     "war": 0.41
-   },
-   {
-    "player": "11586",
-    "pos": "RB",
-    "years": "2024-2026",
-    "g": 37,
-    "gs": 13,
-    "pts": 165.6,
-    "best": 31.7,
-    "wins": 2,
-    "paa": -39.65,
-    "vor": 19.97,
-    "war": 0.24
    },
    {
     "player": "CLE",
@@ -476,14 +476,14 @@
     "best": 20.0,
     "wins": 6,
     "paa": 27.4,
-    "vor": 28.14,
-    "war": 0.33
+    "vor": 26.94,
+    "war": 0.32
    },
    {
     "player": "11624",
     "pos": "WR",
     "years": "2024, 2026",
-    "g": 24,
+    "g": 25,
     "gs": 14,
     "pts": 93.7,
     "best": 20.8,
@@ -512,14 +512,14 @@
      "player": "11560",
      "pos": "QB",
      "years": "2024-2026",
-     "g": 49,
-     "gs": 41,
-     "pts": 690.2,
+     "g": 50,
+     "gs": 42,
+     "pts": 698.1,
      "best": 38.7,
-     "wins": 17,
-     "paa": -0.42,
-     "vor": 167.69,
-     "war": 1.98
+     "wins": 18,
+     "paa": -5.92,
+     "vor": 160.38,
+     "war": 1.9
     },
     {
      "player": "3163",
@@ -604,6 +604,19 @@
      "war": 0.96
     },
     {
+     "player": "7526",
+     "pos": "WR",
+     "years": "2024-2026",
+     "g": 50,
+     "gs": 32,
+     "pts": 313.2,
+     "best": 23.0,
+     "wins": 10,
+     "paa": -119.59,
+     "vor": -32.35,
+     "war": -0.38
+    },
+    {
      "player": "7569",
      "pos": "WR",
      "years": "2024-2025",
@@ -615,19 +628,6 @@
      "paa": 30.51,
      "vor": 88.0,
      "war": 1.04
-    },
-    {
-     "player": "7526",
-     "pos": "WR",
-     "years": "2024-2026",
-     "g": 49,
-     "gs": 31,
-     "pts": 303.3,
-     "best": 23.0,
-     "wins": 9,
-     "paa": -116.66,
-     "vor": -31.96,
-     "war": -0.38
     }
    ],
    "TE": [
@@ -635,14 +635,14 @@
      "player": "12506",
      "pos": "TE",
      "years": "2025-2026",
-     "g": 32,
-     "gs": 20,
-     "pts": 230.55,
+     "g": 33,
+     "gs": 21,
+     "pts": 241.45,
      "best": 24.1,
-     "wins": 8,
-     "paa": 20.22,
-     "vor": 52.13,
-     "war": 0.62
+     "wins": 9,
+     "paa": 21.43,
+     "vor": 54.16,
+     "war": 0.64
     },
     {
      "player": "5022",
@@ -695,7 +695,7 @@
      "best": 17.0,
      "wins": 4,
      "paa": 23.22,
-     "vor": 24.64,
+     "vor": 24.24,
      "war": 0.29
     },
     {
@@ -736,8 +736,8 @@
      "best": 20.0,
      "wins": 6,
      "paa": 27.4,
-     "vor": 28.14,
-     "war": 0.33
+     "vor": 26.94,
+     "war": 0.32
     },
     {
      "player": "LAC",
@@ -793,8 +793,8 @@
    "signings": 18,
    "adds": 26,
    "releases": 32,
-   "gs": 18,
-   "pts": 86.76
+   "gs": 20,
+   "pts": 107.56
   }
  ],
  "best_games": [
@@ -1276,7 +1276,7 @@
    "list": "Career Points",
    "scope": 10,
    "rank": 1,
-   "value": "690.20",
+   "value": "698.10",
    "href": "franchise.html?id=10#all-time-leaders",
    "player": "11560",
    "franchise": 10
@@ -1285,7 +1285,7 @@
    "list": "Career Starts",
    "scope": 10,
    "rank": 1,
-   "value": "41",
+   "value": "42",
    "href": "franchise.html?id=10#all-time-leaders",
    "player": "11560",
    "franchise": 10
@@ -1430,10 +1430,10 @@
    {
     "season": "2026",
     "team": "Maddison Beer’s Boys",
-    "games": 34,
-    "players": 14,
+    "games": 37,
+    "players": 16,
     "lost": 23.21,
-    "rank": 8,
+    "rank": 11,
     "games_rank": 10,
     "of": 12,
     "worst": {
@@ -1666,6 +1666,24 @@
     ]
    },
    {
+    "player": "12509",
+    "name": "Tre' Harris",
+    "pos": "WR",
+    "missed": 4,
+    "lost": 0.0,
+    "injuries": [
+     "Back",
+     "Hamstring"
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "seasons": [
+     "2026"
+    ]
+   },
+   {
     "player": "11560",
     "name": "Caleb Williams",
     "pos": "QB",
@@ -1699,29 +1717,12 @@
      "2024",
      "2025"
     ]
-   },
-   {
-    "player": "8125",
-    "name": "Calvin Austin III",
-    "pos": "WR",
-    "missed": 3,
-    "lost": 0.0,
-    "injuries": [
-     "Shoulder",
-     "Hamstring"
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "seasons": [
-     "2025"
-    ]
    }
   ],
   "total": {
    "franchise": 10,
    "name": "Maddison Beer’s Boys",
-   "games": 130,
+   "games": 133,
    "lost": 314.03,
    "seasons": 4,
    "per_season": 78.51,

@@ -33,10 +33,10 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "MIA",
-   "g": 15,
+   "g": 16,
    "gs": 6,
    "pts": 76.8,
-   "bench_pts": 44.74,
+   "bench_pts": 50.06,
    "ppg": 12.8,
    "best": 26.82,
    "wins": 3,
@@ -46,10 +46,10 @@
   }
  ],
  "totals": {
-  "g": 20,
+  "g": 21,
   "gs": 6,
   "pts": 76.8,
-  "bench_pts": 83.1,
+  "bench_pts": 88.42,
   "ppg": 12.8,
   "best": 26.82,
   "wins": 3,
@@ -84,7 +84,7 @@
    "team": "MIA",
    "g": 10,
    "pts": 126.86,
-   "rank": 26
+   "rank": 27
   }
  ],
  "history": [
@@ -475,6 +475,22 @@
    "pts": 12.7,
    "proj": 13.52,
    "won": true
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-8-11",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": null,
+   "started": false,
+   "pts": 5.32,
+   "proj": 16.96,
+   "won": false
   }
  ],
  "status": {
@@ -489,8 +505,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 241,
-   "of": 432
+   "rank": 243,
+   "of": 434
   },
   {
    "group": "Career",
@@ -498,8 +514,8 @@
    "stat": "Games Started",
    "value": 6,
    "digits": 0,
-   "rank": 275,
-   "of": 432
+   "rank": 276,
+   "of": 434
   },
   {
    "group": "Career",
@@ -507,8 +523,8 @@
    "stat": "WAR",
    "value": -0.17,
    "digits": 2,
-   "rank": 340,
-   "of": 432
+   "rank": 342,
+   "of": 434
   },
   {
    "group": "Career",
@@ -516,8 +532,8 @@
    "stat": "VOR",
    "value": -14.5,
    "digits": 1,
-   "rank": 344,
-   "of": 432
+   "rank": 346,
+   "of": 434
   },
   {
    "group": "Career",
@@ -525,8 +541,8 @@
    "stat": "PAA",
    "value": -27.9,
    "digits": 1,
-   "rank": 315,
-   "of": 432
+   "rank": 316,
+   "of": 434
   },
   {
    "group": "Career",
@@ -534,17 +550,17 @@
    "stat": "Best Game",
    "value": 26.82,
    "digits": 2,
-   "rank": 147,
-   "of": 432
+   "rank": 148,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Bench Points",
-   "value": 83.1,
+   "value": 88.42,
    "digits": 2,
-   "rank": 232,
-   "of": 523
+   "rank": 223,
+   "of": 527
   },
   {
    "group": "Career",
@@ -589,7 +605,7 @@
    "stat": "Games Started",
    "value": 6,
    "digits": 0,
-   "rank": 24,
+   "rank": 25,
    "of": 71,
    "franchise": 8
   },
@@ -619,8 +635,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 113,
-   "of": 265,
+   "rank": 117,
+   "of": 269,
    "season": "2026"
   },
   {
@@ -629,8 +645,8 @@
    "stat": "Points",
    "value": 76.8,
    "digits": 2,
-   "rank": 23,
-   "of": 45,
+   "rank": 25,
+   "of": 46,
    "season": "2026"
   },
   {
@@ -639,16 +655,16 @@
    "stat": "Points, 2026",
    "value": 76.8,
    "digits": 2,
-   "rank": 468,
-   "of": 1042,
+   "rank": 472,
+   "of": 1046,
    "season": "2026"
   }
  ],
  "similar": [],
  "hof": {
   "score": 1.5,
-  "rank": 288,
-  "of": 432,
+  "rank": 289,
+  "of": 434,
   "war": 0.0,
   "starts": 1.5,
   "black_ink": 0.0,
@@ -893,6 +909,11 @@
     "2026",
     15,
     1.5
+   ],
+   [
+    "2026",
+    16,
+    1.5
    ]
   ],
   "benchmark": 100
@@ -988,8 +1009,8 @@
    }
   ],
   "now": {
-   "status": "Questionable",
-   "injury": "Groin",
+   "status": "Out",
+   "injury": "Abdomen",
    "since": null,
    "streak": 5
   }

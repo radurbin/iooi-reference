@@ -76,29 +76,29 @@
    "franchise": 8,
    "team": "BBL KIZZY",
    "nfl": "SF",
-   "g": 15,
-   "gs": 13,
-   "pts": 196.0,
+   "g": 16,
+   "gs": 14,
+   "pts": 200.7,
    "bench_pts": 4.7,
-   "ppg": 15.08,
+   "ppg": 14.34,
    "best": 26.2,
    "wins": 5,
-   "paa": 61.01,
-   "vor": 80.69,
-   "war": 0.95
+   "paa": 56.02,
+   "vor": 76.52,
+   "war": 0.9
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 50,
-  "pts": 747.4,
+  "g": 67,
+  "gs": 51,
+  "pts": 752.1,
   "bench_pts": 4.7,
-  "ppg": 14.95,
+  "ppg": 14.75,
   "best": 27.7,
   "wins": 33,
-  "paa": 206.45,
-  "vor": 264.51,
-  "war": 3.13
+  "paa": 201.46,
+  "vor": 260.34,
+  "war": 3.08
  },
  "nfl": [
   {
@@ -1353,49 +1353,68 @@
    "paa": 4.64,
    "vor": 4.93,
    "war": 0.0582666011572526
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-8-11",
+   "kind": "toilet",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "opp": 11,
+   "opp_team": "BubbaNASTIES",
+   "slot": "TE",
+   "started": true,
+   "pts": 4.7,
+   "proj": 13.66,
+   "won": false,
+   "paa": -4.99,
+   "vor": -4.17,
+   "war": -0.04928432592814267
   }
  ],
  "similar": [
   {
    "player": "8130",
    "name": "Trey McBride",
-   "score": 703,
-   "gs": 47,
-   "pts": 797.0,
-   "ppg": 16.96,
+   "score": 697,
+   "gs": 48,
+   "pts": 805.7,
+   "ppg": 16.79,
    "war": 4.2
   },
   {
    "player": "11604",
    "name": "Brock Bowers",
-   "score": 645,
-   "gs": 36,
-   "pts": 557.2,
-   "ppg": 15.48,
-   "war": 2.6
+   "score": 669,
+   "gs": 37,
+   "pts": 576.3,
+   "ppg": 15.58,
+   "war": 2.72
   },
   {
    "player": "1466",
    "name": "Travis Kelce",
-   "score": 625,
-   "gs": 57,
-   "pts": 705.15,
-   "ppg": 12.37,
-   "war": 1.84
+   "score": 658,
+   "gs": 58,
+   "pts": 718.65,
+   "ppg": 12.39,
+   "war": 1.89
   },
   {
    "player": "10859",
    "name": "Sam LaPorta",
-   "score": 432,
-   "gs": 48,
-   "pts": 558.8,
-   "ppg": 11.64,
-   "war": 1.1
+   "score": 443,
+   "gs": 49,
+   "pts": 564.3,
+   "ppg": 11.52,
+   "war": 1.06
   },
   {
    "player": "8110",
    "name": "Jake Ferguson",
-   "score": 85,
+   "score": 103,
    "gs": 34,
    "pts": 350.0,
    "ppg": 10.29,
@@ -1412,46 +1431,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 747.4,
+   "value": 752.1,
    "digits": 2,
-   "rank": 33,
-   "of": 432
+   "rank": 34,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 50,
+   "value": 51,
    "digits": 0,
-   "rank": 26,
-   "of": 432
+   "rank": 25,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 3.13,
+   "value": 3.08,
    "digits": 2,
    "rank": 28,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 264.5,
+   "value": 260.3,
    "digits": 1,
    "rank": 28,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 206.4,
+   "value": 201.5,
    "digits": 1,
    "rank": 11,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
@@ -1459,17 +1478,17 @@
    "stat": "Best Game",
    "value": 27.7,
    "digits": 2,
-   "rank": 136,
-   "of": 432
+   "rank": 137,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 14.95,
+   "value": 14.75,
    "digits": 2,
-   "rank": 66,
-   "of": 260
+   "rank": 69,
+   "of": 263
   },
   {
    "group": "Career",
@@ -1477,41 +1496,41 @@
    "stat": "Bench Points",
    "value": 4.7,
    "digits": 2,
-   "rank": 488,
-   "of": 523
+   "rank": 490,
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Points",
-   "value": 747.4,
+   "value": 752.1,
    "digits": 2,
    "rank": 2,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "Games Started",
-   "value": 50,
+   "value": 51,
    "digits": 0,
    "rank": 2,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Career",
    "scope": "All TEs",
    "stat": "WAR",
-   "value": 3.13,
+   "value": 3.08,
    "digits": 2,
    "rank": 2,
-   "of": 53
+   "of": 54
   },
   {
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points",
-   "value": 747.4,
+   "value": 752.1,
    "digits": 2,
    "rank": 1,
    "of": 71,
@@ -1521,7 +1540,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Games Started",
-   "value": 50,
+   "value": 51,
    "digits": 0,
    "rank": 1,
    "of": 71,
@@ -1531,9 +1550,9 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "WAR",
-   "value": 3.12,
+   "value": 3.07,
    "digits": 2,
-   "rank": 3,
+   "rank": 4,
    "of": 71,
    "franchise": 8
   },
@@ -1541,7 +1560,7 @@
    "group": "Franchise",
    "scope": "BBL KIZZY",
    "stat": "Points, TEs",
-   "value": 747.4,
+   "value": 752.1,
    "digits": 2,
    "rank": 1,
    "of": 5,
@@ -1611,20 +1630,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 196.0,
+   "value": 200.7,
    "digits": 2,
    "rank": 42,
-   "of": 265,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 TEs",
    "stat": "Points",
-   "value": 196.0,
+   "value": 200.7,
    "digits": 2,
    "rank": 2,
-   "of": 33,
+   "of": 34,
    "season": "2026"
   },
   {
@@ -1633,9 +1652,19 @@
    "stat": "Points, 2024",
    "value": 221.8,
    "digits": 2,
-   "rank": 117,
-   "of": 1042,
+   "rank": 124,
+   "of": 1046,
    "season": "2024"
+  },
+  {
+   "group": "Season",
+   "scope": "All single seasons",
+   "stat": "Points, 2026",
+   "value": 200.7,
+   "digits": 2,
+   "rank": 157,
+   "of": 1046,
+   "season": "2026"
   },
   {
    "group": "Season",
@@ -1643,19 +1672,9 @@
    "stat": "Points, 2023",
    "value": 197.3,
    "digits": 2,
-   "rank": 163,
-   "of": 1042,
+   "rank": 168,
+   "of": 1046,
    "season": "2023"
-  },
-  {
-   "group": "Season",
-   "scope": "All single seasons",
-   "stat": "Points, 2026",
-   "value": 196.0,
-   "digits": 2,
-   "rank": 165,
-   "of": 1042,
-   "season": "2026"
   },
   {
    "group": "Season",
@@ -1663,17 +1682,17 @@
    "stat": "Points, 2025",
    "value": 132.3,
    "digits": 2,
-   "rank": 294,
-   "of": 1042,
+   "rank": 298,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 49.8,
+  "score": 49.55,
   "rank": 23,
-  "of": 432,
-  "war": 31.3,
-  "starts": 12.5,
+  "of": 434,
+  "war": 30.8,
+  "starts": 12.75,
   "black_ink": 0.0,
   "awards": 6.0,
   "history": [
@@ -2006,6 +2025,11 @@
     "2026",
     15,
     49.8
+   ],
+   [
+    "2026",
+    16,
+    49.55
    ]
   ],
   "benchmark": 100
@@ -2016,7 +2040,7 @@
    "list": "Career Points",
    "scope": 8,
    "rank": 1,
-   "value": "747.40",
+   "value": "752.10",
    "href": "franchise.html?id=8#all-time-leaders",
    "player": "4217",
    "franchise": 8
@@ -2025,7 +2049,7 @@
    "list": "Career Starts",
    "scope": 8,
    "rank": 1,
-   "value": "50",
+   "value": "51",
    "href": "franchise.html?id=8#all-time-leaders",
    "player": "4217",
    "franchise": 8

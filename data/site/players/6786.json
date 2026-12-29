@@ -92,29 +92,29 @@
    "franchise": 1,
    "team": "Mojo Dojo Casa Team 💍",
    "nfl": "DAL",
-   "g": 12,
-   "gs": 10,
-   "pts": 222.7,
+   "g": 13,
+   "gs": 11,
+   "pts": 233.9,
    "bench_pts": 0.0,
-   "ppg": 22.27,
+   "ppg": 21.26,
    "best": 41.4,
    "wins": 8,
-   "paa": 87.19,
-   "vor": 119.8,
-   "war": 1.42
+   "paa": 85.56,
+   "vor": 120.71,
+   "war": 1.43
   }
  ],
  "totals": {
-  "g": 66,
-  "gs": 54,
-  "pts": 1056.6,
+  "g": 67,
+  "gs": 55,
+  "pts": 1067.8,
   "bench_pts": 41.0,
-  "ppg": 19.57,
+  "ppg": 19.41,
   "best": 41.4,
   "wins": 24,
-  "paa": 312.98,
-  "vor": 447.23,
-  "war": 5.29
+  "paa": 311.35,
+  "vor": 448.14,
+  "war": 5.3
  },
  "nfl": [
   {
@@ -1396,31 +1396,50 @@
    "pts": 4.1,
    "proj": null,
    "won": null
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "date": "2026-12-24",
+   "game": "2026-16-1-6",
+   "kind": "winners",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "opp": 6,
+   "opp_team": "got that DAWG",
+   "slot": "WR",
+   "started": true,
+   "pts": 11.2,
+   "proj": 20.71,
+   "won": false,
+   "paa": -1.63,
+   "vor": 0.91,
+   "war": 0.010755092708539528
   }
  ],
  "similar": [
   {
    "player": "7564",
    "name": "Ja'Marr Chase",
-   "score": 968,
-   "gs": 53,
-   "pts": 1054.92,
-   "ppg": 19.9,
-   "war": 5.35
+   "score": 964,
+   "gs": 54,
+   "pts": 1068.92,
+   "ppg": 19.79,
+   "war": 5.39
   },
   {
    "player": "7547",
    "name": "Amon-Ra St. Brown",
-   "score": 884,
-   "gs": 59,
-   "pts": 1115.43,
-   "ppg": 18.91,
-   "war": 5.36
+   "score": 885,
+   "gs": 60,
+   "pts": 1130.83,
+   "ppg": 18.85,
+   "war": 5.42
   },
   {
    "player": "9493",
    "name": "Puka Nacua",
-   "score": 722,
+   "score": 704,
    "gs": 43,
    "pts": 893.6,
    "ppg": 20.78,
@@ -1429,20 +1448,20 @@
   {
    "player": "9488",
    "name": "Jaxon Smith-Njigba",
-   "score": 654,
-   "gs": 40,
-   "pts": 852.26,
-   "ppg": 21.31,
-   "war": 4.93
+   "score": 662,
+   "gs": 41,
+   "pts": 879.56,
+   "ppg": 21.45,
+   "war": 5.13
   },
   {
    "player": "6794",
    "name": "Justin Jefferson",
-   "score": 561,
-   "gs": 53,
-   "pts": 871.73,
-   "ppg": 16.45,
-   "war": 3.31
+   "score": 567,
+   "gs": 54,
+   "pts": 883.63,
+   "ppg": 16.36,
+   "war": 3.33
   }
  ],
  "status": {
@@ -1465,46 +1484,46 @@
    "group": "Career",
    "scope": "League",
    "stat": "Points",
-   "value": 1056.6,
+   "value": 1067.8,
    "digits": 2,
-   "rank": 6,
-   "of": 432
+   "rank": 7,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Games Started",
-   "value": 54,
+   "value": 55,
    "digits": 0,
-   "rank": 9,
-   "of": 432
+   "rank": 8,
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": 5.29,
+   "value": 5.3,
    "digits": 2,
    "rank": 7,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": 447.2,
+   "value": 448.1,
    "digits": 1,
    "rank": 7,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "PAA",
-   "value": 313.0,
+   "value": 311.4,
    "digits": 1,
-   "rank": 5,
-   "of": 432
+   "rank": 7,
+   "of": 434
   },
   {
    "group": "Career",
@@ -1513,16 +1532,16 @@
    "value": 41.4,
    "digits": 2,
    "rank": 27,
-   "of": 432
+   "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "Points per Start (min. 8 GS)",
-   "value": 19.57,
+   "value": 19.41,
    "digits": 2,
    "rank": 12,
-   "of": 260
+   "of": 263
   },
   {
    "group": "Career",
@@ -1531,22 +1550,22 @@
    "value": 41.0,
    "digits": 2,
    "rank": 341,
-   "of": 523
+   "of": 527
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Points",
-   "value": 1056.6,
+   "value": 1067.8,
    "digits": 2,
-   "rank": 2,
+   "rank": 3,
    "of": 132
   },
   {
    "group": "Career",
    "scope": "All WRs",
    "stat": "Games Started",
-   "value": 54,
+   "value": 55,
    "digits": 0,
    "rank": 2,
    "of": 132
@@ -1555,7 +1574,7 @@
    "group": "Career",
    "scope": "All WRs",
    "stat": "WAR",
-   "value": 5.29,
+   "value": 5.3,
    "digits": 2,
    "rank": 3,
    "of": 132
@@ -1567,7 +1586,7 @@
    "value": 762.9,
    "digits": 2,
    "rank": 2,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -1577,7 +1596,7 @@
    "value": 41,
    "digits": 0,
    "rank": 1,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -1587,7 +1606,7 @@
    "value": 3.4,
    "digits": 2,
    "rank": 2,
-   "of": 71,
+   "of": 74,
    "franchise": 3
   },
   {
@@ -1604,9 +1623,9 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points",
-   "value": 222.7,
+   "value": 233.9,
    "digits": 2,
-   "rank": 13,
+   "rank": 12,
    "of": 79,
    "franchise": 1
   },
@@ -1614,7 +1633,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Games Started",
-   "value": 10,
+   "value": 11,
    "digits": 0,
    "rank": 17,
    "of": 79,
@@ -1624,7 +1643,7 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "WAR",
-   "value": 1.42,
+   "value": 1.43,
    "digits": 2,
    "rank": 8,
    "of": 79,
@@ -1634,9 +1653,9 @@
    "group": "Franchise",
    "scope": "Mojo Dojo Casa Team 💍",
    "stat": "Points, WRs",
-   "value": 222.7,
+   "value": 233.9,
    "digits": 2,
-   "rank": 4,
+   "rank": 3,
    "of": 18,
    "franchise": 1
   },
@@ -1647,7 +1666,7 @@
    "value": 71.0,
    "digits": 2,
    "rank": 23,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
@@ -1657,7 +1676,7 @@
    "value": 3,
    "digits": 0,
    "rank": 33,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
@@ -1667,7 +1686,7 @@
    "value": 0.47,
    "digits": 2,
    "rank": 7,
-   "of": 52,
+   "of": 53,
    "franchise": 12
   },
   {
@@ -1744,20 +1763,20 @@
    "group": "Season",
    "scope": "2026 League",
    "stat": "Points",
-   "value": 293.7,
+   "value": 304.9,
    "digits": 2,
-   "rank": 8,
-   "of": 265,
+   "rank": 9,
+   "of": 269,
    "season": "2026"
   },
   {
    "group": "Season",
    "scope": "2026 WRs",
    "stat": "Points",
-   "value": 293.7,
+   "value": 304.9,
    "digits": 2,
    "rank": 2,
-   "of": 70,
+   "of": 71,
    "season": "2026"
   },
   {
@@ -1766,18 +1785,18 @@
    "stat": "Points, 2023",
    "value": 308.1,
    "digits": 2,
-   "rank": 25,
-   "of": 1042,
+   "rank": 28,
+   "of": 1046,
    "season": "2023"
   },
   {
    "group": "Season",
    "scope": "All single seasons",
    "stat": "Points, 2026",
-   "value": 293.7,
+   "value": 304.9,
    "digits": 2,
-   "rank": 38,
-   "of": 1042,
+   "rank": 33,
+   "of": 1046,
    "season": "2026"
   },
   {
@@ -1786,8 +1805,8 @@
    "stat": "Points, 2024",
    "value": 263.4,
    "digits": 2,
-   "rank": 66,
-   "of": 1042,
+   "rank": 68,
+   "of": 1046,
    "season": "2024"
   },
   {
@@ -1796,17 +1815,17 @@
    "stat": "Points, 2025",
    "value": 191.4,
    "digits": 2,
-   "rank": 177,
-   "of": 1042,
+   "rank": 180,
+   "of": 1046,
    "season": "2025"
   }
  ],
  "hof": {
-  "score": 72.4,
+  "score": 72.75,
   "rank": 7,
-  "of": 432,
-  "war": 52.9,
-  "starts": 13.5,
+  "of": 434,
+  "war": 53.0,
+  "starts": 13.75,
   "black_ink": 0.0,
   "awards": 6.0,
   "history": [
@@ -2139,6 +2158,11 @@
     "2026",
     15,
     72.4
+   ],
+   [
+    "2026",
+    16,
+    72.75
    ]
   ],
   "benchmark": 100
