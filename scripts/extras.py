@@ -1772,6 +1772,42 @@ def this_week(league, players, files, seasons, games, streak_data, rivalry_data,
         plans = [(mkind, mlabel, [by_roster[f] for f in fids if f in by_roster])
                  for mkind, mlabel, fids in second_round]
         plans = [p for p in plans if len(p[2]) == 2]
+    elif week == 17 and sum(1 for r in all_rows if r.get("matchup_id")) < 8:
+        # Sleeper can leave the final week's rows without matchup_ids until it advances the bracket. Draw the
+        # four placement games from the seeds and the semifinal results: the higher scores in the 1 v winner and
+        # 2 v winner semis meet for the championship (their losers play for third); in the Toilet Bowl the lower
+        # score advances, so those two meet in the Toilet Bowl Final (the higher scores play for ninth).
+        from build import WINNERS_LABEL, TOILET_LABEL
+        by_roster = {r["roster_id"]: r for r in all_rows}
+        seed_of = {r["franchise"]: r["seed"] for r in standings.values()}
+        prev_path = raw / "matchups" / f"{week - 1:02d}.json"
+        groups = defaultdict(list)
+        for r in (load(prev_path) if prev_path.exists() else []):
+            if r.get("matchup_id") and r["roster_id"] in by_roster and r["roster_id"] in seed_of:
+                groups[r["matchup_id"]].append(r)
+        winners_high, winners_low, toilet_adv, toilet_out = [], [], [], []
+        for group in groups.values():
+            if len(group) != 2:
+                continue
+            one, two = group
+            seeds = {seed_of[one["roster_id"]], seed_of[two["roster_id"]]}
+            high, low = (one, two) if (one.get("points") or 0.0) >= (two.get("points") or 0.0) else (two, one)
+            if seeds & {1, 2}:       # Dynasty Playoffs semifinal
+                winners_high.append(high["roster_id"])
+                winners_low.append(low["roster_id"])
+            elif seeds & {11, 12}:   # Toilet Bowl semifinal
+                toilet_adv.append(low["roster_id"])
+                toilet_out.append(high["roster_id"])
+        final_round = []
+        if len(winners_high) == 2:
+            final_round += [("winners", WINNERS_LABEL[(3, 1)], (winners_high[0], winners_high[1])),
+                            ("winners", WINNERS_LABEL[(3, 3)], (winners_low[0], winners_low[1]))]
+        if len(toilet_adv) == 2:
+            final_round += [("toilet", TOILET_LABEL[(3, 1)], (toilet_adv[0], toilet_adv[1])),
+                            ("toilet", TOILET_LABEL[(3, 3)], (toilet_out[0], toilet_out[1]))]
+        plans = [(mkind, mlabel, [by_roster[f] for f in fids if f in by_roster])
+                 for mkind, mlabel, fids in final_round]
+        plans = [p for p in plans if len(p[2]) == 2]
     else:
         pairs = defaultdict(list)
         for row in rows:
