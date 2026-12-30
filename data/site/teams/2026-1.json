@@ -27,7 +27,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 39,
+  "transactions": 42,
   "trades": 4,
   "seed": 1,
   "efficiency": 0.871,
@@ -888,21 +888,6 @@
    "war": 0.0
   },
   {
-   "player": "167",
-   "pos": "QB",
-   "nfl": null,
-   "g": 3,
-   "gs": 0,
-   "pts": 0.0,
-   "ppg": null,
-   "best": null,
-   "bench_pts": 0.0,
-   "wins": 0,
-   "paa": 0.0,
-   "vor": 0.0,
-   "war": 0.0
-  },
-  {
    "player": "2449",
    "pos": "WR",
    "nfl": "WAS",
@@ -912,6 +897,21 @@
    "ppg": null,
    "best": null,
    "bench_pts": 44.5,
+   "wins": 0,
+   "paa": 0.0,
+   "vor": 0.0,
+   "war": 0.0
+  },
+  {
+   "player": "167",
+   "pos": "QB",
+   "nfl": null,
+   "g": 2,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
    "wins": 0,
    "paa": 0.0,
    "vor": 0.0,
@@ -1006,6 +1006,38 @@
    "paa": -4.08,
    "vor": -7.67,
    "war": -0.09
+  },
+  {
+   "player": "7591",
+   "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
+  },
+  {
+   "player": "7527",
+   "pos": "QB",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1849,7 +1881,7 @@
     "riley",
     "emily"
    ],
-   "until": null,
+   "until": "2026-12-30",
    "g": 6,
    "gs": 3,
    "pts": 36.0,
@@ -1885,8 +1917,8 @@
     "riley",
     "emily"
    ],
-   "until": null,
-   "g": 3,
+   "until": "2026-12-29",
+   "g": 2,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -1905,6 +1937,42 @@
    ],
    "until": null,
    "g": 1,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "type": "signing",
+   "player": "7527",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "managers": [
+    "riley",
+    "emily"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "type": "signing",
+   "player": "7591",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "managers": [
+    "riley",
+    "emily"
+   ],
+   "until": null,
+   "g": 0,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2361,6 +2429,36 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-29",
+   "season": "2026",
+   "player": "167",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "managers": [
+    "riley",
+    "emily"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "player": "DEN",
+   "franchise": 1,
+   "team": "Mojo Dojo Casa Team 💍",
+   "managers": [
+    "riley",
+    "emily"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2393,6 +2491,8 @@
   "5967": "Tony Pollard",
   "6786": "CeeDee Lamb",
   "7021": "Rico Dowdle",
+  "7527": "Mac Jones",
+  "7591": "Justin Fields",
   "8130": "Trey McBride",
   "8138": "James Cook III",
   "8146": "Garrett Wilson",

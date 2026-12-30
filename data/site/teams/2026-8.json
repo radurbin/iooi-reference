@@ -26,7 +26,7 @@
   "toilet_w": 1,
   "toilet_l": 1,
   "finish": 8,
-  "transactions": 47,
+  "transactions": 48,
   "trades": 7,
   "seed": 8,
   "efficiency": 0.8646,
@@ -1068,6 +1068,22 @@
    "paa": -21.18,
    "vor": -21.34,
    "war": -0.25
+  },
+  {
+   "player": "12520",
+   "pos": "WR",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -2068,7 +2084,7 @@
    "managers": [
     "evan"
    ],
-   "until": null,
+   "until": "2026-12-30",
    "g": 1,
    "gs": 0,
    "pts": 0.0,
@@ -2087,6 +2103,23 @@
    ],
    "until": null,
    "g": 1,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "type": "signing",
+   "player": "12520",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "managers": [
+    "evan"
+   ],
+   "until": null,
+   "g": 0,
    "gs": 0,
    "pts": 0.0,
    "wins": 0,
@@ -2613,6 +2646,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "player": "4018",
+   "franchise": 8,
+   "team": "BBL KIZZY",
+   "managers": [
+    "evan"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -2631,6 +2678,7 @@
   "12499": "Elic Ayomanor",
   "12504": "Kaleb Johnson",
   "12518": "Tyler Warren",
+  "12520": "Xavier Restrepo",
   "12522": "Cam Ward",
   "12540": "Chimere Dike",
   "12718": "Konata Mumpfield",
@@ -2875,8 +2923,8 @@
   {
    "list": "Most Transactions",
    "scope": "league",
-   "rank": 8,
-   "value": "47",
+   "rank": 6,
+   "value": "48",
    "href": "records.html#team-season-records",
    "season": "2026",
    "franchise": 8,
