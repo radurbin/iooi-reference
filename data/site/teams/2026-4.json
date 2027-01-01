@@ -406,8 +406,8 @@
    "bench_pts": 6.6,
    "wins": 3,
    "paa": 9.98,
-   "vor": 44.76,
-   "war": 0.53
+   "vor": 34.96,
+   "war": 0.41
   },
   {
    "player": "12534",
@@ -421,8 +421,8 @@
    "bench_pts": 21.4,
    "wins": 3,
    "paa": -36.97,
-   "vor": -0.3,
-   "war": -0.0
+   "vor": -14.3,
+   "war": -0.17
   },
   {
    "player": "8408",
@@ -436,8 +436,8 @@
    "bench_pts": 11.1,
    "wins": 2,
    "paa": -53.15,
-   "vor": -15.38,
-   "war": -0.18
+   "vor": -27.98,
+   "war": -0.33
   },
   {
    "player": "5001",
@@ -526,8 +526,8 @@
    "bench_pts": 46.6,
    "wins": 2,
    "paa": -38.59,
-   "vor": -15.7,
-   "war": -0.19
+   "vor": -22.7,
+   "war": -0.27
   },
   {
    "player": "2505",
@@ -556,8 +556,8 @@
    "bench_pts": 5.9,
    "wins": 2,
    "paa": -53.75,
-   "vor": -33.97,
-   "war": -0.4
+   "vor": -42.37,
+   "war": -0.5
   },
   {
    "player": "11834",
@@ -661,8 +661,8 @@
    "bench_pts": 89.9,
    "wins": 0,
    "paa": -23.43,
-   "vor": -17.44,
-   "war": -0.21
+   "vor": -20.24,
+   "war": -0.24
   },
   {
    "player": "MIA",
@@ -712,7 +712,7 @@
   {
    "player": "13302",
    "pos": "RB",
-   "nfl": null,
+   "nfl": "BAL",
    "g": 10,
    "gs": 0,
    "pts": 0.0,
@@ -2144,7 +2144,7 @@
  "injuries": {
   "games": 52,
   "players": 11,
-  "lost": 45.06,
+  "lost": 38.06,
   "rank": 6,
   "games_rank": 7,
   "of": 12,
@@ -2191,28 +2191,6 @@
     "gs": 11
    },
    {
-    "player": "12534",
-    "name": "Kyle Monangai",
-    "pos": "RB",
-    "missed": 5,
-    "lost": 10.55,
-    "injuries": [
-     "Thumb"
-    ],
-    "weeks": [
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
-    "kinds": [
-     "Out",
-     "Questionable"
-    ],
-    "gs": 10
-   },
-   {
     "player": "8142",
     "name": "Alec Pierce",
     "pos": "WR",
@@ -2240,6 +2218,28 @@
      "IR"
     ],
     "gs": 0
+   },
+   {
+    "player": "12534",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "missed": 5,
+    "lost": 3.55,
+    "injuries": [
+     "Thumb"
+    ],
+    "weeks": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 10
    },
    {
     "player": "13302",

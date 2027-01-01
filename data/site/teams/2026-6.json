@@ -26,7 +26,7 @@
   "toilet_w": 0,
   "toilet_l": 0,
   "finish": null,
-  "transactions": 13,
+  "transactions": 14,
   "trades": 3,
   "seed": 5,
   "efficiency": 0.8821,
@@ -346,8 +346,8 @@
    "bench_pts": 0.0,
    "wins": 9,
    "paa": 143.46,
-   "vor": 207.5,
-   "war": 2.45
+   "vor": 186.5,
+   "war": 2.2
   },
   {
    "player": "6770",
@@ -421,8 +421,8 @@
    "bench_pts": 22.7,
    "wins": 8,
    "paa": -29.74,
-   "vor": 33.04,
-   "war": 0.39
+   "vor": 14.84,
+   "war": 0.18
   },
   {
    "player": "11786",
@@ -496,8 +496,8 @@
    "bench_pts": 109.5,
    "wins": 4,
    "paa": -6.75,
-   "vor": 9.48,
-   "war": 0.11
+   "vor": 1.08,
+   "war": 0.01
   },
   {
    "player": "5022",
@@ -601,8 +601,8 @@
    "bench_pts": 9.1,
    "wins": 0,
    "paa": -2.4,
-   "vor": -0.42,
-   "war": -0.0
+   "vor": -1.82,
+   "war": -0.02
   },
   {
    "player": "3214",
@@ -768,6 +768,22 @@
    "paa": -9.59,
    "vor": -8.87,
    "war": -0.1
+  },
+  {
+   "player": "DEN",
+   "pos": "DEF",
+   "nfl": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "ppg": null,
+   "best": null,
+   "bench_pts": 0.0,
+   "wins": 0,
+   "paa": null,
+   "vor": null,
+   "war": null,
+   "joined": true
   }
  ],
  "depth": [
@@ -1244,6 +1260,23 @@
    "pts": 11.0,
    "wins": 2,
    "best": 7.3
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "type": "claim",
+   "player": "DEN",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "managers": [
+    "makenzy"
+   ],
+   "until": null,
+   "g": 0,
+   "gs": 0,
+   "pts": 0.0,
+   "wins": 0,
+   "best": null
   }
  ],
  "drops": [
@@ -1386,6 +1419,20 @@
    "pts": 0.0,
    "next": null,
    "next_team": null
+  },
+  {
+   "date": "2026-12-30",
+   "season": "2026",
+   "player": "PHI",
+   "franchise": 6,
+   "team": "got that DAWG",
+   "managers": [
+    "makenzy"
+   ],
+   "gs": 0,
+   "pts": 0.0,
+   "next": null,
+   "next_team": null
   }
  ],
  "players": {
@@ -1419,6 +1466,7 @@
   "9502": "Tank Dell",
   "9757": "Kendre Miller",
   "9997": "Zay Flowers",
+  "DEN": "Denver Broncos",
   "HOU": "Houston Texans",
   "PHI": "Philadelphia Eagles"
  },
@@ -1686,35 +1734,10 @@
    ]
   },
   {
-   "list": "Fewest Transactions",
-   "scope": "league",
-   "rank": 10,
-   "value": "13",
-   "href": "records.html#team-season-records",
-   "season": "2026",
-   "franchise": 6,
-   "team": "got that DAWG",
-   "managers": [
-    "makenzy"
-   ]
-  },
-  {
    "list": "Single-Season Points",
    "scope": "league",
    "rank": 5,
    "value": "378.80",
-   "href": "leaders.html",
-   "player": "7594",
-   "season": "2026",
-   "franchises": [
-    6
-   ]
-  },
-  {
-   "list": "Single-Season VOR",
-   "scope": "league",
-   "rank": 8,
-   "value": "207.50",
    "href": "leaders.html",
    "player": "7594",
    "season": "2026",
@@ -1849,7 +1872,7 @@
  "injuries": {
   "games": 53,
   "players": 12,
-  "lost": 27.17,
+  "lost": 25.91,
   "rank": 9,
   "games_rank": 5,
   "of": 12,
@@ -1897,7 +1920,7 @@
     "name": "Zay Flowers",
     "pos": "WR",
     "missed": 1,
-    "lost": 5.42,
+    "lost": 5.9,
     "injuries": [
      "Hamstring"
     ],
@@ -1914,7 +1937,7 @@
     "name": "Chase Brown",
     "pos": "RB",
     "missed": 1,
-    "lost": 3.17,
+    "lost": 1.43,
     "injuries": [
      "Ankle"
     ],

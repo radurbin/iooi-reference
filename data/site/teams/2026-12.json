@@ -359,8 +359,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": -55.32,
-   "vor": 0.06,
-   "war": 0.0
+   "vor": -16.74,
+   "war": -0.2
   },
   {
    "player": "11539",
@@ -389,8 +389,8 @@
    "bench_pts": 57.1,
    "wins": 4,
    "paa": -5.18,
-   "vor": 25.36,
-   "war": 0.3
+   "vor": 15.56,
+   "war": 0.18
   },
   {
    "player": "2449",
@@ -494,8 +494,8 @@
    "bench_pts": 3.0,
    "wins": 2,
    "paa": -72.22,
-   "vor": -43.98,
-   "war": -0.52
+   "vor": -56.58,
+   "war": -0.67
   },
   {
    "player": "8155",
@@ -509,8 +509,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -1.95,
-   "vor": 13.34,
-   "war": 0.16
+   "vor": 9.14,
+   "war": 0.11
   },
   {
    "player": "BAL",
@@ -554,8 +554,8 @@
    "bench_pts": 12.6,
    "wins": 0,
    "paa": -21.1,
-   "vor": -9.48,
-   "war": -0.11
+   "vor": -15.08,
+   "war": -0.18
   },
   {
    "player": "2020",
@@ -734,8 +734,8 @@
    "bench_pts": 0.0,
    "wins": 0,
    "paa": -10.82,
-   "vor": -9.92,
-   "war": -0.12
+   "vor": -11.32,
+   "war": -0.13
   },
   {
    "player": "8122",
@@ -749,8 +749,8 @@
    "bench_pts": 15.55,
    "wins": 0,
    "paa": -15.6,
-   "vor": -10.32,
-   "war": -0.12
+   "vor": -11.72,
+   "war": -0.14
   },
   {
    "player": "13278",
@@ -2613,8 +2613,8 @@
  "injuries": {
   "games": 49,
   "players": 15,
-  "lost": 24.51,
-  "rank": 10,
+  "lost": 20.23,
+  "rank": 11,
   "games_rank": 8,
   "of": 12,
   "rows": [
@@ -2662,44 +2662,6 @@
     "gs": 5
    },
    {
-    "player": "8155",
-    "name": "Breece Hall",
-    "pos": "RB",
-    "missed": 2,
-    "lost": 2.92,
-    "injuries": [
-     "Quadricep"
-    ],
-    "weeks": [
-     4,
-     5
-    ],
-    "kinds": [
-     "Out"
-    ],
-    "gs": 3
-   },
-   {
-    "player": "12481",
-    "name": "Cam Skattebo",
-    "pos": "RB",
-    "missed": 2,
-    "lost": 1.48,
-    "injuries": [
-     "Hamstring",
-     "Calf"
-    ],
-    "weeks": [
-     9,
-     13
-    ],
-    "kinds": [
-     "Doubtful",
-     "Out"
-    ],
-    "gs": 12
-   },
-   {
     "player": "2449",
     "name": "Stefon Diggs",
     "pos": "WR",
@@ -2733,6 +2695,24 @@
      "Out"
     ],
     "gs": 4
+   },
+   {
+    "player": "8155",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 0.12,
+    "injuries": [
+     "Quadricep"
+    ],
+    "weeks": [
+     4,
+     5
+    ],
+    "kinds": [
+     "Out"
+    ],
+    "gs": 3
    },
    {
     "player": "10222",
@@ -2844,6 +2824,26 @@
      "Questionable"
     ],
     "gs": 0
+   },
+   {
+    "player": "12481",
+    "name": "Cam Skattebo",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 0.0,
+    "injuries": [
+     "Hamstring",
+     "Calf"
+    ],
+    "weeks": [
+     9,
+     13
+    ],
+    "kinds": [
+     "Doubtful",
+     "Out"
+    ],
+    "gs": 12
    },
    {
     "player": "6011",

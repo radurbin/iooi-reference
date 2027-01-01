@@ -346,8 +346,8 @@
    "bench_pts": 0.0,
    "wins": 6,
    "paa": 108.11,
-   "vor": 170.9,
-   "war": 2.02
+   "vor": 149.9,
+   "war": 1.77
   },
   {
    "player": "6801",
@@ -421,8 +421,8 @@
    "bench_pts": 0.0,
    "wins": 4,
    "paa": 4.71,
-   "vor": 26.86,
-   "war": 0.32
+   "vor": 17.06,
+   "war": 0.2
   },
   {
    "player": "10229",
@@ -496,8 +496,8 @@
    "bench_pts": 13.2,
    "wins": 2,
    "paa": -26.22,
-   "vor": -0.47,
-   "war": -0.01
+   "vor": -8.87,
+   "war": -0.1
   },
   {
    "player": "5892",
@@ -511,8 +511,8 @@
    "bench_pts": 18.4,
    "wins": 2,
    "paa": -14.13,
-   "vor": 10.0,
-   "war": 0.12
+   "vor": 3.0,
+   "war": 0.04
   },
   {
    "player": "9753",
@@ -526,8 +526,8 @@
    "bench_pts": 34.1,
    "wins": 3,
    "paa": -7.79,
-   "vor": 6.1,
-   "war": 0.07
+   "vor": -0.9,
+   "war": -0.01
   },
   {
    "player": "DEN",
@@ -661,8 +661,8 @@
    "bench_pts": 11.1,
    "wins": 0,
    "paa": -5.7,
-   "vor": -3.72,
-   "war": -0.04
+   "vor": -5.12,
+   "war": -0.06
   },
   {
    "player": "9511",
@@ -676,8 +676,8 @@
    "bench_pts": 34.1,
    "wins": 1,
    "paa": -8.95,
-   "vor": -4.92,
-   "war": -0.06
+   "vor": -6.32,
+   "war": -0.07
   },
   {
    "player": "6650",
@@ -3007,37 +3007,11 @@
  "injuries": {
   "games": 62,
   "players": 16,
-  "lost": 75.18,
+  "lost": 57.08,
   "rank": 5,
   "games_rank": 2,
   "of": 12,
   "rows": [
-   {
-    "player": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "missed": 8,
-    "lost": 19.84,
-    "injuries": [
-     "Concussion",
-     "Knee"
-    ],
-    "weeks": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     16
-    ],
-    "kinds": [
-     "Out",
-     "PUP"
-    ],
-    "gs": 5
-   },
    {
     "player": "11564",
     "name": "Drake Maye",
@@ -3064,7 +3038,7 @@
     "name": "Tee Higgins",
     "pos": "WR",
     "missed": 2,
-    "lost": 13.3,
+    "lost": 13.4,
     "injuries": [
      "Hamstring"
     ],
@@ -3078,23 +3052,30 @@
     "gs": 13
    },
    {
-    "player": "5850",
-    "name": "Josh Jacobs",
+    "player": "9753",
+    "name": "Zach Charbonnet",
     "pos": "RB",
-    "missed": 2,
-    "lost": 7.68,
+    "missed": 8,
+    "lost": 8.64,
     "injuries": [
-     "Finger"
+     "Concussion",
+     "Knee"
     ],
     "weeks": [
-     10,
-     12
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     16
     ],
     "kinds": [
      "Out",
-     "Questionable"
+     "PUP"
     ],
-    "gs": 7
+    "gs": 5
    },
    {
     "player": "7569",
@@ -3113,6 +3094,25 @@
      "Out"
     ],
     "gs": 13
+   },
+   {
+    "player": "5850",
+    "name": "Josh Jacobs",
+    "pos": "RB",
+    "missed": 2,
+    "lost": 4.88,
+    "injuries": [
+     "Finger"
+    ],
+    "weeks": [
+     10,
+     12
+    ],
+    "kinds": [
+     "Out",
+     "Questionable"
+    ],
+    "gs": 7
    },
    {
     "player": "12518",
@@ -3138,7 +3138,7 @@
     "name": "Breece Hall",
     "pos": "RB",
     "missed": 3,
-    "lost": 4.38,
+    "lost": 0.18,
     "injuries": [
      "Quadricep"
     ],

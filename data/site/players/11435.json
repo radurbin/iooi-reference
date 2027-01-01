@@ -73,8 +73,8 @@
    "best": 20.9,
    "wins": 2,
    "paa": -3.72,
-   "vor": 8.44,
-   "war": 0.1
+   "vor": 4.24,
+   "war": 0.05
   },
   {
    "season": "2026",
@@ -102,8 +102,8 @@
   "best": 20.9,
   "wins": 3,
   "paa": -45.56,
-  "vor": -10.71,
-  "war": -0.13
+  "vor": -14.91,
+  "war": -0.18
  },
  "nfl": [
   {
@@ -132,7 +132,7 @@
    "team": "SEA",
    "g": 12,
    "pts": 137.0,
-   "rank": 31
+   "rank": 32
   }
  ],
  "history": [
@@ -587,8 +587,8 @@
    "proj": 14.18,
    "won": true,
    "paa": -0.25,
-   "vor": 3.78,
-   "war": 0.04467500048162573
+   "vor": 2.38,
+   "war": 0.028128704006949532
   },
   {
    "season": "2026",
@@ -606,8 +606,8 @@
    "proj": 14.48,
    "won": false,
    "paa": -6.8,
-   "vor": -4.82,
-   "war": -0.05696653500567091
+   "vor": -6.22,
+   "war": -0.0735128314803471
   },
   {
    "season": "2026",
@@ -625,8 +625,8 @@
    "proj": 11.4,
    "won": true,
    "paa": 3.33,
-   "vor": 9.48,
-   "war": 0.11204206469995025
+   "vor": 8.08,
+   "war": 0.09549576822527406
   },
   {
    "season": "2026",
@@ -710,11 +710,11 @@
   {
    "player": "9511",
    "name": "Keaton Mitchell",
-   "score": 928,
+   "score": 929,
    "gs": 8,
    "pts": 58.5,
    "ppg": 7.31,
-   "war": -0.22
+   "war": -0.24
   },
   {
    "player": "12469",
@@ -723,12 +723,12 @@
    "gs": 9,
    "pts": 62.25,
    "ppg": 6.92,
-   "war": -0.21
+   "war": -0.23
   },
   {
    "player": "3164",
    "name": "Ezekiel Elliott",
-   "score": 879,
+   "score": 878,
    "gs": 11,
    "pts": 112.1,
    "ppg": 10.19,
@@ -737,7 +737,7 @@
   {
    "player": "5248",
    "name": "Gus Edwards",
-   "score": 871,
+   "score": 870,
    "gs": 13,
    "pts": 129.2,
    "ppg": 9.94,
@@ -746,7 +746,7 @@
   {
    "player": "6845",
    "name": "Zack Moss",
-   "score": 854,
+   "score": 852,
    "gs": 14,
    "pts": 140.5,
    "ppg": 10.04,
@@ -781,18 +781,18 @@
    "group": "Career",
    "scope": "League",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.18,
    "digits": 2,
-   "rank": 315,
+   "rank": 343,
    "of": 434
   },
   {
    "group": "Career",
    "scope": "League",
    "stat": "VOR",
-   "value": -10.7,
+   "value": -14.9,
    "digits": 1,
-   "rank": 319,
+   "rank": 344,
    "of": 434
   },
   {
@@ -853,9 +853,9 @@
    "group": "Career",
    "scope": "All RBs",
    "stat": "WAR",
-   "value": -0.13,
+   "value": -0.18,
    "digits": 2,
-   "rank": 80,
+   "rank": 82,
    "of": 101
   },
   {
@@ -962,9 +962,9 @@
    "group": "Franchise",
    "scope": "St. Brown VS Board💍",
    "stat": "WAR",
-   "value": 0.09,
+   "value": 0.04,
    "digits": 2,
-   "rank": 27,
+   "rank": 31,
    "of": 67,
    "franchise": 5
   },
@@ -1405,11 +1405,6 @@
     "lost": 0.0
    }
   ],
-  "now": {
-   "status": "Questionable",
-   "injury": "Shoulder",
-   "since": null,
-   "streak": 0
-  }
+  "now": null
  }
 }

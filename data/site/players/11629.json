@@ -429,7 +429,7 @@
    {
     "season": "2026",
     "nfl": "BAL",
-    "missed": 3,
+    "missed": 4,
     "lost": 0.0,
     "injuries": [
      "Knee",
@@ -438,7 +438,8 @@
     "weeks": [
      1,
      15,
-     16
+     16,
+     17
     ],
     "kinds": [
      "IR",
@@ -462,6 +463,13 @@
      },
      {
       "week": 16,
+      "kind": "IR",
+      "injury": "Knee",
+      "franchise": null,
+      "team": null
+     },
+     {
+      "week": 17,
       "kind": "IR",
       "injury": "Knee",
       "franchise": null,
@@ -527,12 +535,13 @@
    {
     "season": "2026",
     "from": 15,
-    "to": 16,
+    "to": 17,
     "weeks": [
      15,
-     16
+     16,
+     17
     ],
-    "missed": 2,
+    "missed": 3,
     "nfl": "BAL",
     "injury": "Knee",
     "kinds": [

@@ -471,7 +471,7 @@
    "stat": "WAR",
    "value": 0.01,
    "digits": 2,
-   "rank": 215,
+   "rank": 213,
    "of": 434
   },
   {
@@ -480,7 +480,7 @@
    "stat": "VOR",
    "value": 1.2,
    "digits": 1,
-   "rank": 215,
+   "rank": 213,
    "of": 434
   },
   {
@@ -563,7 +563,7 @@
    "stat": "WAR",
    "value": 0.06,
    "digits": 2,
-   "rank": 34,
+   "rank": 33,
    "of": 74,
    "franchise": 3
   },
@@ -1065,7 +1065,7 @@
    {
     "season": "2026",
     "nfl": "BAL",
-    "missed": 6,
+    "missed": 7,
     "lost": 0.0,
     "injuries": [
      "Toe"
@@ -1076,7 +1076,8 @@
      12,
      14,
      15,
-     16
+     16,
+     17
     ],
     "kinds": [
      "IR"
@@ -1124,6 +1125,13 @@
       "injury": "Toe",
       "franchise": null,
       "team": null
+     },
+     {
+      "week": 17,
+      "kind": "IR",
+      "injury": "Toe",
+      "franchise": null,
+      "team": null
      }
     ]
    }
@@ -1166,16 +1174,17 @@
    {
     "season": "2026",
     "from": 10,
-    "to": 16,
+    "to": 17,
     "weeks": [
      10,
      11,
      12,
      14,
      15,
-     16
+     16,
+     17
     ],
-    "missed": 6,
+    "missed": 7,
     "nfl": "BAL",
     "injury": "Toe",
     "kinds": [
